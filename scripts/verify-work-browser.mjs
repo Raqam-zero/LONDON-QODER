@@ -68,7 +68,7 @@ try {
       await browser.evaluate(`document.querySelector('.work-collection-refresh').click()`);await settle(1500);await decode();
       const actual=await browser.evaluate(`[...document.querySelectorAll('.work-collection-slider .work-card')].map(e=>e.dataset.project)`);
       check(`${name}/collection-${index}`,JSON.stringify(actual)===JSON.stringify(catalog.collections[index%4].projects));
-      check(`${name}/collection-title-${index}`,await browser.evaluate(`document.querySelector('.work-collection-titles h2').clientHeight>=document.querySelector('.work-collection-titles .is-active').scrollHeight`));
+      check(`${name}/collection-title-${index}`,await browser.evaluate(`(()=>{const heading=document.querySelector('.work-collection-titles h2');const active=heading.querySelector('.work-collection-title.is-active');const first=heading.querySelector('.work-collection-title');return !!active&&Math.abs(heading.getBoundingClientRect().height-first.getBoundingClientRect().height)<1&&getComputedStyle(active).opacity==='1'&&Math.abs(Number(getComputedStyle(active).transform.split(',')[5].replace(')','')))<1;})()`));
       if(index===1)await capture(name,'collection-next');
     }
     if(width<768){
