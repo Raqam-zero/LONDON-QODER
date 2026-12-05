@@ -260,3 +260,190 @@ No homepage videos, Lottie JSONs or image sequences are required or observed in 
 - Firecrawl branding guesses and full-page blank canvas output are not implementation specifications.
 - Reference currently presents 2024 copyright and the exact four listed projects; these are preserved rather than inventing updated content.
 - Pixel differences from GPU/font rasterization and using a maintained patch version of PIXI/GSAP may remain. Document verified results and any material approximations after comparison; do not hide them behind a 'pixel-perfect' claim.
+
+# /work — deep extraction completed before component implementation
+
+## 8. Work reference evidence and scope
+
+Captured production https://monopo.london/work on 2026-12-05. Existing homepage implementation is retained; this task adds the work index, not 35 individual case studies. Project links remain the actual production case-study destinations.
+
+- HTML: `.reference/work/index.html`; readable markup: `markup.html`.
+- All linked JavaScript downloaded: `d361f7a.js`, `4998ad2.js`, `c906f4c.js`, `aaa3fb1.js`, `a7e85d3.js`, plus build `1796215956` `state.js`, `payload.js`, `manifest.js`. Production has embedded CSS, not a linked authored stylesheet; extracted into `inline.css` and `inline.pretty.css`.
+- Work-specific authored bundle: `a7e85d3.js`, formatted with Prettier (ignore-path disabled for evidence). Shared navigation, footer, cookies, root animation and ParallaxObject are in `aaa3fb1.js`; GSAP/PIXI/Lenis are bundled in the shared vendor code.
+- Browser MCP was unavailable. Actual Chromium `--headless=new --remote-debugging-port` driven through Node/WebSocket CDP captured 1440×900 desktop, 768×1024 touch tablet, 390×844 touch mobile, DPR1.
+- Reproduction scripts: `capture-work-reference.mjs`, `work-reference-states.mjs`, `extract-work.mjs`, `extract-work-data.mjs`, `download-work-assets.mjs`. The shared CDP launcher was made Linux-compatible before extraction, without app changes.
+- Screenshots reviewed: desktop/tablet/mobile hero, grid, hover, category filter, collection and next collection, expanded menu, footer. Stored in `.reference/work/`; computed DOM geometry in `measurements.json` and `states.json`; actual network URLs in `network-urls.json`.
+- The supplied screenshot shows the existing extraction scripts, not a target layout. The live page, CSS and CMS are authoritative.
+
+### Observed production defects, not redesign opportunities
+
+The live `monopo-gradient` custom element has no canvas/shadow content in all three captures; the intro is visibly pure black. CMS still contains gradient colors `#CF0F02 / #FFBB4D / #65D7E1 / #017FF7`, with the exact same other shader parameters as the homepage. Do not add a visible rainbow background that is absent in the observed reference.
+
+Desktop collection images are blank in the reference because its PixiImage component cannot find a parent PIXI application; touch DOM images are visible. Rebuild uses working local DOM images at the exact intended dimensions instead of reproducing a broken blank image area. Main grid uses the production 2D circular reveal, not the homepage Japanese lens. No work-page videos, Lottie JSON or frame sequences are present in payload, markup or observed requests. Bundled support for other routes does not make those assets required here.
+
+## 9. Work tokens and layout (extracted values)
+
+Global Roobert font files/weights, type tokens, grid and easing values in sections 1 and 5 apply. No authored `:root` color tokens, `clamp()` rules, shadows or rounded project cards exist in production. Black intro/footer; white content; black content text/separators; muted categories `#7f7f7f`; inactive filters black at opacity `.4`. No max-width wrapper: layout scales with viewport.
+
+| Work token | Desktop / tablet | Mobile ≤767px |
+|---|---|---|
+| Intro height | `65vh`, bottom padding65px | auto; top150px, bottom65px |
+| Intro h1 | `max(5.9895833333vw,47px)` / `.934` | `max(12.5333333333vw,47px)` / `.934` |
+| Card title h4 | `max(1.8229166667vw,23px)` / `1.114`, 400, uppercase | `max(6.1333333333vw,23px)` / `1.114` |
+| Category/filter | h6, 800, `.15em` tracking | h6 responsive13.52px at390 |
+| Main content top/bottom |150px; ≤979px100px |60px |
+| Card row margin |150px; ≤979px60px |60px including first card |
+| Alternate column offset | top150px, inner translateY `-.1*scroll` on pointer | top0, no parallax on touch |
+| Card image ratio | `119.5833333333%` (`1435/1200` CSS) | same |
+| Intrinsic original images |1200×1436 (slight source/CSS ratio mismatch preserved) |same |
+| Card caption | margin-top30px, border-top1px black |same |
+| Categories/title spacing |15px /20px |same |
+| Filter sticky top |150px |static native select |
+| Collection bottom margin |150px (also tablet) |60px |
+| Collection header |border-top1px; padding-top34px |padding-top20px |
+| Collection header title |h2 uppercase, margin-top5px |h2 responsive, wraps |
+| Collection cards top margin |60px |30px |
+| Refresh button |65×65 ring rgba(0,0,0,.4); 24×28 SVG |same, text hidden |
+
+Production global container: 3.9vw, ≤979px24px, ≤767px3.65vw. Rows: negative `.54vw` or6px at≤979px. Importantly individual desktop column padding remains `.54vw` even on tablet; mobile overrides to6px. Consequently tablet hero/logo x≈20.28px rather than24px. Keep this subtle nested-grid behavior, not a flattened approximate grid.
+
+At1440×900: intro height585px; h1 x56.156,y278.359,width656.062,height241.641; body x839.672,y459.625,width320.266,height60.375; bottom520px. First image x391.938,y735,width432.203; alternate image x951.594,y885,width432.203 before parallax. At768×1024: intro665.594px; first image x203.281,y765.594,width237.359; alternate x510.328,y765.594. At390×844: h1 x14.234,y150,width361.531,height136.922; body y336.922,width299.266; intro bottom464.688; select top524.688,height39.641; first image top624.328,width361.531.
+
+## 10. Work structure, top to bottom
+
+### 10.1 Header and initial readiness
+
+Same158×27.81 white logo, absolute header at35px desktop/20px mobile. Unlike homepage, navigation links and clocks are hidden initially. Right-side MENU plus38×12 thin three-line icon; MENU label hidden≤979px, entire inline control hidden≤767px. Clicking it reveals the nav/clocks inline, preserving the black header surface, rather than sliding a full-screen panel. After scroll exceeds half viewport, the shared fixed55px round burger takes over; mobile uses fixed thin-line burger from the outset. Shared overlay is white/black-text desktop, black/white-text mobile. Active navigation now Work, not Home. Header logo still links to local homepage.
+
+Readiness waits for actual fonts and mount, then removes black logo preloader. No fake progress percentages or delayed canvas dependency.
+
+### 10.2 Intro
+
+Exact heading `We choose a different → starting point`, split into the three observed lines `We choose a` / `different →` / `starting point`. First line of title per-word source heuristic italicizes repeated matching `o` or `i` glyphs only when a matching letter is not initial and its preceding letter is not `y`; h1 and project/collection titles use this behavior. No Japanese headline is displayed on /work.
+
+Outer row:22/24 content plus1/24 arrow with1/24 offset. Inside22-column row:12/22 title;6/22 paragraph offset2/22, paragraph becomes8/22 tablet (≤979px). Mobile: title full12/12; paragraph10/12 with margin-top50px; arrow hidden. All align bottom on desktop.
+
+Paragraph: `Every project is a chance to try something new. Look at something with a fresh perspective. Do something for the first time.` Left1px white rule, padding-left10px. Original17×52.5 scroll arrow at far right.
+
+### 10.3 Filter sidebar and project catalogue
+
+Outer24-column grid: sidebar3/24; project area18/24 with3/24 offset. Nested18-column projects:8/18 card, second card offset2/18. Flex rows equal-height per row, not masonry. Desktop alternate inner card has top150px combined with scroll parallax-.1S; true touch removes both. Mobile: sidebar and catalogue full12/12; single column, no horizontal overflow.
+
+Sidebar All plus seven categories in CMS order: Spatial, Campaign, Photography, Brand design, Video, Digital, Illustration. 22px item gaps. Active triangle has30px right margin, inactive triangle opacity0; all labels remain aligned. Ruler atleft10px; seven groups of4 fine ticks plus ending major tick. Tick1px high, spacing8px, fine width2px/major6px. Filter sticks at150px until catalogue ends, does not overlap collections/footer.
+
+Mobile native select: uppercase Roobert h6, black, width100%, line-height1.75,8px vertical padding, no border/radius, inset bottom1px separator/focus2px. Right triangle7px tall/5px side. Label must be programmatically associated for accessibility.
+
+35 visible projects, exact order (titles and categories preserved in `public/work/catalog.json`):
+
+1. yonex-ezone-espresso-brown
+2. barbour-wallace-gromit-christmas
+3. astrox-99-launch-campaign
+4. nkora-coffee
+5. yonex-players-lounge-paris
+6. yonex-viktor-axelsen-collection-launch-campaign
+7. onitsuka-tiger-finish-line-cafe
+8. yonex-all-england-athlete-clubhouse
+9. barbour-icons-in-quilting
+10. 1337-world-building
+11. outfry-korean-fried-chicken-branding
+12. kodama-capital
+13. hotel-onitsuka-tiger
+14. quest-portal-brand-universe
+15. yonex-astrox-88-sd-launch-campaign
+16. yonex-athlete-lounge
+17. onitsuka-tiger-astro-boy
+18. yonex-all-england-brand-identity
+19. ghost-messaging-app-brand-identity
+20. meridian-book
+21. mission-barns-cultivated-meat
+22. babettesbranding
+23. arcfest-badminton-digital-festival
+24. yonex-arcsaber-11-launch-campaign
+25. tacos-padre-canned-cocktails
+26. presight-partners-website-branding
+27. canada-goose-the-art-of-film-berlin-2021
+28. we-are-third-website
+29. yonex-astrox-88sd-launch-campaign
+30. super-dan-origin
+31. lin-dan-x-yonex-the-memories-we-shared
+32. ocha-jetro-japanese-green-tea
+33. musiversal-brand-identity-video
+34. cellular-agriculture-society-website
+35. canada-goose-city-sense-urban-excursion-guides
+
+Caption:1px top rule; muted uppercase categories, first prefix triangle5×6, subsequent3px dot with10px margins; wrapping allowed. Uppercase h4 title20px below categories. Each entire card links to its actual production case study. No additional card shadow/CTA/pill.
+
+### 10.4 What we could do together — cycling collection
+
+Centered20/24 columns desktop, full24/24 tablet,12/12 mobile. At1440: x168.094,width1103.812; at768:x24,width720; at390:x14.234,width361.531. Header subtitle and title on left, discovery label and ring refresh on right. Label `Click here to discover` / `more collections` in12px uppercase normal weight.
+
+Four collections cycle, each with three projects:
+
+- Integrated Campaigns: yonex-astrox-88-sd-launch-campaign; yonex-arcsaber-11-launch-campaign; canada-goose-the-art-of-film-berlin-2021.
+- Creating immersive spaces: onitsuka-tiger-finish-line-cafe; yonex-all-england-athlete-clubhouse; hotel-onitsuka-tiger.
+- Building brand universes: outfry-korean-fried-chicken-branding;1337-world-building;ghost-messaging-app-brand-identity.
+- Bringing personality to digital:we-are-third-website;lin-dan-x-yonex-the-memories-we-shared;ocha-jetro-japanese-green-tea.
+
+Cards6/20 with1/20 offsets; no alternate top/parallax. Mobile horizontal slider:9/12 card with1/12 offsets, non-wrapping, clipped by collection outer container. At390:first image268.141px wide; second x326px. Native accessible scrolling can replace direct transforms while retaining geometry and smooth drag behavior. Preserve mobile horizontal scrollbar invisibility without hiding page overflow errors.
+
+### 10.5 Footer/cookies/route destinations
+
+Same complete footer structure/tokens in section2.5; Work marked active. Keep original2024 copyright/address. Footer top button scrolls to0; contact/social links are actual extracted links. Black cookie box bottom45px/right3.9vw/width30%, tablet45%, mobile full-width bottom0. Accept persists local dismissal; do not load third-party tracking. Work nav and homepage Discover All Projects become local `/work`; unbuilt case studies remain explicit production destinations, never dead local URLs.
+
+## 11. Complete /work motion inventory
+
+| Behavior | Trigger and exact extracted parameters |
+|---|---|
+| Font/readiness |fonts ready, mount,40ms after split lines; black preloader fades with shared.6s panel ease/.2s delay |
+| Intro lines |opacity0→1,y40→0; .8s standard ease; delays.5,.6,.7s for three lines (shared stylesheet supports up to5) |
+| Intro paragraph/arrow |opacity0→1,y40→0;.8s standard ease/.4s delay |
+| Intro hidden subtitle token |.8s/.4s but not present in rendered markup |
+| Smooth wheel |Lenis1.1.20, lerp.1; native touch; no forced snap |
+| Arrow/filter scroll |GSAP ScrollTo, target.65*viewportHeight,duration.6s,shared easeInOut |
+| Category change |fade cards .8s standard ease; wait800ms then swap filtered projects and recalculate positions; fade back; no stagger |
+| Card image loading |IntersectionObserver lazy load; opacity0→1,.8s standard CSS ease; tiny4×5 placeholder |
+| Alternate column parallax |pointer only;ratio.1;inner translateY=-.1*animatedScroll; touch disabled |
+| Circular reveal |pointer enter/move;2D canvas draws alternate full image, destination-in circle radius60*smoothScale; pointer XY lerp.1/frame; targetScale=1+max(abs(pointerX-smoothedX),abs(pointerY-smoothedY))/100; smoothScale lerp.1/frame |
+| Brush leave |GSAP .6s shared easeOut to scale0 and smoothScale0; stop hover on complete |
+| Hover scaling capability |CircleMask supports1.05/.6s but /work does NOT enable useHover; do not add image zoom |
+| Collection next |immediately begin title slide+fade100%→0/out-100%,.8s standard ease; fade card area.8s; per-card hide stagger100ms; swap collection after600ms; reveal cards stagger100ms; reset slider to0 |
+| Refresh ring |hover scale1→1.1,.6s standard ease |
+| Mobile collection drag |production threshold10px;touch multiplier1.6;lerp.1/frame;bounds clamp;100ms delayed drag-end flag; no magnetic snapping by default |
+| Filter active/hover |opacity.4→1,triangle0→1,.6s standard ease |
+| Inline header |nav/clocks opacity/visibility.8s;bars becomeX,.6s;MENU label fades.6s |
+| Floating navigation |same thresholds/icon/panel/backdrop/keyboard states as section4; desktop thresholdhalf viewport |
+| Footer reveal |shared non-touch scroll-linked parallax,ratio-.5;touch disabled |
+| Footer links/top/cookie |same .6s standard hover and.8s cookie entry/exit from section4 |
+
+GSAP3.6, ScrollToPlugin and SplitText lines are actually used by /work (unlike homepage). No ScrollTrigger instances, no scroll-scrubbed GSAP timeline, no Lottie, no image sequence, no autoplay video. The rebuild may express known three line splits with semantic React spans rather than importing licensed SplitText; equivalent native CSS timing is intentional. Canvas brush is active only for hovered, visible cards, destroyed on leave/unmount; no perpetually rendering35-card canvas scene.
+
+## 12. Work asset inventory and implementation contract
+
+All70 required originals were downloaded before components:35 covers plus35 alternate reveal images, totaling11,214,527bytes. **Every original is exactly1200×1436** verified by Sharp metadata, not guessed from filenames. Exact per-file local path, source URL, actual intrinsic dimensions and bytes are recorded in `public/work/assets.json`. `public/work/catalog.json` contains local asset paths/dimensions,4×5 original placeholder data URIs, project copy/categories and all four collection mappings. Cover filenames follow `<uid>-image.jpg|png`; alternate `<uid>-reveal.jpg|png`. Existing7 original font files and logo/arrow/footer SVG are reused locally. Extracted refresh SVG: `public/work/refresh.svg`, declared24×28, viewBox0 0 53.929 61.238. No external runtime CMS, fonts or visual assets are needed.
+
+Implementation order: documented extraction → compact header/readiness + intro → catalogue/filter + brush/parallax → collection cycling/mobile slider → shared footer/cookies. Use Next.js16.5 documented `next/image` with intrinsic dimensions, responsive sizes and reserved ratio, SVG unoptimized, `next/font/local`, `next/link`. Keep native focus/Escape navigation, aria-current/aria-pressed, labelled select, reduced-motion handling and listener/timeout/RAF cleanup. Preserve homepage behavior; do not restructure its existing canvas system.
+
+Verification required: `npx tsc --noEmit`, `npm run lint --max-warnings=0` (script already enforces0), `npm run build`; then production `npm run start` CDP1440/390 plus768, all catalogue/collection states, filter counts, hover/leave, navigation/keyboard, mobile slider, cookie persistence, reduced-motion, resize, footer/top and homepage navigation regression. Assert overflowX0, no console errors/warnings, no HTTP4xx/5xx, all images decoded after scrolling through them. Capture and open screenshots before claiming fidelity. Live Preview tool is not available in this session; production localhost/CDP checks are evidence, not an externally reachable phone Preview.
+
+## 13. Final implementation and verification evidence
+
+Verified on 2026-12-05 against the production `npm run start -- --hostname 0.0.0.0` server, listening on `0.0.0.0:3000`; a separate HTTP request confirmed the server answers after startup.
+
+- `npx tsc --noEmit`: passed.
+- `npm run lint`: passed with the existing `--max-warnings=0` enforcement.
+- `npm run build`: passed; `/` and `/work` statically prerendered.
+- `node scripts/verify-work-browser.mjs`: **117 assertions passed**, zero runtime console errors/warnings, zero network failures or HTTP4xx/5xx. Desktop1440×900, mobile390×844 and tablet768×1024 were tested with actual touch emulation where applicable.
+- Verified all35 catalogue projects, all7 category counts, all4 collection mappings, title visibility on every collection, circular mouse reveal and600ms leave cleanup, all DOM images decoded after traversing the page, all70 local originals returned HTTP200, cover-loading fades completed, actual touch-dispatched horizontal slider swipes, inline/floating navigation, focus wrapping and Escape, cookie persistence, arrow/top scrolling, reduced motion, resizing, and homepage-to-work client navigation. A separate work-to-home client navigation check also passed with readiness,0 overflow and no runtime/network errors.
+- Additional width sweep320/375/390/430/767/768/979/980/1024/1440/1920: document horizontal overflow was0 at every width, including both breakpoint boundaries.
+- Browser measurements reproduce the390px first image top624.328125px, width361.53125px; desktop first image x391.9375px, y735px, width432.203125px. Heading positions and font sizes follow the extracted geometry, including tablet column padding.
+- Opened and visually compared rebuilt desktop/tablet/mobile hero, grid, filters, collection/next-collection, menu and footer screenshots with their live-reference counterparts. Desktop header alignment, sidebar flex-line spacing, mobile paragraph size and first-card60px gap were corrected from those comparisons. Reference images and rebuilt images differ in rasterization/encoding; no pixel-perfect claim is made.
+
+Evidence: `.reference/work/rebuild/browser-report.json` and responsive state screenshots. The reference extraction, downloaded original bundles and measurements remain under ignored `.reference/work/` rather than shipping inside application bundles.
+
+### Intentional adaptations and remaining verification limits
+
+- Desktop collection images render correctly instead of reproducing the live reference's blank PIXI images. Native mobile horizontal scrolling replaces the source's custom transform physics while preserving card/gap geometry.
+- Collection titles reserve the active title's natural height rather than always using the first title's height, preventing longer titles from being clipped on narrow screens. Card entrance animation delays are0/100/200ms; reduced motion removes the entrance animation.
+- A pre-existing homepage initialization failure was isolated to `document.fonts.load()` requesting the entire next/font stack, including unavailable local fallback faces. `app/lib/scene.ts` now explicitly loads the actual first Roobert/Japanese family; existing fallback styling and canvas architecture are unchanged.
+- Homepage regression screenshots have0 overflow, all images loaded, zero runtime errors/warnings/network failures, and passing navigation/cookie/scroll/keyboard interactions. **Its full regression command is not green**: desktop hover-cursor and canvas-resize assertions fail because this sandbox Chromium reports WebGL disabled and no GL renderer. Direct WebGL2 probes and browser `SystemInfo.getInfo` confirmed the limitation; the existing static fallback renders. GPU-dependent homepage rendering still requires validation in a WebGL-capable browser. The `/work` circular reveal uses Canvas2D and was independently verified.
+- No external Preview, deployment or merge has been verified. A source archive was delivered separately. The user subsequently requested GitHub publication; the authorized destination is `mahmoudkhamisdev/london-qoder`, branch `qoder/general-session-r8kg5p`, not `main`.
