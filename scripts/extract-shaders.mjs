@@ -1,0 +1,11 @@
+import { readFile, writeFile } from 'node:fs/promises';
+const lines=(await readFile('.reference/aaa3fb1.pretty.js','utf8')).split('\n');
+const decode=line=>JSON.parse(line.trim().replace(/^\?\s*/, '').replace(/[;,]$/, '').replace(/\.concat\($/,''));
+const hash=decode(lines[6701]);
+const prefix=lines[6703].slice(lines[6703].indexOf("'"),lines[6703].lastIndexOf("'.concat(")+1);
+const noisePrefix=Function(`return ${prefix}`)();
+const noiseBody=decode(lines[6705]);
+const fragment=decode(lines[6790])+noisePrefix+hash+noiseBody+decode(lines[6792]);
+await writeFile('public/shaders/gradient.frag',fragment);
+await writeFile('public/shaders/gradient.vert',decode(lines[6788]));
+console.log('Saved exact production gradient shaders, including the noise license.');
