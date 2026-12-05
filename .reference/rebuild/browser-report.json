@@ -1,0 +1,1983 @@
+{
+  "base": "http://127.0.0.1:3000",
+  "results": {
+    "desktop": {
+      "states": [
+        {
+          "name": "hero",
+          "width": 1440,
+          "height": 900,
+          "overflowX": 0,
+          "scrollY": 0,
+          "scrollHeight": 5272,
+          "images": [
+            {
+              "src": "http://127.0.0.1:3000/images/monopo-logo.svg",
+              "complete": true,
+              "width": 158,
+              "height": 28
+            },
+            {
+              "src": "http://127.0.0.1:3000/images/footer-circles.svg",
+              "complete": true,
+              "width": 296,
+              "height": 150
+            },
+            {
+              "src": "http://127.0.0.1:3000/images/monopo-logo.svg",
+              "complete": true,
+              "width": 158,
+              "height": 28
+            },
+            {
+              "src": "http://127.0.0.1:3000/images/footer-circles.svg",
+              "complete": true,
+              "width": 296,
+              "height": 150
+            },
+            {
+              "src": "http://127.0.0.1:3000/images/footer-circles.svg",
+              "complete": true,
+              "width": 296,
+              "height": 150
+            },
+            {
+              "src": "http://127.0.0.1:3000/_next/image?url=%2Fimages%2Farrow-scroll.png&w=48&q=75",
+              "complete": true,
+              "width": 34,
+              "height": 105
+            },
+            {
+              "src": "http://127.0.0.1:3000/_next/image?url=%2Fimages%2Fyonex-ezone.png&w=828&q=75",
+              "complete": true,
+              "width": 777,
+              "height": 486
+            },
+            {
+              "src": "http://127.0.0.1:3000/_next/image?url=%2Fimages%2Fonitsuka-tiger.jpg&w=828&q=75",
+              "complete": true,
+              "width": 777,
+              "height": 486
+            },
+            {
+              "src": "http://127.0.0.1:3000/_next/image?url=%2Fimages%2Fnkora-coffee.jpg&w=828&q=75",
+              "complete": true,
+              "width": 777,
+              "height": 486
+            },
+            {
+              "src": "http://127.0.0.1:3000/_next/image?url=%2Fimages%2Fbarbour-wallace-gromit.jpg&w=828&q=75",
+              "complete": true,
+              "width": 777,
+              "height": 486
+            },
+            {
+              "src": "http://127.0.0.1:3000/images/footer-circles.svg",
+              "complete": true,
+              "width": 296,
+              "height": 150
+            },
+            {
+              "src": "http://127.0.0.1:3000/images/monopo-logo.svg",
+              "complete": true,
+              "width": 158,
+              "height": 28
+            }
+          ],
+          "active": "YONEX ‣ EZONE ESPRESSO BROWN CAMPAIGN",
+          "classes": "site is-canvas is-ready"
+        },
+        {
+          "name": "project-1",
+          "width": 1440,
+          "height": 900,
+          "overflowX": 0,
+          "scrollY": 900,
+          "scrollHeight": 5272,
+          "images": [
+            {
+              "src": "http://127.0.0.1:3000/images/monopo-logo.svg",
+              "complete": true,
+              "width": 158,
+              "height": 28
+            },
+            {
+              "src": "http://127.0.0.1:3000/images/footer-circles.svg",
+              "complete": true,
+              "width": 296,
+              "height": 150
+            },
+            {
+              "src": "http://127.0.0.1:3000/images/monopo-logo.svg",
+              "complete": true,
+              "width": 158,
+              "height": 28
+            },
+            {
+              "src": "http://127.0.0.1:3000/images/footer-circles.svg",
+              "complete": true,
+              "width": 296,
+              "height": 150
+            },
+            {
+              "src": "http://127.0.0.1:3000/images/footer-circles.svg",
+              "complete": true,
+              "width": 296,
+              "height": 150
+            },
+            {
+              "src": "http://127.0.0.1:3000/_next/image?url=%2Fimages%2Farrow-scroll.png&w=48&q=75",
+              "complete": true,
+              "width": 34,
+              "height": 105
+            },
+            {
+              "src": "http://127.0.0.1:3000/_next/image?url=%2Fimages%2Fyonex-ezone.png&w=828&q=75",
+              "complete": true,
+              "width": 777,
+              "height": 486
+            },
+            {
+              "src": "http://127.0.0.1:3000/_next/image?url=%2Fimages%2Fonitsuka-tiger.jpg&w=828&q=75",
+              "complete": true,
+              "width": 777,
+              "height": 486
+            },
+            {
+              "src": "http://127.0.0.1:3000/_next/image?url=%2Fimages%2Fnkora-coffee.jpg&w=828&q=75",
+              "complete": true,
+              "width": 777,
+              "height": 486
+            },
+            {
+              "src": "http://127.0.0.1:3000/_next/image?url=%2Fimages%2Fbarbour-wallace-gromit.jpg&w=828&q=75",
+              "complete": true,
+              "width": 777,
+              "height": 486
+            },
+            {
+              "src": "http://127.0.0.1:3000/images/footer-circles.svg",
+              "complete": true,
+              "width": 296,
+              "height": 150
+            },
+            {
+              "src": "http://127.0.0.1:3000/images/monopo-logo.svg",
+              "complete": true,
+              "width": 158,
+              "height": 28
+            }
+          ],
+          "active": "YONEX ‣ EZONE ESPRESSO BROWN CAMPAIGN",
+          "classes": "site is-canvas is-ready"
+        },
+        {
+          "name": "project-wipe",
+          "width": 1440,
+          "height": 900,
+          "overflowX": 0,
+          "scrollY": 1350,
+          "scrollHeight": 5272,
+          "images": [
+            {
+              "src": "http://127.0.0.1:3000/images/monopo-logo.svg",
+              "complete": true,
+              "width": 158,
+              "height": 28
+            },
+            {
+              "src": "http://127.0.0.1:3000/images/footer-circles.svg",
+              "complete": true,
+              "width": 296,
+              "height": 150
+            },
+            {
+              "src": "http://127.0.0.1:3000/images/monopo-logo.svg",
+              "complete": true,
+              "width": 158,
+              "height": 28
+            },
+            {
+              "src": "http://127.0.0.1:3000/images/footer-circles.svg",
+              "complete": true,
+              "width": 296,
+              "height": 150
+            },
+            {
+              "src": "http://127.0.0.1:3000/images/footer-circles.svg",
+              "complete": true,
+              "width": 296,
+              "height": 150
+            },
+            {
+              "src": "http://127.0.0.1:3000/_next/image?url=%2Fimages%2Farrow-scroll.png&w=48&q=75",
+              "complete": true,
+              "width": 34,
+              "height": 105
+            },
+            {
+              "src": "http://127.0.0.1:3000/_next/image?url=%2Fimages%2Fyonex-ezone.png&w=828&q=75",
+              "complete": true,
+              "width": 777,
+              "height": 486
+            },
+            {
+              "src": "http://127.0.0.1:3000/_next/image?url=%2Fimages%2Fonitsuka-tiger.jpg&w=828&q=75",
+              "complete": true,
+              "width": 777,
+              "height": 486
+            },
+            {
+              "src": "http://127.0.0.1:3000/_next/image?url=%2Fimages%2Fnkora-coffee.jpg&w=828&q=75",
+              "complete": true,
+              "width": 777,
+              "height": 486
+            },
+            {
+              "src": "http://127.0.0.1:3000/_next/image?url=%2Fimages%2Fbarbour-wallace-gromit.jpg&w=828&q=75",
+              "complete": true,
+              "width": 777,
+              "height": 486
+            },
+            {
+              "src": "http://127.0.0.1:3000/images/footer-circles.svg",
+              "complete": true,
+              "width": 296,
+              "height": 150
+            },
+            {
+              "src": "http://127.0.0.1:3000/images/monopo-logo.svg",
+              "complete": true,
+              "width": 158,
+              "height": 28
+            }
+          ],
+          "active": "ONITSUKA TIGER ‣ FINISH LINE CAFE — POP-UP",
+          "classes": "site is-canvas is-ready"
+        },
+        {
+          "name": "project-2",
+          "width": 1440,
+          "height": 900,
+          "overflowX": 0,
+          "scrollY": 1800,
+          "scrollHeight": 5272,
+          "images": [
+            {
+              "src": "http://127.0.0.1:3000/images/monopo-logo.svg",
+              "complete": true,
+              "width": 158,
+              "height": 28
+            },
+            {
+              "src": "http://127.0.0.1:3000/images/footer-circles.svg",
+              "complete": true,
+              "width": 296,
+              "height": 150
+            },
+            {
+              "src": "http://127.0.0.1:3000/images/monopo-logo.svg",
+              "complete": true,
+              "width": 158,
+              "height": 28
+            },
+            {
+              "src": "http://127.0.0.1:3000/images/footer-circles.svg",
+              "complete": true,
+              "width": 296,
+              "height": 150
+            },
+            {
+              "src": "http://127.0.0.1:3000/images/footer-circles.svg",
+              "complete": true,
+              "width": 296,
+              "height": 150
+            },
+            {
+              "src": "http://127.0.0.1:3000/_next/image?url=%2Fimages%2Farrow-scroll.png&w=48&q=75",
+              "complete": true,
+              "width": 34,
+              "height": 105
+            },
+            {
+              "src": "http://127.0.0.1:3000/_next/image?url=%2Fimages%2Fyonex-ezone.png&w=828&q=75",
+              "complete": true,
+              "width": 777,
+              "height": 486
+            },
+            {
+              "src": "http://127.0.0.1:3000/_next/image?url=%2Fimages%2Fonitsuka-tiger.jpg&w=828&q=75",
+              "complete": true,
+              "width": 777,
+              "height": 486
+            },
+            {
+              "src": "http://127.0.0.1:3000/_next/image?url=%2Fimages%2Fnkora-coffee.jpg&w=828&q=75",
+              "complete": true,
+              "width": 777,
+              "height": 486
+            },
+            {
+              "src": "http://127.0.0.1:3000/_next/image?url=%2Fimages%2Fbarbour-wallace-gromit.jpg&w=828&q=75",
+              "complete": true,
+              "width": 777,
+              "height": 486
+            },
+            {
+              "src": "http://127.0.0.1:3000/images/footer-circles.svg",
+              "complete": true,
+              "width": 296,
+              "height": 150
+            },
+            {
+              "src": "http://127.0.0.1:3000/images/monopo-logo.svg",
+              "complete": true,
+              "width": 158,
+              "height": 28
+            }
+          ],
+          "active": "ONITSUKA TIGER ‣ FINISH LINE CAFE — POP-UP",
+          "classes": "site is-canvas is-ready"
+        },
+        {
+          "name": "project-3",
+          "width": 1440,
+          "height": 900,
+          "overflowX": 0,
+          "scrollY": 2700,
+          "scrollHeight": 5272,
+          "images": [
+            {
+              "src": "http://127.0.0.1:3000/images/monopo-logo.svg",
+              "complete": true,
+              "width": 158,
+              "height": 28
+            },
+            {
+              "src": "http://127.0.0.1:3000/images/footer-circles.svg",
+              "complete": true,
+              "width": 296,
+              "height": 150
+            },
+            {
+              "src": "http://127.0.0.1:3000/images/monopo-logo.svg",
+              "complete": true,
+              "width": 158,
+              "height": 28
+            },
+            {
+              "src": "http://127.0.0.1:3000/images/footer-circles.svg",
+              "complete": true,
+              "width": 296,
+              "height": 150
+            },
+            {
+              "src": "http://127.0.0.1:3000/images/footer-circles.svg",
+              "complete": true,
+              "width": 296,
+              "height": 150
+            },
+            {
+              "src": "http://127.0.0.1:3000/_next/image?url=%2Fimages%2Farrow-scroll.png&w=48&q=75",
+              "complete": true,
+              "width": 34,
+              "height": 105
+            },
+            {
+              "src": "http://127.0.0.1:3000/_next/image?url=%2Fimages%2Fyonex-ezone.png&w=828&q=75",
+              "complete": true,
+              "width": 777,
+              "height": 486
+            },
+            {
+              "src": "http://127.0.0.1:3000/_next/image?url=%2Fimages%2Fonitsuka-tiger.jpg&w=828&q=75",
+              "complete": true,
+              "width": 777,
+              "height": 486
+            },
+            {
+              "src": "http://127.0.0.1:3000/_next/image?url=%2Fimages%2Fnkora-coffee.jpg&w=828&q=75",
+              "complete": true,
+              "width": 777,
+              "height": 486
+            },
+            {
+              "src": "http://127.0.0.1:3000/_next/image?url=%2Fimages%2Fbarbour-wallace-gromit.jpg&w=828&q=75",
+              "complete": true,
+              "width": 777,
+              "height": 486
+            },
+            {
+              "src": "http://127.0.0.1:3000/images/footer-circles.svg",
+              "complete": true,
+              "width": 296,
+              "height": 150
+            },
+            {
+              "src": "http://127.0.0.1:3000/images/monopo-logo.svg",
+              "complete": true,
+              "width": 158,
+              "height": 28
+            }
+          ],
+          "active": "NKORA COFFEE ‣ BRAND IDENTITY",
+          "classes": "site is-canvas is-ready"
+        },
+        {
+          "name": "project-4",
+          "width": 1440,
+          "height": 900,
+          "overflowX": 0,
+          "scrollY": 3600,
+          "scrollHeight": 5272,
+          "images": [
+            {
+              "src": "http://127.0.0.1:3000/images/monopo-logo.svg",
+              "complete": true,
+              "width": 158,
+              "height": 28
+            },
+            {
+              "src": "http://127.0.0.1:3000/images/footer-circles.svg",
+              "complete": true,
+              "width": 296,
+              "height": 150
+            },
+            {
+              "src": "http://127.0.0.1:3000/images/monopo-logo.svg",
+              "complete": true,
+              "width": 158,
+              "height": 28
+            },
+            {
+              "src": "http://127.0.0.1:3000/images/footer-circles.svg",
+              "complete": true,
+              "width": 296,
+              "height": 150
+            },
+            {
+              "src": "http://127.0.0.1:3000/images/footer-circles.svg",
+              "complete": true,
+              "width": 296,
+              "height": 150
+            },
+            {
+              "src": "http://127.0.0.1:3000/_next/image?url=%2Fimages%2Farrow-scroll.png&w=48&q=75",
+              "complete": true,
+              "width": 34,
+              "height": 105
+            },
+            {
+              "src": "http://127.0.0.1:3000/_next/image?url=%2Fimages%2Fyonex-ezone.png&w=828&q=75",
+              "complete": true,
+              "width": 777,
+              "height": 486
+            },
+            {
+              "src": "http://127.0.0.1:3000/_next/image?url=%2Fimages%2Fonitsuka-tiger.jpg&w=828&q=75",
+              "complete": true,
+              "width": 777,
+              "height": 486
+            },
+            {
+              "src": "http://127.0.0.1:3000/_next/image?url=%2Fimages%2Fnkora-coffee.jpg&w=828&q=75",
+              "complete": true,
+              "width": 777,
+              "height": 486
+            },
+            {
+              "src": "http://127.0.0.1:3000/_next/image?url=%2Fimages%2Fbarbour-wallace-gromit.jpg&w=828&q=75",
+              "complete": true,
+              "width": 777,
+              "height": 486
+            },
+            {
+              "src": "http://127.0.0.1:3000/images/footer-circles.svg",
+              "complete": true,
+              "width": 296,
+              "height": 150
+            },
+            {
+              "src": "http://127.0.0.1:3000/images/monopo-logo.svg",
+              "complete": true,
+              "width": 158,
+              "height": 28
+            }
+          ],
+          "active": "BARBOUR X WALLACE & GROMIT ‣ CHRISTMAS ACTIVATION",
+          "classes": "site is-canvas is-ready"
+        },
+        {
+          "name": "menu",
+          "width": 1440,
+          "height": 900,
+          "overflowX": 0,
+          "scrollY": 3600,
+          "scrollHeight": 5272,
+          "images": [
+            {
+              "src": "http://127.0.0.1:3000/images/monopo-logo.svg",
+              "complete": true,
+              "width": 158,
+              "height": 28
+            },
+            {
+              "src": "http://127.0.0.1:3000/images/footer-circles.svg",
+              "complete": true,
+              "width": 296,
+              "height": 150
+            },
+            {
+              "src": "http://127.0.0.1:3000/images/monopo-logo.svg",
+              "complete": true,
+              "width": 158,
+              "height": 28
+            },
+            {
+              "src": "http://127.0.0.1:3000/images/footer-circles.svg",
+              "complete": true,
+              "width": 296,
+              "height": 150
+            },
+            {
+              "src": "http://127.0.0.1:3000/images/footer-circles.svg",
+              "complete": true,
+              "width": 296,
+              "height": 150
+            },
+            {
+              "src": "http://127.0.0.1:3000/_next/image?url=%2Fimages%2Farrow-scroll.png&w=48&q=75",
+              "complete": true,
+              "width": 34,
+              "height": 105
+            },
+            {
+              "src": "http://127.0.0.1:3000/_next/image?url=%2Fimages%2Fyonex-ezone.png&w=828&q=75",
+              "complete": true,
+              "width": 777,
+              "height": 486
+            },
+            {
+              "src": "http://127.0.0.1:3000/_next/image?url=%2Fimages%2Fonitsuka-tiger.jpg&w=828&q=75",
+              "complete": true,
+              "width": 777,
+              "height": 486
+            },
+            {
+              "src": "http://127.0.0.1:3000/_next/image?url=%2Fimages%2Fnkora-coffee.jpg&w=828&q=75",
+              "complete": true,
+              "width": 777,
+              "height": 486
+            },
+            {
+              "src": "http://127.0.0.1:3000/_next/image?url=%2Fimages%2Fbarbour-wallace-gromit.jpg&w=828&q=75",
+              "complete": true,
+              "width": 777,
+              "height": 486
+            },
+            {
+              "src": "http://127.0.0.1:3000/images/footer-circles.svg",
+              "complete": true,
+              "width": 296,
+              "height": 150
+            },
+            {
+              "src": "http://127.0.0.1:3000/images/monopo-logo.svg",
+              "complete": true,
+              "width": 158,
+              "height": 28
+            }
+          ],
+          "active": "BARBOUR X WALLACE & GROMIT ‣ CHRISTMAS ACTIVATION",
+          "classes": "site is-canvas is-ready"
+        },
+        {
+          "name": "footer",
+          "width": 1440,
+          "height": 900,
+          "overflowX": 0,
+          "scrollY": 4372,
+          "scrollHeight": 5272,
+          "images": [
+            {
+              "src": "http://127.0.0.1:3000/images/monopo-logo.svg",
+              "complete": true,
+              "width": 158,
+              "height": 28
+            },
+            {
+              "src": "http://127.0.0.1:3000/images/footer-circles.svg",
+              "complete": true,
+              "width": 296,
+              "height": 150
+            },
+            {
+              "src": "http://127.0.0.1:3000/images/monopo-logo.svg",
+              "complete": true,
+              "width": 158,
+              "height": 28
+            },
+            {
+              "src": "http://127.0.0.1:3000/images/footer-circles.svg",
+              "complete": true,
+              "width": 296,
+              "height": 150
+            },
+            {
+              "src": "http://127.0.0.1:3000/images/footer-circles.svg",
+              "complete": true,
+              "width": 296,
+              "height": 150
+            },
+            {
+              "src": "http://127.0.0.1:3000/_next/image?url=%2Fimages%2Farrow-scroll.png&w=48&q=75",
+              "complete": true,
+              "width": 34,
+              "height": 105
+            },
+            {
+              "src": "http://127.0.0.1:3000/_next/image?url=%2Fimages%2Fyonex-ezone.png&w=828&q=75",
+              "complete": true,
+              "width": 777,
+              "height": 486
+            },
+            {
+              "src": "http://127.0.0.1:3000/_next/image?url=%2Fimages%2Fonitsuka-tiger.jpg&w=828&q=75",
+              "complete": true,
+              "width": 777,
+              "height": 486
+            },
+            {
+              "src": "http://127.0.0.1:3000/_next/image?url=%2Fimages%2Fnkora-coffee.jpg&w=828&q=75",
+              "complete": true,
+              "width": 777,
+              "height": 486
+            },
+            {
+              "src": "http://127.0.0.1:3000/_next/image?url=%2Fimages%2Fbarbour-wallace-gromit.jpg&w=828&q=75",
+              "complete": true,
+              "width": 777,
+              "height": 486
+            },
+            {
+              "src": "http://127.0.0.1:3000/images/footer-circles.svg",
+              "complete": true,
+              "width": 296,
+              "height": 150
+            },
+            {
+              "src": "http://127.0.0.1:3000/images/monopo-logo.svg",
+              "complete": true,
+              "width": 158,
+              "height": 28
+            }
+          ],
+          "active": "BARBOUR X WALLACE & GROMIT ‣ CHRISTMAS ACTIVATION",
+          "classes": "site is-canvas is-ready"
+        }
+      ],
+      "cookieInitiallyVisible": true,
+      "hoverCursorVisible": true,
+      "menuOpen": true,
+      "keyboardWrapsToCloseButton": true,
+      "keyboardWrapsToFirstLink": true,
+      "escapeClosesMenu": true,
+      "topButtonReturnsToTop": true,
+      "downButtonReachesWork": true,
+      "cookiePersistsAfterReload": true,
+      "resizeUpdatesCanvas": true
+    },
+    "mobile": {
+      "states": [
+        {
+          "name": "hero",
+          "width": 390,
+          "height": 844,
+          "overflowX": 0,
+          "scrollY": 0,
+          "scrollHeight": 5290,
+          "images": [
+            {
+              "src": "http://127.0.0.1:3000/images/monopo-logo.svg",
+              "complete": true,
+              "width": 158,
+              "height": 28
+            },
+            {
+              "src": "http://127.0.0.1:3000/images/footer-circles.svg",
+              "complete": true,
+              "width": 296,
+              "height": 150
+            },
+            {
+              "src": "http://127.0.0.1:3000/images/monopo-logo.svg",
+              "complete": true,
+              "width": 158,
+              "height": 28
+            },
+            {
+              "src": "http://127.0.0.1:3000/images/footer-circles.svg",
+              "complete": true,
+              "width": 296,
+              "height": 150
+            },
+            {
+              "src": "http://127.0.0.1:3000/images/footer-circles.svg",
+              "complete": true,
+              "width": 296,
+              "height": 150
+            },
+            {
+              "src": "http://127.0.0.1:3000/_next/image?url=%2Fimages%2Farrow-scroll.png&w=48&q=75",
+              "complete": true,
+              "width": 34,
+              "height": 105
+            },
+            {
+              "src": "http://127.0.0.1:3000/_next/image?url=%2Fimages%2Fyonex-ezone.png&w=384&q=75",
+              "complete": true,
+              "width": 362,
+              "height": 226
+            },
+            {
+              "src": "http://127.0.0.1:3000/_next/image?url=%2Fimages%2Fonitsuka-tiger.jpg&w=384&q=75",
+              "complete": true,
+              "width": 362,
+              "height": 226
+            },
+            {
+              "src": "http://127.0.0.1:3000/_next/image?url=%2Fimages%2Fnkora-coffee.jpg&w=384&q=75",
+              "complete": true,
+              "width": 362,
+              "height": 226
+            },
+            {
+              "src": "http://127.0.0.1:3000/_next/image?url=%2Fimages%2Fbarbour-wallace-gromit.jpg&w=384&q=75",
+              "complete": true,
+              "width": 362,
+              "height": 226
+            },
+            {
+              "src": "http://127.0.0.1:3000/images/footer-circles.svg",
+              "complete": true,
+              "width": 296,
+              "height": 150
+            },
+            {
+              "src": "http://127.0.0.1:3000/images/monopo-logo.svg",
+              "complete": true,
+              "width": 158,
+              "height": 28
+            }
+          ],
+          "active": "YONEX ‣ EZONE ESPRESSO BROWN CAMPAIGN",
+          "classes": "site is-touch is-ready"
+        },
+        {
+          "name": "project-1",
+          "width": 390,
+          "height": 844,
+          "overflowX": 0,
+          "scrollY": 844,
+          "scrollHeight": 5290,
+          "images": [
+            {
+              "src": "http://127.0.0.1:3000/images/monopo-logo.svg",
+              "complete": true,
+              "width": 158,
+              "height": 28
+            },
+            {
+              "src": "http://127.0.0.1:3000/images/footer-circles.svg",
+              "complete": true,
+              "width": 296,
+              "height": 150
+            },
+            {
+              "src": "http://127.0.0.1:3000/images/monopo-logo.svg",
+              "complete": true,
+              "width": 158,
+              "height": 28
+            },
+            {
+              "src": "http://127.0.0.1:3000/images/footer-circles.svg",
+              "complete": true,
+              "width": 296,
+              "height": 150
+            },
+            {
+              "src": "http://127.0.0.1:3000/images/footer-circles.svg",
+              "complete": true,
+              "width": 296,
+              "height": 150
+            },
+            {
+              "src": "http://127.0.0.1:3000/_next/image?url=%2Fimages%2Farrow-scroll.png&w=48&q=75",
+              "complete": true,
+              "width": 34,
+              "height": 105
+            },
+            {
+              "src": "http://127.0.0.1:3000/_next/image?url=%2Fimages%2Fyonex-ezone.png&w=384&q=75",
+              "complete": true,
+              "width": 362,
+              "height": 226
+            },
+            {
+              "src": "http://127.0.0.1:3000/_next/image?url=%2Fimages%2Fonitsuka-tiger.jpg&w=384&q=75",
+              "complete": true,
+              "width": 362,
+              "height": 226
+            },
+            {
+              "src": "http://127.0.0.1:3000/_next/image?url=%2Fimages%2Fnkora-coffee.jpg&w=384&q=75",
+              "complete": true,
+              "width": 362,
+              "height": 226
+            },
+            {
+              "src": "http://127.0.0.1:3000/_next/image?url=%2Fimages%2Fbarbour-wallace-gromit.jpg&w=384&q=75",
+              "complete": true,
+              "width": 362,
+              "height": 226
+            },
+            {
+              "src": "http://127.0.0.1:3000/images/footer-circles.svg",
+              "complete": true,
+              "width": 296,
+              "height": 150
+            },
+            {
+              "src": "http://127.0.0.1:3000/images/monopo-logo.svg",
+              "complete": true,
+              "width": 158,
+              "height": 28
+            }
+          ],
+          "active": "YONEX ‣ EZONE ESPRESSO BROWN CAMPAIGN",
+          "classes": "site is-touch is-ready"
+        },
+        {
+          "name": "project-2",
+          "width": 390,
+          "height": 844,
+          "overflowX": 0,
+          "scrollY": 1688,
+          "scrollHeight": 5290,
+          "images": [
+            {
+              "src": "http://127.0.0.1:3000/images/monopo-logo.svg",
+              "complete": true,
+              "width": 158,
+              "height": 28
+            },
+            {
+              "src": "http://127.0.0.1:3000/images/footer-circles.svg",
+              "complete": true,
+              "width": 296,
+              "height": 150
+            },
+            {
+              "src": "http://127.0.0.1:3000/images/monopo-logo.svg",
+              "complete": true,
+              "width": 158,
+              "height": 28
+            },
+            {
+              "src": "http://127.0.0.1:3000/images/footer-circles.svg",
+              "complete": true,
+              "width": 296,
+              "height": 150
+            },
+            {
+              "src": "http://127.0.0.1:3000/images/footer-circles.svg",
+              "complete": true,
+              "width": 296,
+              "height": 150
+            },
+            {
+              "src": "http://127.0.0.1:3000/_next/image?url=%2Fimages%2Farrow-scroll.png&w=48&q=75",
+              "complete": true,
+              "width": 34,
+              "height": 105
+            },
+            {
+              "src": "http://127.0.0.1:3000/_next/image?url=%2Fimages%2Fyonex-ezone.png&w=384&q=75",
+              "complete": true,
+              "width": 362,
+              "height": 226
+            },
+            {
+              "src": "http://127.0.0.1:3000/_next/image?url=%2Fimages%2Fonitsuka-tiger.jpg&w=384&q=75",
+              "complete": true,
+              "width": 362,
+              "height": 226
+            },
+            {
+              "src": "http://127.0.0.1:3000/_next/image?url=%2Fimages%2Fnkora-coffee.jpg&w=384&q=75",
+              "complete": true,
+              "width": 362,
+              "height": 226
+            },
+            {
+              "src": "http://127.0.0.1:3000/_next/image?url=%2Fimages%2Fbarbour-wallace-gromit.jpg&w=384&q=75",
+              "complete": true,
+              "width": 362,
+              "height": 226
+            },
+            {
+              "src": "http://127.0.0.1:3000/images/footer-circles.svg",
+              "complete": true,
+              "width": 296,
+              "height": 150
+            },
+            {
+              "src": "http://127.0.0.1:3000/images/monopo-logo.svg",
+              "complete": true,
+              "width": 158,
+              "height": 28
+            }
+          ],
+          "active": "ONITSUKA TIGER ‣ FINISH LINE CAFE — POP-UP",
+          "classes": "site is-touch is-ready"
+        },
+        {
+          "name": "project-3",
+          "width": 390,
+          "height": 844,
+          "overflowX": 0,
+          "scrollY": 2532,
+          "scrollHeight": 5290,
+          "images": [
+            {
+              "src": "http://127.0.0.1:3000/images/monopo-logo.svg",
+              "complete": true,
+              "width": 158,
+              "height": 28
+            },
+            {
+              "src": "http://127.0.0.1:3000/images/footer-circles.svg",
+              "complete": true,
+              "width": 296,
+              "height": 150
+            },
+            {
+              "src": "http://127.0.0.1:3000/images/monopo-logo.svg",
+              "complete": true,
+              "width": 158,
+              "height": 28
+            },
+            {
+              "src": "http://127.0.0.1:3000/images/footer-circles.svg",
+              "complete": true,
+              "width": 296,
+              "height": 150
+            },
+            {
+              "src": "http://127.0.0.1:3000/images/footer-circles.svg",
+              "complete": true,
+              "width": 296,
+              "height": 150
+            },
+            {
+              "src": "http://127.0.0.1:3000/_next/image?url=%2Fimages%2Farrow-scroll.png&w=48&q=75",
+              "complete": true,
+              "width": 34,
+              "height": 105
+            },
+            {
+              "src": "http://127.0.0.1:3000/_next/image?url=%2Fimages%2Fyonex-ezone.png&w=384&q=75",
+              "complete": true,
+              "width": 362,
+              "height": 226
+            },
+            {
+              "src": "http://127.0.0.1:3000/_next/image?url=%2Fimages%2Fonitsuka-tiger.jpg&w=384&q=75",
+              "complete": true,
+              "width": 362,
+              "height": 226
+            },
+            {
+              "src": "http://127.0.0.1:3000/_next/image?url=%2Fimages%2Fnkora-coffee.jpg&w=384&q=75",
+              "complete": true,
+              "width": 362,
+              "height": 226
+            },
+            {
+              "src": "http://127.0.0.1:3000/_next/image?url=%2Fimages%2Fbarbour-wallace-gromit.jpg&w=384&q=75",
+              "complete": true,
+              "width": 362,
+              "height": 226
+            },
+            {
+              "src": "http://127.0.0.1:3000/images/footer-circles.svg",
+              "complete": true,
+              "width": 296,
+              "height": 150
+            },
+            {
+              "src": "http://127.0.0.1:3000/images/monopo-logo.svg",
+              "complete": true,
+              "width": 158,
+              "height": 28
+            }
+          ],
+          "active": "NKORA COFFEE ‣ BRAND IDENTITY",
+          "classes": "site is-touch is-ready"
+        },
+        {
+          "name": "project-4",
+          "width": 390,
+          "height": 844,
+          "overflowX": 0,
+          "scrollY": 3376,
+          "scrollHeight": 5290,
+          "images": [
+            {
+              "src": "http://127.0.0.1:3000/images/monopo-logo.svg",
+              "complete": true,
+              "width": 158,
+              "height": 28
+            },
+            {
+              "src": "http://127.0.0.1:3000/images/footer-circles.svg",
+              "complete": true,
+              "width": 296,
+              "height": 150
+            },
+            {
+              "src": "http://127.0.0.1:3000/images/monopo-logo.svg",
+              "complete": true,
+              "width": 158,
+              "height": 28
+            },
+            {
+              "src": "http://127.0.0.1:3000/images/footer-circles.svg",
+              "complete": true,
+              "width": 296,
+              "height": 150
+            },
+            {
+              "src": "http://127.0.0.1:3000/images/footer-circles.svg",
+              "complete": true,
+              "width": 296,
+              "height": 150
+            },
+            {
+              "src": "http://127.0.0.1:3000/_next/image?url=%2Fimages%2Farrow-scroll.png&w=48&q=75",
+              "complete": true,
+              "width": 34,
+              "height": 105
+            },
+            {
+              "src": "http://127.0.0.1:3000/_next/image?url=%2Fimages%2Fyonex-ezone.png&w=384&q=75",
+              "complete": true,
+              "width": 362,
+              "height": 226
+            },
+            {
+              "src": "http://127.0.0.1:3000/_next/image?url=%2Fimages%2Fonitsuka-tiger.jpg&w=384&q=75",
+              "complete": true,
+              "width": 362,
+              "height": 226
+            },
+            {
+              "src": "http://127.0.0.1:3000/_next/image?url=%2Fimages%2Fnkora-coffee.jpg&w=384&q=75",
+              "complete": true,
+              "width": 362,
+              "height": 226
+            },
+            {
+              "src": "http://127.0.0.1:3000/_next/image?url=%2Fimages%2Fbarbour-wallace-gromit.jpg&w=384&q=75",
+              "complete": true,
+              "width": 362,
+              "height": 226
+            },
+            {
+              "src": "http://127.0.0.1:3000/images/footer-circles.svg",
+              "complete": true,
+              "width": 296,
+              "height": 150
+            },
+            {
+              "src": "http://127.0.0.1:3000/images/monopo-logo.svg",
+              "complete": true,
+              "width": 158,
+              "height": 28
+            }
+          ],
+          "active": "BARBOUR X WALLACE & GROMIT ‣ CHRISTMAS ACTIVATION",
+          "classes": "site is-touch is-ready"
+        },
+        {
+          "name": "menu",
+          "width": 390,
+          "height": 844,
+          "overflowX": 0,
+          "scrollY": 3376,
+          "scrollHeight": 5290,
+          "images": [
+            {
+              "src": "http://127.0.0.1:3000/images/monopo-logo.svg",
+              "complete": true,
+              "width": 158,
+              "height": 28
+            },
+            {
+              "src": "http://127.0.0.1:3000/images/footer-circles.svg",
+              "complete": true,
+              "width": 296,
+              "height": 150
+            },
+            {
+              "src": "http://127.0.0.1:3000/images/monopo-logo.svg",
+              "complete": true,
+              "width": 158,
+              "height": 28
+            },
+            {
+              "src": "http://127.0.0.1:3000/images/footer-circles.svg",
+              "complete": true,
+              "width": 296,
+              "height": 150
+            },
+            {
+              "src": "http://127.0.0.1:3000/images/footer-circles.svg",
+              "complete": true,
+              "width": 296,
+              "height": 150
+            },
+            {
+              "src": "http://127.0.0.1:3000/_next/image?url=%2Fimages%2Farrow-scroll.png&w=48&q=75",
+              "complete": true,
+              "width": 34,
+              "height": 105
+            },
+            {
+              "src": "http://127.0.0.1:3000/_next/image?url=%2Fimages%2Fyonex-ezone.png&w=384&q=75",
+              "complete": true,
+              "width": 362,
+              "height": 226
+            },
+            {
+              "src": "http://127.0.0.1:3000/_next/image?url=%2Fimages%2Fonitsuka-tiger.jpg&w=384&q=75",
+              "complete": true,
+              "width": 362,
+              "height": 226
+            },
+            {
+              "src": "http://127.0.0.1:3000/_next/image?url=%2Fimages%2Fnkora-coffee.jpg&w=384&q=75",
+              "complete": true,
+              "width": 362,
+              "height": 226
+            },
+            {
+              "src": "http://127.0.0.1:3000/_next/image?url=%2Fimages%2Fbarbour-wallace-gromit.jpg&w=384&q=75",
+              "complete": true,
+              "width": 362,
+              "height": 226
+            },
+            {
+              "src": "http://127.0.0.1:3000/images/footer-circles.svg",
+              "complete": true,
+              "width": 296,
+              "height": 150
+            },
+            {
+              "src": "http://127.0.0.1:3000/images/monopo-logo.svg",
+              "complete": true,
+              "width": 158,
+              "height": 28
+            }
+          ],
+          "active": "BARBOUR X WALLACE & GROMIT ‣ CHRISTMAS ACTIVATION",
+          "classes": "site is-touch is-ready"
+        },
+        {
+          "name": "footer",
+          "width": 390,
+          "height": 844,
+          "overflowX": 0,
+          "scrollY": 4446,
+          "scrollHeight": 5290,
+          "images": [
+            {
+              "src": "http://127.0.0.1:3000/images/monopo-logo.svg",
+              "complete": true,
+              "width": 158,
+              "height": 28
+            },
+            {
+              "src": "http://127.0.0.1:3000/images/footer-circles.svg",
+              "complete": true,
+              "width": 296,
+              "height": 150
+            },
+            {
+              "src": "http://127.0.0.1:3000/images/monopo-logo.svg",
+              "complete": true,
+              "width": 158,
+              "height": 28
+            },
+            {
+              "src": "http://127.0.0.1:3000/images/footer-circles.svg",
+              "complete": true,
+              "width": 296,
+              "height": 150
+            },
+            {
+              "src": "http://127.0.0.1:3000/images/footer-circles.svg",
+              "complete": true,
+              "width": 296,
+              "height": 150
+            },
+            {
+              "src": "http://127.0.0.1:3000/_next/image?url=%2Fimages%2Farrow-scroll.png&w=48&q=75",
+              "complete": true,
+              "width": 34,
+              "height": 105
+            },
+            {
+              "src": "http://127.0.0.1:3000/_next/image?url=%2Fimages%2Fyonex-ezone.png&w=384&q=75",
+              "complete": true,
+              "width": 362,
+              "height": 226
+            },
+            {
+              "src": "http://127.0.0.1:3000/_next/image?url=%2Fimages%2Fonitsuka-tiger.jpg&w=384&q=75",
+              "complete": true,
+              "width": 362,
+              "height": 226
+            },
+            {
+              "src": "http://127.0.0.1:3000/_next/image?url=%2Fimages%2Fnkora-coffee.jpg&w=384&q=75",
+              "complete": true,
+              "width": 362,
+              "height": 226
+            },
+            {
+              "src": "http://127.0.0.1:3000/_next/image?url=%2Fimages%2Fbarbour-wallace-gromit.jpg&w=384&q=75",
+              "complete": true,
+              "width": 362,
+              "height": 226
+            },
+            {
+              "src": "http://127.0.0.1:3000/images/footer-circles.svg",
+              "complete": true,
+              "width": 296,
+              "height": 150
+            },
+            {
+              "src": "http://127.0.0.1:3000/images/monopo-logo.svg",
+              "complete": true,
+              "width": 158,
+              "height": 28
+            }
+          ],
+          "active": "BARBOUR X WALLACE & GROMIT ‣ CHRISTMAS ACTIVATION",
+          "classes": "site is-touch is-ready"
+        }
+      ],
+      "cookieInitiallyVisible": true,
+      "menuOpen": true,
+      "keyboardWrapsToCloseButton": true,
+      "keyboardWrapsToFirstLink": true,
+      "escapeClosesMenu": true,
+      "topButtonReturnsToTop": true,
+      "downButtonReachesWork": true,
+      "cookiePersistsAfterReload": true
+    },
+    "tablet": {
+      "states": [
+        {
+          "name": "hero",
+          "width": 768,
+          "height": 1024,
+          "overflowX": 0,
+          "scrollY": 0,
+          "scrollHeight": 5693,
+          "images": [
+            {
+              "src": "http://127.0.0.1:3000/images/monopo-logo.svg",
+              "complete": true,
+              "width": 158,
+              "height": 28
+            },
+            {
+              "src": "http://127.0.0.1:3000/images/footer-circles.svg",
+              "complete": true,
+              "width": 296,
+              "height": 150
+            },
+            {
+              "src": "http://127.0.0.1:3000/images/monopo-logo.svg",
+              "complete": true,
+              "width": 158,
+              "height": 28
+            },
+            {
+              "src": "http://127.0.0.1:3000/images/footer-circles.svg",
+              "complete": true,
+              "width": 296,
+              "height": 150
+            },
+            {
+              "src": "http://127.0.0.1:3000/images/footer-circles.svg",
+              "complete": true,
+              "width": 296,
+              "height": 150
+            },
+            {
+              "src": "http://127.0.0.1:3000/_next/image?url=%2Fimages%2Farrow-scroll.png&w=48&q=75",
+              "complete": true,
+              "width": 34,
+              "height": 105
+            },
+            {
+              "src": "http://127.0.0.1:3000/_next/image?url=%2Fimages%2Fyonex-ezone.png&w=640&q=75",
+              "complete": true,
+              "width": 414,
+              "height": 259
+            },
+            {
+              "src": "http://127.0.0.1:3000/_next/image?url=%2Fimages%2Fonitsuka-tiger.jpg&w=640&q=75",
+              "complete": true,
+              "width": 414,
+              "height": 259
+            },
+            {
+              "src": "http://127.0.0.1:3000/_next/image?url=%2Fimages%2Fnkora-coffee.jpg&w=640&q=75",
+              "complete": true,
+              "width": 414,
+              "height": 259
+            },
+            {
+              "src": "http://127.0.0.1:3000/_next/image?url=%2Fimages%2Fbarbour-wallace-gromit.jpg&w=640&q=75",
+              "complete": true,
+              "width": 414,
+              "height": 259
+            },
+            {
+              "src": "http://127.0.0.1:3000/images/footer-circles.svg",
+              "complete": true,
+              "width": 296,
+              "height": 150
+            },
+            {
+              "src": "http://127.0.0.1:3000/images/monopo-logo.svg",
+              "complete": true,
+              "width": 158,
+              "height": 28
+            }
+          ],
+          "active": "YONEX ‣ EZONE ESPRESSO BROWN CAMPAIGN",
+          "classes": "site is-touch is-ready"
+        },
+        {
+          "name": "project-1",
+          "width": 768,
+          "height": 1024,
+          "overflowX": 0,
+          "scrollY": 1024,
+          "scrollHeight": 5693,
+          "images": [
+            {
+              "src": "http://127.0.0.1:3000/images/monopo-logo.svg",
+              "complete": true,
+              "width": 158,
+              "height": 28
+            },
+            {
+              "src": "http://127.0.0.1:3000/images/footer-circles.svg",
+              "complete": true,
+              "width": 296,
+              "height": 150
+            },
+            {
+              "src": "http://127.0.0.1:3000/images/monopo-logo.svg",
+              "complete": true,
+              "width": 158,
+              "height": 28
+            },
+            {
+              "src": "http://127.0.0.1:3000/images/footer-circles.svg",
+              "complete": true,
+              "width": 296,
+              "height": 150
+            },
+            {
+              "src": "http://127.0.0.1:3000/images/footer-circles.svg",
+              "complete": true,
+              "width": 296,
+              "height": 150
+            },
+            {
+              "src": "http://127.0.0.1:3000/_next/image?url=%2Fimages%2Farrow-scroll.png&w=48&q=75",
+              "complete": true,
+              "width": 34,
+              "height": 105
+            },
+            {
+              "src": "http://127.0.0.1:3000/_next/image?url=%2Fimages%2Fyonex-ezone.png&w=640&q=75",
+              "complete": true,
+              "width": 414,
+              "height": 259
+            },
+            {
+              "src": "http://127.0.0.1:3000/_next/image?url=%2Fimages%2Fonitsuka-tiger.jpg&w=640&q=75",
+              "complete": true,
+              "width": 414,
+              "height": 259
+            },
+            {
+              "src": "http://127.0.0.1:3000/_next/image?url=%2Fimages%2Fnkora-coffee.jpg&w=640&q=75",
+              "complete": true,
+              "width": 414,
+              "height": 259
+            },
+            {
+              "src": "http://127.0.0.1:3000/_next/image?url=%2Fimages%2Fbarbour-wallace-gromit.jpg&w=640&q=75",
+              "complete": true,
+              "width": 414,
+              "height": 259
+            },
+            {
+              "src": "http://127.0.0.1:3000/images/footer-circles.svg",
+              "complete": true,
+              "width": 296,
+              "height": 150
+            },
+            {
+              "src": "http://127.0.0.1:3000/images/monopo-logo.svg",
+              "complete": true,
+              "width": 158,
+              "height": 28
+            }
+          ],
+          "active": "YONEX ‣ EZONE ESPRESSO BROWN CAMPAIGN",
+          "classes": "site is-touch is-ready"
+        },
+        {
+          "name": "project-2",
+          "width": 768,
+          "height": 1024,
+          "overflowX": 0,
+          "scrollY": 2048,
+          "scrollHeight": 5693,
+          "images": [
+            {
+              "src": "http://127.0.0.1:3000/images/monopo-logo.svg",
+              "complete": true,
+              "width": 158,
+              "height": 28
+            },
+            {
+              "src": "http://127.0.0.1:3000/images/footer-circles.svg",
+              "complete": true,
+              "width": 296,
+              "height": 150
+            },
+            {
+              "src": "http://127.0.0.1:3000/images/monopo-logo.svg",
+              "complete": true,
+              "width": 158,
+              "height": 28
+            },
+            {
+              "src": "http://127.0.0.1:3000/images/footer-circles.svg",
+              "complete": true,
+              "width": 296,
+              "height": 150
+            },
+            {
+              "src": "http://127.0.0.1:3000/images/footer-circles.svg",
+              "complete": true,
+              "width": 296,
+              "height": 150
+            },
+            {
+              "src": "http://127.0.0.1:3000/_next/image?url=%2Fimages%2Farrow-scroll.png&w=48&q=75",
+              "complete": true,
+              "width": 34,
+              "height": 105
+            },
+            {
+              "src": "http://127.0.0.1:3000/_next/image?url=%2Fimages%2Fyonex-ezone.png&w=640&q=75",
+              "complete": true,
+              "width": 414,
+              "height": 259
+            },
+            {
+              "src": "http://127.0.0.1:3000/_next/image?url=%2Fimages%2Fonitsuka-tiger.jpg&w=640&q=75",
+              "complete": true,
+              "width": 414,
+              "height": 259
+            },
+            {
+              "src": "http://127.0.0.1:3000/_next/image?url=%2Fimages%2Fnkora-coffee.jpg&w=640&q=75",
+              "complete": true,
+              "width": 414,
+              "height": 259
+            },
+            {
+              "src": "http://127.0.0.1:3000/_next/image?url=%2Fimages%2Fbarbour-wallace-gromit.jpg&w=640&q=75",
+              "complete": true,
+              "width": 414,
+              "height": 259
+            },
+            {
+              "src": "http://127.0.0.1:3000/images/footer-circles.svg",
+              "complete": true,
+              "width": 296,
+              "height": 150
+            },
+            {
+              "src": "http://127.0.0.1:3000/images/monopo-logo.svg",
+              "complete": true,
+              "width": 158,
+              "height": 28
+            }
+          ],
+          "active": "ONITSUKA TIGER ‣ FINISH LINE CAFE — POP-UP",
+          "classes": "site is-touch is-ready"
+        },
+        {
+          "name": "project-3",
+          "width": 768,
+          "height": 1024,
+          "overflowX": 0,
+          "scrollY": 3072,
+          "scrollHeight": 5693,
+          "images": [
+            {
+              "src": "http://127.0.0.1:3000/images/monopo-logo.svg",
+              "complete": true,
+              "width": 158,
+              "height": 28
+            },
+            {
+              "src": "http://127.0.0.1:3000/images/footer-circles.svg",
+              "complete": true,
+              "width": 296,
+              "height": 150
+            },
+            {
+              "src": "http://127.0.0.1:3000/images/monopo-logo.svg",
+              "complete": true,
+              "width": 158,
+              "height": 28
+            },
+            {
+              "src": "http://127.0.0.1:3000/images/footer-circles.svg",
+              "complete": true,
+              "width": 296,
+              "height": 150
+            },
+            {
+              "src": "http://127.0.0.1:3000/images/footer-circles.svg",
+              "complete": true,
+              "width": 296,
+              "height": 150
+            },
+            {
+              "src": "http://127.0.0.1:3000/_next/image?url=%2Fimages%2Farrow-scroll.png&w=48&q=75",
+              "complete": true,
+              "width": 34,
+              "height": 105
+            },
+            {
+              "src": "http://127.0.0.1:3000/_next/image?url=%2Fimages%2Fyonex-ezone.png&w=640&q=75",
+              "complete": true,
+              "width": 414,
+              "height": 259
+            },
+            {
+              "src": "http://127.0.0.1:3000/_next/image?url=%2Fimages%2Fonitsuka-tiger.jpg&w=640&q=75",
+              "complete": true,
+              "width": 414,
+              "height": 259
+            },
+            {
+              "src": "http://127.0.0.1:3000/_next/image?url=%2Fimages%2Fnkora-coffee.jpg&w=640&q=75",
+              "complete": true,
+              "width": 414,
+              "height": 259
+            },
+            {
+              "src": "http://127.0.0.1:3000/_next/image?url=%2Fimages%2Fbarbour-wallace-gromit.jpg&w=640&q=75",
+              "complete": true,
+              "width": 414,
+              "height": 259
+            },
+            {
+              "src": "http://127.0.0.1:3000/images/footer-circles.svg",
+              "complete": true,
+              "width": 296,
+              "height": 150
+            },
+            {
+              "src": "http://127.0.0.1:3000/images/monopo-logo.svg",
+              "complete": true,
+              "width": 158,
+              "height": 28
+            }
+          ],
+          "active": "NKORA COFFEE ‣ BRAND IDENTITY",
+          "classes": "site is-touch is-ready"
+        },
+        {
+          "name": "project-4",
+          "width": 768,
+          "height": 1024,
+          "overflowX": 0,
+          "scrollY": 4096,
+          "scrollHeight": 5693,
+          "images": [
+            {
+              "src": "http://127.0.0.1:3000/images/monopo-logo.svg",
+              "complete": true,
+              "width": 158,
+              "height": 28
+            },
+            {
+              "src": "http://127.0.0.1:3000/images/footer-circles.svg",
+              "complete": true,
+              "width": 296,
+              "height": 150
+            },
+            {
+              "src": "http://127.0.0.1:3000/images/monopo-logo.svg",
+              "complete": true,
+              "width": 158,
+              "height": 28
+            },
+            {
+              "src": "http://127.0.0.1:3000/images/footer-circles.svg",
+              "complete": true,
+              "width": 296,
+              "height": 150
+            },
+            {
+              "src": "http://127.0.0.1:3000/images/footer-circles.svg",
+              "complete": true,
+              "width": 296,
+              "height": 150
+            },
+            {
+              "src": "http://127.0.0.1:3000/_next/image?url=%2Fimages%2Farrow-scroll.png&w=48&q=75",
+              "complete": true,
+              "width": 34,
+              "height": 105
+            },
+            {
+              "src": "http://127.0.0.1:3000/_next/image?url=%2Fimages%2Fyonex-ezone.png&w=640&q=75",
+              "complete": true,
+              "width": 414,
+              "height": 259
+            },
+            {
+              "src": "http://127.0.0.1:3000/_next/image?url=%2Fimages%2Fonitsuka-tiger.jpg&w=640&q=75",
+              "complete": true,
+              "width": 414,
+              "height": 259
+            },
+            {
+              "src": "http://127.0.0.1:3000/_next/image?url=%2Fimages%2Fnkora-coffee.jpg&w=640&q=75",
+              "complete": true,
+              "width": 414,
+              "height": 259
+            },
+            {
+              "src": "http://127.0.0.1:3000/_next/image?url=%2Fimages%2Fbarbour-wallace-gromit.jpg&w=640&q=75",
+              "complete": true,
+              "width": 414,
+              "height": 259
+            },
+            {
+              "src": "http://127.0.0.1:3000/images/footer-circles.svg",
+              "complete": true,
+              "width": 296,
+              "height": 150
+            },
+            {
+              "src": "http://127.0.0.1:3000/images/monopo-logo.svg",
+              "complete": true,
+              "width": 158,
+              "height": 28
+            }
+          ],
+          "active": "BARBOUR X WALLACE & GROMIT ‣ CHRISTMAS ACTIVATION",
+          "classes": "site is-touch is-ready"
+        },
+        {
+          "name": "menu",
+          "width": 768,
+          "height": 1024,
+          "overflowX": 0,
+          "scrollY": 4096,
+          "scrollHeight": 5693,
+          "images": [
+            {
+              "src": "http://127.0.0.1:3000/images/monopo-logo.svg",
+              "complete": true,
+              "width": 158,
+              "height": 28
+            },
+            {
+              "src": "http://127.0.0.1:3000/images/footer-circles.svg",
+              "complete": true,
+              "width": 296,
+              "height": 150
+            },
+            {
+              "src": "http://127.0.0.1:3000/images/monopo-logo.svg",
+              "complete": true,
+              "width": 158,
+              "height": 28
+            },
+            {
+              "src": "http://127.0.0.1:3000/images/footer-circles.svg",
+              "complete": true,
+              "width": 296,
+              "height": 150
+            },
+            {
+              "src": "http://127.0.0.1:3000/images/footer-circles.svg",
+              "complete": true,
+              "width": 296,
+              "height": 150
+            },
+            {
+              "src": "http://127.0.0.1:3000/_next/image?url=%2Fimages%2Farrow-scroll.png&w=48&q=75",
+              "complete": true,
+              "width": 34,
+              "height": 105
+            },
+            {
+              "src": "http://127.0.0.1:3000/_next/image?url=%2Fimages%2Fyonex-ezone.png&w=640&q=75",
+              "complete": true,
+              "width": 414,
+              "height": 259
+            },
+            {
+              "src": "http://127.0.0.1:3000/_next/image?url=%2Fimages%2Fonitsuka-tiger.jpg&w=640&q=75",
+              "complete": true,
+              "width": 414,
+              "height": 259
+            },
+            {
+              "src": "http://127.0.0.1:3000/_next/image?url=%2Fimages%2Fnkora-coffee.jpg&w=640&q=75",
+              "complete": true,
+              "width": 414,
+              "height": 259
+            },
+            {
+              "src": "http://127.0.0.1:3000/_next/image?url=%2Fimages%2Fbarbour-wallace-gromit.jpg&w=640&q=75",
+              "complete": true,
+              "width": 414,
+              "height": 259
+            },
+            {
+              "src": "http://127.0.0.1:3000/images/footer-circles.svg",
+              "complete": true,
+              "width": 296,
+              "height": 150
+            },
+            {
+              "src": "http://127.0.0.1:3000/images/monopo-logo.svg",
+              "complete": true,
+              "width": 158,
+              "height": 28
+            }
+          ],
+          "active": "BARBOUR X WALLACE & GROMIT ‣ CHRISTMAS ACTIVATION",
+          "classes": "site is-touch is-ready"
+        },
+        {
+          "name": "footer",
+          "width": 768,
+          "height": 1024,
+          "overflowX": 0,
+          "scrollY": 4669,
+          "scrollHeight": 5693,
+          "images": [
+            {
+              "src": "http://127.0.0.1:3000/images/monopo-logo.svg",
+              "complete": true,
+              "width": 158,
+              "height": 28
+            },
+            {
+              "src": "http://127.0.0.1:3000/images/footer-circles.svg",
+              "complete": true,
+              "width": 296,
+              "height": 150
+            },
+            {
+              "src": "http://127.0.0.1:3000/images/monopo-logo.svg",
+              "complete": true,
+              "width": 158,
+              "height": 28
+            },
+            {
+              "src": "http://127.0.0.1:3000/images/footer-circles.svg",
+              "complete": true,
+              "width": 296,
+              "height": 150
+            },
+            {
+              "src": "http://127.0.0.1:3000/images/footer-circles.svg",
+              "complete": true,
+              "width": 296,
+              "height": 150
+            },
+            {
+              "src": "http://127.0.0.1:3000/_next/image?url=%2Fimages%2Farrow-scroll.png&w=48&q=75",
+              "complete": true,
+              "width": 34,
+              "height": 105
+            },
+            {
+              "src": "http://127.0.0.1:3000/_next/image?url=%2Fimages%2Fyonex-ezone.png&w=640&q=75",
+              "complete": true,
+              "width": 414,
+              "height": 259
+            },
+            {
+              "src": "http://127.0.0.1:3000/_next/image?url=%2Fimages%2Fonitsuka-tiger.jpg&w=640&q=75",
+              "complete": true,
+              "width": 414,
+              "height": 259
+            },
+            {
+              "src": "http://127.0.0.1:3000/_next/image?url=%2Fimages%2Fnkora-coffee.jpg&w=640&q=75",
+              "complete": true,
+              "width": 414,
+              "height": 259
+            },
+            {
+              "src": "http://127.0.0.1:3000/_next/image?url=%2Fimages%2Fbarbour-wallace-gromit.jpg&w=640&q=75",
+              "complete": true,
+              "width": 414,
+              "height": 259
+            },
+            {
+              "src": "http://127.0.0.1:3000/images/footer-circles.svg",
+              "complete": true,
+              "width": 296,
+              "height": 150
+            },
+            {
+              "src": "http://127.0.0.1:3000/images/monopo-logo.svg",
+              "complete": true,
+              "width": 158,
+              "height": 28
+            }
+          ],
+          "active": "BARBOUR X WALLACE & GROMIT ‣ CHRISTMAS ACTIVATION",
+          "classes": "site is-touch is-ready"
+        }
+      ],
+      "cookieInitiallyVisible": true,
+      "menuOpen": true,
+      "keyboardWrapsToCloseButton": true,
+      "keyboardWrapsToFirstLink": true,
+      "escapeClosesMenu": true,
+      "topButtonReturnsToTop": true,
+      "downButtonReachesWork": true,
+      "cookiePersistsAfterReload": true
+    },
+    "reducedMotion": {
+      "states": [
+        {
+          "name": "hero",
+          "width": 1440,
+          "height": 900,
+          "overflowX": 0,
+          "scrollY": 0,
+          "scrollHeight": 5272,
+          "images": [
+            {
+              "src": "http://127.0.0.1:3000/images/monopo-logo.svg",
+              "complete": true,
+              "width": 158,
+              "height": 28
+            },
+            {
+              "src": "http://127.0.0.1:3000/images/footer-circles.svg",
+              "complete": true,
+              "width": 296,
+              "height": 150
+            },
+            {
+              "src": "http://127.0.0.1:3000/images/monopo-logo.svg",
+              "complete": true,
+              "width": 158,
+              "height": 28
+            },
+            {
+              "src": "http://127.0.0.1:3000/images/footer-circles.svg",
+              "complete": true,
+              "width": 296,
+              "height": 150
+            },
+            {
+              "src": "http://127.0.0.1:3000/images/footer-circles.svg",
+              "complete": true,
+              "width": 296,
+              "height": 150
+            },
+            {
+              "src": "http://127.0.0.1:3000/_next/image?url=%2Fimages%2Farrow-scroll.png&w=48&q=75",
+              "complete": true,
+              "width": 34,
+              "height": 105
+            },
+            {
+              "src": "http://127.0.0.1:3000/_next/image?url=%2Fimages%2Fyonex-ezone.png&w=828&q=75",
+              "complete": true,
+              "width": 777,
+              "height": 486
+            },
+            {
+              "src": "http://127.0.0.1:3000/_next/image?url=%2Fimages%2Fonitsuka-tiger.jpg&w=828&q=75",
+              "complete": true,
+              "width": 777,
+              "height": 486
+            },
+            {
+              "src": "http://127.0.0.1:3000/_next/image?url=%2Fimages%2Fnkora-coffee.jpg&w=828&q=75",
+              "complete": true,
+              "width": 777,
+              "height": 486
+            },
+            {
+              "src": "http://127.0.0.1:3000/_next/image?url=%2Fimages%2Fbarbour-wallace-gromit.jpg&w=828&q=75",
+              "complete": true,
+              "width": 777,
+              "height": 486
+            },
+            {
+              "src": "http://127.0.0.1:3000/images/footer-circles.svg",
+              "complete": true,
+              "width": 296,
+              "height": 150
+            },
+            {
+              "src": "http://127.0.0.1:3000/images/monopo-logo.svg",
+              "complete": true,
+              "width": 158,
+              "height": 28
+            }
+          ],
+          "active": "YONEX ‣ EZONE ESPRESSO BROWN CAMPAIGN",
+          "classes": "site is-fallback is-ready"
+        }
+      ],
+      "usesStaticFallback": true
+    }
+  },
+  "errors": [],
+  "warnings": [],
+  "failures": []
+}

@@ -1,0 +1,68 @@
+[
+  {
+    "file": "public/images/arrow-scroll.png",
+    "bytes": 761,
+    "width": 34,
+    "height": 105
+  },
+  {
+    "file": "public/images/barbour-wallace-gromit.jpg",
+    "bytes": 212475,
+    "width": 1900,
+    "height": 1188
+  },
+  {
+    "file": "public/images/displace.png",
+    "bytes": 38361,
+    "width": 250,
+    "height": 250
+  },
+  {
+    "file": "public/images/footer-circles.svg",
+    "bytes": 6124,
+    "width": 296,
+    "height": 150
+  },
+  {
+    "file": "public/images/lense.png",
+    "bytes": 47407,
+    "width": 250,
+    "height": 250
+  },
+  {
+    "file": "public/images/mask.png",
+    "bytes": 20336,
+    "width": 250,
+    "height": 250
+  },
+  {
+    "file": "public/images/monopo-logo.svg",
+    "bytes": 2785,
+    "width": 158,
+    "height": 28
+  },
+  {
+    "file": "public/images/nkora-coffee.jpg",
+    "bytes": 129455,
+    "width": 1900,
+    "height": 1188
+  },
+  {
+    "file": "public/images/onitsuka-tiger.jpg",
+    "bytes": 314274,
+    "width": 1900,
+    "height": 1188
+  },
+  {
+    "file": "public/images/yonex-ezone.png",
+    "bytes": 1000679,
+    "width": 1900,
+    "height": 1188
+  },
+  {
+    "file": "public/images/../favicon.png",
+    "bytes": 901,
+    "width": 32,
+    "height": 32
+  }
+]

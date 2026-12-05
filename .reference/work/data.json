@@ -1,0 +1,2082 @@
+{
+  "payloadGradient": "<monopo-gradient color1=\"#CF0F02\" color2=\"#FFBB4D\" color3=\"#65D7E1\" color4=\"#017FF7\" colorsize=\"0.75\" colorspacing=\"0.52\" colorrotation=\"-0.381592653589793\" colorspread=\"4.52\" coloroffset=\"-0.7741174697875977,-0.20644775390624992\" displacement=\"4.66\" seed=\"-0.06\" position=\"-0.2816110610961914,-0.43914794921875\" zoom=\"0.72\" spacing=\"4.27\"></monopo-gradient>",
+  "subtitle": "Our work",
+  "title": "We choose a different → starting point",
+  "paragraph": "Every project is a chance to try something new. Look at something with a fresh perspective. Do something for the first time.",
+  "collections": [
+    {
+      "subtitle": "What we could do together",
+      "title": "Integrated Campaigns",
+      "projects": [
+        {
+          "uid": "yonex-astrox-88-sd-launch-campaign",
+          "title": "YONEX ASTROX 88 S&D ‣ Launch Campaign",
+          "categories": [
+            "campaigns",
+            "video"
+          ],
+          "image": {
+            "url": "https://images.prismic.io/monopolondon/ZsTeskaF0TcGJIE-_Yonex_Astrox_88S%26D_thumb_V2.jpg?auto=format,compress&rect=0,0,1200,1436&w=600&h=718",
+            "retina": "https://images.prismic.io/monopolondon/ZsTeskaF0TcGJIE-_Yonex_Astrox_88S%26D_thumb_V2.jpg?auto=format,compress&rect=0,0,1200,1436&w=1200&h=1436",
+            "thumb": "https://images.prismic.io/monopolondon/ZsTeskaF0TcGJIE-_Yonex_Astrox_88S%26D_thumb_V2.jpg?auto=format,compress&rect=26,0,1149,1436&w=4&h=5",
+            "dimensions": {
+              "width": 600,
+              "height": 718
+            },
+            "retinaDimensions": {
+              "width": 1200,
+              "height": 1436
+            },
+            "thumbDimensions": {
+              "width": 4,
+              "height": 5
+            }
+          },
+          "reveal": {
+            "url": "https://images.prismic.io/monopolondon/ZsInjEaF0TcGJCEM_Yonex_Astrox_88S%26D_thumb_reveal_.jpg?auto=format,compress&rect=0,0,1200,1436&w=600&h=718",
+            "retina": "https://images.prismic.io/monopolondon/ZsInjEaF0TcGJCEM_Yonex_Astrox_88S%26D_thumb_reveal_.jpg?auto=format,compress&rect=0,0,1200,1436&w=1200&h=1436",
+            "thumb": "https://images.prismic.io/monopolondon/ZsInjEaF0TcGJCEM_Yonex_Astrox_88S%26D_thumb_reveal_.jpg?auto=format,compress&rect=26,0,1149,1436&w=4&h=5",
+            "dimensions": {
+              "width": 600,
+              "height": 718
+            },
+            "retinaDimensions": {
+              "width": 1200,
+              "height": 1436
+            },
+            "thumbDimensions": {
+              "width": 4,
+              "height": 5
+            }
+          }
+        },
+        {
+          "uid": "yonex-arcsaber-11-launch-campaign",
+          "title": "YONEX ARCSABER 11 ‣ LAUNCH CAMPAIGN",
+          "categories": [
+            "campaigns",
+            "brand-design",
+            "video"
+          ],
+          "image": {
+            "url": "https://images.prismic.io/monopolondon/30bae72f-475d-4ced-9205-030e5129ca21_yonex-arcsaber11-launch-campaign_thumbnail_03.jpeg?auto=compress,format&rect=0,0,1200,1436&w=600&h=718",
+            "retina": "https://images.prismic.io/monopolondon/30bae72f-475d-4ced-9205-030e5129ca21_yonex-arcsaber11-launch-campaign_thumbnail_03.jpeg?auto=compress,format&rect=0,0,1200,1436&w=1200&h=1436",
+            "thumb": "https://images.prismic.io/monopolondon/30bae72f-475d-4ced-9205-030e5129ca21_yonex-arcsaber11-launch-campaign_thumbnail_03.jpeg?auto=compress,format&rect=0,0,1149,1436&w=4&h=5",
+            "dimensions": {
+              "width": 600,
+              "height": 718
+            },
+            "retinaDimensions": {
+              "width": 1200,
+              "height": 1436
+            },
+            "thumbDimensions": {
+              "width": 4,
+              "height": 5
+            }
+          },
+          "reveal": {
+            "url": "https://images.prismic.io/monopolondon/dd7c079a-cc98-4d7c-a841-74823a791593_yonex-arcsaber11-launch-campaign_thumbnail_04.jpeg?auto=compress,format&rect=0,0,1200,1436&w=600&h=718",
+            "retina": "https://images.prismic.io/monopolondon/dd7c079a-cc98-4d7c-a841-74823a791593_yonex-arcsaber11-launch-campaign_thumbnail_04.jpeg?auto=compress,format&rect=0,0,1200,1436&w=1200&h=1436",
+            "thumb": "https://images.prismic.io/monopolondon/dd7c079a-cc98-4d7c-a841-74823a791593_yonex-arcsaber11-launch-campaign_thumbnail_04.jpeg?auto=compress,format&rect=0,0,1149,1436&w=4&h=5",
+            "dimensions": {
+              "width": 600,
+              "height": 718
+            },
+            "retinaDimensions": {
+              "width": 1200,
+              "height": 1436
+            },
+            "thumbDimensions": {
+              "width": 4,
+              "height": 5
+            }
+          }
+        },
+        {
+          "uid": "canada-goose-the-art-of-film-berlin-2021",
+          "title": "Canada Goose ‣ The Art of Film AR Tour Berlin",
+          "categories": [
+            "campaigns",
+            "digital",
+            "video"
+          ],
+          "image": {
+            "url": "https://images.prismic.io/monopolondon/c01e934a-f10f-4f1e-a1e2-353e33d5f3ba_canadagoose_theartoffilm_thumb_01+%281%29.jpeg?auto=compress,format&rect=0,0,1200,1436&w=600&h=718",
+            "retina": "https://images.prismic.io/monopolondon/c01e934a-f10f-4f1e-a1e2-353e33d5f3ba_canadagoose_theartoffilm_thumb_01+%281%29.jpeg?auto=compress,format&rect=0,0,1200,1436&w=1200&h=1436",
+            "thumb": "https://images.prismic.io/monopolondon/c01e934a-f10f-4f1e-a1e2-353e33d5f3ba_canadagoose_theartoffilm_thumb_01+%281%29.jpeg?auto=compress,format&rect=0,0,1149,1436&w=4&h=5",
+            "dimensions": {
+              "width": 600,
+              "height": 718
+            },
+            "retinaDimensions": {
+              "width": 1200,
+              "height": 1436
+            },
+            "thumbDimensions": {
+              "width": 4,
+              "height": 5
+            }
+          },
+          "reveal": {
+            "url": "https://images.prismic.io/monopolondon/b03e73d7-59ef-4ca0-9600-2b6618c02fbd_CG_thumbnail_reveal_img.jpg?auto=compress,format&rect=0,0,1200,1436&w=600&h=718",
+            "retina": "https://images.prismic.io/monopolondon/b03e73d7-59ef-4ca0-9600-2b6618c02fbd_CG_thumbnail_reveal_img.jpg?auto=compress,format&rect=0,0,1200,1436&w=1200&h=1436",
+            "thumb": "https://images.prismic.io/monopolondon/b03e73d7-59ef-4ca0-9600-2b6618c02fbd_CG_thumbnail_reveal_img.jpg?auto=compress,format&rect=0,0,1149,1436&w=4&h=5",
+            "dimensions": {
+              "width": 600,
+              "height": 718
+            },
+            "retinaDimensions": {
+              "width": 1200,
+              "height": 1436
+            },
+            "thumbDimensions": {
+              "width": 4,
+              "height": 5
+            }
+          }
+        }
+      ]
+    },
+    {
+      "subtitle": "What we could do together",
+      "title": "Creating immersive spaces",
+      "projects": [
+        {
+          "uid": "onitsuka-tiger-finish-line-cafe",
+          "title": "ONITSUKA TIGER ‣ FINISH LINE CAFE — POP-UP",
+          "categories": [
+            "spatial"
+          ],
+          "image": {
+            "url": "https://images.prismic.io/monopolondon/aLckNGGNHVfTOiDm_Onitsuka_Tiger_Finish-Line-Cafe_London_pop-up_Thumb1.jpg?auto=format,compress&rect=0,0,1200,1436&w=600&h=718",
+            "retina": "https://images.prismic.io/monopolondon/aLckNGGNHVfTOiDm_Onitsuka_Tiger_Finish-Line-Cafe_London_pop-up_Thumb1.jpg?auto=format,compress&rect=0,0,1200,1436&w=1200&h=1436",
+            "thumb": "https://images.prismic.io/monopolondon/aLckNGGNHVfTOiDm_Onitsuka_Tiger_Finish-Line-Cafe_London_pop-up_Thumb1.jpg?auto=format,compress&rect=26,0,1149,1436&w=4&h=5",
+            "dimensions": {
+              "width": 600,
+              "height": 718
+            },
+            "retinaDimensions": {
+              "width": 1200,
+              "height": 1436
+            },
+            "thumbDimensions": {
+              "width": 4,
+              "height": 5
+            }
+          },
+          "reveal": {
+            "url": "https://images.prismic.io/monopolondon/aLckP2GNHVfTOiDq_Onitsuka_Tiger_Finish-Line-Cafe_London_pop-up_Thumb2.jpg?auto=format,compress&rect=0,0,1200,1436&w=600&h=718",
+            "retina": "https://images.prismic.io/monopolondon/aLckP2GNHVfTOiDq_Onitsuka_Tiger_Finish-Line-Cafe_London_pop-up_Thumb2.jpg?auto=format,compress&rect=0,0,1200,1436&w=1200&h=1436",
+            "thumb": "https://images.prismic.io/monopolondon/aLckP2GNHVfTOiDq_Onitsuka_Tiger_Finish-Line-Cafe_London_pop-up_Thumb2.jpg?auto=format,compress&rect=26,0,1149,1436&w=4&h=5",
+            "dimensions": {
+              "width": 600,
+              "height": 718
+            },
+            "retinaDimensions": {
+              "width": 1200,
+              "height": 1436
+            },
+            "thumbDimensions": {
+              "width": 4,
+              "height": 5
+            }
+          }
+        },
+        {
+          "uid": "yonex-all-england-athlete-clubhouse",
+          "title": "YONEX ALL ENGLAND ‣ ATHLETE CLUBHOUSE",
+          "categories": [
+            "spatial",
+            "photography"
+          ],
+          "image": {
+            "url": "https://images.prismic.io/monopolondon/aDl75CdWJ-7kSuhp_YAE_players_lounge_thumb_01.jpg?auto=format,compress&rect=0,0,1200,1436&w=600&h=718",
+            "retina": "https://images.prismic.io/monopolondon/aDl75CdWJ-7kSuhp_YAE_players_lounge_thumb_01.jpg?auto=format,compress&rect=0,0,1200,1436&w=1200&h=1436",
+            "thumb": "https://images.prismic.io/monopolondon/aDl75CdWJ-7kSuhp_YAE_players_lounge_thumb_01.jpg?auto=format,compress&rect=26,0,1149,1436&w=4&h=5",
+            "dimensions": {
+              "width": 600,
+              "height": 718
+            },
+            "retinaDimensions": {
+              "width": 1200,
+              "height": 1436
+            },
+            "thumbDimensions": {
+              "width": 4,
+              "height": 5
+            }
+          },
+          "reveal": {
+            "url": "https://images.prismic.io/monopolondon/aDl75CdWJ-7kSuhq_YAE_players_lounge_thumb_02_Reveal.jpg?auto=format,compress&rect=0,0,1200,1436&w=600&h=718",
+            "retina": "https://images.prismic.io/monopolondon/aDl75CdWJ-7kSuhq_YAE_players_lounge_thumb_02_Reveal.jpg?auto=format,compress&rect=0,0,1200,1436&w=1200&h=1436",
+            "thumb": "https://images.prismic.io/monopolondon/aDl75CdWJ-7kSuhq_YAE_players_lounge_thumb_02_Reveal.jpg?auto=format,compress&rect=26,0,1149,1436&w=4&h=5",
+            "dimensions": {
+              "width": 600,
+              "height": 718
+            },
+            "retinaDimensions": {
+              "width": 1200,
+              "height": 1436
+            },
+            "thumbDimensions": {
+              "width": 4,
+              "height": 5
+            }
+          }
+        },
+        {
+          "uid": "hotel-onitsuka-tiger",
+          "title": "HOTEL ONITSUKA TIGER ‣ Brand activation",
+          "categories": [
+            "campaigns",
+            "spatial",
+            "illustration"
+          ],
+          "image": {
+            "url": "https://images.prismic.io/monopolondon/ZtiLnLzzk9ZrW_mp_Hotel_Onitsuka_Tiger_thumb_01.jpg?auto=format,compress&rect=0,0,1200,1436&w=600&h=718",
+            "retina": "https://images.prismic.io/monopolondon/ZtiLnLzzk9ZrW_mp_Hotel_Onitsuka_Tiger_thumb_01.jpg?auto=format,compress&rect=0,0,1200,1436&w=1200&h=1436",
+            "thumb": "https://images.prismic.io/monopolondon/ZtiLnLzzk9ZrW_mp_Hotel_Onitsuka_Tiger_thumb_01.jpg?auto=format,compress&rect=26,0,1149,1436&w=4&h=5",
+            "dimensions": {
+              "width": 600,
+              "height": 718
+            },
+            "retinaDimensions": {
+              "width": 1200,
+              "height": 1436
+            },
+            "thumbDimensions": {
+              "width": 4,
+              "height": 5
+            }
+          },
+          "reveal": {
+            "url": "https://images.prismic.io/monopolondon/ZtiLobzzk9ZrW_mq_Hotel_Onitsuka_Tiger_thumb_02.jpg?auto=format,compress&rect=0,0,1200,1436&w=600&h=718",
+            "retina": "https://images.prismic.io/monopolondon/ZtiLobzzk9ZrW_mq_Hotel_Onitsuka_Tiger_thumb_02.jpg?auto=format,compress&rect=0,0,1200,1436&w=1200&h=1436",
+            "thumb": "https://images.prismic.io/monopolondon/ZtiLobzzk9ZrW_mq_Hotel_Onitsuka_Tiger_thumb_02.jpg?auto=format,compress&rect=26,0,1149,1436&w=4&h=5",
+            "dimensions": {
+              "width": 600,
+              "height": 718
+            },
+            "retinaDimensions": {
+              "width": 1200,
+              "height": 1436
+            },
+            "thumbDimensions": {
+              "width": 4,
+              "height": 5
+            }
+          }
+        }
+      ]
+    },
+    {
+      "subtitle": "What we could do together",
+      "title": "Building brand universes",
+      "projects": [
+        {
+          "uid": "outfry-korean-fried-chicken-branding",
+          "title": "OUTFRY — KOREAN FRIED CHICKEN ‣ BRANDING",
+          "categories": [
+            "brand-design"
+          ],
+          "image": {
+            "url": "https://images.prismic.io/monopolondon/Zw7EpoF3NbkBXeiw_OUTFRY_Brand-identity_thumb_01.jpg?auto=format,compress&rect=0,0,1200,1436&w=600&h=718",
+            "retina": "https://images.prismic.io/monopolondon/Zw7EpoF3NbkBXeiw_OUTFRY_Brand-identity_thumb_01.jpg?auto=format,compress&rect=0,0,1200,1436&w=1200&h=1436",
+            "thumb": "https://images.prismic.io/monopolondon/Zw7EpoF3NbkBXeiw_OUTFRY_Brand-identity_thumb_01.jpg?auto=format,compress&rect=26,0,1149,1436&w=4&h=5",
+            "dimensions": {
+              "width": 600,
+              "height": 718
+            },
+            "retinaDimensions": {
+              "width": 1200,
+              "height": 1436
+            },
+            "thumbDimensions": {
+              "width": 4,
+              "height": 5
+            }
+          },
+          "reveal": {
+            "url": "https://images.prismic.io/monopolondon/Zw7Ep4F3NbkBXeix_OUTFRY_Brand-identity_thumb_02.jpg?auto=format,compress&rect=0,0,1200,1436&w=600&h=718",
+            "retina": "https://images.prismic.io/monopolondon/Zw7Ep4F3NbkBXeix_OUTFRY_Brand-identity_thumb_02.jpg?auto=format,compress&rect=0,0,1200,1436&w=1200&h=1436",
+            "thumb": "https://images.prismic.io/monopolondon/Zw7Ep4F3NbkBXeix_OUTFRY_Brand-identity_thumb_02.jpg?auto=format,compress&rect=26,0,1149,1436&w=4&h=5",
+            "dimensions": {
+              "width": 600,
+              "height": 718
+            },
+            "retinaDimensions": {
+              "width": 1200,
+              "height": 1436
+            },
+            "thumbDimensions": {
+              "width": 4,
+              "height": 5
+            }
+          }
+        },
+        {
+          "uid": "1337-world-building",
+          "title": "1337 AI UNIVERSE ‣ WORLD-BUILDING",
+          "categories": [
+            "brand-design"
+          ],
+          "image": {
+            "url": "https://images.prismic.io/monopolondon/Z0x6NZbqstJ977Ep_1337_thumb_01.jpg?auto=format,compress&rect=0,0,1200,1436&w=600&h=718",
+            "retina": "https://images.prismic.io/monopolondon/Z0x6NZbqstJ977Ep_1337_thumb_01.jpg?auto=format,compress&rect=0,0,1200,1436&w=1200&h=1436",
+            "thumb": "https://images.prismic.io/monopolondon/Z0x6NZbqstJ977Ep_1337_thumb_01.jpg?auto=format,compress&rect=26,0,1149,1436&w=4&h=5",
+            "dimensions": {
+              "width": 600,
+              "height": 718
+            },
+            "retinaDimensions": {
+              "width": 1200,
+              "height": 1436
+            },
+            "thumbDimensions": {
+              "width": 4,
+              "height": 5
+            }
+          },
+          "reveal": {
+            "url": "https://images.prismic.io/monopolondon/Z0x6NpbqstJ977Eq_1337_thumb_02.jpg?auto=format,compress&rect=0,0,1200,1436&w=600&h=718",
+            "retina": "https://images.prismic.io/monopolondon/Z0x6NpbqstJ977Eq_1337_thumb_02.jpg?auto=format,compress&rect=0,0,1200,1436&w=1200&h=1436",
+            "thumb": "https://images.prismic.io/monopolondon/Z0x6NpbqstJ977Eq_1337_thumb_02.jpg?auto=format,compress&rect=26,0,1149,1436&w=4&h=5",
+            "dimensions": {
+              "width": 600,
+              "height": 718
+            },
+            "retinaDimensions": {
+              "width": 1200,
+              "height": 1436
+            },
+            "thumbDimensions": {
+              "width": 4,
+              "height": 5
+            }
+          }
+        },
+        {
+          "uid": "ghost-messaging-app-brand-identity",
+          "title": "Ghost Messaging ‣ Brand Universe",
+          "categories": [
+            "brand-design",
+            "illustration",
+            "digital"
+          ],
+          "image": {
+            "url": "https://images.prismic.io/monopolondon/2192e267-5be2-4d22-9c11-fea62ce46963_Ghost_Messaging_App_Branding_Thumbnail_01.jpg?auto=compress,format&rect=0,0,1200,1436&w=600&h=718",
+            "retina": "https://images.prismic.io/monopolondon/2192e267-5be2-4d22-9c11-fea62ce46963_Ghost_Messaging_App_Branding_Thumbnail_01.jpg?auto=compress,format&rect=0,0,1200,1436&w=1200&h=1436",
+            "thumb": "https://images.prismic.io/monopolondon/2192e267-5be2-4d22-9c11-fea62ce46963_Ghost_Messaging_App_Branding_Thumbnail_01.jpg?auto=compress,format&rect=0,0,1149,1436&w=4&h=5",
+            "dimensions": {
+              "width": 600,
+              "height": 718
+            },
+            "retinaDimensions": {
+              "width": 1200,
+              "height": 1436
+            },
+            "thumbDimensions": {
+              "width": 4,
+              "height": 5
+            }
+          },
+          "reveal": {
+            "url": "https://images.prismic.io/monopolondon/dba781ec-f822-4983-be8c-e8c663e6a66f_Ghost_Messaging_App_Branding_Thumbnail_03.jpg?auto=compress,format&rect=0,0,1200,1436&w=600&h=718",
+            "retina": "https://images.prismic.io/monopolondon/dba781ec-f822-4983-be8c-e8c663e6a66f_Ghost_Messaging_App_Branding_Thumbnail_03.jpg?auto=compress,format&rect=0,0,1200,1436&w=1200&h=1436",
+            "thumb": "https://images.prismic.io/monopolondon/dba781ec-f822-4983-be8c-e8c663e6a66f_Ghost_Messaging_App_Branding_Thumbnail_03.jpg?auto=compress,format&rect=0,0,1149,1436&w=4&h=5",
+            "dimensions": {
+              "width": 600,
+              "height": 718
+            },
+            "retinaDimensions": {
+              "width": 1200,
+              "height": 1436
+            },
+            "thumbDimensions": {
+              "width": 4,
+              "height": 5
+            }
+          }
+        }
+      ]
+    },
+    {
+      "subtitle": "What we could do together",
+      "title": "Bringing personality to digital",
+      "projects": [
+        {
+          "uid": "we-are-third-website",
+          "title": "We Are Third ‣ Brand identity and Website",
+          "categories": [
+            "brand-design",
+            "digital",
+            "illustration"
+          ],
+          "image": {
+            "url": "https://images.prismic.io/monopolondon/7147d9e9-6b09-495a-9a62-04945b8c5aa0_thumbnail_workpage.jpg?auto=compress,format&rect=0,0,1200,1436&w=600&h=718",
+            "retina": "https://images.prismic.io/monopolondon/7147d9e9-6b09-495a-9a62-04945b8c5aa0_thumbnail_workpage.jpg?auto=compress,format&rect=0,0,1200,1436&w=1200&h=1436",
+            "thumb": "https://images.prismic.io/monopolondon/7147d9e9-6b09-495a-9a62-04945b8c5aa0_thumbnail_workpage.jpg?auto=compress,format&rect=0,0,1149,1436&w=4&h=5",
+            "dimensions": {
+              "width": 600,
+              "height": 718
+            },
+            "retinaDimensions": {
+              "width": 1200,
+              "height": 1436
+            },
+            "thumbDimensions": {
+              "width": 4,
+              "height": 5
+            }
+          },
+          "reveal": {
+            "url": "https://images.prismic.io/monopolondon/c4d1ae7b-7f11-48a3-9590-88d0fdb8b083_thumbnail_workpage_reveal.jpg?auto=compress,format&rect=0,0,1200,1436&w=600&h=718",
+            "retina": "https://images.prismic.io/monopolondon/c4d1ae7b-7f11-48a3-9590-88d0fdb8b083_thumbnail_workpage_reveal.jpg?auto=compress,format&rect=0,0,1200,1436&w=1200&h=1436",
+            "thumb": "https://images.prismic.io/monopolondon/c4d1ae7b-7f11-48a3-9590-88d0fdb8b083_thumbnail_workpage_reveal.jpg?auto=compress,format&rect=0,0,1149,1436&w=4&h=5",
+            "dimensions": {
+              "width": 600,
+              "height": 718
+            },
+            "retinaDimensions": {
+              "width": 1200,
+              "height": 1436
+            },
+            "thumbDimensions": {
+              "width": 4,
+              "height": 5
+            }
+          }
+        },
+        {
+          "uid": "lin-dan-x-yonex-the-memories-we-shared",
+          "title": "Lin Dan x Yonex ‣ The Memories We Shared Campaign",
+          "categories": [
+            "campaigns",
+            "digital"
+          ],
+          "image": {
+            "url": "https://images.prismic.io/monopolondon/c3ad8502-68ab-437b-901c-d155e95a9adb_Lin+Dan+x+Yonex.jpg?auto=compress,format&rect=0,23,1159,1387&w=600&h=718",
+            "retina": "https://images.prismic.io/monopolondon/c3ad8502-68ab-437b-901c-d155e95a9adb_Lin+Dan+x+Yonex.jpg?auto=compress,format&rect=0,24,1159,1387&w=1200&h=1436",
+            "thumb": "https://images.prismic.io/monopolondon/c3ad8502-68ab-437b-901c-d155e95a9adb_Lin+Dan+x+Yonex.jpg?auto=compress,format&rect=0,0,1148,1435&w=4&h=5",
+            "dimensions": {
+              "width": 600,
+              "height": 718
+            },
+            "retinaDimensions": {
+              "width": 1200,
+              "height": 1436
+            },
+            "thumbDimensions": {
+              "width": 4,
+              "height": 5
+            }
+          },
+          "reveal": {
+            "url": "https://images.prismic.io/monopolondon/f468a913-c9ff-496a-9489-74276c333ade_Lin+Dan+x+Yonex+-+1.jpg?auto=compress,format&rect=1017,0,1806,2161&w=600&h=718",
+            "retina": "https://images.prismic.io/monopolondon/f468a913-c9ff-496a-9489-74276c333ade_Lin+Dan+x+Yonex+-+1.jpg?auto=compress,format&rect=1017,0,1806,2161&w=1200&h=1436",
+            "thumb": "https://images.prismic.io/monopolondon/f468a913-c9ff-496a-9489-74276c333ade_Lin+Dan+x+Yonex+-+1.jpg?auto=compress,format&rect=0,0,3840,1920&w=4&h=2",
+            "dimensions": {
+              "width": 600,
+              "height": 718
+            },
+            "retinaDimensions": {
+              "width": 1200,
+              "height": 1436
+            },
+            "thumbDimensions": {
+              "width": 4,
+              "height": 2
+            }
+          }
+        },
+        {
+          "uid": "ocha-jetro-japanese-green-tea",
+          "title": "JETRO Japanese Green Tea ‣ US Campaign Website",
+          "categories": [
+            "campaigns",
+            "digital",
+            "photography"
+          ],
+          "image": {
+            "url": "https://images.prismic.io/monopolondon/fd9c2092-e0db-4590-837e-497f6086a601_japanese_green_tea.jpg?auto=compress,format&rect=0,23,1159,1387&w=600&h=718",
+            "retina": "https://images.prismic.io/monopolondon/fd9c2092-e0db-4590-837e-497f6086a601_japanese_green_tea.jpg?auto=compress,format&rect=0,24,1159,1387&w=1200&h=1436",
+            "thumb": "https://images.prismic.io/monopolondon/fd9c2092-e0db-4590-837e-497f6086a601_japanese_green_tea.jpg?auto=compress,format&rect=0,0,1148,1435&w=4&h=5",
+            "dimensions": {
+              "width": 600,
+              "height": 718
+            },
+            "retinaDimensions": {
+              "width": 1200,
+              "height": 1436
+            },
+            "thumbDimensions": {
+              "width": 4,
+              "height": 5
+            }
+          },
+          "reveal": {
+            "url": "https://images.prismic.io/monopolondon/337ab41d-a98b-4f18-ae49-83f644fe7b7c_Japanese_green_tea_matcha_photography_stillife.jpeg?auto=compress,format&rect=0,32,1200,1436&w=600&h=718",
+            "retina": "https://images.prismic.io/monopolondon/337ab41d-a98b-4f18-ae49-83f644fe7b7c_Japanese_green_tea_matcha_photography_stillife.jpeg?auto=compress,format&rect=0,32,1200,1436&w=1200&h=1436",
+            "thumb": "https://images.prismic.io/monopolondon/337ab41d-a98b-4f18-ae49-83f644fe7b7c_Japanese_green_tea_matcha_photography_stillife.jpeg?auto=compress,format&rect=0,0,1200,1500&w=4&h=5",
+            "dimensions": {
+              "width": 600,
+              "height": 718
+            },
+            "retinaDimensions": {
+              "width": 1200,
+              "height": 1436
+            },
+            "thumbDimensions": {
+              "width": 4,
+              "height": 5
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "categories": [
+    {
+      "uid": "spatial",
+      "name": "SPATIAL"
+    },
+    {
+      "uid": "campaigns",
+      "name": "Campaign"
+    },
+    {
+      "uid": "photography",
+      "name": "Photography"
+    },
+    {
+      "uid": "brand-design",
+      "name": "Brand design"
+    },
+    {
+      "uid": "video",
+      "name": "Video"
+    },
+    {
+      "uid": "digital",
+      "name": "Digital"
+    },
+    {
+      "uid": "illustration",
+      "name": "Illustration"
+    }
+  ],
+  "projects": [
+    {
+      "uid": "yonex-ezone-espresso-brown",
+      "title": "YONEX ‣ EZONE ESPRESSO BROWN CAMPAIGN",
+      "categories": [
+        "campaigns",
+        "video"
+      ],
+      "visibility": true,
+      "image": {
+        "url": "https://images.prismic.io/monopolondon/5SO1bSSX3XWOmuld_YONEX_EZONE_ESPRESSO-BROWN_Thumb_1200x1436_01_opt.png?auto=format,compress&rect=0,0,1200,1436&w=600&h=718",
+        "retina": "https://images.prismic.io/monopolondon/5SO1bSSX3XWOmuld_YONEX_EZONE_ESPRESSO-BROWN_Thumb_1200x1436_01_opt.png?auto=format,compress&rect=0,0,1200,1436&w=1200&h=1436",
+        "thumb": "https://images.prismic.io/monopolondon/5SO1bSSX3XWOmuld_YONEX_EZONE_ESPRESSO-BROWN_Thumb_1200x1436_01_opt.png?auto=format,compress&rect=26,0,1149,1436&w=4&h=5",
+        "dimensions": {
+          "width": 600,
+          "height": 718
+        },
+        "retinaDimensions": {
+          "width": 1200,
+          "height": 1436
+        },
+        "thumbDimensions": {
+          "width": 4,
+          "height": 5
+        }
+      },
+      "reveal": {
+        "url": "https://images.prismic.io/monopolondon/rcupDOzuf7-wvWrJ_YONEX_EZONE_ESPRESSO-BROWN_Thumb_1200x1436_02_opt.png?auto=format,compress&rect=0,0,1200,1436&w=600&h=718",
+        "retina": "https://images.prismic.io/monopolondon/rcupDOzuf7-wvWrJ_YONEX_EZONE_ESPRESSO-BROWN_Thumb_1200x1436_02_opt.png?auto=format,compress&rect=0,0,1200,1436&w=1200&h=1436",
+        "thumb": "https://images.prismic.io/monopolondon/rcupDOzuf7-wvWrJ_YONEX_EZONE_ESPRESSO-BROWN_Thumb_1200x1436_02_opt.png?auto=format,compress&rect=26,0,1149,1436&w=4&h=5",
+        "dimensions": {
+          "width": 600,
+          "height": 718
+        },
+        "retinaDimensions": {
+          "width": 1200,
+          "height": 1436
+        },
+        "thumbDimensions": {
+          "width": 4,
+          "height": 5
+        }
+      }
+    },
+    {
+      "uid": "barbour-wallace-gromit-christmas",
+      "title": "BARBOUR x WALLACE & GROMIT ‣ CHRISTMAS ACTIVATION",
+      "categories": [
+        "spatial",
+        "campaigns"
+      ],
+      "visibility": true,
+      "image": {
+        "url": "https://images.prismic.io/monopolondon/ElYMD0G4jjk3puR__Barbour_Wallace%26Gromit_Christmas-Activation_Thumb1.jpg?auto=format,compress&rect=0,0,1200,1436&w=600&h=718",
+        "retina": "https://images.prismic.io/monopolondon/ElYMD0G4jjk3puR__Barbour_Wallace%26Gromit_Christmas-Activation_Thumb1.jpg?auto=format,compress&rect=0,0,1200,1436&w=1200&h=1436",
+        "thumb": "https://images.prismic.io/monopolondon/ElYMD0G4jjk3puR__Barbour_Wallace%26Gromit_Christmas-Activation_Thumb1.jpg?auto=format,compress&rect=26,0,1149,1436&w=4&h=5",
+        "dimensions": {
+          "width": 600,
+          "height": 718
+        },
+        "retinaDimensions": {
+          "width": 1200,
+          "height": 1436
+        },
+        "thumbDimensions": {
+          "width": 4,
+          "height": 5
+        }
+      },
+      "reveal": {
+        "url": "https://images.prismic.io/monopolondon/7RHwSHZaH0ISLE6G_Barbour_Wallace%26Gromit_Christmas-Activation_Thumb2.jpg?auto=format,compress&rect=0,0,1200,1436&w=600&h=718",
+        "retina": "https://images.prismic.io/monopolondon/7RHwSHZaH0ISLE6G_Barbour_Wallace%26Gromit_Christmas-Activation_Thumb2.jpg?auto=format,compress&rect=0,0,1200,1436&w=1200&h=1436",
+        "thumb": "https://images.prismic.io/monopolondon/7RHwSHZaH0ISLE6G_Barbour_Wallace%26Gromit_Christmas-Activation_Thumb2.jpg?auto=format,compress&rect=26,0,1149,1436&w=4&h=5",
+        "dimensions": {
+          "width": 600,
+          "height": 718
+        },
+        "retinaDimensions": {
+          "width": 1200,
+          "height": 1436
+        },
+        "thumbDimensions": {
+          "width": 4,
+          "height": 5
+        }
+      }
+    },
+    {
+      "uid": "astrox-99-launch-campaign",
+      "title": "YONEX ASTROX 99 ‣ Launch Campaign",
+      "categories": [
+        "campaigns"
+      ],
+      "visibility": true,
+      "image": {
+        "url": "https://images.prismic.io/monopolondon/aQTmqLpReVYa35cO_YONEX_ASTROX99_thumb_01.jpg?auto=format,compress&rect=0,0,1200,1436&w=600&h=718",
+        "retina": "https://images.prismic.io/monopolondon/aQTmqLpReVYa35cO_YONEX_ASTROX99_thumb_01.jpg?auto=format,compress&rect=0,0,1200,1436&w=1200&h=1436",
+        "thumb": "https://images.prismic.io/monopolondon/aQTmqLpReVYa35cO_YONEX_ASTROX99_thumb_01.jpg?auto=format,compress&rect=26,0,1149,1436&w=4&h=5",
+        "dimensions": {
+          "width": 600,
+          "height": 718
+        },
+        "retinaDimensions": {
+          "width": 1200,
+          "height": 1436
+        },
+        "thumbDimensions": {
+          "width": 4,
+          "height": 5
+        }
+      },
+      "reveal": {
+        "url": "https://images.prismic.io/monopolondon/aQTmqbpReVYa35cP_YONEX_ASTROX99_thumb_02.jpg?auto=format,compress&rect=0,0,1200,1436&w=600&h=718",
+        "retina": "https://images.prismic.io/monopolondon/aQTmqbpReVYa35cP_YONEX_ASTROX99_thumb_02.jpg?auto=format,compress&rect=0,0,1200,1436&w=1200&h=1436",
+        "thumb": "https://images.prismic.io/monopolondon/aQTmqbpReVYa35cP_YONEX_ASTROX99_thumb_02.jpg?auto=format,compress&rect=26,0,1149,1436&w=4&h=5",
+        "dimensions": {
+          "width": 600,
+          "height": 718
+        },
+        "retinaDimensions": {
+          "width": 1200,
+          "height": 1436
+        },
+        "thumbDimensions": {
+          "width": 4,
+          "height": 5
+        }
+      }
+    },
+    {
+      "uid": "nkora-coffee",
+      "title": "NKORA COFFEE ‣ BRAND IDENTITY",
+      "categories": [
+        "brand-design"
+      ],
+      "visibility": true,
+      "image": {
+        "url": "https://images.prismic.io/monopolondon/aNJuAJ5xUNkB1Amt_Nkora_Coffee_Branding_Thumb1.jpg?auto=format,compress&rect=0,0,1200,1436&w=600&h=718",
+        "retina": "https://images.prismic.io/monopolondon/aNJuAJ5xUNkB1Amt_Nkora_Coffee_Branding_Thumb1.jpg?auto=format,compress&rect=0,0,1200,1436&w=1200&h=1436",
+        "thumb": "https://images.prismic.io/monopolondon/aNJuAJ5xUNkB1Amt_Nkora_Coffee_Branding_Thumb1.jpg?auto=format,compress&rect=26,0,1149,1436&w=4&h=5",
+        "dimensions": {
+          "width": 600,
+          "height": 718
+        },
+        "retinaDimensions": {
+          "width": 1200,
+          "height": 1436
+        },
+        "thumbDimensions": {
+          "width": 4,
+          "height": 5
+        }
+      },
+      "reveal": {
+        "url": "https://images.prismic.io/monopolondon/aNJuAZ5xUNkB1Amw_Nkora_Coffee_Branding_Thumb2.jpg?auto=format,compress&rect=0,0,1200,1436&w=600&h=718",
+        "retina": "https://images.prismic.io/monopolondon/aNJuAZ5xUNkB1Amw_Nkora_Coffee_Branding_Thumb2.jpg?auto=format,compress&rect=0,0,1200,1436&w=1200&h=1436",
+        "thumb": "https://images.prismic.io/monopolondon/aNJuAZ5xUNkB1Amw_Nkora_Coffee_Branding_Thumb2.jpg?auto=format,compress&rect=26,0,1149,1436&w=4&h=5",
+        "dimensions": {
+          "width": 600,
+          "height": 718
+        },
+        "retinaDimensions": {
+          "width": 1200,
+          "height": 1436
+        },
+        "thumbDimensions": {
+          "width": 4,
+          "height": 5
+        }
+      }
+    },
+    {
+      "uid": "yonex-players-lounge-paris",
+      "title": "PARIS WORLD CHAMPIONSHIPS ‣ YONEX PLAYERS LOUNGE",
+      "categories": [
+        "spatial",
+        "video",
+        "photography"
+      ],
+      "visibility": true,
+      "image": {
+        "url": "https://images.prismic.io/monopolondon/aMwJVGGNHVfTPXa2_Yonex_Paris-Lounge_pop-up_Thumb01.jpg?auto=format,compress&rect=0,0,1200,1436&w=600&h=718",
+        "retina": "https://images.prismic.io/monopolondon/aMwJVGGNHVfTPXa2_Yonex_Paris-Lounge_pop-up_Thumb01.jpg?auto=format,compress&rect=0,0,1200,1436&w=1200&h=1436",
+        "thumb": "https://images.prismic.io/monopolondon/aMwJVGGNHVfTPXa2_Yonex_Paris-Lounge_pop-up_Thumb01.jpg?auto=format,compress&rect=26,0,1149,1436&w=4&h=5",
+        "dimensions": {
+          "width": 600,
+          "height": 718
+        },
+        "retinaDimensions": {
+          "width": 1200,
+          "height": 1436
+        },
+        "thumbDimensions": {
+          "width": 4,
+          "height": 5
+        }
+      },
+      "reveal": {
+        "url": "https://images.prismic.io/monopolondon/aMwJVWGNHVfTPXa3_Yonex_Paris-Lounge_pop-up_Thumb02.jpg?auto=format,compress&rect=0,0,1200,1436&w=600&h=718",
+        "retina": "https://images.prismic.io/monopolondon/aMwJVWGNHVfTPXa3_Yonex_Paris-Lounge_pop-up_Thumb02.jpg?auto=format,compress&rect=0,0,1200,1436&w=1200&h=1436",
+        "thumb": "https://images.prismic.io/monopolondon/aMwJVWGNHVfTPXa3_Yonex_Paris-Lounge_pop-up_Thumb02.jpg?auto=format,compress&rect=26,0,1149,1436&w=4&h=5",
+        "dimensions": {
+          "width": 600,
+          "height": 718
+        },
+        "retinaDimensions": {
+          "width": 1200,
+          "height": 1436
+        },
+        "thumbDimensions": {
+          "width": 4,
+          "height": 5
+        }
+      }
+    },
+    {
+      "uid": "yonex-viktor-axelsen-collection-launch-campaign",
+      "title": "YONEX ‣ VIKTOR AXELSEN \nCOLLECTION LAUNCH CAMPAIGN",
+      "categories": [
+        "campaigns",
+        "video"
+      ],
+      "visibility": true,
+      "image": {
+        "url": "https://images.prismic.io/monopolondon/ac6eNpGXnQHGZN1d_YONEX_VA_thumbnail_01.jpg?auto=format,compress&rect=0,0,1200,1436&w=600&h=718",
+        "retina": "https://images.prismic.io/monopolondon/ac6eNpGXnQHGZN1d_YONEX_VA_thumbnail_01.jpg?auto=format,compress&rect=0,0,1200,1436&w=1200&h=1436",
+        "thumb": "https://images.prismic.io/monopolondon/ac6eNpGXnQHGZN1d_YONEX_VA_thumbnail_01.jpg?auto=format,compress&rect=26,0,1149,1436&w=4&h=5",
+        "dimensions": {
+          "width": 600,
+          "height": 718
+        },
+        "retinaDimensions": {
+          "width": 1200,
+          "height": 1436
+        },
+        "thumbDimensions": {
+          "width": 4,
+          "height": 5
+        }
+      },
+      "reveal": {
+        "url": "https://images.prismic.io/monopolondon/ac6eSZGXnQHGZN1g_YONEX_VA_thumbnail_02_reveal.jpg?auto=format,compress&rect=0,0,1200,1436&w=600&h=718",
+        "retina": "https://images.prismic.io/monopolondon/ac6eSZGXnQHGZN1g_YONEX_VA_thumbnail_02_reveal.jpg?auto=format,compress&rect=0,0,1200,1436&w=1200&h=1436",
+        "thumb": "https://images.prismic.io/monopolondon/ac6eSZGXnQHGZN1g_YONEX_VA_thumbnail_02_reveal.jpg?auto=format,compress&rect=26,0,1149,1436&w=4&h=5",
+        "dimensions": {
+          "width": 600,
+          "height": 718
+        },
+        "retinaDimensions": {
+          "width": 1200,
+          "height": 1436
+        },
+        "thumbDimensions": {
+          "width": 4,
+          "height": 5
+        }
+      }
+    },
+    {
+      "uid": "onitsuka-tiger-finish-line-cafe",
+      "title": "ONITSUKA TIGER ‣ FINISH LINE CAFE — POP-UP",
+      "categories": [
+        "spatial"
+      ],
+      "visibility": true,
+      "image": {
+        "url": "https://images.prismic.io/monopolondon/aLckNGGNHVfTOiDm_Onitsuka_Tiger_Finish-Line-Cafe_London_pop-up_Thumb1.jpg?auto=format,compress&rect=0,0,1200,1436&w=600&h=718",
+        "retina": "https://images.prismic.io/monopolondon/aLckNGGNHVfTOiDm_Onitsuka_Tiger_Finish-Line-Cafe_London_pop-up_Thumb1.jpg?auto=format,compress&rect=0,0,1200,1436&w=1200&h=1436",
+        "thumb": "https://images.prismic.io/monopolondon/aLckNGGNHVfTOiDm_Onitsuka_Tiger_Finish-Line-Cafe_London_pop-up_Thumb1.jpg?auto=format,compress&rect=26,0,1149,1436&w=4&h=5",
+        "dimensions": {
+          "width": 600,
+          "height": 718
+        },
+        "retinaDimensions": {
+          "width": 1200,
+          "height": 1436
+        },
+        "thumbDimensions": {
+          "width": 4,
+          "height": 5
+        }
+      },
+      "reveal": {
+        "url": "https://images.prismic.io/monopolondon/aLckP2GNHVfTOiDq_Onitsuka_Tiger_Finish-Line-Cafe_London_pop-up_Thumb2.jpg?auto=format,compress&rect=0,0,1200,1436&w=600&h=718",
+        "retina": "https://images.prismic.io/monopolondon/aLckP2GNHVfTOiDq_Onitsuka_Tiger_Finish-Line-Cafe_London_pop-up_Thumb2.jpg?auto=format,compress&rect=0,0,1200,1436&w=1200&h=1436",
+        "thumb": "https://images.prismic.io/monopolondon/aLckP2GNHVfTOiDq_Onitsuka_Tiger_Finish-Line-Cafe_London_pop-up_Thumb2.jpg?auto=format,compress&rect=26,0,1149,1436&w=4&h=5",
+        "dimensions": {
+          "width": 600,
+          "height": 718
+        },
+        "retinaDimensions": {
+          "width": 1200,
+          "height": 1436
+        },
+        "thumbDimensions": {
+          "width": 4,
+          "height": 5
+        }
+      }
+    },
+    {
+      "uid": "yonex-all-england-athlete-clubhouse",
+      "title": "YONEX ALL ENGLAND ‣ ATHLETE CLUBHOUSE",
+      "categories": [
+        "spatial",
+        "photography"
+      ],
+      "visibility": true,
+      "image": {
+        "url": "https://images.prismic.io/monopolondon/aDl75CdWJ-7kSuhp_YAE_players_lounge_thumb_01.jpg?auto=format,compress&rect=0,0,1200,1436&w=600&h=718",
+        "retina": "https://images.prismic.io/monopolondon/aDl75CdWJ-7kSuhp_YAE_players_lounge_thumb_01.jpg?auto=format,compress&rect=0,0,1200,1436&w=1200&h=1436",
+        "thumb": "https://images.prismic.io/monopolondon/aDl75CdWJ-7kSuhp_YAE_players_lounge_thumb_01.jpg?auto=format,compress&rect=26,0,1149,1436&w=4&h=5",
+        "dimensions": {
+          "width": 600,
+          "height": 718
+        },
+        "retinaDimensions": {
+          "width": 1200,
+          "height": 1436
+        },
+        "thumbDimensions": {
+          "width": 4,
+          "height": 5
+        }
+      },
+      "reveal": {
+        "url": "https://images.prismic.io/monopolondon/aDl75CdWJ-7kSuhq_YAE_players_lounge_thumb_02_Reveal.jpg?auto=format,compress&rect=0,0,1200,1436&w=600&h=718",
+        "retina": "https://images.prismic.io/monopolondon/aDl75CdWJ-7kSuhq_YAE_players_lounge_thumb_02_Reveal.jpg?auto=format,compress&rect=0,0,1200,1436&w=1200&h=1436",
+        "thumb": "https://images.prismic.io/monopolondon/aDl75CdWJ-7kSuhq_YAE_players_lounge_thumb_02_Reveal.jpg?auto=format,compress&rect=26,0,1149,1436&w=4&h=5",
+        "dimensions": {
+          "width": 600,
+          "height": 718
+        },
+        "retinaDimensions": {
+          "width": 1200,
+          "height": 1436
+        },
+        "thumbDimensions": {
+          "width": 4,
+          "height": 5
+        }
+      }
+    },
+    {
+      "uid": "barbour-icons-in-quilting",
+      "title": "BARBOUR ‣ ICONS IN QUILTING - DIGITAL ACTIVATION",
+      "categories": [
+        "campaigns",
+        "digital",
+        "video"
+      ],
+      "visibility": true,
+      "image": {
+        "url": "https://images.prismic.io/monopolondon/Z2B4xpbqstJ98kyd_Barbour_IiQ_Thumbnail.jpg?auto=format,compress&rect=0,0,1200,1436&w=600&h=718",
+        "retina": "https://images.prismic.io/monopolondon/Z2B4xpbqstJ98kyd_Barbour_IiQ_Thumbnail.jpg?auto=format,compress&rect=0,0,1200,1436&w=1200&h=1436",
+        "thumb": "https://images.prismic.io/monopolondon/Z2B4xpbqstJ98kyd_Barbour_IiQ_Thumbnail.jpg?auto=format,compress&rect=26,0,1149,1436&w=4&h=5",
+        "dimensions": {
+          "width": 600,
+          "height": 718
+        },
+        "retinaDimensions": {
+          "width": 1200,
+          "height": 1436
+        },
+        "thumbDimensions": {
+          "width": 4,
+          "height": 5
+        }
+      },
+      "reveal": {
+        "url": "https://images.prismic.io/monopolondon/Z2B4xZbqstJ98kyc_Barbour_IiQ_Thumbnail_lens.jpg?auto=format,compress&rect=0,0,1200,1436&w=600&h=718",
+        "retina": "https://images.prismic.io/monopolondon/Z2B4xZbqstJ98kyc_Barbour_IiQ_Thumbnail_lens.jpg?auto=format,compress&rect=0,0,1200,1436&w=1200&h=1436",
+        "thumb": "https://images.prismic.io/monopolondon/Z2B4xZbqstJ98kyc_Barbour_IiQ_Thumbnail_lens.jpg?auto=format,compress&rect=26,0,1149,1436&w=4&h=5",
+        "dimensions": {
+          "width": 600,
+          "height": 718
+        },
+        "retinaDimensions": {
+          "width": 1200,
+          "height": 1436
+        },
+        "thumbDimensions": {
+          "width": 4,
+          "height": 5
+        }
+      }
+    },
+    {
+      "uid": "1337-world-building",
+      "title": "1337 AI UNIVERSE ‣ WORLD-BUILDING",
+      "categories": [
+        "brand-design"
+      ],
+      "visibility": true,
+      "image": {
+        "url": "https://images.prismic.io/monopolondon/Z0x6NZbqstJ977Ep_1337_thumb_01.jpg?auto=format,compress&rect=0,0,1200,1436&w=600&h=718",
+        "retina": "https://images.prismic.io/monopolondon/Z0x6NZbqstJ977Ep_1337_thumb_01.jpg?auto=format,compress&rect=0,0,1200,1436&w=1200&h=1436",
+        "thumb": "https://images.prismic.io/monopolondon/Z0x6NZbqstJ977Ep_1337_thumb_01.jpg?auto=format,compress&rect=26,0,1149,1436&w=4&h=5",
+        "dimensions": {
+          "width": 600,
+          "height": 718
+        },
+        "retinaDimensions": {
+          "width": 1200,
+          "height": 1436
+        },
+        "thumbDimensions": {
+          "width": 4,
+          "height": 5
+        }
+      },
+      "reveal": {
+        "url": "https://images.prismic.io/monopolondon/Z0x6NpbqstJ977Eq_1337_thumb_02.jpg?auto=format,compress&rect=0,0,1200,1436&w=600&h=718",
+        "retina": "https://images.prismic.io/monopolondon/Z0x6NpbqstJ977Eq_1337_thumb_02.jpg?auto=format,compress&rect=0,0,1200,1436&w=1200&h=1436",
+        "thumb": "https://images.prismic.io/monopolondon/Z0x6NpbqstJ977Eq_1337_thumb_02.jpg?auto=format,compress&rect=26,0,1149,1436&w=4&h=5",
+        "dimensions": {
+          "width": 600,
+          "height": 718
+        },
+        "retinaDimensions": {
+          "width": 1200,
+          "height": 1436
+        },
+        "thumbDimensions": {
+          "width": 4,
+          "height": 5
+        }
+      }
+    },
+    {
+      "uid": "outfry-korean-fried-chicken-branding",
+      "title": "OUTFRY — KOREAN FRIED CHICKEN ‣ BRANDING",
+      "categories": [
+        "brand-design"
+      ],
+      "visibility": true,
+      "image": {
+        "url": "https://images.prismic.io/monopolondon/Zw7EpoF3NbkBXeiw_OUTFRY_Brand-identity_thumb_01.jpg?auto=format,compress&rect=0,0,1200,1436&w=600&h=718",
+        "retina": "https://images.prismic.io/monopolondon/Zw7EpoF3NbkBXeiw_OUTFRY_Brand-identity_thumb_01.jpg?auto=format,compress&rect=0,0,1200,1436&w=1200&h=1436",
+        "thumb": "https://images.prismic.io/monopolondon/Zw7EpoF3NbkBXeiw_OUTFRY_Brand-identity_thumb_01.jpg?auto=format,compress&rect=26,0,1149,1436&w=4&h=5",
+        "dimensions": {
+          "width": 600,
+          "height": 718
+        },
+        "retinaDimensions": {
+          "width": 1200,
+          "height": 1436
+        },
+        "thumbDimensions": {
+          "width": 4,
+          "height": 5
+        }
+      },
+      "reveal": {
+        "url": "https://images.prismic.io/monopolondon/Zw7Ep4F3NbkBXeix_OUTFRY_Brand-identity_thumb_02.jpg?auto=format,compress&rect=0,0,1200,1436&w=600&h=718",
+        "retina": "https://images.prismic.io/monopolondon/Zw7Ep4F3NbkBXeix_OUTFRY_Brand-identity_thumb_02.jpg?auto=format,compress&rect=0,0,1200,1436&w=1200&h=1436",
+        "thumb": "https://images.prismic.io/monopolondon/Zw7Ep4F3NbkBXeix_OUTFRY_Brand-identity_thumb_02.jpg?auto=format,compress&rect=26,0,1149,1436&w=4&h=5",
+        "dimensions": {
+          "width": 600,
+          "height": 718
+        },
+        "retinaDimensions": {
+          "width": 1200,
+          "height": 1436
+        },
+        "thumbDimensions": {
+          "width": 4,
+          "height": 5
+        }
+      }
+    },
+    {
+      "uid": "kodama-capital",
+      "title": "KODAMA CAPITAL ‣ BRANDING",
+      "categories": [
+        "brand-design",
+        "photography"
+      ],
+      "visibility": true,
+      "image": {
+        "url": "https://images.prismic.io/monopolondon/ZtsscxoQrfVKlzPD_Kodama-Capital_thumb_01.jpg?auto=format,compress&rect=0,0,1200,1436&w=600&h=718",
+        "retina": "https://images.prismic.io/monopolondon/ZtsscxoQrfVKlzPD_Kodama-Capital_thumb_01.jpg?auto=format,compress&rect=0,0,1200,1436&w=1200&h=1436",
+        "thumb": "https://images.prismic.io/monopolondon/ZtsscxoQrfVKlzPD_Kodama-Capital_thumb_01.jpg?auto=format,compress&rect=26,0,1149,1436&w=4&h=5",
+        "dimensions": {
+          "width": 600,
+          "height": 718
+        },
+        "retinaDimensions": {
+          "width": 1200,
+          "height": 1436
+        },
+        "thumbDimensions": {
+          "width": 4,
+          "height": 5
+        }
+      },
+      "reveal": {
+        "url": "https://images.prismic.io/monopolondon/ZtssdBoQrfVKlzPE_Kodama-Capital_thumb_02.jpg?auto=format,compress&rect=0,0,1200,1436&w=600&h=718",
+        "retina": "https://images.prismic.io/monopolondon/ZtssdBoQrfVKlzPE_Kodama-Capital_thumb_02.jpg?auto=format,compress&rect=0,0,1200,1436&w=1200&h=1436",
+        "thumb": "https://images.prismic.io/monopolondon/ZtssdBoQrfVKlzPE_Kodama-Capital_thumb_02.jpg?auto=format,compress&rect=26,0,1149,1436&w=4&h=5",
+        "dimensions": {
+          "width": 600,
+          "height": 718
+        },
+        "retinaDimensions": {
+          "width": 1200,
+          "height": 1436
+        },
+        "thumbDimensions": {
+          "width": 4,
+          "height": 5
+        }
+      }
+    },
+    {
+      "uid": "hotel-onitsuka-tiger",
+      "title": "HOTEL ONITSUKA TIGER ‣ Brand activation",
+      "categories": [
+        "campaigns",
+        "spatial",
+        "illustration"
+      ],
+      "visibility": true,
+      "image": {
+        "url": "https://images.prismic.io/monopolondon/ZtiLnLzzk9ZrW_mp_Hotel_Onitsuka_Tiger_thumb_01.jpg?auto=format,compress&rect=0,0,1200,1436&w=600&h=718",
+        "retina": "https://images.prismic.io/monopolondon/ZtiLnLzzk9ZrW_mp_Hotel_Onitsuka_Tiger_thumb_01.jpg?auto=format,compress&rect=0,0,1200,1436&w=1200&h=1436",
+        "thumb": "https://images.prismic.io/monopolondon/ZtiLnLzzk9ZrW_mp_Hotel_Onitsuka_Tiger_thumb_01.jpg?auto=format,compress&rect=26,0,1149,1436&w=4&h=5",
+        "dimensions": {
+          "width": 600,
+          "height": 718
+        },
+        "retinaDimensions": {
+          "width": 1200,
+          "height": 1436
+        },
+        "thumbDimensions": {
+          "width": 4,
+          "height": 5
+        }
+      },
+      "reveal": {
+        "url": "https://images.prismic.io/monopolondon/ZtiLobzzk9ZrW_mq_Hotel_Onitsuka_Tiger_thumb_02.jpg?auto=format,compress&rect=0,0,1200,1436&w=600&h=718",
+        "retina": "https://images.prismic.io/monopolondon/ZtiLobzzk9ZrW_mq_Hotel_Onitsuka_Tiger_thumb_02.jpg?auto=format,compress&rect=0,0,1200,1436&w=1200&h=1436",
+        "thumb": "https://images.prismic.io/monopolondon/ZtiLobzzk9ZrW_mq_Hotel_Onitsuka_Tiger_thumb_02.jpg?auto=format,compress&rect=26,0,1149,1436&w=4&h=5",
+        "dimensions": {
+          "width": 600,
+          "height": 718
+        },
+        "retinaDimensions": {
+          "width": 1200,
+          "height": 1436
+        },
+        "thumbDimensions": {
+          "width": 4,
+          "height": 5
+        }
+      }
+    },
+    {
+      "uid": "quest-portal-brand-universe",
+      "title": "QUEST PORTAL  ‣ BRAND UNIVERSE",
+      "categories": [
+        "brand-design",
+        "campaigns"
+      ],
+      "visibility": true,
+      "image": {
+        "url": "https://images.prismic.io/monopolondon/ZiFXzvPdc1huKnwr_Quest_Portal_brand-universe_thumb_02.jpg?auto=format%2Ccompress&rect=0%2C0%2C1200%2C1436&w=600&h=718",
+        "retina": "https://images.prismic.io/monopolondon/ZiFXzvPdc1huKnwr_Quest_Portal_brand-universe_thumb_02.jpg?auto=format%2Ccompress&rect=0%2C0%2C1200%2C1436&w=1200&h=1436",
+        "thumb": "https://images.prismic.io/monopolondon/ZiFXzvPdc1huKnwr_Quest_Portal_brand-universe_thumb_02.jpg?auto=format%2Ccompress&rect=26%2C0%2C1149%2C1436&w=4&h=5",
+        "dimensions": {
+          "width": 600,
+          "height": 718
+        },
+        "retinaDimensions": {
+          "width": 1200,
+          "height": 1436
+        },
+        "thumbDimensions": {
+          "width": 4,
+          "height": 5
+        }
+      },
+      "reveal": {
+        "url": "https://images.prismic.io/monopolondon/ZiFXzfPdc1huKnwq_Quest_Portal_brand-universe_thumb_01.jpg?auto=format%2Ccompress&rect=0%2C0%2C1200%2C1436&w=600&h=718",
+        "retina": "https://images.prismic.io/monopolondon/ZiFXzfPdc1huKnwq_Quest_Portal_brand-universe_thumb_01.jpg?auto=format%2Ccompress&rect=0%2C0%2C1200%2C1436&w=1200&h=1436",
+        "thumb": "https://images.prismic.io/monopolondon/ZiFXzfPdc1huKnwq_Quest_Portal_brand-universe_thumb_01.jpg?auto=format%2Ccompress&rect=26%2C0%2C1149%2C1436&w=4&h=5",
+        "dimensions": {
+          "width": 600,
+          "height": 718
+        },
+        "retinaDimensions": {
+          "width": 1200,
+          "height": 1436
+        },
+        "thumbDimensions": {
+          "width": 4,
+          "height": 5
+        }
+      }
+    },
+    {
+      "uid": "yonex-astrox-88-sd-launch-campaign",
+      "title": "YONEX ASTROX 88 S&D ‣ Launch Campaign",
+      "categories": [
+        "campaigns",
+        "video"
+      ],
+      "visibility": true,
+      "image": {
+        "url": "https://images.prismic.io/monopolondon/ZsTeskaF0TcGJIE-_Yonex_Astrox_88S%26D_thumb_V2.jpg?auto=format,compress&rect=0,0,1200,1436&w=600&h=718",
+        "retina": "https://images.prismic.io/monopolondon/ZsTeskaF0TcGJIE-_Yonex_Astrox_88S%26D_thumb_V2.jpg?auto=format,compress&rect=0,0,1200,1436&w=1200&h=1436",
+        "thumb": "https://images.prismic.io/monopolondon/ZsTeskaF0TcGJIE-_Yonex_Astrox_88S%26D_thumb_V2.jpg?auto=format,compress&rect=26,0,1149,1436&w=4&h=5",
+        "dimensions": {
+          "width": 600,
+          "height": 718
+        },
+        "retinaDimensions": {
+          "width": 1200,
+          "height": 1436
+        },
+        "thumbDimensions": {
+          "width": 4,
+          "height": 5
+        }
+      },
+      "reveal": {
+        "url": "https://images.prismic.io/monopolondon/ZsInjEaF0TcGJCEM_Yonex_Astrox_88S%26D_thumb_reveal_.jpg?auto=format,compress&rect=0,0,1200,1436&w=600&h=718",
+        "retina": "https://images.prismic.io/monopolondon/ZsInjEaF0TcGJCEM_Yonex_Astrox_88S%26D_thumb_reveal_.jpg?auto=format,compress&rect=0,0,1200,1436&w=1200&h=1436",
+        "thumb": "https://images.prismic.io/monopolondon/ZsInjEaF0TcGJCEM_Yonex_Astrox_88S%26D_thumb_reveal_.jpg?auto=format,compress&rect=26,0,1149,1436&w=4&h=5",
+        "dimensions": {
+          "width": 600,
+          "height": 718
+        },
+        "retinaDimensions": {
+          "width": 1200,
+          "height": 1436
+        },
+        "thumbDimensions": {
+          "width": 4,
+          "height": 5
+        }
+      }
+    },
+    {
+      "uid": "yonex-athlete-lounge",
+      "title": "YONEX ALL ENGLAND ‣ PLAYERS LOUNGE",
+      "categories": [
+        "campaigns",
+        "spatial"
+      ],
+      "visibility": true,
+      "image": {
+        "url": "https://images.prismic.io/monopolondon/ZnwW5pbWFbowe3_l_Thumbnail-Main.png?auto=format%2Ccompress&rect=0%2C0%2C1200%2C1436&w=600&h=718",
+        "retina": "https://images.prismic.io/monopolondon/ZnwW5pbWFbowe3_l_Thumbnail-Main.png?auto=format%2Ccompress&rect=0%2C0%2C1200%2C1436&w=1200&h=1436",
+        "thumb": "https://images.prismic.io/monopolondon/ZnwW5pbWFbowe3_l_Thumbnail-Main.png?auto=format%2Ccompress&rect=26%2C0%2C1149%2C1436&w=4&h=5",
+        "dimensions": {
+          "width": 600,
+          "height": 718
+        },
+        "retinaDimensions": {
+          "width": 1200,
+          "height": 1436
+        },
+        "thumbDimensions": {
+          "width": 4,
+          "height": 5
+        }
+      },
+      "reveal": {
+        "url": "https://images.prismic.io/monopolondon/ZnwW-ZbWFbowe3_q_Thumbnail-Hidden.png?auto=format%2Ccompress&rect=0%2C0%2C1200%2C1436&w=600&h=718",
+        "retina": "https://images.prismic.io/monopolondon/ZnwW-ZbWFbowe3_q_Thumbnail-Hidden.png?auto=format%2Ccompress&rect=0%2C0%2C1200%2C1436&w=1200&h=1436",
+        "thumb": "https://images.prismic.io/monopolondon/ZnwW-ZbWFbowe3_q_Thumbnail-Hidden.png?auto=format%2Ccompress&rect=26%2C0%2C1149%2C1436&w=4&h=5",
+        "dimensions": {
+          "width": 600,
+          "height": 718
+        },
+        "retinaDimensions": {
+          "width": 1200,
+          "height": 1436
+        },
+        "thumbDimensions": {
+          "width": 4,
+          "height": 5
+        }
+      }
+    },
+    {
+      "uid": "onitsuka-tiger-astro-boy",
+      "title": "ONITSUKA TIGER ‣ Astro Boy Launch Event",
+      "categories": [
+        "campaigns",
+        "spatial"
+      ],
+      "visibility": true,
+      "image": {
+        "url": "https://images.prismic.io/monopolondon/ZtmgZ7zzk9ZrXCu2_Hotel_Onitsuka_Tiger_thumb_01.jpg?auto=format,compress&rect=0,0,1200,1436&w=600&h=718",
+        "retina": "https://images.prismic.io/monopolondon/ZtmgZ7zzk9ZrXCu2_Hotel_Onitsuka_Tiger_thumb_01.jpg?auto=format,compress&rect=0,0,1200,1436&w=1200&h=1436",
+        "thumb": "https://images.prismic.io/monopolondon/ZtmgZ7zzk9ZrXCu2_Hotel_Onitsuka_Tiger_thumb_01.jpg?auto=format,compress&rect=26,0,1149,1436&w=4&h=5",
+        "dimensions": {
+          "width": 600,
+          "height": 718
+        },
+        "retinaDimensions": {
+          "width": 1200,
+          "height": 1436
+        },
+        "thumbDimensions": {
+          "width": 4,
+          "height": 5
+        }
+      },
+      "reveal": {
+        "url": "https://images.prismic.io/monopolondon/ZtmgaLzzk9ZrXCu3_Hotel_Onitsuka_Tiger_thumb_03.jpg?auto=format,compress&rect=0,0,1200,1436&w=600&h=718",
+        "retina": "https://images.prismic.io/monopolondon/ZtmgaLzzk9ZrXCu3_Hotel_Onitsuka_Tiger_thumb_03.jpg?auto=format,compress&rect=0,0,1200,1436&w=1200&h=1436",
+        "thumb": "https://images.prismic.io/monopolondon/ZtmgaLzzk9ZrXCu3_Hotel_Onitsuka_Tiger_thumb_03.jpg?auto=format,compress&rect=26,0,1149,1436&w=4&h=5",
+        "dimensions": {
+          "width": 600,
+          "height": 718
+        },
+        "retinaDimensions": {
+          "width": 1200,
+          "height": 1436
+        },
+        "thumbDimensions": {
+          "width": 4,
+          "height": 5
+        }
+      }
+    },
+    {
+      "uid": "yonex-all-england-brand-identity",
+      "title": "Yonex All England ‣ Brand Universe",
+      "categories": [
+        "brand-design",
+        "video",
+        "campaigns"
+      ],
+      "visibility": true,
+      "image": {
+        "url": "https://images.prismic.io/monopolondon/cc2573b1-adeb-467b-948a-d4cf6ba95a1d_Yonex-all-england_branding_thumb_01A.jpg?auto=compress,format&rect=0,0,1200,1436&w=600&h=718",
+        "retina": "https://images.prismic.io/monopolondon/cc2573b1-adeb-467b-948a-d4cf6ba95a1d_Yonex-all-england_branding_thumb_01A.jpg?auto=compress,format&rect=0,0,1200,1436&w=1200&h=1436",
+        "thumb": "https://images.prismic.io/monopolondon/cc2573b1-adeb-467b-948a-d4cf6ba95a1d_Yonex-all-england_branding_thumb_01A.jpg?auto=compress,format&rect=0,0,1149,1436&w=4&h=5",
+        "dimensions": {
+          "width": 600,
+          "height": 718
+        },
+        "retinaDimensions": {
+          "width": 1200,
+          "height": 1436
+        },
+        "thumbDimensions": {
+          "width": 4,
+          "height": 5
+        }
+      },
+      "reveal": {
+        "url": "https://images.prismic.io/monopolondon/4628cd2b-41c4-4fcd-a4f3-d397c2842977_Yonex-all-england_branding_thumb_02.jpg?auto=compress,format&rect=0,0,1200,1436&w=600&h=718",
+        "retina": "https://images.prismic.io/monopolondon/4628cd2b-41c4-4fcd-a4f3-d397c2842977_Yonex-all-england_branding_thumb_02.jpg?auto=compress,format&rect=0,0,1200,1436&w=1200&h=1436",
+        "thumb": "https://images.prismic.io/monopolondon/4628cd2b-41c4-4fcd-a4f3-d397c2842977_Yonex-all-england_branding_thumb_02.jpg?auto=compress,format&rect=0,0,1149,1436&w=4&h=5",
+        "dimensions": {
+          "width": 600,
+          "height": 718
+        },
+        "retinaDimensions": {
+          "width": 1200,
+          "height": 1436
+        },
+        "thumbDimensions": {
+          "width": 4,
+          "height": 5
+        }
+      }
+    },
+    {
+      "uid": "ghost-messaging-app-brand-identity",
+      "title": "Ghost Messaging ‣ Brand Universe",
+      "categories": [
+        "brand-design",
+        "illustration",
+        "digital"
+      ],
+      "visibility": true,
+      "image": {
+        "url": "https://images.prismic.io/monopolondon/2192e267-5be2-4d22-9c11-fea62ce46963_Ghost_Messaging_App_Branding_Thumbnail_01.jpg?auto=compress,format&rect=0,0,1200,1436&w=600&h=718",
+        "retina": "https://images.prismic.io/monopolondon/2192e267-5be2-4d22-9c11-fea62ce46963_Ghost_Messaging_App_Branding_Thumbnail_01.jpg?auto=compress,format&rect=0,0,1200,1436&w=1200&h=1436",
+        "thumb": "https://images.prismic.io/monopolondon/2192e267-5be2-4d22-9c11-fea62ce46963_Ghost_Messaging_App_Branding_Thumbnail_01.jpg?auto=compress,format&rect=0,0,1149,1436&w=4&h=5",
+        "dimensions": {
+          "width": 600,
+          "height": 718
+        },
+        "retinaDimensions": {
+          "width": 1200,
+          "height": 1436
+        },
+        "thumbDimensions": {
+          "width": 4,
+          "height": 5
+        }
+      },
+      "reveal": {
+        "url": "https://images.prismic.io/monopolondon/dba781ec-f822-4983-be8c-e8c663e6a66f_Ghost_Messaging_App_Branding_Thumbnail_03.jpg?auto=compress,format&rect=0,0,1200,1436&w=600&h=718",
+        "retina": "https://images.prismic.io/monopolondon/dba781ec-f822-4983-be8c-e8c663e6a66f_Ghost_Messaging_App_Branding_Thumbnail_03.jpg?auto=compress,format&rect=0,0,1200,1436&w=1200&h=1436",
+        "thumb": "https://images.prismic.io/monopolondon/dba781ec-f822-4983-be8c-e8c663e6a66f_Ghost_Messaging_App_Branding_Thumbnail_03.jpg?auto=compress,format&rect=0,0,1149,1436&w=4&h=5",
+        "dimensions": {
+          "width": 600,
+          "height": 718
+        },
+        "retinaDimensions": {
+          "width": 1200,
+          "height": 1436
+        },
+        "thumbDimensions": {
+          "width": 4,
+          "height": 5
+        }
+      }
+    },
+    {
+      "uid": "meridian-book",
+      "title": "Meridian ‣ Book Design",
+      "categories": [
+        "brand-design"
+      ],
+      "visibility": true,
+      "image": {
+        "url": "https://images.prismic.io/monopolondon/c2bb8474-677f-43f2-b7cb-0223ca6af8af_Meridian_Book_by_Matt_DesLauriers_Thumbnail.jpg?auto=compress,format&rect=2,0,1195,1430&w=600&h=718",
+        "retina": "https://images.prismic.io/monopolondon/c2bb8474-677f-43f2-b7cb-0223ca6af8af_Meridian_Book_by_Matt_DesLauriers_Thumbnail.jpg?auto=compress,format&rect=3,0,1195,1430&w=1200&h=1436",
+        "thumb": "https://images.prismic.io/monopolondon/c2bb8474-677f-43f2-b7cb-0223ca6af8af_Meridian_Book_by_Matt_DesLauriers_Thumbnail.jpg?auto=compress,format&rect=0,0,1144,1430&w=4&h=5",
+        "dimensions": {
+          "width": 600,
+          "height": 718
+        },
+        "retinaDimensions": {
+          "width": 1200,
+          "height": 1436
+        },
+        "thumbDimensions": {
+          "width": 4,
+          "height": 5
+        }
+      },
+      "reveal": {
+        "url": "https://images.prismic.io/monopolondon/4152c489-831d-4483-a0f2-87e4bdd00259_Meridian_Book_by_Matt_DesLauriers_Thumbnail_reveal.jpg?auto=compress,format&rect=2,0,1195,1430&w=600&h=718",
+        "retina": "https://images.prismic.io/monopolondon/4152c489-831d-4483-a0f2-87e4bdd00259_Meridian_Book_by_Matt_DesLauriers_Thumbnail_reveal.jpg?auto=compress,format&rect=3,0,1195,1430&w=1200&h=1436",
+        "thumb": "https://images.prismic.io/monopolondon/4152c489-831d-4483-a0f2-87e4bdd00259_Meridian_Book_by_Matt_DesLauriers_Thumbnail_reveal.jpg?auto=compress,format&rect=0,0,1144,1430&w=4&h=5",
+        "dimensions": {
+          "width": 600,
+          "height": 718
+        },
+        "retinaDimensions": {
+          "width": 1200,
+          "height": 1436
+        },
+        "thumbDimensions": {
+          "width": 4,
+          "height": 5
+        }
+      }
+    },
+    {
+      "uid": "mission-barns-cultivated-meat",
+      "title": "Mission Barns ‣ Cultivated Meat",
+      "categories": [
+        "digital",
+        "brand-design",
+        "illustration"
+      ],
+      "visibility": true,
+      "image": {
+        "url": "https://images.prismic.io/monopolondon/fbc96abe-301e-4e6a-875a-d5e8c038d151_Mission-Barns_Website-Branding_00.-Thumbnail_V2.jpg?auto=compress,format&rect=0,0,1200,1436&w=600&h=718",
+        "retina": "https://images.prismic.io/monopolondon/fbc96abe-301e-4e6a-875a-d5e8c038d151_Mission-Barns_Website-Branding_00.-Thumbnail_V2.jpg?auto=compress,format&rect=0,0,1200,1436&w=1200&h=1436",
+        "thumb": "https://images.prismic.io/monopolondon/fbc96abe-301e-4e6a-875a-d5e8c038d151_Mission-Barns_Website-Branding_00.-Thumbnail_V2.jpg?auto=compress,format&rect=0,0,1149,1436&w=4&h=5",
+        "dimensions": {
+          "width": 600,
+          "height": 718
+        },
+        "retinaDimensions": {
+          "width": 1200,
+          "height": 1436
+        },
+        "thumbDimensions": {
+          "width": 4,
+          "height": 5
+        }
+      },
+      "reveal": {
+        "url": "https://images.prismic.io/monopolondon/76748e3c-fbb4-4a6a-a906-9b68bbe0faf1_Mission-Barns_Website-Branding_00.-Thumbnail_reveal_V2.jpg?auto=compress,format&rect=0,0,1200,1436&w=600&h=718",
+        "retina": "https://images.prismic.io/monopolondon/76748e3c-fbb4-4a6a-a906-9b68bbe0faf1_Mission-Barns_Website-Branding_00.-Thumbnail_reveal_V2.jpg?auto=compress,format&rect=0,0,1200,1436&w=1200&h=1436",
+        "thumb": "https://images.prismic.io/monopolondon/76748e3c-fbb4-4a6a-a906-9b68bbe0faf1_Mission-Barns_Website-Branding_00.-Thumbnail_reveal_V2.jpg?auto=compress,format&rect=0,0,1149,1436&w=4&h=5",
+        "dimensions": {
+          "width": 600,
+          "height": 718
+        },
+        "retinaDimensions": {
+          "width": 1200,
+          "height": 1436
+        },
+        "thumbDimensions": {
+          "width": 4,
+          "height": 5
+        }
+      }
+    },
+    {
+      "uid": "babettesbranding",
+      "title": "BABETTE'S ‣ BRAND IDENTITY",
+      "categories": [
+        "brand-design",
+        "photography"
+      ],
+      "visibility": true,
+      "image": {
+        "url": "https://images.prismic.io/monopolondon/063ff05b-e1f1-4189-9de7-9601a930c7ce_Babettes_Thumbnail.jpg?auto=compress,format&rect=0,0,1200,1436&w=600&h=718",
+        "retina": "https://images.prismic.io/monopolondon/063ff05b-e1f1-4189-9de7-9601a930c7ce_Babettes_Thumbnail.jpg?auto=compress,format&rect=0,0,1200,1436&w=1200&h=1436",
+        "thumb": "https://images.prismic.io/monopolondon/063ff05b-e1f1-4189-9de7-9601a930c7ce_Babettes_Thumbnail.jpg?auto=compress,format&rect=0,0,1149,1436&w=4&h=5",
+        "dimensions": {
+          "width": 600,
+          "height": 718
+        },
+        "retinaDimensions": {
+          "width": 1200,
+          "height": 1436
+        },
+        "thumbDimensions": {
+          "width": 4,
+          "height": 5
+        }
+      },
+      "reveal": {
+        "url": "https://images.prismic.io/monopolondon/7a10ecd7-0004-4d1a-896b-1f89afe7ac57_Babettes_Thumbnail_reveal_01.jpg?auto=compress,format&rect=0,0,1200,1436&w=600&h=718",
+        "retina": "https://images.prismic.io/monopolondon/7a10ecd7-0004-4d1a-896b-1f89afe7ac57_Babettes_Thumbnail_reveal_01.jpg?auto=compress,format&rect=0,0,1200,1436&w=1200&h=1436",
+        "thumb": "https://images.prismic.io/monopolondon/7a10ecd7-0004-4d1a-896b-1f89afe7ac57_Babettes_Thumbnail_reveal_01.jpg?auto=compress,format&rect=0,0,1149,1436&w=4&h=5",
+        "dimensions": {
+          "width": 600,
+          "height": 718
+        },
+        "retinaDimensions": {
+          "width": 1200,
+          "height": 1436
+        },
+        "thumbDimensions": {
+          "width": 4,
+          "height": 5
+        }
+      }
+    },
+    {
+      "uid": "arcfest-badminton-digital-festival",
+      "title": "ARCFEST ‣ YONEX ARCSABER 7 ‣ Social Activation",
+      "categories": [
+        "campaigns",
+        "brand-design",
+        "video"
+      ],
+      "visibility": true,
+      "image": {
+        "url": "https://images.prismic.io/monopolondon/71202c45-8227-4db3-adee-f07e49cd47c7_ARCFEST_Arcsaber7_Badminton-digital-festival_Thumb.jpeg?auto=compress,format&rect=0,0,1200,1436&w=600&h=718",
+        "retina": "https://images.prismic.io/monopolondon/71202c45-8227-4db3-adee-f07e49cd47c7_ARCFEST_Arcsaber7_Badminton-digital-festival_Thumb.jpeg?auto=compress,format&rect=0,0,1200,1436&w=1200&h=1436",
+        "thumb": "https://images.prismic.io/monopolondon/71202c45-8227-4db3-adee-f07e49cd47c7_ARCFEST_Arcsaber7_Badminton-digital-festival_Thumb.jpeg?auto=compress,format&rect=0,0,1149,1436&w=4&h=5",
+        "dimensions": {
+          "width": 600,
+          "height": 718
+        },
+        "retinaDimensions": {
+          "width": 1200,
+          "height": 1436
+        },
+        "thumbDimensions": {
+          "width": 4,
+          "height": 5
+        }
+      },
+      "reveal": {
+        "url": "https://images.prismic.io/monopolondon/af77d31d-c247-42b3-817b-c38aa343f907_ARCFEST_Arcsaber7_Badminton-digital-festival_Thumb_reveal.jpeg?auto=compress,format&rect=0,0,1200,1436&w=600&h=718",
+        "retina": "https://images.prismic.io/monopolondon/af77d31d-c247-42b3-817b-c38aa343f907_ARCFEST_Arcsaber7_Badminton-digital-festival_Thumb_reveal.jpeg?auto=compress,format&rect=0,0,1200,1436&w=1200&h=1436",
+        "thumb": "https://images.prismic.io/monopolondon/af77d31d-c247-42b3-817b-c38aa343f907_ARCFEST_Arcsaber7_Badminton-digital-festival_Thumb_reveal.jpeg?auto=compress,format&rect=0,0,1149,1436&w=4&h=5",
+        "dimensions": {
+          "width": 600,
+          "height": 718
+        },
+        "retinaDimensions": {
+          "width": 1200,
+          "height": 1436
+        },
+        "thumbDimensions": {
+          "width": 4,
+          "height": 5
+        }
+      }
+    },
+    {
+      "uid": "yonex-arcsaber-11-launch-campaign",
+      "title": "YONEX ARCSABER 11 ‣ LAUNCH CAMPAIGN",
+      "categories": [
+        "campaigns",
+        "brand-design",
+        "video"
+      ],
+      "visibility": true,
+      "image": {
+        "url": "https://images.prismic.io/monopolondon/30bae72f-475d-4ced-9205-030e5129ca21_yonex-arcsaber11-launch-campaign_thumbnail_03.jpeg?auto=compress,format&rect=0,0,1200,1436&w=600&h=718",
+        "retina": "https://images.prismic.io/monopolondon/30bae72f-475d-4ced-9205-030e5129ca21_yonex-arcsaber11-launch-campaign_thumbnail_03.jpeg?auto=compress,format&rect=0,0,1200,1436&w=1200&h=1436",
+        "thumb": "https://images.prismic.io/monopolondon/30bae72f-475d-4ced-9205-030e5129ca21_yonex-arcsaber11-launch-campaign_thumbnail_03.jpeg?auto=compress,format&rect=0,0,1149,1436&w=4&h=5",
+        "dimensions": {
+          "width": 600,
+          "height": 718
+        },
+        "retinaDimensions": {
+          "width": 1200,
+          "height": 1436
+        },
+        "thumbDimensions": {
+          "width": 4,
+          "height": 5
+        }
+      },
+      "reveal": {
+        "url": "https://images.prismic.io/monopolondon/dd7c079a-cc98-4d7c-a841-74823a791593_yonex-arcsaber11-launch-campaign_thumbnail_04.jpeg?auto=compress,format&rect=0,0,1200,1436&w=600&h=718",
+        "retina": "https://images.prismic.io/monopolondon/dd7c079a-cc98-4d7c-a841-74823a791593_yonex-arcsaber11-launch-campaign_thumbnail_04.jpeg?auto=compress,format&rect=0,0,1200,1436&w=1200&h=1436",
+        "thumb": "https://images.prismic.io/monopolondon/dd7c079a-cc98-4d7c-a841-74823a791593_yonex-arcsaber11-launch-campaign_thumbnail_04.jpeg?auto=compress,format&rect=0,0,1149,1436&w=4&h=5",
+        "dimensions": {
+          "width": 600,
+          "height": 718
+        },
+        "retinaDimensions": {
+          "width": 1200,
+          "height": 1436
+        },
+        "thumbDimensions": {
+          "width": 4,
+          "height": 5
+        }
+      }
+    },
+    {
+      "uid": "tacos-padre-canned-cocktails",
+      "title": "Tacos Padre ‣ Cocktail label design",
+      "categories": [
+        "brand-design",
+        "illustration"
+      ],
+      "visibility": true,
+      "image": {
+        "url": "https://images.prismic.io/monopolondon/670ac38f-8991-4dd7-ab55-2d89239ebac5_Tacos-Padre-Canned-Cocktails_Thumbnail.jpeg?auto=compress,format&rect=0,0,1200,1436&w=600&h=718",
+        "retina": "https://images.prismic.io/monopolondon/670ac38f-8991-4dd7-ab55-2d89239ebac5_Tacos-Padre-Canned-Cocktails_Thumbnail.jpeg?auto=compress,format&rect=0,0,1200,1436&w=1200&h=1436",
+        "thumb": "https://images.prismic.io/monopolondon/670ac38f-8991-4dd7-ab55-2d89239ebac5_Tacos-Padre-Canned-Cocktails_Thumbnail.jpeg?auto=compress,format&rect=0,0,1149,1436&w=4&h=5",
+        "dimensions": {
+          "width": 600,
+          "height": 718
+        },
+        "retinaDimensions": {
+          "width": 1200,
+          "height": 1436
+        },
+        "thumbDimensions": {
+          "width": 4,
+          "height": 5
+        }
+      },
+      "reveal": {
+        "url": "https://images.prismic.io/monopolondon/c8a6b57d-5d02-47b7-94a2-6f04dc85546d_Tacos-Padre-Canned-Cocktails_Thumbnail_reveal.jpeg?auto=compress,format&rect=0,0,1200,1436&w=600&h=718",
+        "retina": "https://images.prismic.io/monopolondon/c8a6b57d-5d02-47b7-94a2-6f04dc85546d_Tacos-Padre-Canned-Cocktails_Thumbnail_reveal.jpeg?auto=compress,format&rect=0,0,1200,1436&w=1200&h=1436",
+        "thumb": "https://images.prismic.io/monopolondon/c8a6b57d-5d02-47b7-94a2-6f04dc85546d_Tacos-Padre-Canned-Cocktails_Thumbnail_reveal.jpeg?auto=compress,format&rect=0,0,1149,1436&w=4&h=5",
+        "dimensions": {
+          "width": 600,
+          "height": 718
+        },
+        "retinaDimensions": {
+          "width": 1200,
+          "height": 1436
+        },
+        "thumbDimensions": {
+          "width": 4,
+          "height": 5
+        }
+      }
+    },
+    {
+      "uid": "presight-partners-website-branding",
+      "title": "PRESIGHT PARTNERS ‣ WEBSITE AND BRAND IDENTITY",
+      "categories": [
+        "brand-design",
+        "digital",
+        "illustration"
+      ],
+      "visibility": true,
+      "image": {
+        "url": "https://images.prismic.io/monopolondon/d21dd52f-040d-4ded-bdc9-a091eadb66e8_thumbnail_reveal.jpg?auto=compress,format&rect=0,0,1200,1436&w=600&h=718",
+        "retina": "https://images.prismic.io/monopolondon/d21dd52f-040d-4ded-bdc9-a091eadb66e8_thumbnail_reveal.jpg?auto=compress,format&rect=0,0,1200,1436&w=1200&h=1436",
+        "thumb": "https://images.prismic.io/monopolondon/d21dd52f-040d-4ded-bdc9-a091eadb66e8_thumbnail_reveal.jpg?auto=compress,format&rect=0,0,1149,1436&w=4&h=5",
+        "dimensions": {
+          "width": 600,
+          "height": 718
+        },
+        "retinaDimensions": {
+          "width": 1200,
+          "height": 1436
+        },
+        "thumbDimensions": {
+          "width": 4,
+          "height": 5
+        }
+      },
+      "reveal": {
+        "url": "https://images.prismic.io/monopolondon/833f9458-6e0d-4711-9c55-389547a81815_thumbnail.jpg?auto=compress,format&rect=0,0,1200,1436&w=600&h=718",
+        "retina": "https://images.prismic.io/monopolondon/833f9458-6e0d-4711-9c55-389547a81815_thumbnail.jpg?auto=compress,format&rect=0,0,1200,1436&w=1200&h=1436",
+        "thumb": "https://images.prismic.io/monopolondon/833f9458-6e0d-4711-9c55-389547a81815_thumbnail.jpg?auto=compress,format&rect=0,0,1149,1436&w=4&h=5",
+        "dimensions": {
+          "width": 600,
+          "height": 718
+        },
+        "retinaDimensions": {
+          "width": 1200,
+          "height": 1436
+        },
+        "thumbDimensions": {
+          "width": 4,
+          "height": 5
+        }
+      }
+    },
+    {
+      "uid": "canada-goose-the-art-of-film-berlin-2021",
+      "title": "Canada Goose ‣ The Art of Film AR Tour Berlin",
+      "categories": [
+        "campaigns",
+        "digital",
+        "video"
+      ],
+      "visibility": true,
+      "image": {
+        "url": "https://images.prismic.io/monopolondon/c01e934a-f10f-4f1e-a1e2-353e33d5f3ba_canadagoose_theartoffilm_thumb_01+%281%29.jpeg?auto=compress,format&rect=0,0,1200,1436&w=600&h=718",
+        "retina": "https://images.prismic.io/monopolondon/c01e934a-f10f-4f1e-a1e2-353e33d5f3ba_canadagoose_theartoffilm_thumb_01+%281%29.jpeg?auto=compress,format&rect=0,0,1200,1436&w=1200&h=1436",
+        "thumb": "https://images.prismic.io/monopolondon/c01e934a-f10f-4f1e-a1e2-353e33d5f3ba_canadagoose_theartoffilm_thumb_01+%281%29.jpeg?auto=compress,format&rect=0,0,1149,1436&w=4&h=5",
+        "dimensions": {
+          "width": 600,
+          "height": 718
+        },
+        "retinaDimensions": {
+          "width": 1200,
+          "height": 1436
+        },
+        "thumbDimensions": {
+          "width": 4,
+          "height": 5
+        }
+      },
+      "reveal": {
+        "url": "https://images.prismic.io/monopolondon/b03e73d7-59ef-4ca0-9600-2b6618c02fbd_CG_thumbnail_reveal_img.jpg?auto=compress,format&rect=0,0,1200,1436&w=600&h=718",
+        "retina": "https://images.prismic.io/monopolondon/b03e73d7-59ef-4ca0-9600-2b6618c02fbd_CG_thumbnail_reveal_img.jpg?auto=compress,format&rect=0,0,1200,1436&w=1200&h=1436",
+        "thumb": "https://images.prismic.io/monopolondon/b03e73d7-59ef-4ca0-9600-2b6618c02fbd_CG_thumbnail_reveal_img.jpg?auto=compress,format&rect=0,0,1149,1436&w=4&h=5",
+        "dimensions": {
+          "width": 600,
+          "height": 718
+        },
+        "retinaDimensions": {
+          "width": 1200,
+          "height": 1436
+        },
+        "thumbDimensions": {
+          "width": 4,
+          "height": 5
+        }
+      }
+    },
+    {
+      "uid": "we-are-third-website",
+      "title": "We Are Third ‣ Brand identity and Website",
+      "categories": [
+        "brand-design",
+        "digital",
+        "illustration"
+      ],
+      "visibility": true,
+      "image": {
+        "url": "https://images.prismic.io/monopolondon/7147d9e9-6b09-495a-9a62-04945b8c5aa0_thumbnail_workpage.jpg?auto=compress,format&rect=0,0,1200,1436&w=600&h=718",
+        "retina": "https://images.prismic.io/monopolondon/7147d9e9-6b09-495a-9a62-04945b8c5aa0_thumbnail_workpage.jpg?auto=compress,format&rect=0,0,1200,1436&w=1200&h=1436",
+        "thumb": "https://images.prismic.io/monopolondon/7147d9e9-6b09-495a-9a62-04945b8c5aa0_thumbnail_workpage.jpg?auto=compress,format&rect=0,0,1149,1436&w=4&h=5",
+        "dimensions": {
+          "width": 600,
+          "height": 718
+        },
+        "retinaDimensions": {
+          "width": 1200,
+          "height": 1436
+        },
+        "thumbDimensions": {
+          "width": 4,
+          "height": 5
+        }
+      },
+      "reveal": {
+        "url": "https://images.prismic.io/monopolondon/c4d1ae7b-7f11-48a3-9590-88d0fdb8b083_thumbnail_workpage_reveal.jpg?auto=compress,format&rect=0,0,1200,1436&w=600&h=718",
+        "retina": "https://images.prismic.io/monopolondon/c4d1ae7b-7f11-48a3-9590-88d0fdb8b083_thumbnail_workpage_reveal.jpg?auto=compress,format&rect=0,0,1200,1436&w=1200&h=1436",
+        "thumb": "https://images.prismic.io/monopolondon/c4d1ae7b-7f11-48a3-9590-88d0fdb8b083_thumbnail_workpage_reveal.jpg?auto=compress,format&rect=0,0,1149,1436&w=4&h=5",
+        "dimensions": {
+          "width": 600,
+          "height": 718
+        },
+        "retinaDimensions": {
+          "width": 1200,
+          "height": 1436
+        },
+        "thumbDimensions": {
+          "width": 4,
+          "height": 5
+        }
+      }
+    },
+    {
+      "uid": "yonex-astrox-88sd-launch-campaign",
+      "title": "YONEX ASTROX 88 S&D Launch Campaign",
+      "categories": [
+        "campaigns",
+        "digital",
+        "video"
+      ],
+      "visibility": true,
+      "image": {
+        "url": "https://images.prismic.io/monopolondon/c2f98f36-1aab-4644-8b2c-756722e4ca90_thumbnail3.jpg?auto=compress,format&rect=0,0,1200,1436&w=600&h=718",
+        "retina": "https://images.prismic.io/monopolondon/c2f98f36-1aab-4644-8b2c-756722e4ca90_thumbnail3.jpg?auto=compress,format&rect=0,0,1200,1436&w=1200&h=1436",
+        "thumb": "https://images.prismic.io/monopolondon/c2f98f36-1aab-4644-8b2c-756722e4ca90_thumbnail3.jpg?auto=compress,format&rect=0,0,1149,1436&w=4&h=5",
+        "dimensions": {
+          "width": 600,
+          "height": 718
+        },
+        "retinaDimensions": {
+          "width": 1200,
+          "height": 1436
+        },
+        "thumbDimensions": {
+          "width": 4,
+          "height": 5
+        }
+      },
+      "reveal": {
+        "url": "https://images.prismic.io/monopolondon/3382f7b3-acec-4b10-b9d6-dcb9882559cb_thumbnail4.jpg?auto=compress,format&rect=0,0,1200,1436&w=600&h=718",
+        "retina": "https://images.prismic.io/monopolondon/3382f7b3-acec-4b10-b9d6-dcb9882559cb_thumbnail4.jpg?auto=compress,format&rect=0,0,1200,1436&w=1200&h=1436",
+        "thumb": "https://images.prismic.io/monopolondon/3382f7b3-acec-4b10-b9d6-dcb9882559cb_thumbnail4.jpg?auto=compress,format&rect=0,0,1149,1436&w=4&h=5",
+        "dimensions": {
+          "width": 600,
+          "height": 718
+        },
+        "retinaDimensions": {
+          "width": 1200,
+          "height": 1436
+        },
+        "thumbDimensions": {
+          "width": 4,
+          "height": 5
+        }
+      }
+    },
+    {
+      "uid": "super-dan-origin",
+      "title": "SUPER DAN ORIGIN ‣ DIGITAL GRAPHIC NOVEL",
+      "categories": [
+        "campaigns",
+        "illustration"
+      ],
+      "visibility": true,
+      "image": {
+        "url": "https://images.prismic.io/monopolondon/d2bd0fd3-59e7-4968-a91d-799655716459_superdanorigin_lindan_thumb_1.jpeg?auto=compress,format&rect=0,0,1200,1436&w=600&h=718",
+        "retina": "https://images.prismic.io/monopolondon/d2bd0fd3-59e7-4968-a91d-799655716459_superdanorigin_lindan_thumb_1.jpeg?auto=compress,format&rect=0,0,1200,1436&w=1200&h=1436",
+        "thumb": "https://images.prismic.io/monopolondon/d2bd0fd3-59e7-4968-a91d-799655716459_superdanorigin_lindan_thumb_1.jpeg?auto=compress,format&rect=0,0,1149,1436&w=4&h=5",
+        "dimensions": {
+          "width": 600,
+          "height": 718
+        },
+        "retinaDimensions": {
+          "width": 1200,
+          "height": 1436
+        },
+        "thumbDimensions": {
+          "width": 4,
+          "height": 5
+        }
+      },
+      "reveal": {
+        "url": "https://images.prismic.io/monopolondon/eba00c54-4e2c-41de-83f1-2da22ec7fa76_superdanorigin_lindan_thumb_2.jpeg?auto=compress,format&rect=0,0,1200,1436&w=600&h=718",
+        "retina": "https://images.prismic.io/monopolondon/eba00c54-4e2c-41de-83f1-2da22ec7fa76_superdanorigin_lindan_thumb_2.jpeg?auto=compress,format&rect=0,0,1200,1436&w=1200&h=1436",
+        "thumb": "https://images.prismic.io/monopolondon/eba00c54-4e2c-41de-83f1-2da22ec7fa76_superdanorigin_lindan_thumb_2.jpeg?auto=compress,format&rect=0,0,1149,1436&w=4&h=5",
+        "dimensions": {
+          "width": 600,
+          "height": 718
+        },
+        "retinaDimensions": {
+          "width": 1200,
+          "height": 1436
+        },
+        "thumbDimensions": {
+          "width": 4,
+          "height": 5
+        }
+      }
+    },
+    {
+      "uid": "lin-dan-x-yonex-the-memories-we-shared",
+      "title": "Lin Dan x Yonex ‣ The Memories We Shared Campaign",
+      "categories": [
+        "campaigns",
+        "digital"
+      ],
+      "visibility": true,
+      "image": {
+        "url": "https://images.prismic.io/monopolondon/c3ad8502-68ab-437b-901c-d155e95a9adb_Lin+Dan+x+Yonex.jpg?auto=compress,format&rect=0,23,1159,1387&w=600&h=718",
+        "retina": "https://images.prismic.io/monopolondon/c3ad8502-68ab-437b-901c-d155e95a9adb_Lin+Dan+x+Yonex.jpg?auto=compress,format&rect=0,24,1159,1387&w=1200&h=1436",
+        "thumb": "https://images.prismic.io/monopolondon/c3ad8502-68ab-437b-901c-d155e95a9adb_Lin+Dan+x+Yonex.jpg?auto=compress,format&rect=0,0,1148,1435&w=4&h=5",
+        "dimensions": {
+          "width": 600,
+          "height": 718
+        },
+        "retinaDimensions": {
+          "width": 1200,
+          "height": 1436
+        },
+        "thumbDimensions": {
+          "width": 4,
+          "height": 5
+        }
+      },
+      "reveal": {
+        "url": "https://images.prismic.io/monopolondon/f468a913-c9ff-496a-9489-74276c333ade_Lin+Dan+x+Yonex+-+1.jpg?auto=compress,format&rect=1017,0,1806,2161&w=600&h=718",
+        "retina": "https://images.prismic.io/monopolondon/f468a913-c9ff-496a-9489-74276c333ade_Lin+Dan+x+Yonex+-+1.jpg?auto=compress,format&rect=1017,0,1806,2161&w=1200&h=1436",
+        "thumb": "https://images.prismic.io/monopolondon/f468a913-c9ff-496a-9489-74276c333ade_Lin+Dan+x+Yonex+-+1.jpg?auto=compress,format&rect=0,0,3840,1920&w=4&h=2",
+        "dimensions": {
+          "width": 600,
+          "height": 718
+        },
+        "retinaDimensions": {
+          "width": 1200,
+          "height": 1436
+        },
+        "thumbDimensions": {
+          "width": 4,
+          "height": 2
+        }
+      }
+    },
+    {
+      "uid": "ocha-jetro-japanese-green-tea",
+      "title": "JETRO Japanese Green Tea ‣ US Campaign Website",
+      "categories": [
+        "campaigns",
+        "digital",
+        "photography"
+      ],
+      "visibility": true,
+      "image": {
+        "url": "https://images.prismic.io/monopolondon/fd9c2092-e0db-4590-837e-497f6086a601_japanese_green_tea.jpg?auto=compress,format&rect=0,23,1159,1387&w=600&h=718",
+        "retina": "https://images.prismic.io/monopolondon/fd9c2092-e0db-4590-837e-497f6086a601_japanese_green_tea.jpg?auto=compress,format&rect=0,24,1159,1387&w=1200&h=1436",
+        "thumb": "https://images.prismic.io/monopolondon/fd9c2092-e0db-4590-837e-497f6086a601_japanese_green_tea.jpg?auto=compress,format&rect=0,0,1148,1435&w=4&h=5",
+        "dimensions": {
+          "width": 600,
+          "height": 718
+        },
+        "retinaDimensions": {
+          "width": 1200,
+          "height": 1436
+        },
+        "thumbDimensions": {
+          "width": 4,
+          "height": 5
+        }
+      },
+      "reveal": {
+        "url": "https://images.prismic.io/monopolondon/337ab41d-a98b-4f18-ae49-83f644fe7b7c_Japanese_green_tea_matcha_photography_stillife.jpeg?auto=compress,format&rect=0,32,1200,1436&w=600&h=718",
+        "retina": "https://images.prismic.io/monopolondon/337ab41d-a98b-4f18-ae49-83f644fe7b7c_Japanese_green_tea_matcha_photography_stillife.jpeg?auto=compress,format&rect=0,32,1200,1436&w=1200&h=1436",
+        "thumb": "https://images.prismic.io/monopolondon/337ab41d-a98b-4f18-ae49-83f644fe7b7c_Japanese_green_tea_matcha_photography_stillife.jpeg?auto=compress,format&rect=0,0,1200,1500&w=4&h=5",
+        "dimensions": {
+          "width": 600,
+          "height": 718
+        },
+        "retinaDimensions": {
+          "width": 1200,
+          "height": 1436
+        },
+        "thumbDimensions": {
+          "width": 4,
+          "height": 5
+        }
+      }
+    },
+    {
+      "uid": "musiversal-brand-identity-video",
+      "title": "Musiversal ‣ Make more music",
+      "categories": [
+        "brand-design",
+        "video",
+        "illustration"
+      ],
+      "visibility": true,
+      "image": {
+        "url": "https://images.prismic.io/monopolondon/67c28962-9ea0-4513-9ac1-9a683c5a909e_musiversal_branding_video_thumb_01.jpeg?auto=compress,format&rect=0,0,1200,1436&w=600&h=718",
+        "retina": "https://images.prismic.io/monopolondon/67c28962-9ea0-4513-9ac1-9a683c5a909e_musiversal_branding_video_thumb_01.jpeg?auto=compress,format&rect=0,0,1200,1436&w=1200&h=1436",
+        "thumb": "https://images.prismic.io/monopolondon/67c28962-9ea0-4513-9ac1-9a683c5a909e_musiversal_branding_video_thumb_01.jpeg?auto=compress,format&rect=0,0,1149,1436&w=4&h=5",
+        "dimensions": {
+          "width": 600,
+          "height": 718
+        },
+        "retinaDimensions": {
+          "width": 1200,
+          "height": 1436
+        },
+        "thumbDimensions": {
+          "width": 4,
+          "height": 5
+        }
+      },
+      "reveal": {
+        "url": "https://images.prismic.io/monopolondon/190bd386-5827-4e43-a05e-27bdc55b4578_musiversal_branding_video_thumb_02.jpeg?auto=compress,format&rect=0,0,1200,1436&w=600&h=718",
+        "retina": "https://images.prismic.io/monopolondon/190bd386-5827-4e43-a05e-27bdc55b4578_musiversal_branding_video_thumb_02.jpeg?auto=compress,format&rect=0,0,1200,1436&w=1200&h=1436",
+        "thumb": "https://images.prismic.io/monopolondon/190bd386-5827-4e43-a05e-27bdc55b4578_musiversal_branding_video_thumb_02.jpeg?auto=compress,format&rect=0,0,1149,1436&w=4&h=5",
+        "dimensions": {
+          "width": 600,
+          "height": 718
+        },
+        "retinaDimensions": {
+          "width": 1200,
+          "height": 1436
+        },
+        "thumbDimensions": {
+          "width": 4,
+          "height": 5
+        }
+      }
+    },
+    {
+      "uid": "cellular-agriculture-society-website",
+      "title": "Cellular Agriculture Society ‣ Website",
+      "categories": [
+        "digital"
+      ],
+      "visibility": true,
+      "image": {
+        "url": "https://images.prismic.io/monopolondon/4ed8a643-5dd1-453b-aba8-92bdc6fc0d05_Cellular_agriculture_society_cas_Thumbnail_01.jpeg?auto=compress,format&rect=0,0,1200,1436&w=600&h=718",
+        "retina": "https://images.prismic.io/monopolondon/4ed8a643-5dd1-453b-aba8-92bdc6fc0d05_Cellular_agriculture_society_cas_Thumbnail_01.jpeg?auto=compress,format&rect=0,0,1200,1436&w=1200&h=1436",
+        "thumb": "https://images.prismic.io/monopolondon/4ed8a643-5dd1-453b-aba8-92bdc6fc0d05_Cellular_agriculture_society_cas_Thumbnail_01.jpeg?auto=compress,format&rect=0,0,1149,1436&w=4&h=5",
+        "dimensions": {
+          "width": 600,
+          "height": 718
+        },
+        "retinaDimensions": {
+          "width": 1200,
+          "height": 1436
+        },
+        "thumbDimensions": {
+          "width": 4,
+          "height": 5
+        }
+      },
+      "reveal": {
+        "url": "https://images.prismic.io/monopolondon/ac8499cb-45c2-4a6b-a723-5bfa4e3ef0d5_Cellular_agriculture_society_cas_Thumbnail_02.jpeg?auto=compress,format&rect=0,0,1200,1436&w=600&h=718",
+        "retina": "https://images.prismic.io/monopolondon/ac8499cb-45c2-4a6b-a723-5bfa4e3ef0d5_Cellular_agriculture_society_cas_Thumbnail_02.jpeg?auto=compress,format&rect=0,0,1200,1436&w=1200&h=1436",
+        "thumb": "https://images.prismic.io/monopolondon/ac8499cb-45c2-4a6b-a723-5bfa4e3ef0d5_Cellular_agriculture_society_cas_Thumbnail_02.jpeg?auto=compress,format&rect=0,0,1149,1436&w=4&h=5",
+        "dimensions": {
+          "width": 600,
+          "height": 718
+        },
+        "retinaDimensions": {
+          "width": 1200,
+          "height": 1436
+        },
+        "thumbDimensions": {
+          "width": 4,
+          "height": 5
+        }
+      }
+    },
+    {
+      "uid": "canada-goose-city-sense-urban-excursion-guides",
+      "title": "Canada Goose ‣ City Sense: Urban excursion guides",
+      "categories": [
+        "brand-design"
+      ],
+      "visibility": true,
+      "image": {
+        "url": "https://images.prismic.io/monopolondon/7f176883-4850-4bbc-8b2d-244651892779_citysense_thumb1.jpeg?auto=compress,format&rect=0,0,1200,1436&w=600&h=718",
+        "retina": "https://images.prismic.io/monopolondon/7f176883-4850-4bbc-8b2d-244651892779_citysense_thumb1.jpeg?auto=compress,format&rect=0,0,1200,1436&w=1200&h=1436",
+        "thumb": "https://images.prismic.io/monopolondon/7f176883-4850-4bbc-8b2d-244651892779_citysense_thumb1.jpeg?auto=compress,format&rect=0,0,1149,1436&w=4&h=5",
+        "dimensions": {
+          "width": 600,
+          "height": 718
+        },
+        "retinaDimensions": {
+          "width": 1200,
+          "height": 1436
+        },
+        "thumbDimensions": {
+          "width": 4,
+          "height": 5
+        }
+      },
+      "reveal": {
+        "url": "https://images.prismic.io/monopolondon/e9cc1a6b-cb87-49cb-a535-ed9205454dad_citysense_thumb2.jpeg?auto=compress,format&rect=0,0,1200,1436&w=600&h=718",
+        "retina": "https://images.prismic.io/monopolondon/e9cc1a6b-cb87-49cb-a535-ed9205454dad_citysense_thumb2.jpeg?auto=compress,format&rect=0,0,1200,1436&w=1200&h=1436",
+        "thumb": "https://images.prismic.io/monopolondon/e9cc1a6b-cb87-49cb-a535-ed9205454dad_citysense_thumb2.jpeg?auto=compress,format&rect=0,0,1149,1436&w=4&h=5",
+        "dimensions": {
+          "width": 600,
+          "height": 718
+        },
+        "retinaDimensions": {
+          "width": 1200,
+          "height": 1436
+        },
+        "thumbDimensions": {
+          "width": 4,
+          "height": 5
+        }
+      }
+    }
+  ]
+}

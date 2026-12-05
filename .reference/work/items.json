@@ -1,0 +1,464 @@
+{
+  "filters": [
+    {
+      "value": "",
+      "label": "All"
+    },
+    {
+      "value": "spatial",
+      "label": "SPATIAL"
+    },
+    {
+      "value": "campaigns",
+      "label": "Campaign"
+    },
+    {
+      "value": "photography",
+      "label": "Photography"
+    },
+    {
+      "value": "brand-design",
+      "label": "Brand design"
+    },
+    {
+      "value": "video",
+      "label": "Video"
+    },
+    {
+      "value": "digital",
+      "label": "Digital"
+    },
+    {
+      "value": "illustration",
+      "label": "Illustration"
+    }
+  ],
+  "items": [
+    {
+      "href": "/work/yonex-ezone-espresso-brown",
+      "slug": "yonex-ezone-espresso-brown",
+      "classes": "c-Works-item t-link js-section col-8of18 col-sm-12of12 offset-sm-0",
+      "src": "https://images.prismic.io/monopolondon/5SO1bSSX3XWOmuld_YONEX_EZONE_ESPRESSO-BROWN_Thumb_1200x1436_01_opt.png?auto=format,compress&rect=0,0,1200,1436&w=600&h=718",
+      "srcset": "https://images.prismic.io/monopolondon/5SO1bSSX3XWOmuld_YONEX_EZONE_ESPRESSO-BROWN_Thumb_1200x1436_01_opt.png?auto=format,compress&rect=0,0,1200,1436&w=1200&h=1436",
+      "categories": [
+        "Campaign",
+        "Video"
+      ],
+      "title": "YONEX ‣ EZONE ESPRESSO BROWN CAMPAIGN"
+    },
+    {
+      "href": "/work/barbour-wallace-gromit-christmas",
+      "slug": "barbour-wallace-gromit-christmas",
+      "classes": "c-Works-item t-link js-section col-8of18 col-sm-12of12 offset-sm-0 offset-2of18",
+      "src": "https://images.prismic.io/monopolondon/ElYMD0G4jjk3puR__Barbour_Wallace%26Gromit_Christmas-Activation_Thumb1.jpg?auto=format,compress&rect=0,0,1200,1436&w=600&h=718",
+      "srcset": "https://images.prismic.io/monopolondon/ElYMD0G4jjk3puR__Barbour_Wallace%26Gromit_Christmas-Activation_Thumb1.jpg?auto=format,compress&rect=0,0,1200,1436&w=1200&h=1436",
+      "categories": [
+        "SPATIAL",
+        "Campaign"
+      ],
+      "title": "BARBOUR x WALLACE & GROMIT ‣ CHRISTMAS ACTIVATION"
+    },
+    {
+      "href": "/work/astrox-99-launch-campaign",
+      "slug": "astrox-99-launch-campaign",
+      "classes": "c-Works-item t-link js-section col-8of18 col-sm-12of12 offset-sm-0",
+      "src": "https://images.prismic.io/monopolondon/aQTmqLpReVYa35cO_YONEX_ASTROX99_thumb_01.jpg?auto=format,compress&rect=0,0,1200,1436&w=600&h=718",
+      "srcset": "https://images.prismic.io/monopolondon/aQTmqLpReVYa35cO_YONEX_ASTROX99_thumb_01.jpg?auto=format,compress&rect=0,0,1200,1436&w=1200&h=1436",
+      "categories": [
+        "Campaign"
+      ],
+      "title": "YONEX ASTROX 99 ‣ Launch Campaign"
+    },
+    {
+      "href": "/work/nkora-coffee",
+      "slug": "nkora-coffee",
+      "classes": "c-Works-item t-link js-section col-8of18 col-sm-12of12 offset-sm-0 offset-2of18",
+      "src": "https://images.prismic.io/monopolondon/aNJuAJ5xUNkB1Amt_Nkora_Coffee_Branding_Thumb1.jpg?auto=format,compress&rect=0,0,1200,1436&w=600&h=718",
+      "srcset": "https://images.prismic.io/monopolondon/aNJuAJ5xUNkB1Amt_Nkora_Coffee_Branding_Thumb1.jpg?auto=format,compress&rect=0,0,1200,1436&w=1200&h=1436",
+      "categories": [
+        "Brand design"
+      ],
+      "title": "NKORA COFFEE ‣ BRAND IDENTITY"
+    },
+    {
+      "href": "/work/yonex-players-lounge-paris",
+      "slug": "yonex-players-lounge-paris",
+      "classes": "c-Works-item t-link js-section col-8of18 col-sm-12of12 offset-sm-0",
+      "src": "https://images.prismic.io/monopolondon/aMwJVGGNHVfTPXa2_Yonex_Paris-Lounge_pop-up_Thumb01.jpg?auto=format,compress&rect=0,0,1200,1436&w=600&h=718",
+      "srcset": "https://images.prismic.io/monopolondon/aMwJVGGNHVfTPXa2_Yonex_Paris-Lounge_pop-up_Thumb01.jpg?auto=format,compress&rect=0,0,1200,1436&w=1200&h=1436",
+      "categories": [
+        "SPATIAL",
+        "Video",
+        "Photography"
+      ],
+      "title": "PARIS WORLD CHAMPIONSHIPS ‣ YONEX PLAYERS LOUNGE"
+    },
+    {
+      "href": "/work/yonex-viktor-axelsen-collection-launch-campaign",
+      "slug": "yonex-viktor-axelsen-collection-launch-campaign",
+      "classes": "c-Works-item t-link js-section col-8of18 col-sm-12of12 offset-sm-0 offset-2of18",
+      "src": "https://images.prismic.io/monopolondon/ac6eNpGXnQHGZN1d_YONEX_VA_thumbnail_01.jpg?auto=format,compress&rect=0,0,1200,1436&w=600&h=718",
+      "srcset": "https://images.prismic.io/monopolondon/ac6eNpGXnQHGZN1d_YONEX_VA_thumbnail_01.jpg?auto=format,compress&rect=0,0,1200,1436&w=1200&h=1436",
+      "categories": [
+        "Campaign",
+        "Video"
+      ],
+      "title": "YONEX ‣ VIKTOR AXELSEN COLLECTION LAUNCH CAMPAIGN"
+    },
+    {
+      "href": "/work/onitsuka-tiger-finish-line-cafe",
+      "slug": "onitsuka-tiger-finish-line-cafe",
+      "classes": "c-Works-item t-link js-section col-8of18 col-sm-12of12 offset-sm-0",
+      "src": "https://images.prismic.io/monopolondon/aLckNGGNHVfTOiDm_Onitsuka_Tiger_Finish-Line-Cafe_London_pop-up_Thumb1.jpg?auto=format,compress&rect=0,0,1200,1436&w=600&h=718",
+      "srcset": "https://images.prismic.io/monopolondon/aLckNGGNHVfTOiDm_Onitsuka_Tiger_Finish-Line-Cafe_London_pop-up_Thumb1.jpg?auto=format,compress&rect=0,0,1200,1436&w=1200&h=1436",
+      "categories": [
+        "SPATIAL"
+      ],
+      "title": "ONITSUKA TIGER ‣ FINISH LINE CAFE — POP-UP"
+    },
+    {
+      "href": "/work/yonex-all-england-athlete-clubhouse",
+      "slug": "yonex-all-england-athlete-clubhouse",
+      "classes": "c-Works-item t-link js-section col-8of18 col-sm-12of12 offset-sm-0 offset-2of18",
+      "src": "https://images.prismic.io/monopolondon/aDl75CdWJ-7kSuhp_YAE_players_lounge_thumb_01.jpg?auto=format,compress&rect=0,0,1200,1436&w=600&h=718",
+      "srcset": "https://images.prismic.io/monopolondon/aDl75CdWJ-7kSuhp_YAE_players_lounge_thumb_01.jpg?auto=format,compress&rect=0,0,1200,1436&w=1200&h=1436",
+      "categories": [
+        "SPATIAL",
+        "Photography"
+      ],
+      "title": "YONEX ALL ENGLAND ‣ ATHLETE CLUBHOUSE"
+    },
+    {
+      "href": "/work/barbour-icons-in-quilting",
+      "slug": "barbour-icons-in-quilting",
+      "classes": "c-Works-item t-link js-section col-8of18 col-sm-12of12 offset-sm-0",
+      "src": "https://images.prismic.io/monopolondon/Z2B4xpbqstJ98kyd_Barbour_IiQ_Thumbnail.jpg?auto=format,compress&rect=0,0,1200,1436&w=600&h=718",
+      "srcset": "https://images.prismic.io/monopolondon/Z2B4xpbqstJ98kyd_Barbour_IiQ_Thumbnail.jpg?auto=format,compress&rect=0,0,1200,1436&w=1200&h=1436",
+      "categories": [
+        "Campaign",
+        "Digital",
+        "Video"
+      ],
+      "title": "BARBOUR ‣ ICONS IN QUILTING - DIGITAL ACTIVATION"
+    },
+    {
+      "href": "/work/1337-world-building",
+      "slug": "1337-world-building",
+      "classes": "c-Works-item t-link js-section col-8of18 col-sm-12of12 offset-sm-0 offset-2of18",
+      "src": "https://images.prismic.io/monopolondon/Z0x6NZbqstJ977Ep_1337_thumb_01.jpg?auto=format,compress&rect=0,0,1200,1436&w=600&h=718",
+      "srcset": "https://images.prismic.io/monopolondon/Z0x6NZbqstJ977Ep_1337_thumb_01.jpg?auto=format,compress&rect=0,0,1200,1436&w=1200&h=1436",
+      "categories": [
+        "Brand design"
+      ],
+      "title": "1337 AI UNIVERSE ‣ WORLD-BUILDING"
+    },
+    {
+      "href": "/work/outfry-korean-fried-chicken-branding",
+      "slug": "outfry-korean-fried-chicken-branding",
+      "classes": "c-Works-item t-link js-section col-8of18 col-sm-12of12 offset-sm-0",
+      "src": "https://images.prismic.io/monopolondon/Zw7EpoF3NbkBXeiw_OUTFRY_Brand-identity_thumb_01.jpg?auto=format,compress&rect=0,0,1200,1436&w=600&h=718",
+      "srcset": "https://images.prismic.io/monopolondon/Zw7EpoF3NbkBXeiw_OUTFRY_Brand-identity_thumb_01.jpg?auto=format,compress&rect=0,0,1200,1436&w=1200&h=1436",
+      "categories": [
+        "Brand design"
+      ],
+      "title": "OUTFRY — KOREAN FRIED CHICKEN ‣ BRANDING"
+    },
+    {
+      "href": "/work/kodama-capital",
+      "slug": "kodama-capital",
+      "classes": "c-Works-item t-link js-section col-8of18 col-sm-12of12 offset-sm-0 offset-2of18",
+      "src": "https://images.prismic.io/monopolondon/ZtsscxoQrfVKlzPD_Kodama-Capital_thumb_01.jpg?auto=format,compress&rect=0,0,1200,1436&w=600&h=718",
+      "srcset": "https://images.prismic.io/monopolondon/ZtsscxoQrfVKlzPD_Kodama-Capital_thumb_01.jpg?auto=format,compress&rect=0,0,1200,1436&w=1200&h=1436",
+      "categories": [
+        "Brand design",
+        "Photography"
+      ],
+      "title": "KODAMA CAPITAL ‣ BRANDING"
+    },
+    {
+      "href": "/work/hotel-onitsuka-tiger",
+      "slug": "hotel-onitsuka-tiger",
+      "classes": "c-Works-item t-link js-section col-8of18 col-sm-12of12 offset-sm-0",
+      "src": "https://images.prismic.io/monopolondon/ZtiLnLzzk9ZrW_mp_Hotel_Onitsuka_Tiger_thumb_01.jpg?auto=format,compress&rect=0,0,1200,1436&w=600&h=718",
+      "srcset": "https://images.prismic.io/monopolondon/ZtiLnLzzk9ZrW_mp_Hotel_Onitsuka_Tiger_thumb_01.jpg?auto=format,compress&rect=0,0,1200,1436&w=1200&h=1436",
+      "categories": [
+        "Campaign",
+        "SPATIAL",
+        "Illustration"
+      ],
+      "title": "HOTEL ONITSUKA TIGER ‣ Brand activation"
+    },
+    {
+      "href": "/work/quest-portal-brand-universe",
+      "slug": "quest-portal-brand-universe",
+      "classes": "c-Works-item t-link js-section col-8of18 col-sm-12of12 offset-sm-0 offset-2of18",
+      "src": "https://images.prismic.io/monopolondon/ZiFXzvPdc1huKnwr_Quest_Portal_brand-universe_thumb_02.jpg?auto=format%2Ccompress&rect=0%2C0%2C1200%2C1436&w=600&h=718",
+      "srcset": "https://images.prismic.io/monopolondon/ZiFXzvPdc1huKnwr_Quest_Portal_brand-universe_thumb_02.jpg?auto=format%2Ccompress&rect=0%2C0%2C1200%2C1436&w=1200&h=1436",
+      "categories": [
+        "Brand design",
+        "Campaign"
+      ],
+      "title": "QUEST PORTAL ‣ BRAND UNIVERSE"
+    },
+    {
+      "href": "/work/yonex-astrox-88-sd-launch-campaign",
+      "slug": "yonex-astrox-88-sd-launch-campaign",
+      "classes": "c-Works-item t-link js-section col-8of18 col-sm-12of12 offset-sm-0",
+      "src": "https://images.prismic.io/monopolondon/ZsTeskaF0TcGJIE-_Yonex_Astrox_88S%26D_thumb_V2.jpg?auto=format,compress&rect=0,0,1200,1436&w=600&h=718",
+      "srcset": "https://images.prismic.io/monopolondon/ZsTeskaF0TcGJIE-_Yonex_Astrox_88S%26D_thumb_V2.jpg?auto=format,compress&rect=0,0,1200,1436&w=1200&h=1436",
+      "categories": [
+        "Campaign",
+        "Video"
+      ],
+      "title": "YONEX ASTROX 88 S&D ‣ Launch Campaign"
+    },
+    {
+      "href": "/work/yonex-athlete-lounge",
+      "slug": "yonex-athlete-lounge",
+      "classes": "c-Works-item t-link js-section col-8of18 col-sm-12of12 offset-sm-0 offset-2of18",
+      "src": "https://images.prismic.io/monopolondon/ZnwW5pbWFbowe3_l_Thumbnail-Main.png?auto=format%2Ccompress&rect=0%2C0%2C1200%2C1436&w=600&h=718",
+      "srcset": "https://images.prismic.io/monopolondon/ZnwW5pbWFbowe3_l_Thumbnail-Main.png?auto=format%2Ccompress&rect=0%2C0%2C1200%2C1436&w=1200&h=1436",
+      "categories": [
+        "Campaign",
+        "SPATIAL"
+      ],
+      "title": "YONEX ALL ENGLAND ‣ PLAYERS LOUNGE"
+    },
+    {
+      "href": "/work/onitsuka-tiger-astro-boy",
+      "slug": "onitsuka-tiger-astro-boy",
+      "classes": "c-Works-item t-link js-section col-8of18 col-sm-12of12 offset-sm-0",
+      "src": "https://images.prismic.io/monopolondon/ZtmgZ7zzk9ZrXCu2_Hotel_Onitsuka_Tiger_thumb_01.jpg?auto=format,compress&rect=0,0,1200,1436&w=600&h=718",
+      "srcset": "https://images.prismic.io/monopolondon/ZtmgZ7zzk9ZrXCu2_Hotel_Onitsuka_Tiger_thumb_01.jpg?auto=format,compress&rect=0,0,1200,1436&w=1200&h=1436",
+      "categories": [
+        "Campaign",
+        "SPATIAL"
+      ],
+      "title": "ONITSUKA TIGER ‣ Astro Boy Launch Event"
+    },
+    {
+      "href": "/work/yonex-all-england-brand-identity",
+      "slug": "yonex-all-england-brand-identity",
+      "classes": "c-Works-item t-link js-section col-8of18 col-sm-12of12 offset-sm-0 offset-2of18",
+      "src": "https://images.prismic.io/monopolondon/cc2573b1-adeb-467b-948a-d4cf6ba95a1d_Yonex-all-england_branding_thumb_01A.jpg?auto=compress,format&rect=0,0,1200,1436&w=600&h=718",
+      "srcset": "https://images.prismic.io/monopolondon/cc2573b1-adeb-467b-948a-d4cf6ba95a1d_Yonex-all-england_branding_thumb_01A.jpg?auto=compress,format&rect=0,0,1200,1436&w=1200&h=1436",
+      "categories": [
+        "Brand design",
+        "Video",
+        "Campaign"
+      ],
+      "title": "Yonex All England ‣ Brand Universe"
+    },
+    {
+      "href": "/work/ghost-messaging-app-brand-identity",
+      "slug": "ghost-messaging-app-brand-identity",
+      "classes": "c-Works-item t-link js-section col-8of18 col-sm-12of12 offset-sm-0",
+      "src": "https://images.prismic.io/monopolondon/2192e267-5be2-4d22-9c11-fea62ce46963_Ghost_Messaging_App_Branding_Thumbnail_01.jpg?auto=compress,format&rect=0,0,1200,1436&w=600&h=718",
+      "srcset": "https://images.prismic.io/monopolondon/2192e267-5be2-4d22-9c11-fea62ce46963_Ghost_Messaging_App_Branding_Thumbnail_01.jpg?auto=compress,format&rect=0,0,1200,1436&w=1200&h=1436",
+      "categories": [
+        "Brand design",
+        "Illustration",
+        "Digital"
+      ],
+      "title": "Ghost Messaging ‣ Brand Universe"
+    },
+    {
+      "href": "/work/meridian-book",
+      "slug": "meridian-book",
+      "classes": "c-Works-item t-link js-section col-8of18 col-sm-12of12 offset-sm-0 offset-2of18",
+      "src": "https://images.prismic.io/monopolondon/c2bb8474-677f-43f2-b7cb-0223ca6af8af_Meridian_Book_by_Matt_DesLauriers_Thumbnail.jpg?auto=compress,format&rect=2,0,1195,1430&w=600&h=718",
+      "srcset": "https://images.prismic.io/monopolondon/c2bb8474-677f-43f2-b7cb-0223ca6af8af_Meridian_Book_by_Matt_DesLauriers_Thumbnail.jpg?auto=compress,format&rect=3,0,1195,1430&w=1200&h=1436",
+      "categories": [
+        "Brand design"
+      ],
+      "title": "Meridian ‣ Book Design"
+    },
+    {
+      "href": "/work/mission-barns-cultivated-meat",
+      "slug": "mission-barns-cultivated-meat",
+      "classes": "c-Works-item t-link js-section col-8of18 col-sm-12of12 offset-sm-0",
+      "src": "https://images.prismic.io/monopolondon/fbc96abe-301e-4e6a-875a-d5e8c038d151_Mission-Barns_Website-Branding_00.-Thumbnail_V2.jpg?auto=compress,format&rect=0,0,1200,1436&w=600&h=718",
+      "srcset": "https://images.prismic.io/monopolondon/fbc96abe-301e-4e6a-875a-d5e8c038d151_Mission-Barns_Website-Branding_00.-Thumbnail_V2.jpg?auto=compress,format&rect=0,0,1200,1436&w=1200&h=1436",
+      "categories": [
+        "Digital",
+        "Brand design",
+        "Illustration"
+      ],
+      "title": "Mission Barns ‣ Cultivated Meat"
+    },
+    {
+      "href": "/work/babettesbranding",
+      "slug": "babettesbranding",
+      "classes": "c-Works-item t-link js-section col-8of18 col-sm-12of12 offset-sm-0 offset-2of18",
+      "src": "https://images.prismic.io/monopolondon/063ff05b-e1f1-4189-9de7-9601a930c7ce_Babettes_Thumbnail.jpg?auto=compress,format&rect=0,0,1200,1436&w=600&h=718",
+      "srcset": "https://images.prismic.io/monopolondon/063ff05b-e1f1-4189-9de7-9601a930c7ce_Babettes_Thumbnail.jpg?auto=compress,format&rect=0,0,1200,1436&w=1200&h=1436",
+      "categories": [
+        "Brand design",
+        "Photography"
+      ],
+      "title": "BABETTE'S ‣ BRAND IDENTITY"
+    },
+    {
+      "href": "/work/arcfest-badminton-digital-festival",
+      "slug": "arcfest-badminton-digital-festival",
+      "classes": "c-Works-item t-link js-section col-8of18 col-sm-12of12 offset-sm-0",
+      "src": "https://images.prismic.io/monopolondon/71202c45-8227-4db3-adee-f07e49cd47c7_ARCFEST_Arcsaber7_Badminton-digital-festival_Thumb.jpeg?auto=compress,format&rect=0,0,1200,1436&w=600&h=718",
+      "srcset": "https://images.prismic.io/monopolondon/71202c45-8227-4db3-adee-f07e49cd47c7_ARCFEST_Arcsaber7_Badminton-digital-festival_Thumb.jpeg?auto=compress,format&rect=0,0,1200,1436&w=1200&h=1436",
+      "categories": [
+        "Campaign",
+        "Brand design",
+        "Video"
+      ],
+      "title": "ARCFEST ‣ YONEX ARCSABER 7 ‣ Social Activation"
+    },
+    {
+      "href": "/work/yonex-arcsaber-11-launch-campaign",
+      "slug": "yonex-arcsaber-11-launch-campaign",
+      "classes": "c-Works-item t-link js-section col-8of18 col-sm-12of12 offset-sm-0 offset-2of18",
+      "src": "https://images.prismic.io/monopolondon/30bae72f-475d-4ced-9205-030e5129ca21_yonex-arcsaber11-launch-campaign_thumbnail_03.jpeg?auto=compress,format&rect=0,0,1200,1436&w=600&h=718",
+      "srcset": "https://images.prismic.io/monopolondon/30bae72f-475d-4ced-9205-030e5129ca21_yonex-arcsaber11-launch-campaign_thumbnail_03.jpeg?auto=compress,format&rect=0,0,1200,1436&w=1200&h=1436",
+      "categories": [
+        "Campaign",
+        "Brand design",
+        "Video"
+      ],
+      "title": "YONEX ARCSABER 11 ‣ LAUNCH CAMPAIGN"
+    },
+    {
+      "href": "/work/tacos-padre-canned-cocktails",
+      "slug": "tacos-padre-canned-cocktails",
+      "classes": "c-Works-item t-link js-section col-8of18 col-sm-12of12 offset-sm-0",
+      "src": "https://images.prismic.io/monopolondon/670ac38f-8991-4dd7-ab55-2d89239ebac5_Tacos-Padre-Canned-Cocktails_Thumbnail.jpeg?auto=compress,format&rect=0,0,1200,1436&w=600&h=718",
+      "srcset": "https://images.prismic.io/monopolondon/670ac38f-8991-4dd7-ab55-2d89239ebac5_Tacos-Padre-Canned-Cocktails_Thumbnail.jpeg?auto=compress,format&rect=0,0,1200,1436&w=1200&h=1436",
+      "categories": [
+        "Brand design",
+        "Illustration"
+      ],
+      "title": "Tacos Padre ‣ Cocktail label design"
+    },
+    {
+      "href": "/work/presight-partners-website-branding",
+      "slug": "presight-partners-website-branding",
+      "classes": "c-Works-item t-link js-section col-8of18 col-sm-12of12 offset-sm-0 offset-2of18",
+      "src": "https://images.prismic.io/monopolondon/d21dd52f-040d-4ded-bdc9-a091eadb66e8_thumbnail_reveal.jpg?auto=compress,format&rect=0,0,1200,1436&w=600&h=718",
+      "srcset": "https://images.prismic.io/monopolondon/d21dd52f-040d-4ded-bdc9-a091eadb66e8_thumbnail_reveal.jpg?auto=compress,format&rect=0,0,1200,1436&w=1200&h=1436",
+      "categories": [
+        "Brand design",
+        "Digital",
+        "Illustration"
+      ],
+      "title": "PRESIGHT PARTNERS ‣ WEBSITE AND BRAND IDENTITY"
+    },
+    {
+      "href": "/work/canada-goose-the-art-of-film-berlin-2021",
+      "slug": "canada-goose-the-art-of-film-berlin-2021",
+      "classes": "c-Works-item t-link js-section col-8of18 col-sm-12of12 offset-sm-0",
+      "src": "https://images.prismic.io/monopolondon/c01e934a-f10f-4f1e-a1e2-353e33d5f3ba_canadagoose_theartoffilm_thumb_01+%281%29.jpeg?auto=compress,format&rect=0,0,1200,1436&w=600&h=718",
+      "srcset": "https://images.prismic.io/monopolondon/c01e934a-f10f-4f1e-a1e2-353e33d5f3ba_canadagoose_theartoffilm_thumb_01+%281%29.jpeg?auto=compress,format&rect=0,0,1200,1436&w=1200&h=1436",
+      "categories": [
+        "Campaign",
+        "Digital",
+        "Video"
+      ],
+      "title": "Canada Goose ‣ The Art of Film AR Tour Berlin"
+    },
+    {
+      "href": "/work/we-are-third-website",
+      "slug": "we-are-third-website",
+      "classes": "c-Works-item t-link js-section col-8of18 col-sm-12of12 offset-sm-0 offset-2of18",
+      "src": "https://images.prismic.io/monopolondon/7147d9e9-6b09-495a-9a62-04945b8c5aa0_thumbnail_workpage.jpg?auto=compress,format&rect=0,0,1200,1436&w=600&h=718",
+      "srcset": "https://images.prismic.io/monopolondon/7147d9e9-6b09-495a-9a62-04945b8c5aa0_thumbnail_workpage.jpg?auto=compress,format&rect=0,0,1200,1436&w=1200&h=1436",
+      "categories": [
+        "Brand design",
+        "Digital",
+        "Illustration"
+      ],
+      "title": "We Are Third ‣ Brand identity and Website"
+    },
+    {
+      "href": "/work/yonex-astrox-88sd-launch-campaign",
+      "slug": "yonex-astrox-88sd-launch-campaign",
+      "classes": "c-Works-item t-link js-section col-8of18 col-sm-12of12 offset-sm-0",
+      "src": "https://images.prismic.io/monopolondon/c2f98f36-1aab-4644-8b2c-756722e4ca90_thumbnail3.jpg?auto=compress,format&rect=0,0,1200,1436&w=600&h=718",
+      "srcset": "https://images.prismic.io/monopolondon/c2f98f36-1aab-4644-8b2c-756722e4ca90_thumbnail3.jpg?auto=compress,format&rect=0,0,1200,1436&w=1200&h=1436",
+      "categories": [
+        "Campaign",
+        "Digital",
+        "Video"
+      ],
+      "title": "YONEX ASTROX 88 S&D Launch Campaign"
+    },
+    {
+      "href": "/work/super-dan-origin",
+      "slug": "super-dan-origin",
+      "classes": "c-Works-item t-link js-section col-8of18 col-sm-12of12 offset-sm-0 offset-2of18",
+      "src": "https://images.prismic.io/monopolondon/d2bd0fd3-59e7-4968-a91d-799655716459_superdanorigin_lindan_thumb_1.jpeg?auto=compress,format&rect=0,0,1200,1436&w=600&h=718",
+      "srcset": "https://images.prismic.io/monopolondon/d2bd0fd3-59e7-4968-a91d-799655716459_superdanorigin_lindan_thumb_1.jpeg?auto=compress,format&rect=0,0,1200,1436&w=1200&h=1436",
+      "categories": [
+        "Campaign",
+        "Illustration"
+      ],
+      "title": "SUPER DAN ORIGIN ‣ DIGITAL GRAPHIC NOVEL"
+    },
+    {
+      "href": "/work/lin-dan-x-yonex-the-memories-we-shared",
+      "slug": "lin-dan-x-yonex-the-memories-we-shared",
+      "classes": "c-Works-item t-link js-section col-8of18 col-sm-12of12 offset-sm-0",
+      "src": "https://images.prismic.io/monopolondon/c3ad8502-68ab-437b-901c-d155e95a9adb_Lin+Dan+x+Yonex.jpg?auto=compress,format&rect=0,23,1159,1387&w=600&h=718",
+      "srcset": "https://images.prismic.io/monopolondon/c3ad8502-68ab-437b-901c-d155e95a9adb_Lin+Dan+x+Yonex.jpg?auto=compress,format&rect=0,24,1159,1387&w=1200&h=1436",
+      "categories": [
+        "Campaign",
+        "Digital"
+      ],
+      "title": "Lin Dan x Yonex ‣ The Memories We Shared Campaign"
+    },
+    {
+      "href": "/work/ocha-jetro-japanese-green-tea",
+      "slug": "ocha-jetro-japanese-green-tea",
+      "classes": "c-Works-item t-link js-section col-8of18 col-sm-12of12 offset-sm-0 offset-2of18",
+      "src": "https://images.prismic.io/monopolondon/fd9c2092-e0db-4590-837e-497f6086a601_japanese_green_tea.jpg?auto=compress,format&rect=0,23,1159,1387&w=600&h=718",
+      "srcset": "https://images.prismic.io/monopolondon/fd9c2092-e0db-4590-837e-497f6086a601_japanese_green_tea.jpg?auto=compress,format&rect=0,24,1159,1387&w=1200&h=1436",
+      "categories": [
+        "Campaign",
+        "Digital",
+        "Photography"
+      ],
+      "title": "JETRO Japanese Green Tea ‣ US Campaign Website"
+    },
+    {
+      "href": "/work/musiversal-brand-identity-video",
+      "slug": "musiversal-brand-identity-video",
+      "classes": "c-Works-item t-link js-section col-8of18 col-sm-12of12 offset-sm-0",
+      "src": "https://images.prismic.io/monopolondon/67c28962-9ea0-4513-9ac1-9a683c5a909e_musiversal_branding_video_thumb_01.jpeg?auto=compress,format&rect=0,0,1200,1436&w=600&h=718",
+      "srcset": "https://images.prismic.io/monopolondon/67c28962-9ea0-4513-9ac1-9a683c5a909e_musiversal_branding_video_thumb_01.jpeg?auto=compress,format&rect=0,0,1200,1436&w=1200&h=1436",
+      "categories": [
+        "Brand design",
+        "Video",
+        "Illustration"
+      ],
+      "title": "Musiversal ‣ Make more music"
+    },
+    {
+      "href": "/work/cellular-agriculture-society-website",
+      "slug": "cellular-agriculture-society-website",
+      "classes": "c-Works-item t-link js-section col-8of18 col-sm-12of12 offset-sm-0 offset-2of18",
+      "src": "https://images.prismic.io/monopolondon/4ed8a643-5dd1-453b-aba8-92bdc6fc0d05_Cellular_agriculture_society_cas_Thumbnail_01.jpeg?auto=compress,format&rect=0,0,1200,1436&w=600&h=718",
+      "srcset": "https://images.prismic.io/monopolondon/4ed8a643-5dd1-453b-aba8-92bdc6fc0d05_Cellular_agriculture_society_cas_Thumbnail_01.jpeg?auto=compress,format&rect=0,0,1200,1436&w=1200&h=1436",
+      "categories": [
+        "Digital"
+      ],
+      "title": "Cellular Agriculture Society ‣ Website"
+    },
+    {
+      "href": "/work/canada-goose-city-sense-urban-excursion-guides",
+      "slug": "canada-goose-city-sense-urban-excursion-guides",
+      "classes": "c-Works-item t-link js-section col-8of18 col-sm-12of12 offset-sm-0",
+      "src": "https://images.prismic.io/monopolondon/7f176883-4850-4bbc-8b2d-244651892779_citysense_thumb1.jpeg?auto=compress,format&rect=0,0,1200,1436&w=600&h=718",
+      "srcset": "https://images.prismic.io/monopolondon/7f176883-4850-4bbc-8b2d-244651892779_citysense_thumb1.jpeg?auto=compress,format&rect=0,0,1200,1436&w=1200&h=1436",
+      "categories": [
+        "Brand design"
+      ],
+      "title": "Canada Goose ‣ City Sense: Urban excursion guides"
+    }
+  ]
+}
