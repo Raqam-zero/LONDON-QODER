@@ -1,0 +1,320 @@
+{
+  "desktop": {
+    "cookies": "<div class=\"c-AppCookies\"><div class=\"c-AppCookies-inner\"><div class=\"c-AppCookies-desc t-wysiwyg t-text\"><p>This website uses cookies.<br><a href=\"https://monopolondon.cdn.prismic.io/monopolondon/15c780b4-65bd-44e6-affe-2c90529c046c_Cookie-Policy-monopo.london.pdf\">Learn more</a>.</p></div> <button type=\"button\" class=\"c-AppCookies-btn t-btn-primary t-btn-primary--nude\"><span>ACCEPT</span></button></div></div>",
+    "header": "MENU",
+    "gradient": "<monopo-gradient color1=\"#CF0F02\" color2=\"#FFBB4D\" color3=\"#65D7E1\" color4=\"#017FF7\" colorsize=\"0.75\" colorspacing=\"0.52\" colorrotation=\"-0.381592653589793\" colorspread=\"4.52\" coloroffset=\"-0.7741174697875977,-0.20644775390624992\" displacement=\"5\" seed=\"0.18\" position=\"-0.2816110610961914,-0.43914794921875\" zoom=\"0.72\" spacing=\"4.27\" noretina=\"true\" class=\"c-IntroGradient-canvas\"></monopo-gradient>",
+    "styles": [
+      {
+        "class": "js-section c-IntroGradient js-section c-Works-intro container",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 1440,
+          "height": 585,
+          "top": 0,
+          "right": 1440,
+          "bottom": 585,
+          "left": 0
+        }
+      },
+      {
+        "class": "c-Works-intro-body c-wysiwyg t-text",
+        "rect": {
+          "x": 839.671875,
+          "y": 459.625,
+          "width": 320.265625,
+          "height": 60.375,
+          "top": 459.625,
+          "right": 1159.9375,
+          "bottom": 520,
+          "left": 839.671875
+        }
+      },
+      {
+        "class": "c-Works-collection container",
+        "rect": {
+          "x": 0,
+          "y": 15243.84375,
+          "width": 1440,
+          "height": 720.453125,
+          "top": 15243.84375,
+          "right": 1440,
+          "bottom": 15964.296875,
+          "left": 0
+        }
+      },
+      {
+        "class": "c-Works-collection-head",
+        "rect": {
+          "x": 168.09375,
+          "y": 15243.84375,
+          "width": 1103.8125,
+          "height": 109.03125,
+          "top": 15243.84375,
+          "right": 1271.90625,
+          "bottom": 15352.875,
+          "left": 168.09375
+        }
+      },
+      {
+        "class": "c-DefaultSlider c-Works-collection-content row",
+        "rect": {
+          "x": 160.328125,
+          "y": 15412.875,
+          "width": 1119.34375,
+          "height": 551.421875,
+          "top": 15412.875,
+          "right": 1279.671875,
+          "bottom": 15964.296875,
+          "left": 160.328125
+        }
+      },
+      {
+        "class": "c-Header-burger t-btn t-h6 t-h6--spacing",
+        "rect": {
+          "x": 1292.484375,
+          "y": 35,
+          "width": 91.328125,
+          "height": 14.75,
+          "top": 35,
+          "right": 1383.8125,
+          "bottom": 49.75,
+          "left": 1292.484375
+        }
+      },
+      {
+        "class": "js-section c-Footer container",
+        "rect": {
+          "x": 0,
+          "y": 16114.296875,
+          "width": 1440,
+          "height": 776.203125,
+          "top": 16114.296875,
+          "right": 1440,
+          "bottom": 16890.5,
+          "left": 0
+        }
+      }
+    ],
+    "filtered": {
+      "count": 17,
+      "scrollY": 585
+    },
+    "menu": {
+      "header": "c-Header is-active",
+      "navigation": "c-Navigation is-visible is-active"
+    }
+  },
+  "tablet": {
+    "cookies": "<div class=\"c-AppCookies\"><div class=\"c-AppCookies-inner\"><div class=\"c-AppCookies-desc t-wysiwyg t-text\"><p>This website uses cookies.<br><a href=\"https://monopolondon.cdn.prismic.io/monopolondon/15c780b4-65bd-44e6-affe-2c90529c046c_Cookie-Policy-monopo.london.pdf\">Learn more</a>.</p></div> <button type=\"button\" class=\"c-AppCookies-btn t-btn-primary t-btn-primary--nude\"><span>ACCEPT</span></button></div></div>",
+    "header": "",
+    "gradient": "<monopo-gradient color1=\"#CF0F02\" color2=\"#FFBB4D\" color3=\"#65D7E1\" color4=\"#017FF7\" colorsize=\"0.75\" colorspacing=\"0.52\" colorrotation=\"-0.381592653589793\" colorspread=\"4.52\" coloroffset=\"-0.7741174697875977,-0.20644775390624992\" displacement=\"5\" seed=\"0.18\" position=\"-0.2816110610961914,-0.43914794921875\" zoom=\"0.72\" spacing=\"4.27\" noretina=\"true\" class=\"c-IntroGradient-canvas\"></monopo-gradient>",
+    "styles": [
+      {
+        "class": "js-section c-IntroGradient js-section c-Works-intro container",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 768,
+          "height": 665.59375,
+          "top": 0,
+          "right": 768,
+          "bottom": 665.59375,
+          "left": 0
+        }
+      },
+      {
+        "class": "c-Works-intro-body c-wysiwyg t-text",
+        "rect": {
+          "x": 451.484375,
+          "y": 520.09375,
+          "width": 233.34375,
+          "height": 80.5,
+          "top": 520.09375,
+          "right": 684.828125,
+          "bottom": 600.59375,
+          "left": 451.484375
+        }
+      },
+      {
+        "class": "c-Works-collection container",
+        "rect": {
+          "x": 0,
+          "y": 9948.90625,
+          "width": 768,
+          "height": 585.015625,
+          "top": 9948.90625,
+          "right": 768,
+          "bottom": 10533.921875,
+          "left": 0
+        }
+      },
+      {
+        "class": "c-Works-collection-head",
+        "rect": {
+          "x": 24,
+          "y": 9948.90625,
+          "width": 720,
+          "height": 100,
+          "top": 9948.90625,
+          "right": 744,
+          "bottom": 10048.90625,
+          "left": 24
+        }
+      },
+      {
+        "class": "c-DefaultSlider c-Works-collection-content row",
+        "rect": {
+          "x": 18,
+          "y": 10108.90625,
+          "width": 732,
+          "height": 425.015625,
+          "top": 10108.90625,
+          "right": 750,
+          "bottom": 10533.921875,
+          "left": 18
+        }
+      },
+      {
+        "class": "c-Header-burger t-btn t-h6 t-h6--spacing",
+        "rect": {
+          "x": 695.859375,
+          "y": 35,
+          "width": 50,
+          "height": 12,
+          "top": 35,
+          "right": 745.859375,
+          "bottom": 47,
+          "left": 695.859375
+        }
+      },
+      {
+        "class": "js-section c-Footer container",
+        "rect": {
+          "x": 0,
+          "y": 10683.921875,
+          "width": 768,
+          "height": 577.609375,
+          "top": 10683.921875,
+          "right": 768,
+          "bottom": 11261.53125,
+          "left": 0
+        }
+      }
+    ],
+    "filtered": {
+      "count": 17,
+      "scrollY": 666
+    },
+    "menu": {
+      "header": "c-Header is-active",
+      "navigation": "c-Navigation is-visible is-active"
+    }
+  },
+  "mobile": {
+    "cookies": "<div class=\"c-AppCookies\"><div class=\"c-AppCookies-inner\"><div class=\"c-AppCookies-desc t-wysiwyg t-text\"><p>This website uses cookies.<br><a href=\"https://monopolondon.cdn.prismic.io/monopolondon/15c780b4-65bd-44e6-affe-2c90529c046c_Cookie-Policy-monopo.london.pdf\">Learn more</a>.</p></div> <button type=\"button\" class=\"c-AppCookies-btn t-btn-primary t-btn-primary--nude\"><span>ACCEPT</span></button></div></div>",
+    "header": "",
+    "gradient": "<monopo-gradient color1=\"#CF0F02\" color2=\"#FFBB4D\" color3=\"#65D7E1\" color4=\"#017FF7\" colorsize=\"0.75\" colorspacing=\"0.52\" colorrotation=\"-0.381592653589793\" colorspread=\"4.52\" coloroffset=\"-0.7741174697875977,-0.20644775390624992\" displacement=\"5\" seed=\"0.18\" position=\"-0.2816110610961914,-0.43914794921875\" zoom=\"0.72\" spacing=\"4.27\" noretina=\"true\" class=\"c-IntroGradient-canvas\"></monopo-gradient>",
+    "styles": [
+      {
+        "class": "js-section c-IntroGradient js-section c-Works-intro container",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 390,
+          "height": 464.6875,
+          "top": 0,
+          "right": 390,
+          "bottom": 464.6875,
+          "left": 0
+        }
+      },
+      {
+        "class": "c-Works-intro-body c-wysiwyg t-text",
+        "rect": {
+          "x": 14.234375,
+          "y": 336.921875,
+          "width": 299.265625,
+          "height": 62.765625,
+          "top": 336.921875,
+          "right": 313.5,
+          "bottom": 399.6875,
+          "left": 14.234375
+        }
+      },
+      {
+        "class": "c-Works-collection container",
+        "rect": {
+          "x": 0,
+          "y": 22585.34375,
+          "width": 390,
+          "height": 616.59375,
+          "top": 22585.34375,
+          "right": 390,
+          "bottom": 23201.9375,
+          "left": 0
+        }
+      },
+      {
+        "class": "c-Works-collection-head",
+        "rect": {
+          "x": 14.234375,
+          "y": 22585.34375,
+          "width": 361.53125,
+          "height": 103.421875,
+          "top": 22585.34375,
+          "right": 375.765625,
+          "bottom": 22688.765625,
+          "left": 14.234375
+        }
+      },
+      {
+        "class": "c-DefaultSlider c-Works-collection-content row",
+        "rect": {
+          "x": 8.234375,
+          "y": 22718.765625,
+          "width": 373.53125,
+          "height": 483.171875,
+          "top": 22718.765625,
+          "right": 381.765625,
+          "bottom": 23201.9375,
+          "left": 8.234375
+        }
+      },
+      {
+        "class": "c-Header-burger t-btn t-h6 t-h6--spacing",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      {
+        "class": "js-section c-Footer container",
+        "rect": {
+          "x": 0,
+          "y": 23261.9375,
+          "width": 390,
+          "height": 1088.90625,
+          "top": 23261.9375,
+          "right": 390,
+          "bottom": 24350.84375,
+          "left": 0
+        }
+      }
+    ],
+    "filtered": {
+      "count": 17,
+      "scrollY": 549
+    },
+    "menu": {
+      "header": "c-Header is-active",
+      "navigation": "c-Navigation is-visible is-active"
+    }
+  }
+}
