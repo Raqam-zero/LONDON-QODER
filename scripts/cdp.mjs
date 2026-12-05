@@ -5,9 +5,10 @@ import path from 'node:path';
 export async function launchChrome(port = 9222) {
   const profile = path.resolve(`.reference/chrome-${port}`);
   await mkdir(profile, { recursive: true });
-  const process = spawn('C:/Program Files/Google/Chrome/Application/chrome.exe', [
+  const executable = globalThis.process.env.CHROME_PATH || (globalThis.process.platform === 'win32' ? 'C:/Program Files/Google/Chrome/Application/chrome.exe' : '/usr/bin/chromium');
+  const process = spawn(executable, [
     '--headless=new', `--remote-debugging-port=${port}`, `--user-data-dir=${profile}`,
-    '--no-first-run', '--no-default-browser-check', '--hide-scrollbars',
+    '--no-first-run', '--no-default-browser-check', '--hide-scrollbars', '--no-sandbox', '--disable-dev-shm-usage',
     '--enable-webgl', '--enable-unsafe-swiftshader', 'about:blank',
   ], { stdio: 'ignore' });
   let version;

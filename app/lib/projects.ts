@@ -15,7 +15,7 @@ export const palettes = [
 
 export const navigation = [
   { label: 'Home', href: '/' },
-  { label: 'Work', href: 'https://monopo.london/work' },
+  { label: 'Work', href: '/work' },
   { label: 'Services', href: 'https://monopo.london/services' },
   { label: 'Team', href: 'https://monopo.london/team' },
   { label: 'Contact', href: 'https://monopo.london/contact' },

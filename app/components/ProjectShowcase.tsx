@@ -11,7 +11,7 @@ export default function ProjectShowcase({ active }: { active: number }) {
         <div className="col col-1 offset-2 ruler-column"><div className="ruler" aria-hidden="true"><span className="ruler-marker" style={{transform:`translateY(${active*153}px)`}}/>{Array.from({length:28},(_,index)=><i className={index%9===0?'major':''} key={index}/>)}</div></div>
         <div className="col col-9 project-copy"><div className="small recent-work">RECENT WORK</div><div className="project-titles">{projects.map((project,index)=><div className={`project-title${index===active?' is-active':index<active?' is-previous':' is-next'}`} key={project.slug} aria-hidden={index!==active}><h2 className="h3">{project.title}</h2><ul className="project-categories micro">{project.categories.map(category=><li key={category}>{category}</li>)}</ul></div>)}</div></div>
       </div></div>
-      <Link href="https://monopo.london/work" className="pill all-projects"><span>Discover all projects</span><span>→</span></Link>
+      <Link href="/work" className="pill all-projects"><span>Discover all projects</span><span>→</span></Link>
     </div>
   </section>;
 }

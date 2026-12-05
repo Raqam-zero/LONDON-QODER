@@ -44,8 +44,8 @@ export async function createScene(root: HTMLElement, gradientCanvas: HTMLCanvasE
   let destroyed = false;
   const lenis = new Lenis({ smoothWheel: !reduced });
   const timelines: gsap.core.Timeline[] = [];
-  const font = getComputedStyle(document.body).fontFamily;
-  const japaneseFont = getComputedStyle(document.documentElement).getPropertyValue('--font-japanese').trim();
+  const font = getComputedStyle(document.body).fontFamily.split(',')[0].trim();
+  const japaneseFont = getComputedStyle(document.documentElement).getPropertyValue('--font-japanese').split(',')[0].trim();
   await Promise.all([document.fonts.load(`400 80px ${font}`),document.fonts.load(`400 80px ${japaneseFont}`)]);
   const region = root.querySelector<HTMLElement>('.work-image-region');
   const footerInner = root.querySelector<HTMLElement>('.footer-inner');
