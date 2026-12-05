@@ -1,6 +1,6 @@
 @import 'lenis/dist/lenis.css';
 
-:root{--gutter:3.9vw;--half-gap:.54vw;--col-gap:.54vw;--stage-height:100svh;--ease:cubic-bezier(.165,.84,.44,1);--panel-ease:cubic-bezier(.77,0,.175,1);color-scheme:dark}
+:root{--gutter:3.9vw;--half-gap:.54vw;--col-gap:.54vw;--stage-height:100svh;--micro-size:max(.6770833333vw,12px);--ease:cubic-bezier(.165,.84,.44,1);--panel-ease:cubic-bezier(.77,0,.175,1);color-scheme:dark}
 *,:before,:after{box-sizing:border-box}
 html{scrollbar-width:none;-webkit-tap-highlight-color:transparent}
 html::-webkit-scrollbar{display:none}
@@ -19,11 +19,11 @@ img,svg,canvas{display:block}
 .h2{font-size:max(3.125vw,25px);line-height:1.087;font-weight:400}
 .h3{font-size:max(2.34375vw,24px);line-height:1.2;font-weight:400}
 .h5{font-size:max(1.5625vw,18px);line-height:1.16;font-weight:400}
-.micro{font-size:max(.6770833333vw,12px);line-height:1.23;font-weight:800;text-transform:uppercase}
-.small{font-size:max(.6770833333vw,12px);line-height:1.23;font-weight:400}
+.micro{font-size:var(--micro-size);line-height:1.23;font-weight:800;text-transform:uppercase}
+.small{font-size:var(--micro-size);line-height:1.23;font-weight:400}
 .text{font-size:max(.8333333333vw,14px);line-height:1.4375;font-weight:400}
 .muted{color:#666970}
-.pill{position:relative;display:inline-flex;align-items:center;gap:8px;padding:14px 14px 13px 24px;border:1px solid #fff;border-radius:42px;overflow:hidden;font-size:max(.6770833333vw,12px);text-transform:uppercase;white-space:nowrap;transition:color .6s var(--ease)}
+.pill{position:relative;display:inline-flex;align-items:center;gap:8px;padding:14px 14px 13px 24px;border:1px solid #fff;border-radius:42px;overflow:hidden;font-size:var(--micro-size);text-transform:uppercase;white-space:nowrap;transition:color .6s var(--ease)}
 .pill:before{content:'';position:absolute;top:50%;left:50%;width:60px;height:60px;border-radius:30px;background:#fff;transform:translate(-150%,50%);transition:transform .6s var(--ease)}
 .pill span{position:relative}
 @media(hover:hover) and (pointer:fine){.pill:hover{color:#000}.pill:hover:before{transform:translate(-50%,-50%) scale(4)}}

@@ -3,6 +3,7 @@
 import Image from 'next/image';
 import Link from 'next/link';
 import { useEffect, useRef, useState } from 'react';
+import type { CSSProperties } from 'react';
 import catalog from '../../public/work/catalog.json';
 import WorkType from './WorkType';
 
@@ -56,7 +57,8 @@ export default function WorkCard({ project, collection=false, index=0, hidden=fa
     return()=>{stop();box.removeEventListener('pointerenter',enter);box.removeEventListener('pointermove',move);box.removeEventListener('pointerleave',leave);media.removeEventListener('change',stop);};
   },[]);
   const sizes=collection?'(max-width: 767px) 70vw, (max-width: 979px) 29vw, 24vw':'(max-width: 767px) 93vw, 31vw';
-  return <Link href={`https://monopo.london/work/${project.uid}`} className={`work-card${collection?' is-collection':''}${hidden?' is-hidden':''}`} data-project={project.uid} draggable={false} style={collection?{animationDelay:`${index*.1}s`}:undefined}>
+  const cardStyle=collection?({animationDelay:`${index*.1}s`,'--i':index} as CSSProperties):undefined;
+  return <Link href={`https://monopo.london/work/${project.uid}`} className={`work-card${collection?' is-collection':''}${hidden?' is-hidden':''}`} data-project={project.uid} draggable={false} style={cardStyle}>
     <div className="work-card-inner">
       <div className="work-card-image" ref={imageBox} style={{backgroundImage:`url(${project.image.blurDataURL})`}}>
         <Image className={`work-cover${loaded?' is-loaded':''}`} onLoad={()=>setLoaded(true)} src={project.image.src} width={project.image.width} height={project.image.height} alt={project.title} sizes={sizes} placeholder="blur" blurDataURL={project.image.blurDataURL} draggable={false}/>

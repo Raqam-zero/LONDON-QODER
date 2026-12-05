@@ -9,6 +9,7 @@ import Footer from './Footer';
 import WorkIntro from './WorkIntro';
 import WorkCard from './WorkCard';
 import WorkCollections from './WorkCollections';
+import WorkFilters from './WorkFilters';
 
 export default function Work() {
   const root=useRef<HTMLDivElement>(null);
@@ -93,10 +94,7 @@ export default function Work() {
     <Navigation compact open={menuOpen} visible={menuVisible} toggle={toggleMenu} close={closeMenu}/>
     <main><WorkIntro onScroll={()=>scrollTo(innerHeight*.65)}/>
       <section className="work-catalog container" id="all-projects" aria-label="All projects"><div className="row">
-        <aside className="col work-sidebar"><div className="work-filters"><div className="work-filter-ruler" aria-hidden="true">{Array.from({length:36},(_,i)=><i key={i} className={i%5===0?'major':''}/>)}</div>
-          <ul className="work-filter-list">{[{uid:'',name:'All'},...catalog.categories].map(item=><li key={item.uid}><button className={`micro${category===item.uid?' is-active':''}`} aria-pressed={category===item.uid} onClick={()=>changeCategory(item.uid)}>{item.name}</button></li>)}</ul>
-          <div className="work-filter-select"><label className="work-sr-only" htmlFor="work-category">Filter projects by category</label><select className="micro" id="work-category" value={selected} onChange={event=>changeCategory(event.target.value)}>{[{uid:'',name:'All'},...catalog.categories].map(item=><option key={item.uid} value={item.uid}>{item.name}</option>)}</select></div>
-        </div></aside>
+        <aside className="col work-sidebar"><WorkFilters category={category} selected={selected} onChange={changeCategory}/></aside>
         <div className="col work-project-column"><div className={`row work-project-grid${filtering?' is-filtering':''}`} aria-busy={filtering}>{filtered.map(project=><WorkCard key={project.uid} project={project}/>)}</div><p className="work-sr-only" role="status">{filtered.length} projects</p></div>
       </div></section>
       <WorkCollections/>
