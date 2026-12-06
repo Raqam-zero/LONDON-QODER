@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
 import localFont from 'next/font/local';
+import RouteTransition from './components/RouteTransition';
 import './globals.css';
 
 const roobert = localFont({
@@ -23,5 +24,12 @@ export const metadata: Metadata = {
 };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
-  return <html lang="en" className={`${roobert.variable} ${japanese.variable}`}><body>{children}</body></html>;
+  return (
+    <html lang="en" className={`${roobert.variable} ${japanese.variable}`}>
+      <body>
+        {children}
+        <RouteTransition />
+      </body>
+    </html>
+  );
 }

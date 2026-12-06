@@ -984,3 +984,21 @@ Extracted directly from `https://monopo.london/policy` on 2026-12-06:
 - **Next.js 16.5 contract**:
   - `app/policy/page.tsx` + `app/policy/policy.css` + `app/components/Policy.tsx`.
   - `app/components/Footer.tsx` updated so `Privacy policy` routes internally to `/policy`.
+
+---
+
+## 43. Global WebGL route transition (`AppTransition`) & unified `CircleBrush` audit
+
+Extracted directly from `monopo.london`'s shared app bundle (`aaa3fb1.js` `mod-182.js` + `mod-324.css`) and `PixiImage` / `CircleMask` (`mod-447.js` / `mod-469.js`) across all routes:
+- **Global WebGL Route Transition (`app/components/RouteTransition.tsx` mounted in `app/layout.tsx`)**:
+  - Fullscreen fixed WebGL overlay (`.app-transition`, `z-index: 9999`) running the exact `monopo-gradient` shader with `color1: "#9A4D33"`, `color2: "#FEA900"`, `color3: "#FEA900"`, `color4: "#9BC99B"`, `colorSpacing: 0.52`, `colorRotation: -0.381592653589793`, `colorSpread: 4.52`, `colorOffset: [-0.7741174697875977, -0.20644775390624992]`, `transformPosition: [-0.2816110610961914, -0.43914794921875]`, `zoom: 0.72`, `spacing: 4.27`.
+  - Intercepts internal `<a href="/...">` navigations (skipping modifier keys, external origins, `target="_blank"`, `download`, `mailto:`, `tel:`, and hash-only links), prefetches the destination route, animates `colorSize: 0 -> 1` with randomized `displacement` (`1..5`) and `seed` (`-0.3..-0.1`) over `800ms`, yields background Home WebGL rendering via `monopo:transition`, navigates and scrolls to top at `800ms`, then animates `colorSize: 1 -> 0` over `800ms` once the destination route renders.
+- **Unified `CircleBrush` Hover Reveal (`app/components/CircleBrush.tsx`)**:
+  - Standardized across every section on `monopo.london` that uses `PixiImage use-brush` / `CircleMask`:
+    - `/work`: all 35 staggered project cards + Collections carousel (`INTEGRATED CAMPAIGNS`, etc.) via `WorkCard.tsx`.
+    - `/services`: `Recent work` cards via `ServicesWorks.tsx`.
+    - `/press`: all 49 press/news cards via `PressItem.tsx`.
+    - `/work/[slug]`: all 81 case study reveal images across 23 studies via `ProjectMedia.tsx` (`RevealImage`).
+  - Uses exact `60 * smoothScale` circular `destination-in` mask, `0.1` cursor lerp, `1 + max(|dx|,|dy|) / 100` velocity scaling, `600ms` quartic collapse on leave, exact `object-fit: cover` draw geometry, and eager `IntersectionObserver` image preloading.
+- **Hybrid Touchscreen Laptop Fix (`app/lib/device.ts`)**:
+  - Replaced `navigator.maxTouchPoints > 0` / `'ontouchstart' in document.documentElement` checks across all pages with `isTouchOnlyDevice()` (`(pointer: coarse) && !(pointer: fine)`), ensuring Windows/macOS touchscreen laptops with a mouse/trackpad get full hover brush reveals, custom cursors, Pixi displacement, and pointer-reactive WebGL gradients while phones/tablets stay in touch mode.

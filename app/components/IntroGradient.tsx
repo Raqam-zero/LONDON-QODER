@@ -2,6 +2,7 @@
 
 import { useEffect, useRef } from 'react';
 import type { ReactNode } from 'react';
+import { isTouchOnlyDevice } from '../lib/device';
 import { createStaticGradient } from '../lib/gradient';
 import type { GradientOptions } from '../lib/gradient';
 
@@ -38,7 +39,7 @@ export default function IntroGradient({
     const section = sectionRef.current!;
     const canvas = canvasRef.current!;
     const reduced = matchMedia('(prefers-reduced-motion: reduce)');
-    const touch = 'ontouchstart' in document.documentElement || matchMedia('(pointer: coarse)').matches;
+    const touch = isTouchOnlyDevice();
     let cancelled = false;
     let frame = 0;
     let inView = true;

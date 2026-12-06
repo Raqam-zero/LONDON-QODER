@@ -5,6 +5,7 @@ import { gsap } from 'gsap';
 import { useEffect, useRef } from 'react';
 import type * as Pixi from 'pixi.js';
 import type { CaseStudyProject } from '../lib/caseStudies';
+import { isTouchOnlyDevice } from '../lib/device';
 import WorkType from './WorkType';
 
 export default function RelatedProjects({ projects }: { projects: CaseStudyProject[] }) {
@@ -15,7 +16,7 @@ export default function RelatedProjects({ projects }: { projects: CaseStudyProje
     const section = sectionRef.current!;
     const canvas = canvasRef.current!;
     const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
-    const touch = matchMedia('(pointer: coarse)').matches || navigator.maxTouchPoints > 0;
+    const touch = isTouchOnlyDevice();
     if (touch || reduced) return;
 
     let cancelled = false;

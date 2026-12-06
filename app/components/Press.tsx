@@ -4,6 +4,7 @@ import Image from 'next/image';
 import Lenis from 'lenis';
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import pressData from '../../public/press/data.json';
+import { isTouchOnlyDevice } from '../lib/device';
 import CirclesLottie from './CirclesLottie';
 import Footer from './Footer';
 import Navigation from './Navigation';
@@ -71,7 +72,7 @@ export default function Press() {
   useEffect(() => {
     const element = root.current!;
     const reduced = matchMedia('(prefers-reduced-motion: reduce)');
-    const touch = matchMedia('(pointer: coarse)').matches || navigator.maxTouchPoints > 0;
+    const touch = isTouchOnlyDevice();
     touchRef.current = touch;
     element.classList.add(touch ? 'is-touch' : 'is-pointer');
 

@@ -1,6 +1,7 @@
 'use client';
 
 import Image from 'next/image';
+import { isTouchOnlyDevice } from '../lib/device';
 import Lenis from 'lenis';
 import { useEffect, useRef, useState } from 'react';
 import type { CaseStudyProject } from '../lib/caseStudies';
@@ -26,7 +27,7 @@ export default function CaseStudy({ project, related }: { project: CaseStudyProj
   useEffect(() => {
     const element = rootRef.current!;
     const reduced = matchMedia('(prefers-reduced-motion: reduce)');
-    const touch = matchMedia('(pointer: coarse)').matches || navigator.maxTouchPoints > 0;
+    const touch = isTouchOnlyDevice();
     element.classList.add(touch ? 'is-touch' : 'is-pointer');
     let cancelled = false;
     let height = innerHeight, width = innerWidth;

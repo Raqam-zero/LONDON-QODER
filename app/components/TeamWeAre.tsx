@@ -1,6 +1,7 @@
 'use client';
 
 import Image from 'next/image';
+import { isTouchOnlyDevice } from '../lib/device';
 import { useEffect, useRef, useState } from 'react';
 import WorkType from './WorkType';
 
@@ -36,7 +37,7 @@ export default function TeamWeAre({
     const el = titleRef.current;
     if (!el) return;
     const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
-    const touch = matchMedia('(pointer: coarse)').matches || navigator.maxTouchPoints > 0;
+    const touch = isTouchOnlyDevice();
     if (reduced || touch) {
       queueMicrotask(() => setAppeared(true));
       return;

@@ -125,13 +125,15 @@ export async function createStaticGradient(canvas: HTMLCanvasElement, options: G
   [options.color1, options.color2, options.color3, options.color4].map(rgb).forEach((color, index) => {
     gl.uniform3fv(locations[`color${index + 1}`], color);
   });
+  const colorSizeLocation = uniform('colorSize');
   return {
-    render(width: number, height: number, displacement: number, seed: number) {
+    render(width: number, height: number, displacement: number, seed: number, colorSize?: number) {
       if (width <= 0 || height <= 0) return;
       if (canvas.width !== width || canvas.height !== height) { canvas.width = width; canvas.height = height; gl.viewport(0, 0, width, height); }
       gl.uniform2f(locations.viewportSize, width, height);
       gl.uniform1f(locations.displacement, displacement);
       gl.uniform1f(locations.seed, seed);
+      if (colorSize !== undefined) gl.uniform1f(colorSizeLocation, colorSize);
       gl.drawArrays(gl.TRIANGLES, 0, 6);
     },
     destroy: ctx.destroy,

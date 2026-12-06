@@ -1,6 +1,7 @@
 'use client';
 
 import Link from 'next/link';
+import { isTouchOnlyDevice } from '../lib/device';
 import { useEffect, useRef, useState } from 'react';
 
 interface Pillar {
@@ -25,7 +26,7 @@ export default function ServicesPoints({
     const el = pointsRef.current;
     if (!el) return;
     const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
-    const touch = matchMedia('(pointer: coarse)').matches || navigator.maxTouchPoints > 0;
+    const touch = isTouchOnlyDevice();
     if (reduced || touch) {
       queueMicrotask(() => setAppeared(true));
       return;

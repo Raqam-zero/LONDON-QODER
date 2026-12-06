@@ -1,6 +1,7 @@
 'use client';
 
 import Image from 'next/image';
+import { isTouchOnlyDevice } from '../lib/device';
 import Lenis from 'lenis';
 import { Fragment, useEffect, useRef, useState } from 'react';
 import type { FormEvent, ReactNode } from 'react';
@@ -83,7 +84,7 @@ export default function Contact() {
   useEffect(() => {
     const element = root.current!;
     const reduced = matchMedia('(prefers-reduced-motion: reduce)');
-    const touch = matchMedia('(pointer: coarse)').matches || navigator.maxTouchPoints > 0;
+    const touch = isTouchOnlyDevice();
     element.classList.add(touch ? 'is-touch' : 'is-pointer');
 
     let cancelled = false;

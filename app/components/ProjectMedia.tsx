@@ -4,6 +4,7 @@ import Image from 'next/image';
 import { Fragment, useEffect, useRef, useState } from 'react';
 import type { ReactNode } from 'react';
 import type { MediaImage, RichTextBlock } from '../lib/caseStudies';
+import CircleBrush from './CircleBrush';
 
 export function RichText({ blocks, className }: { blocks: RichTextBlock[]; className?: string }) {
   const nodes: ReactNode[] = [];
@@ -58,85 +59,6 @@ function renderSpans(block: RichTextBlock): ReactNode {
 export function RevealImage({ image, reveal, ratio, sizes, className, preload = false }: { image: MediaImage; reveal?: MediaImage | null; ratio?: number; sizes: string; className?: string; preload?: boolean }) {
   const [loaded, setLoaded] = useState(preload);
   const boxRef = useRef<HTMLDivElement>(null);
-  const canvasRef = useRef<HTMLCanvasElement>(null);
-  const revealRef = useRef<HTMLImageElement>(null);
-
-  useEffect(() => {
-    if (!reveal || !canvasRef.current || !boxRef.current) return;
-    const box = boxRef.current;
-    const surface = canvasRef.current;
-    const context = surface.getContext('2d')!;
-    const media = matchMedia('(prefers-reduced-motion: reduce)');
-    let frame = 0;
-    let running = false;
-    let inside = false;
-    let x = 0, y = 0, smoothX = 0, smoothY = 0, scale = 0;
-    let leaveTime = 0, leaveScale = 0;
-
-    const stop = () => {
-      cancelAnimationFrame(frame);
-      running = false;
-      context.clearRect(0, 0, surface.width, surface.height);
-    };
-
-    const render = (time: number) => {
-      if (document.hidden) { stop(); return; }
-      const rect = box.getBoundingClientRect();
-      if (rect.bottom < 0 || rect.top > innerHeight) { stop(); return; }
-      const dpr = Math.min(devicePixelRatio, 2);
-      const w = Math.round(rect.width * dpr);
-      const h = Math.round(rect.height * dpr);
-      if (surface.width !== w || surface.height !== h) { surface.width = w; surface.height = h; }
-      context.setTransform(dpr, 0, 0, dpr, 0, 0);
-      context.clearRect(0, 0, rect.width, rect.height);
-      const mouseX = x - rect.left;
-      const mouseY = y - rect.top;
-      smoothX += (mouseX - smoothX) * .1;
-      smoothY += (mouseY - smoothY) * .1;
-      if (inside) {
-        const target = 1 + Math.max(Math.abs(mouseX - smoothX), Math.abs(mouseY - smoothY)) / 100;
-        scale += (target - scale) * .1;
-      } else {
-        scale = leaveScale * Math.pow(1 - Math.min(1, (time - leaveTime) / 600), 4);
-      }
-      if (scale > 0 && revealRef.current?.complete && revealRef.current.naturalWidth) {
-        context.drawImage(revealRef.current, 0, 0, rect.width, rect.height);
-        context.save();
-        context.globalCompositeOperation = 'destination-in';
-        context.beginPath();
-        context.arc(smoothX, smoothY, 60 * scale, 0, Math.PI * 2);
-        context.fill();
-        context.restore();
-      }
-      if (!inside && time - leaveTime >= 600) { stop(); return; }
-      frame = requestAnimationFrame(render);
-    };
-
-    const enter = (event: PointerEvent) => {
-      if (event.pointerType !== 'mouse' || media.matches) return;
-      inside = true;
-      x = event.clientX;
-      y = event.clientY;
-      const rect = box.getBoundingClientRect();
-      smoothX = x - rect.left;
-      smoothY = y - rect.top;
-      if (!running) { running = true; frame = requestAnimationFrame(render); }
-    };
-    const move = (event: PointerEvent) => { x = event.clientX; y = event.clientY; };
-    const leave = () => { inside = false; leaveTime = performance.now(); leaveScale = scale; };
-
-    box.addEventListener('pointerenter', enter);
-    box.addEventListener('pointermove', move);
-    box.addEventListener('pointerleave', leave);
-    media.addEventListener('change', stop);
-    return () => {
-      stop();
-      box.removeEventListener('pointerenter', enter);
-      box.removeEventListener('pointermove', move);
-      box.removeEventListener('pointerleave', leave);
-      media.removeEventListener('change', stop);
-    };
-  }, [reveal]);
 
   const aspect = ratio ? `${100 / ratio}` : `${image.width} / ${image.height}`;
   return (
@@ -152,12 +74,9 @@ export function RevealImage({ image, reveal, ratio, sizes, className, preload = 
         preload={preload}
         draggable={false}
       />
-      {reveal && (
-        <>
-          <Image ref={revealRef} className="project-reveal-source" src={reveal.src} width={reveal.width} height={reveal.height} alt="" aria-hidden="true" sizes={sizes} draggable={false} />
-          <canvas ref={canvasRef} aria-hidden="true" />
-        </>
-      )}
+      {reveal?.src ? (
+        <CircleBrush containerRef={boxRef} revealSrc={reveal.src} />
+      ) : null}
     </div>
   );
 }

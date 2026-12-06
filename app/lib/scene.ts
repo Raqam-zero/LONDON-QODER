@@ -1,4 +1,5 @@
 import { gsap } from 'gsap';
+import { isTouchOnlyDevice } from './device';
 import Lenis from 'lenis';
 import type * as Pixi from 'pixi.js';
 import { createGradient } from './gradient';
@@ -7,7 +8,7 @@ import { projects } from './projects';
 export async function createScene(root: HTMLElement, gradientCanvas: HTMLCanvasElement, sceneCanvas: HTMLCanvasElement, onIndex: (index: number) => void) {
   await document.fonts.ready;
   const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  const touch = 'ontouchstart' in document.documentElement;
+  const touch = isTouchOnlyDevice();
   const gradient = await createGradient(gradientCanvas);
   const useCanvas = !touch && !reduced && !!gradient;
   root.classList.add(useCanvas ? 'is-canvas' : touch ? 'is-touch' : 'is-fallback');
@@ -127,13 +128,18 @@ export async function createScene(root: HTMLElement, gradientCanvas: HTMLCanvasE
   };
   const pointerEnter = () => {gsap.to({value:scaleBoost},{value:.1,duration:.6,ease:'power3.out',onUpdate:function(){scaleBoost=this.targets()[0].value;}});cursor?.classList.add('is-active');};
   const pointerLeave = () => {gsap.to({value:scaleBoost},{value:0,duration:.6,ease:'power3.out',onUpdate:function(){scaleBoost=this.targets()[0].value;}});cursor?.classList.remove('is-active');};
+  let transitionPaused = false;
+  const onTransition = (event: Event) => {
+    transitionPaused = Boolean((event as CustomEvent<{ active: boolean }>).detail?.active);
+  };
   window.addEventListener('pointermove',pointerMove);
   window.addEventListener('resize',resize);
+  window.addEventListener('monopo:transition',onTransition);
   region?.addEventListener('pointerenter',pointerEnter);
   region?.addEventListener('pointerleave',pointerLeave);
   const render = (time: number) => {
     if (destroyed) return;
-    if (document.hidden) {frame=requestAnimationFrame(render);return;}
+    if (document.hidden || transitionPaused) {frame=requestAnimationFrame(render);return;}
     lenis.raf(time);
     const scroll=lenis.animatedScroll;
     const index=Math.max(0,Math.min(4,Math.floor((scroll+height/2)/height)));
@@ -167,7 +173,7 @@ export async function createScene(root: HTMLElement, gradientCanvas: HTMLCanvasE
     scrollTo(target: number, duration: number) { lenis.scrollTo(target,{duration:reduced?0:duration}); },
     height: () => height,
     destroy() {
-      destroyed=true;cancelAnimationFrame(frame);root.dispatchEvent(new Event('scene:destroy'));lenis.destroy();timelines.forEach(timeline=>timeline.kill());window.removeEventListener('pointermove',pointerMove);window.removeEventListener('resize',resize);region?.removeEventListener('pointerenter',pointerEnter);region?.removeEventListener('pointerleave',pointerLeave);app?.destroy(false,{children:true,texture:true,baseTexture:true});gradient?.destroy();
+      destroyed=true;cancelAnimationFrame(frame);root.dispatchEvent(new Event('scene:destroy'));lenis.destroy();timelines.forEach(timeline=>timeline.kill());window.removeEventListener('pointermove',pointerMove);window.removeEventListener('resize',resize);window.removeEventListener('monopo:transition',onTransition);region?.removeEventListener('pointerenter',pointerEnter);region?.removeEventListener('pointerleave',pointerLeave);app?.destroy(false,{children:true,texture:true,baseTexture:true});gradient?.destroy();
     },
   };
 }
