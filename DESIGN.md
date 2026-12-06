@@ -691,3 +691,90 @@ Captured live against `https://monopo.london/work` and representative `/work/[sl
   - `IntroGradient.tsx` extended with optional `ruler?: boolean` prop for the dual left/right pointer-tracking vertical rulers on `/services` (zero breaking change to `/work` and `/work/[slug]`).
   - `app/lib/projects.ts`: update `Services` nav link from `https://monopo.london/services` to `/services`.
   - Use `next/image` with exact intrinsic `width`/`height` + `sizes` + `placeholder="blur"` for photos and `unoptimized` for static SVGs; use `preload` (Next.js 16.5) instead of deprecated `priority`.
+
+# /team — deep extraction completed before component implementation
+
+## 24. `/team` reference evidence and provenance
+
+- **Live route audited**: `https://monopo.london/team` (Nuxt 2 static build + Prismic CMS payload `team/payload.js` + Vuex store `team/state.js` (`members`) + route chunk `6db90d2.js` + `lottie-web` chunk `c052d3a.js`).
+- **Captured local reference artifacts** (`.reference/team/`):
+  - `index.html` (`156,657` bytes), `payload.json` (hero, We Are, Tokyo & London founders, 4 global offices, community, Spitalfields studio gallery, jobs/careers/freelance), `members.json` (all 9 London team members).
+  - Unpacked webpack modules in `.reference/team/modules/`: `mod-477.js` + `mod-483.css` (`PixiGallery`), `mod-499.css` + `mod-516.js` (`TeamCircles` scroll-scrubbed 3-ring rotation), `mod-560.css` (389-line `.c-Team` stylesheet), `mod-582.js` (`Team` Vue component).
+  - Live Headless Chrome CDP captures & DOM measurements (`scripts/capture-team-reference.mjs` -> `.reference/team/measurements.json` + 31 PNG screenshots):
+    - Desktop `1440×900` (non-touch): `scrollHeight = 12314px`, `overflowX = 0` (10 scroll stops + Studio gallery directional cursor hover).
+    - Tablet `768×1024` (touch): `scrollHeight = 8908px`, `overflowX = 0`.
+    - Mobile `390×844` (touch): `scrollHeight = 12414px`, `overflowX = 0`.
+
+## 25. `/team` design tokens, fluid typography & grid
+
+- **Surfaces & Ink**:
+  - Page canvas: `#ffffff` (`.c-Team`), primary ink `#000000`, eyebrows & roles `#7f7f7f`, dark bands `.c-Team-weare` and `.c-Team-network` `#000000` background with `#ffffff` ink.
+  - Hero WebGL gradient (`<monopo-gradient>`): `color1: "#47AFFF"`, `color2: "#5E68E8"`, `color3: "#4D24AE"`, `color4: "#3957C0"`, `colorSize: 0.58`, `colorSpacing: 0.52`, `colorRotation: -0.381592653589793`, `colorSpread: 4.52`, `colorOffset: [-0.7741174697875977, -0.20644775390624992]`, `displacement: 4.66`, `seed: -0.06`, `transformPosition: [-0.2816110610961914, -0.43914794921875]`, `zoom: 0.72`, `spacing: 4.27`.
+- **Typography scale (Roobert)**:
+  - Hero H1 (`.c-Team-intro-title.t-h1`): `max(5.9895833333vw, 47px)` desktop (`86.25px` / `line-height: 0.934` = `80.56px` @ 1440), `max(12.5333333333vw, 47px)` mobile (`48.88px` @ 390), `margin-bottom: 70px`. Line 1 `margin-left: 16.51vw`, Line 2 `margin-left: 10.416vw` (`0` and `text-align: center` mobile).
+  - "We Are" display collage (`.c-Team-weare-title`): uppercase `5.7291666667vw` (`82.5px` @ 1440, `44px` @ 768), `9.0666666667vw` mobile (`35.36px` @ 390), `line-height: 1`.
+  - Section H2 titles (`.c-Team-section-title.t-h2`, `.c-Team-title .t-h2`): `max(3.125vw, 25px)` (`45px` @ 1440), `max(6.6666666667vw, 25px)` mobile (`26px` @ 390), `line-height: 1.087`, uppercase on `.c-Team-section-title`.
+  - Member names (`.t-h4`): `max(1.8229166667vw, 23px)` (`26.25px` @ 1440), `max(6.1333333333vw, 23px)` mobile (`23.92px` @ 390), `line-height: 1.114`, uppercase.
+  - Jobs column headings (`.t-h5.t-h5--bold`): `max(1.5625vw, 18px)` (`22.5px` @ 1440), `font-weight: 600`, `line-height: 1.16`.
+  - Network member counts (`.t-text--lg`, `font-weight: 800`): `max(0.9895833333vw, 17px)` (`17px` @ 1440), `line-height: 1.157`.
+  - Section eyebrows (`.c-Team-section-info.t-text`): `max(0.8333333333vw, 14px)`, `#7f7f7f`, uppercase, `align-items: flex-start`, 5×6px black triangle (`margin-top: 6px`).
+  - Body text & bold editorial copy (`.t-text`, `.c-Team-section-bold`): `max(0.8333333333vw, 14px)`, `line-height: 1.4375`, `font-weight: 800` on bold blocks.
+  - Member roles (`.t-h6.t-h6--spacing`): `max(0.6770833333vw, 12px)`, `font-weight: 800`, `letter-spacing: 0.15em`, `#7f7f7f`, triangle bullets.
+
+## 26. `/team` section-by-section structure (top to bottom)
+
+1. **Header (`Navigation compact`)**: shared compact header with `Team` marked `aria-current="page"`.
+2. **Hero (`IntroGradient` with dual rulers, `height: var(--stage-height)`)**:
+   - Centered 3-line `WorkType` H1: `We seek` / `un<i>i</i>que` / `perspect<i>i</i>ves`.
+   - Bottom bar (`bottom: 70px`, mobile `25px`): justified `[ a city-based global network ]` (`3/24 offset-6/24`, tablet `5/24 offset-1/24`, mobile `6/12`) + editorial paragraph (`5/24 offset-5/24`, tablet `7/24 offset-5/24`, hidden mobile).
+   - Bottom-right scroll arrow (`/images/arrow-scroll.png`, `17×52.5px`).
+3. **London Team Members Grid (`.team-members`, `margin: 150px 0`, tablet `100px 0`, mobile `60px 0`)**:
+   - Sticky left title (`4/24`, mobile `9/12`, `position: sticky; top: 70px`): `→` (`1/4`, mobile `1/9`) + `Meet our l<i>o</i>nd<i>o</i>n team` (`3/4`, mobile `8/9`).
+   - 2-column member grid (`17/24 offset-3/24`, mobile `10/12 offset-2/12`): 9 members (`8/17`, odd cards `offset-1/17`, mobile `100%`; `margin-top: 125px`, tablet `80px`, mobile `30px`; first two `margin-top: 0`, mobile `40px`).
+   - Each card: `1310/1770` (`135.11%`) portrait with masked hover zoom (`scale(1.05)` `.6s var(--ease)`), `1px solid #000` rule (`margin-top: 20px`, mobile `15px`), uppercase `WorkType` `.t-h4` name, triangle-bulleted roles list; links to `https://monopo.london/team/<uid>`.
+4. **Black Band #1 — "We Are" Typographic Collage (`.team-weare`, `padding: 200px 0`, tablet `100px 0`, mobile `60px 0`, `#000` bg, `#fff` ink)**:
+   - Centered `20/24` (`12/12` mobile) 4-line `AppearObject` display statement with inline pill cutouts (`/team/all-1.png` right, `all-2.png` right, `all-3.png` left on right-aligned line 2, `all-4.png` left on right-aligned line 3; `top: 13%; height: 74%`).
+   - On mobile (`<= 767px`): inline cutouts hidden; `we-are.jpg` (`width: 80%`, `56.19%` aspect) sits behind the bottom of the text (`padding-bottom: 110px`).
+   - Bottom right foot (`10/24 offset-12/24`, tablet `14/24 offset-8/24`, mobile `12/12`, `margin-top: 60px; border-top: 1px solid #fff; padding-top: 70px`, mobile `40px`): justified `[ A safe space for independent spirits. ]` (`4/10`, tablet `4/14`, mobile `8/12`) + bold editorial paragraph (`4/10 offset-1/10`, tablet `8/14 offset-2/14`, mobile `9/12 offset-1/12`).
+5. **Tokyo Founders (2011) (White `.team-section`, `margin: 200px 0`, tablet `100px 0`, mobile `60px 0`, `border-top: 1px solid #000; padding-top: 75px`)**:
+   - Eyebrow `▸ 2011` (`2/24`), title `F<i>O</i>UNDED IN T<i>O</i>KY<i>O</i> BY YOSH<i>I</i> & SHUN` (`10/24`, tablet `12/24`, `margin-bottom: 110px`, mobile `30px`), names (`4/10`, tablet `5/12`, mobile `6/12`) + bold story (`5/10 offset-1/10`, tablet `7/12`, mobile `11/12 offset-1/12`), and photo `tokyo-founders.jpg` (`10/24 offset-2/24`, mobile `12/12`).
+6. **London Founders (2019) (White `.team-section`)**:
+   - Eyebrow `▸ 2019`, title `L<i>O</i>ND<i>O</i>N OFF<i>I</i>CE F<i>O</i>UNDED BY MÉLAN<i>I</i>E & MATT<i>I</i>JS`, names + bold story, and vertical arch portrait `london-founders.jpg` (`7/24 offset-4/24`, mobile `12/12`).
+7. **Black Band #2 — Global Network & Scroll-Scrubbed `TeamCircles` (`.team-network`, `padding: 100px 0 170px`, tablet `80px 0 100px`, mobile `60px 0`)**:
+   - Centered `8/24` (`12/12` mobile) square (`1:1`) `TeamCircles`: 3 concentric circular typography PNG rings (`ring-1.png`, `ring-2.png`, `ring-3.png`) + center `logo.png`, rotating on scroll (`+0.2 / -0.15 / +0.1 * (scroll - triggerTop) / 360 rad`).
+   - Centered `16/24` (`24/24` tablet, `12/12` mobile) 4-column city bar (`margin-top: 60px; border-top: 1px solid #fff; padding-top: 35px`, mobile `margin-top: 40px; padding-top: 0`): London (13), Tokyo (40 + `↗ VISIT TOKYO WEBSITE`), Paris (3 + `↗ VISIT PARIS WEBSITE`), New York (2 + `↗ VISIT NYC WEBSITE`).
+8. **Community Section (White `.team-section`)**:
+   - Eyebrow `▸ LDN / TKY / NYC`, title `A C<i>O</i>MMUNITY OF TALENTED INDEPENDENT SP<i>I</i>R<i>I</i>TS`, intro (`3/10`, tablet `7/12`, mobile `10/12`) + 20-item bold discipline list (`5/10 offset-2/10`, tablet `4/12 offset-1/12`, mobile `11/12 offset-1/12` with `column-count: 2`), and `community.jpg` (`10/24 offset-2/24`).
+9. **Studio Life Gallery (White `.team-section`)**:
+   - Eyebrow `▸ STUDIO / LIFE`, title `A PEEK <i>I</i>NS<i>I</i>DE OUR SP<i>I</i>TALF<i>I</i>ELDS STUD<i>I</i>O →` (`7/24`, tablet `9/24`), and 3-slide `16:9` gallery (`14/24 offset-1/24`, mobile `12/12`) with left/right 50% hit areas, floating `10.4vw` white circular directional arrow cursor (`←` / `→`), crossfade transition, and `01 / 03` counter.
+10. **Jobs & Careers (White `.team-section`)**:
+    - Eyebrow `▸ JOBS`, title `WE W<i>O</i>ULD L<i>O</i>VE T<i>O</i> W<i>O</i>RK W<i>I</i>TH YOU.` (`7/24`), right (`11/24 offset-2/24`, tablet `14/24 offset-1/24`):
+      - `Open applications` (`6/11`, tablet `7/14`) & `Freelance collaborators` (`4/11 offset-1/11`, tablet `6/14 offset-1/14`) with `1px solid #000` left border (`padding-left: 12px`), `WorkType` semibold `.t-h5` headings, and rich text paragraphs with bold emails (`jobs@monopo.london`, `freelance@monopo.london`).
+      - `CirclesLottie` (`width: 23.22vw; margin: 80px auto 0;`, hidden mobile `<= 767px`).
+11. **Shared Footer + Cookie Banner + Preloader**.
+
+## 27. Complete `/team` motion & interaction inventory
+
+| Element / interaction | Trigger | Exact parameters |
+|---|---|---|
+| Hero 3-line title entrance | `.is-ready` | Line 0/2 `translateX(-2vw) → 0`, Line 1 `translateX(2vw) → 0`, `opacity 0 → 1`, `1.2s var(--ease) .4s` |
+| Hero foot entrance | `.is-ready` | `opacity 0 → 1`, `1.2s var(--ease) .4s` |
+| Hero `IntroGradient` + dual rulers | `pointermove` | Blue/violet WebGL shader (`spacing: 4.27`), left cursor `y * rulerH`, right cursor `x * rulerH`, `.1` lerp |
+| Sticky `→ Meet our london team` | Scroll through members grid | `position: sticky; top: 70px` |
+| Member portrait hover | Non-touch pointer hover | Masked `scale(1 → 1.05)`, `.6s var(--ease)` |
+| "We Are" 4-line stagger (`AppearObject`) | Scroll reaches `offsetTop - 0.8 * winH` (`once: true`) | `translateY(40px) → 0`, `opacity 0 → 1`, `1.2s var(--ease)`, delays `.1s`, `.2s`, `.3s`, `.4s` |
+| `TeamCircles` concentric rotation | Scroll inside `[offsetTop - winH, offsetTop + height]` (desktop `>= 980px`, non-touch, non-reduced) | Ring 1 `rotate(+0.2 * d / 360 rad)`, Ring 2 `rotate(-0.15 * d / 360 rad)`, Ring 3 `rotate(+0.1 * d / 360 rad)`, center logo static |
+| Studio `PixiGallery` + directional cursor | Left/right 50% hover & click | Crossfade `.6s/.8s`; `10.4vw` white circle `scale(0 → 1)` `.8s` in / `.3s` out, `.1` XY lerp, `/images/cursor-arrow.svg` rotated `90deg` (prev `←`) / `-90deg` (next `→`) |
+| `CirclesLottie` (Jobs section) | `IntersectionObserver` | Canvas renderer playing `/services/circles-white.json` once on desktop/tablet (`display: none` mobile) |
+| Footer reveal parallax | Non-touch scroll | `translate3d(0, min(0, 0.5 * (scroll - footerTop + winH - innerH)), 0)` |
+
+## 28. `/team` local asset inventory & Next.js 16.5 contract
+
+- **Downloaded `/team`-specific local assets** (`scripts/download-team-assets.mjs` -> `.reference/team/asset-dimensions.json`, structured in `public/team/data.json`):
+  - Cutout strips: `all-1.png` (`554×169`), `all-2.png` (`1604×169`), `all-3.png` (`1166×169`), `all-4.png` (`347×169`).
+  - Concentric network rings & mark: `ring-1.png`, `ring-2.png`, `ring-3.png`, `logo.png` (`1058×1058` each, transparent PNG).
+  - 9 London member portraits (`public/team/members/<uid>.jpg`, `1310×1770` each + blurDataURLs).
+  - Editorial & studio photography: `we-are.jpg` (`840×472`), `tokyo-founders.jpg` (`1460×980`), `london-founders.jpg` (`1032×1588`), `community.jpg` (`1460×864`), `studio-01.jpg`..`studio-03.jpg` (`2060×1158` each).
+- **Next.js 16.5 contract**:
+  - Route: `app/team/page.tsx` + `app/team/team.css` + modular components (`Team.tsx`, `TeamIntro.tsx`, `TeamMembers.tsx`, `TeamWeAre.tsx`, `TeamFounders.tsx`, `TeamNetwork.tsx`, `TeamCommunity.tsx`, `TeamStudio.tsx`, `TeamJobs.tsx`).
+  - `app/lib/projects.ts` + `app/components/ServicesCallUs.tsx`: update `Team` navigation and `Meet the team` links to local `/team` route.

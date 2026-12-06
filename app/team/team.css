@@ -1,0 +1,844 @@
+.team-page {
+  background: #fff;
+  color: #000;
+  color-scheme: light;
+}
+
+.team-page .site-header,
+.team-page .footer,
+.team-page .cookie-banner,
+.team-page .preloader {
+  color: #fff;
+}
+
+.team-page a:focus-visible,
+.team-page button:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 6px;
+}
+
+.team-page .row.is-center {
+  justify-content: center;
+}
+
+.team-h4 {
+  font-size: max(1.8229166667vw, 23px);
+  line-height: 1.114;
+  font-weight: 400;
+  text-transform: uppercase;
+}
+.team-text-lg {
+  font-size: max(0.9895833333vw, 17px);
+  line-height: 1.157;
+  font-weight: 400;
+}
+.team-tracking {
+  letter-spacing: 0.15em;
+}
+.team-wysiwyg p {
+  margin-top: 24px;
+}
+.team-wysiwyg p:first-child {
+  margin-top: 0;
+}
+.team-wysiwyg strong {
+  font-weight: 800;
+}
+.is-semibold {
+  font-weight: 600;
+}
+
+/* Dual vertical rulers on IntroGradient */
+.team-page .intro-gradient-ruler {
+  position: absolute;
+  top: 50%;
+  left: 3.9vw;
+  padding-left: 15px;
+  transform: translateY(-50%);
+  z-index: 2;
+  pointer-events: none;
+}
+.team-page .intro-gradient-ruler--alt {
+  left: auto;
+  right: 3.9vw;
+  padding-left: 0;
+  padding-right: 15px;
+}
+.team-page .intro-gradient-ruler-cursor {
+  position: absolute;
+  top: 0;
+  left: 0;
+  border-top: 3px solid transparent;
+  border-bottom: 3px solid transparent;
+  border-left: 5px solid #fff;
+  margin-top: -3px;
+  transition: transform 0.8s var(--ease);
+}
+.team-page .intro-gradient-ruler--alt .intro-gradient-ruler-cursor {
+  left: auto;
+  right: 0;
+  border-right: 5px solid #fff;
+  border-left: none;
+}
+.team-page .intro-gradient-ruler-cm {
+  position: relative;
+  width: 6px;
+  margin-top: 16px;
+}
+.team-page .intro-gradient-ruler-cm:first-child,
+.team-page .intro-gradient-ruler-cm:first-child .intro-gradient-ruler-mm:first-child {
+  margin-top: 0;
+}
+.team-page .intro-gradient-ruler-cm:before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 6px;
+  height: 1px;
+  background: #fff;
+}
+.team-page .intro-gradient-ruler-mm {
+  width: 2px;
+  height: 1px;
+  background: #fff;
+  margin-top: 16px;
+}
+
+/* 1. Hero Intro */
+.team-intro {
+  height: var(--stage-height);
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+.team-intro-inner {
+  position: relative;
+  z-index: 2;
+}
+.team-intro-title {
+  font-size: max(5.9895833333vw, 47px);
+  line-height: 0.934;
+  font-weight: 400;
+  margin-bottom: 70px;
+}
+.team-intro-line {
+  display: block;
+  opacity: 0;
+  transform: translateX(-2vw) translateZ(0);
+  transition: opacity 1.2s var(--ease) 0.4s, transform 1.2s var(--ease) 0.4s;
+}
+.team-intro-line--1 {
+  margin-left: 16.51vw;
+  transform: translateX(2vw) translateZ(0);
+}
+.team-intro-line--2 {
+  margin-left: 10.416vw;
+  transform: translateX(-2vw) translateZ(0);
+}
+.team-page.is-ready .team-intro-line {
+  opacity: 1;
+  transform: translateZ(0);
+}
+.team-intro-foot {
+  position: absolute;
+  bottom: 70px;
+  left: 0;
+  z-index: 2;
+  opacity: 0;
+  transform: translateZ(0);
+  transition: opacity 1.2s var(--ease) 0.4s;
+}
+.team-page.is-ready .team-intro-foot {
+  opacity: 1;
+}
+.team-intro-baseline-col {
+  width: 12.5%;
+  margin-left: 25%;
+}
+.team-intro-foot-info {
+  text-transform: uppercase;
+  text-align: justify;
+  text-align-last: justify;
+}
+.team-intro-foot-text {
+  width: 20.8333333333%;
+  margin-left: 20.8333333333%;
+}
+.team-intro-scroll {
+  position: absolute;
+  bottom: 50px;
+  right: 3.9vw;
+  display: block;
+  margin-right: 15px;
+  width: 17px;
+  height: 52.5px;
+  z-index: 2;
+}
+.team-intro-scroll img {
+  width: 100%;
+  height: 100%;
+}
+
+/* 2. London Team Members */
+.team-members {
+  margin-top: 150px;
+  margin-bottom: 150px;
+}
+.team-members-title-col {
+  width: 16.6666666667%;
+}
+.team-title {
+  position: sticky;
+  top: 70px;
+}
+.team-title-arrow {
+  width: 25%;
+}
+.team-title-text {
+  width: 75%;
+}
+.team-members-grid-col {
+  width: 70.8333333333%;
+  margin-left: 12.5%;
+}
+.team-item {
+  display: block;
+  width: 47.0588235294%;
+  margin-top: 125px;
+}
+.team-item.is-offset {
+  margin-left: 5.8823529412%;
+}
+.team-item:first-child,
+.team-item:nth-child(2) {
+  margin-top: 0;
+}
+.team-item-img {
+  position: relative;
+  aspect-ratio: 1310 / 1770;
+  overflow: hidden;
+  background-size: cover;
+  background-position: center;
+}
+.team-photo {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0;
+  transition: opacity 0.8s var(--ease), transform 0.6s var(--ease);
+}
+.team-photo.is-loaded {
+  opacity: 1;
+}
+@media (hover: hover) and (pointer: fine) {
+  .team-item:hover .team-photo {
+    transform: scale(1.05);
+  }
+}
+.team-item-info {
+  margin-top: 20px;
+  border-top: 1px solid #000;
+}
+.team-item-title {
+  margin-top: 20px;
+}
+.team-item-roles {
+  margin-top: 14px;
+  color: #7f7f7f;
+}
+.team-item-roles li {
+  display: flex;
+  align-items: center;
+  margin-top: 5px;
+}
+.team-item-roles li:before {
+  content: '';
+  display: inline-block;
+  width: 0;
+  height: 0;
+  border-top: 3px solid transparent;
+  border-bottom: 3px solid transparent;
+  border-left: 5px solid currentColor;
+  margin-right: 7px;
+  flex-shrink: 0;
+}
+
+/* 3. Black Band #1 — We Are Collage */
+.team-weare {
+  background: #000;
+  color: #fff;
+  padding-top: 200px;
+  padding-bottom: 200px;
+  overflow: hidden;
+}
+.team-weare-title-col {
+  width: 83.3333333333%;
+}
+.team-weare-title {
+  position: relative;
+  text-transform: uppercase;
+  font-size: 5.7291666667vw;
+  line-height: 1;
+  font-weight: 400;
+}
+.team-weare-line {
+  position: relative;
+  display: block;
+  opacity: 0;
+  transform: translateY(40px) translateZ(0);
+}
+.team-weare-line--0 {
+  transition: opacity 1.2s var(--ease) 0.1s, transform 1.2s var(--ease) 0.1s;
+}
+.team-weare-line--1 {
+  transition: opacity 1.2s var(--ease) 0.2s, transform 1.2s var(--ease) 0.2s;
+}
+.team-weare-line--2 {
+  text-align: right;
+  transition: opacity 1.2s var(--ease) 0.3s, transform 1.2s var(--ease) 0.3s;
+}
+.team-weare-line--3 {
+  text-align: right;
+  transition: opacity 1.2s var(--ease) 0.4s, transform 1.2s var(--ease) 0.4s;
+}
+.team-weare-title.is-appear .team-weare-line {
+  opacity: 1;
+  transform: translateZ(0);
+}
+.team-weare-line img {
+  position: absolute;
+  top: 13%;
+  right: 0;
+  height: 74%;
+  width: auto;
+}
+.team-weare-line--2 img,
+.team-weare-line--3 img {
+  left: 0;
+  right: auto;
+}
+.team-weare-mobile-img {
+  display: none;
+}
+.team-weare-foot-col {
+  width: 41.6666666667%;
+  margin-left: 50%;
+}
+.team-weare-foot {
+  margin-top: 60px;
+  border-top: 1px solid #fff;
+  padding-top: 70px;
+}
+.team-weare-baseline-col {
+  width: 40%;
+}
+.team-weare-baseline {
+  display: block;
+  text-align: justify;
+  text-align-last: justify;
+  text-transform: uppercase;
+}
+.team-weare-copy-col {
+  width: 40%;
+  margin-left: 10%;
+}
+
+/* 4. Shared White Editorial Sections */
+.team-section {
+  margin: 200px 0;
+}
+.team-section-inner {
+  border-top: 1px solid #000;
+  padding-top: 75px;
+}
+.team-col-eyebrow {
+  width: 8.3333333333%;
+}
+.team-section-info {
+  display: flex;
+  align-items: flex-start;
+  color: #7f7f7f;
+  text-transform: uppercase;
+}
+.team-section-info:before {
+  content: '';
+  display: inline-block;
+  width: 0;
+  height: 0;
+  border-top: 3px solid transparent;
+  border-bottom: 3px solid transparent;
+  border-left: 5px solid #000;
+  margin-right: 7px;
+  margin-top: 6px;
+  flex-shrink: 0;
+}
+.team-section-title {
+  margin-bottom: 110px;
+  text-transform: uppercase;
+}
+.team-section-img {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+  background-size: cover;
+  background-position: center;
+}
+.team-section-bold {
+  font-weight: 800;
+}
+.team-col-founders-body {
+  width: 41.6666666667%;
+}
+.team-founders-names-col {
+  width: 40%;
+}
+.team-founders-names {
+  text-transform: uppercase;
+}
+.team-founders-text-col {
+  width: 50%;
+  margin-left: 10%;
+}
+.team-tokyo-img-col {
+  width: 41.6666666667%;
+  margin-left: 8.3333333333%;
+}
+.team-london-img-col {
+  width: 29.1666666667%;
+  margin-left: 16.6666666667%;
+}
+
+/* 5. Black Band #2 — Global Network & Rotating TeamCircles */
+.team-network {
+  background: #000;
+  color: #fff;
+  padding-top: 100px;
+  padding-bottom: 170px;
+  overflow: hidden;
+}
+.team-network-circles-col {
+  width: 33.3333333333%;
+}
+.team-circles {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 1 / 1;
+}
+.team-circles-layer {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  will-change: transform;
+}
+.team-network-info-col {
+  width: 66.6666666667%;
+}
+.team-network-info {
+  margin-top: 60px;
+  border-top: 1px solid #fff;
+  padding-top: 35px;
+}
+.team-network-item {
+  width: 25%;
+}
+.team-network-members {
+  font-weight: 800;
+}
+.team-network-link {
+  margin-top: 15px;
+}
+
+/* 6. Community */
+.team-community-text-col {
+  width: 30%;
+}
+.team-community-list-col {
+  width: 50%;
+  margin-left: 20%;
+}
+
+/* 7. Studio Life Gallery */
+.team-studio-title-col {
+  width: 29.1666666667%;
+}
+.team-studio-gallery-col {
+  width: 58.3333333333%;
+  margin-left: 4.1666666667%;
+}
+.team-gallery {
+  position: relative;
+}
+.team-gallery-content {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  background: #000;
+}
+.team-gallery-slide {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  background-size: cover;
+  background-position: center;
+  transition: opacity 0.6s var(--ease);
+}
+.team-gallery-slide.is-active {
+  opacity: 1;
+}
+.team-gallery-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.team-gallery-zone {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 50%;
+  z-index: 2;
+  cursor: pointer;
+}
+.team-gallery-zone--prev {
+  left: 0;
+}
+.team-gallery-zone--next {
+  right: 0;
+}
+.team-gallery-legend {
+  color: #7f7f7f;
+  margin-top: 12px;
+}
+
+/* 8. Jobs & Careers */
+.team-jobs-title-col {
+  width: 29.1666666667%;
+}
+.team-jobs-content-col {
+  width: 45.8333333333%;
+  margin-left: 8.3333333333%;
+}
+.team-jobs-careers-col {
+  width: 54.5454545455%;
+}
+.team-jobs-freelance-col {
+  width: 36.3636363636%;
+  margin-left: 9.0909090909%;
+}
+.team-contact-info {
+  padding-left: 12px;
+  border-left: 1px solid #000;
+}
+.team-contact-info-title {
+  margin-bottom: 25px;
+}
+.team-contact-circles {
+  display: block;
+  width: 23.22vw;
+  aspect-ratio: 896 / 449;
+  margin: 80px auto 0;
+}
+.team-contact-circles canvas {
+  width: 100% !important;
+  height: 100% !important;
+}
+
+/* Directional gallery cursor */
+.team-cursor-arrow {
+  width: 16.6px;
+  height: 51.7px;
+  transition: transform 0.25s var(--ease);
+}
+.team-cursor.is-prev .team-cursor-arrow {
+  transform: rotate(90deg);
+}
+.team-cursor.is-next .team-cursor-arrow {
+  transform: rotate(-90deg);
+}
+
+/* Tablet breakpoint (<= 979px) */
+@media (max-width: 979px) {
+  .team-page {
+    --col-gap: 6px;
+  }
+  .team-intro-baseline-col {
+    width: 20.8333333333%;
+    margin-left: 4.1666666667%;
+  }
+  .team-intro-foot-text {
+    width: 29.1666666667%;
+    margin-left: 20.8333333333%;
+  }
+  .team-members {
+    margin-top: 100px;
+    margin-bottom: 100px;
+  }
+  .team-item {
+    margin-top: 80px;
+  }
+  .team-weare {
+    padding-top: 100px;
+    padding-bottom: 100px;
+  }
+  .team-weare-foot-col {
+    width: 58.3333333333%;
+    margin-left: 33.3333333333%;
+  }
+  .team-weare-baseline-col {
+    width: 28.5714285714%;
+  }
+  .team-weare-copy-col {
+    width: 57.1428571429%;
+    margin-left: 14.2857142857%;
+  }
+  .team-section {
+    margin: 100px 0;
+  }
+  .team-section-inner {
+    padding-top: 40px;
+  }
+  .team-col-eyebrow {
+    width: 100%;
+  }
+  .team-section-info {
+    margin-bottom: 15px;
+  }
+  .team-col-founders-body {
+    width: 50%;
+  }
+  .team-founders-names-col {
+    width: 41.6666666667%;
+  }
+  .team-founders-text-col {
+    width: 58.3333333333%;
+    margin-left: 0;
+  }
+  .team-network {
+    padding-top: 80px;
+    padding-bottom: 100px;
+  }
+  .team-network-info-col {
+    width: 100%;
+  }
+  .team-community-text-col {
+    width: 58.3333333333%;
+  }
+  .team-community-list-col {
+    width: 33.3333333333%;
+    margin-left: 8.3333333333%;
+  }
+  .team-studio-title-col {
+    width: 37.5%;
+  }
+  .team-jobs-content-col {
+    width: 58.3333333333%;
+    margin-left: 4.1666666667%;
+  }
+  .team-jobs-careers-col {
+    width: 50%;
+  }
+  .team-jobs-freelance-col {
+    width: 42.8571428571%;
+    margin-left: 7.1428571429%;
+  }
+}
+
+/* Mobile breakpoint (<= 767px) */
+@media (max-width: 767px) {
+  .team-page .menu-button {
+    margin-right: -16px;
+  }
+  .team-page .intro-gradient-ruler {
+    display: none;
+  }
+  .team-intro-title {
+    font-size: max(12.5333333333vw, 47px);
+    text-align: center;
+  }
+  .team-intro-line--1,
+  .team-intro-line--2 {
+    margin-left: 0;
+  }
+  .team-intro-foot {
+    bottom: 25px;
+  }
+  .team-intro-baseline-col {
+    width: 50%;
+    margin-left: 0;
+  }
+  .team-intro-foot-text {
+    display: none;
+  }
+  .team-intro-scroll {
+    right: 3.65vw;
+    bottom: 25px;
+    margin-right: 0;
+  }
+  .team-h4 {
+    font-size: max(6.1333333333vw, 23px);
+  }
+  .team-text-lg {
+    font-size: max(4.5333333333vw, 17px);
+    line-height: 1.294;
+  }
+  .team-members {
+    margin-top: 60px;
+    margin-bottom: 60px;
+  }
+  .team-members-title-col {
+    width: 75%;
+  }
+  .team-title {
+    position: static;
+  }
+  .team-title-arrow {
+    width: 11.1111111111%;
+  }
+  .team-title-text {
+    width: 88.8888888889%;
+  }
+  .team-members-grid-col {
+    width: 83.3333333333%;
+    margin-left: 16.6666666667%;
+  }
+  .team-item,
+  .team-item.is-offset {
+    width: 100%;
+    margin-left: 0;
+    margin-top: 30px;
+  }
+  .team-item:first-child,
+  .team-item:nth-child(2) {
+    margin-top: 40px;
+  }
+  .team-item-info,
+  .team-item-title {
+    margin-top: 15px;
+  }
+  .team-weare {
+    padding-top: 60px;
+    padding-bottom: 60px;
+  }
+  .team-weare-title-col,
+  .team-weare-foot-col,
+  .team-col-founders-body,
+  .team-tokyo-img-col,
+  .team-london-img-col,
+  .team-network-circles-col,
+  .team-network-item,
+  .team-studio-title-col,
+  .team-studio-gallery-col,
+  .team-jobs-title-col,
+  .team-jobs-content-col,
+  .team-jobs-careers-col,
+  .team-jobs-freelance-col {
+    width: 100%;
+    margin-left: 0;
+  }
+  .team-weare-title {
+    font-size: 9.0666666667vw;
+    padding-bottom: 110px;
+  }
+  .team-weare-line--2,
+  .team-weare-line--3 {
+    text-align: left;
+  }
+  .team-weare-line img {
+    display: none;
+  }
+  .team-weare-mobile-img {
+    display: block;
+    position: absolute;
+    width: 80%;
+    bottom: 0;
+    right: 0;
+    aspect-ratio: 840 / 472;
+    overflow: hidden;
+    background-size: cover;
+    background-position: center;
+  }
+  .team-weare-foot {
+    padding-top: 40px;
+  }
+  .team-weare-baseline-col {
+    width: 66.6666666667%;
+  }
+  .team-weare-baseline {
+    margin-bottom: 25px;
+  }
+  .team-weare-copy-col {
+    width: 75%;
+    margin-left: 8.3333333333%;
+  }
+  .team-section {
+    margin: 60px 0;
+  }
+  .team-section-inner {
+    padding-top: 30px;
+  }
+  .team-section-title {
+    margin-bottom: 30px;
+  }
+  .team-section-bold {
+    margin-top: 20px;
+    margin-bottom: 40px;
+  }
+  .team-founders-names-col {
+    width: 50%;
+  }
+  .team-founders-text-col {
+    width: 91.6666666667%;
+    margin-left: 8.3333333333%;
+  }
+  .team-network {
+    padding-top: 60px;
+    padding-bottom: 60px;
+  }
+  .team-network-info {
+    margin-top: 40px;
+    padding-top: 0;
+  }
+  .team-network-item {
+    margin-top: 25px;
+  }
+  .team-network-link {
+    margin-top: 10px;
+  }
+  .team-community-text-col {
+    width: 83.3333333333%;
+  }
+  .team-community-list-col {
+    width: 91.6666666667%;
+    margin-left: 8.3333333333%;
+  }
+  .team-section-columns {
+    column-count: 2;
+  }
+  .team-contact-column {
+    margin-top: 50px;
+  }
+  .team-contact-column:first-child {
+    margin-top: 0;
+  }
+  .team-contact-circles {
+    display: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .team-page .team-circles-layer,
+  .team-page .footer-inner {
+    transform: none !important;
+  }
+  .team-page .team-weare-line {
+    opacity: 1;
+    transform: none;
+  }
+}

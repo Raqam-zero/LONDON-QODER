@@ -126,20 +126,16 @@ export default function ServicesCallUs({
             <div className="col services-callus-right">
               <div className="row">
                 <div className="col services-callus-right-inner">
-                  <a
+                  <Link
                     className="services-callus-team text tertiary-link"
-                    href="https://monopo.london/team"
-                    target="_blank"
-                    rel="noopener noreferrer"
+                    href="/team"
                   >
                     <span className="tertiary-link-label">{one.teamLabel}</span>
                     <span className="tertiary-link-icon services-tertiary-arrow-right" aria-hidden="true">→</span>
-                  </a>
-                  <a
+                  </Link>
+                  <Link
                     className="services-callus-img-link"
-                    href="https://monopo.london/team"
-                    target="_blank"
-                    rel="noopener noreferrer"
+                    href="/team"
                     aria-label={one.teamLabel}
                   >
                     <div
@@ -151,7 +147,7 @@ export default function ServicesCallUs({
                     >
                       <FadePhoto image={one.image} sizes="(max-width: 767px) 93vw, (max-width: 979px) 42vw, 25vw" />
                     </div>
-                  </a>
+                  </Link>
                   <span className="services-callus-credits small">{one.credits}</span>
                 </div>
               </div>

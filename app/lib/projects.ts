@@ -17,7 +17,7 @@ export const navigation = [
   { label: 'Home', href: '/' },
   { label: 'Work', href: '/work' },
   { label: 'Services', href: '/services' },
-  { label: 'Team', href: 'https://monopo.london/team' },
+  { label: 'Team', href: '/team' },
   { label: 'Contact', href: 'https://monopo.london/contact' },
   { label: 'Press & News', href: 'https://monopo.london/press' },
 ];
