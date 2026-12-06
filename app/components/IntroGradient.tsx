@@ -5,9 +5,24 @@ import type { ReactNode } from 'react';
 import { createStaticGradient } from '../lib/gradient';
 import type { GradientOptions } from '../lib/gradient';
 
-export default function IntroGradient({ options, className, ariaLabelledBy, children }: { options: GradientOptions; className?: string; ariaLabelledBy?: string; children: ReactNode }) {
+export default function IntroGradient({
+  options,
+  className,
+  ariaLabelledBy,
+  ruler = false,
+  children,
+}: {
+  options: GradientOptions;
+  className?: string;
+  ariaLabelledBy?: string;
+  ruler?: boolean;
+  children: ReactNode;
+}) {
   const sectionRef = useRef<HTMLElement>(null);
   const canvasRef = useRef<HTMLCanvasElement>(null);
+  const rulerRef = useRef<HTMLDivElement>(null);
+  const cursorYRef = useRef<HTMLDivElement>(null);
+  const cursorXRef = useRef<HTMLDivElement>(null);
 
   const {
     color1, color2, color3, color4,
@@ -29,6 +44,10 @@ export default function IntroGradient({ options, className, ariaLabelledBy, chil
     let inView = true;
     let width = Math.max(1, Math.round(section.offsetWidth));
     let height = Math.max(1, Math.round(section.offsetHeight));
+    let rulerHeight = rulerRef.current?.offsetHeight ?? 0;
+    let pointerX = 0.5;
+    let pointerY = 0.5;
+    let hasPointer = false;
     let force = 5;
     let seed = .18;
     let targetForce = force;
@@ -39,13 +58,17 @@ export default function IntroGradient({ options, className, ariaLabelledBy, chil
       if (touch || reduced.matches) return;
       const w = innerWidth || 1;
       const h = innerHeight || 1;
-      targetForce = 5 * (event.clientX / w);
-      targetSeed = 2 * (event.clientY / h) - 1;
+      pointerX = Math.max(0, Math.min(1, event.clientX / w));
+      pointerY = Math.max(0, Math.min(1, event.clientY / h));
+      hasPointer = true;
+      targetForce = 5 * pointerX;
+      targetSeed = 2 * pointerY - 1;
     };
 
     const resize = () => {
       width = Math.max(1, Math.round(section.offsetWidth));
       height = Math.max(1, Math.round(section.offsetHeight));
+      rulerHeight = rulerRef.current?.offsetHeight ?? 0;
       instance?.render(width, height, force, seed);
     };
 
@@ -55,6 +78,10 @@ export default function IntroGradient({ options, className, ariaLabelledBy, chil
         if (!touch && !reduced.matches) {
           force += (targetForce - force) * .1;
           seed += (targetSeed - seed) * .1;
+          if (ruler && rulerHeight > 0 && hasPointer) {
+            if (cursorYRef.current) cursorYRef.current.style.transform = `translateY(${Math.round(pointerY * rulerHeight * 100) / 100}px) translateZ(0)`;
+            if (cursorXRef.current) cursorXRef.current.style.transform = `translateY(${Math.round(pointerX * rulerHeight * 100) / 100}px) translateZ(0)`;
+          }
         }
         instance.render(width, height, force, seed);
       }
@@ -107,11 +134,33 @@ export default function IntroGradient({ options, className, ariaLabelledBy, chil
       instance?.destroy();
       instance = null;
     };
-  }, [color1, color2, color3, color4, colorSize, colorSpacing, colorRotation, colorSpread, offsetX, offsetY, displacement, initialSeed, posX, posY, zoom, spacing]);
+  }, [color1, color2, color3, color4, colorSize, colorSpacing, colorRotation, colorSpread, offsetX, offsetY, displacement, initialSeed, posX, posY, zoom, spacing, ruler]);
 
   return (
     <section ref={sectionRef} className={`intro-gradient${className ? ` ${className}` : ''}`} aria-labelledby={ariaLabelledBy}>
       <canvas ref={canvasRef} className="intro-gradient-canvas" aria-hidden="true" />
+      {ruler && (
+        <>
+          <div ref={rulerRef} className="intro-gradient-ruler" aria-hidden="true">
+            {[0, 1].map(cm => (
+              <div key={cm} className="intro-gradient-ruler-cm">
+                {Array.from({ length: 9 }, (_, mm) => <div key={mm} className="intro-gradient-ruler-mm" />)}
+              </div>
+            ))}
+            <div className="intro-gradient-ruler-cm" />
+            <div ref={cursorYRef} className="intro-gradient-ruler-cursor" />
+          </div>
+          <div className="intro-gradient-ruler intro-gradient-ruler--alt" aria-hidden="true">
+            {[0, 1].map(cm => (
+              <div key={cm} className="intro-gradient-ruler-cm">
+                {Array.from({ length: 9 }, (_, mm) => <div key={mm} className="intro-gradient-ruler-mm" />)}
+              </div>
+            ))}
+            <div className="intro-gradient-ruler-cm" />
+            <div ref={cursorXRef} className="intro-gradient-ruler-cursor" />
+          </div>
+        </>
+      )}
       {children}
     </section>
   );

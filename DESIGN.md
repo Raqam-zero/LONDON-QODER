@@ -541,3 +541,153 @@ Captured live against `https://monopo.london/work` and representative `/work/[sl
 - **Next.js 16.5 App Router contract**:
   - `app/work/[slug]/page.tsx`: Server Component using `generateStaticParams()` for all 35 slugs, `generateMetadata({ params }: { params: Promise<{ slug: string }> })`, async `params` resolution (`const { slug } = await params`), and `notFound()` for unknown slugs.
   - Reusable `<IntroGradient>` component powering `/work` hero, `/work/[slug]` intro, and `/work/[slug]` credits without shader duplication.
+
+# /services — deep extraction completed before component implementation
+
+## 19. `/services` reference evidence and provenance
+
+- **Live route audited**: `https://monopo.london/services` (Nuxt 2 static build + Prismic CMS payload `services/payload.js` + route chunk `3e738f3.js` + `lottie-web` chunk `c052d3a.js`).
+- **Captured local reference artifacts** (`.reference/services/`):
+  - `index.html` (`168,864` bytes), `inline.css` (`106,973` bytes), `clean-markup.pretty.html` (`1,111` lines).
+  - `payload.js` -> `payload.json` (100% of copy, gradient params, images, 9 client logos, 18 awards/press rows, contact details).
+  - Unpacked webpack modules in `.reference/services/modules/`: `mod-447.js` (`PixiImage`), `mod-450.js` (`CursorTrigger`), `mod-455.js` (`IntroGradient` + dual rulers), `mod-458.js` (`PixiColor`), `mod-464.js` (`CirclesLottie`), `mod-470.js` (`DefaultSlider`), `mod-476.js` (`AppearObject`), `mod-515.js` (`CitiesParallax`), `mod-558.css` (503-line `.c-Services` stylesheet), `mod-581.js` (`Services` Vue component).
+  - Live Headless Chrome CDP captures & DOM measurements (`scripts/capture-services-reference.mjs` -> `.reference/services/measurements.json` + 38 PNG screenshots):
+    - Desktop `1440×900` (non-touch): `scrollHeight = 13059px`, `overflowX = 0` (12 scroll stops + Yonex `CursorTrigger` hover + Recent Work card brush hover).
+    - Tablet `768×1024` (touch): `scrollHeight = 10530px`, `overflowX = 0` (12 scroll stops).
+    - Mobile `390×844` (touch): `scrollHeight = 10745px`, `overflowX = 0` (12 scroll stops).
+
+## 20. `/services` design tokens, fluid typography & grid
+
+- **Surfaces & Ink**:
+  - Page canvas: `#ffffff` (`.c-Services`), primary ink `#000000`, eyebrow & table borders `#7f7f7f`, muted contact copy `opacity: 0.4` (`.t-text--gray`).
+  - Hero WebGL gradient (`<monopo-gradient>`): `color1: "#f5e1a4"`, `color2: "#ee7f27"`, `color3: "#bc162a"`, `color4: "#231a1c"`, `colorSize: 0.58`, `colorSpacing: 0.52`, `colorRotation: -0.381592653589793`, `colorSpread: 4.52`, `colorOffset: [-0.7741174697875977, -0.20644775390624992]`, `displacement: 4.66`, `seed: -0.06`, `transformPosition: [-0.2816110610961914, -0.43914794921875]`, `zoom: 0.72`, `spacing: 4.27`.
+  - Alternating dark bands (`.c-Services-black`, `.c-Services-black--alt`): `#000000` background, `#ffffff` ink, `1px solid #ffffff` rules and dividers.
+  - Floating circular menu button: `#ffffff` disc (`55×55px`) with `#000000` bars (`mix-blend-mode: difference` on mobile `<= 767px`), blending invisibly on white sections and popping on black bands.
+- **Typography scale (Roobert, all weights from `app/layout.tsx`)**:
+  - Hero H1 (`.c-Services-intro-title.t-h1`): `max(5.9895833333vw, 47px)` desktop (`86.25px` @ 1440), `max(12.5333333333vw, 47px)` mobile (`48.88px` @ 390), `line-height: 1`, `font-weight: 400`, `margin-bottom: 30px`. Line 1 indented `margin-left: 10.416vw`.
+  - Intro statement & Cities marquee (`.t-h2`): `max(3.125vw, 25px)` desktop (`45px` @ 1440), `max(6.6666666667vw, 25px)` mobile (`26px` @ 390), `line-height: 1.087`, `font-weight: 400`.
+  - Section display titles (`.c-Services-section-title.t-h2`): uppercase, `font-size: 4.1666666667vw` (`60px` @ 1440, `32px` @ 768), `9.0666666667vw` mobile (`35.36px` @ 390), `line-height: 1.087`.
+  - Pillar numbers (`.c-Services-points-item-number`): `11.12vw` (`160.13px` @ 1440, `85.4px` @ 768), `24vw` mobile (`93.6px` @ 390), `font-weight: 800` (Roobert Bold), `line-height: 1`.
+  - Pillar labels (`.t-text--lg`): `max(0.9895833333vw, 17px)` (`17px` @ 1440), `line-height: 1.157` (`max(4.5333333333vw, 17px)` / `1.294` mobile), uppercase.
+  - Capability list & Recent Work titles (`.t-h4`): `max(1.8229166667vw, 23px)` (`26.25px` @ 1440), `max(6.1333333333vw, 23px)` mobile (`23.92px` @ 390), `line-height: 1.114`, uppercase.
+  - Client quotes (`.t-h5.t-h5--bold`): `max(1.5625vw, 18px)` (`22.5px` @ 1440), `max(4.8vw, 18px)` mobile (`18.72px` @ 390), `line-height: 1.16`, `font-weight: 600` (Roobert SemiBold).
+  - Body text (`.t-text`): `max(0.8333333333vw, 14px)` (`14px` @ 1440), `max(3.7333333333vw, 14px)` mobile (`14.56px` @ 390), `line-height: 1.4375`.
+  - Eyebrow / Justified baselines / Quote authors / Credits (`.t-text--sm`): `max(0.6770833333vw, 12px)` (`12px` @ 1440), `max(3.2vw, 12px)` mobile (`12.48px` @ 390), `line-height: 1.23`, uppercase.
+  - Awards rows (`.t-h6` + `.t-h6--spacing`): `max(0.6770833333vw, 12px)` desktop, `max(3.4666666667vw, 12px)` mobile, `font-weight: 800`, `letter-spacing: 0.15em` on date/type, `font-weight: 400` on project name; `↗` arrow `1.3020833333vw` (`18.75px` @ 1440), `6.6666666667vw` (`26px` @ 390), `line-height: 1`.
+- **24-column responsive grid & container**:
+  - Desktop (`>= 980px`): `.container { padding: 0 3.9vw }`, `.row { margin: 0 -0.54vw }`, `.col { padding: 0 0.54vw }`.
+  - Tablet (`<= 979px`): `.container { padding: 0 24px }`, `.row { margin: 0 -6px }`, `.col { padding: 0 6px }`.
+  - Mobile (`<= 767px`, 12-col system): `.container { padding: 0 3.65vw }`, `.row { margin: 0 -6px }`, `.col { padding: 0 6px }`.
+
+## 21. `/services` section-by-section structure (top to bottom)
+
+1. **Header (`Navigation compact`)**:
+   - Absolute over hero; logo left (`monopo | london`), `MENU | ||` compact toggle right (`MENU` text hidden `<= 979px`), expands inline header nav over hero or opens white slide-down panel (black slide-in on mobile) once scrolled past `50vh`.
+2. **Hero (`IntroGradient` with dual rulers, `height: var(--stage-height)`)**:
+   - Interactive procedural WebGL gradient canvas behind DOM.
+   - Dual vertical rulers (`.services-ruler` left `3.9vw`, `.services-ruler--alt` right `3.9vw`; hidden `<= 767px`): 2 cm groups × 9 mm ticks + closing cm tick (`306px` tall), white 5×6px triangle pointer tracking `pointerY` (left) and `pointerX` (right).
+   - Centered 2-line H1 with `WorkType` italicization: `We bu<i>i</i>ld` / `express<i>i</i>ve brands` (`margin-left: 10.416vw`).
+   - Baseline `[ Across branding, communications and digital. ]` in `4/24 offset-7/24` (`9/12` pinned `bottom: 25px` mobile), uppercase, `text-align: justify; text-align-last: justify`.
+   - Bottom-right scroll button (`/images/arrow-scroll.png`, `17×52.5px`, `bottom: 50px; right: 3.9vw; margin-right: 15px`, mobile `bottom: 25px; right: 3.65vw; margin-right: 0`), smoothly scrolls to `var(--stage-height)`.
+3. **Services Intro & 01 / 02 / 03 Capability Pillars (White section, `margin: 200px 0`, tablet `100px 0`, mobile `60px 0`, no top border)**:
+   - Left sticky eyebrow (`2/24`, tablet `24/24`, mobile `12/12`): `▸ SERVICES` (`position: sticky; top: 70px`).
+   - Right (`22/24`, mobile `12/12`):
+     - Statement (`14/22`, mobile `12/12`, `.t-h2`): *"We help brands be their most inspiring selves. Own their quirks - their edge - their culture. Help them be confidently attractive. At home, and abroad."*
+     - Black pill CTA (`margin-top: 45px`, `<Link href="/work">`): `DISCOVER ALL PROJECTS →`.
+     - 3-column capability grid (`.services-points`, `margin-top: 200px`, tablet `100px`, mobile `60px`):
+       - Col 1 (`6/22`, tablet `7/22`, mobile `12/12`): `01` / `BRANDING` -> Brand strategy, Visual identity, Copywriting, Creative Direction.
+       - Col 2 (`6/24 offset-2/24`, tablet `7/24 offset-1/24`, mobile `12/12`): `02` / `COMMUNICATIONS` -> Advertising, Print, Social media, Photography & Film, Art Direction, Retail, Assets production.
+       - Col 3 (`6/24 offset-2/24`, tablet `7/24 offset-1/24`, mobile `12/12`): `03` / `DIGITAL` -> Web design, Augmented reality, Digital experiences, Installations.
+       - Each column has a `1px` (`2px` mobile) vertical black left rule animated `scaleY(0 → 1)` via `AppearObject`, `padding-left: 20px`, `300px` (`120px` `<= 979px`) spacer between head and bottom-aligned `.t-h4` list.
+4. **Black Band #1 — Cities Parallax + Three "Call Us If" Chapters (`.services-black`, `padding: 100px 0`, tablet `80px 0`, mobile `60px 0`, `#000` bg, `#fff` ink)**:
+   - **Top Cities Parallax**: single-line `.t-h2` (`new york ↔ london ↔ tokyo ↔ ... ×3`), horizontal scroll-scrubbed parallax `translateX(-0.2 * (scroll - triggerTop)px)`.
+   - **Chapter 1 (`margin: 100px 0`, tablet `80px 0`, mobile `60px 0`, `border-top: 1px solid #fff`, `padding-top: 75px`, mobile `30px`)**:
+     - Eyebrow `▸ CALL US IF` (`2/24`) + title `YOU NEED A FRESH\n→ PERSPECT<i>I</i>VE` (`14/24`).
+     - Bottom-aligned row (`margin-top: 70px`, mobile `0`):
+       - Left (`6/24 offset-2/24`, tablet `10/24`, mobile `11/12`): justified `[ Uniting different perspectives, in and around the agency. ]` (`4/6`, mobile `10/11`, `margin-bottom: 100px`, mobile `25px`) + editorial paragraph.
+       - Right (`7/24 offset-7/24`, tablet `10/24 offset-4/24`, mobile `12/12`, `border-left: 1px solid #fff` desktop/tablet, centered): `MEET THE TEAM →` tertiary link (`https://monopo.london/team`, hidden mobile), arch-framed `team.jpg` (`792×1292`, aspect `163.13%`, `margin: 30px 0`), `MONOPO LONDON ©2021` (hidden mobile).
+   - **Chapter 2**:
+     - Eyebrow `▸ CALL US IF` + title `YOU WANT T<i>O</i> CAPTURE\n→ THE <i>I</i>MAG<i>I</i>NAT<i>I</i>ON`.
+     - Stretch row (`margin-top: 325px`, tablet `150px`, mobile `0`):
+       - Left (`6/24 offset-2/24`): justified `[ WE ARE DESIGN - DRIVEN ]` + two paragraphs.
+       - Right (`blockquote`, `7/24 offset-7/24`, tablet `10/24 offset-4/24`, mobile `10/12`, flex column `justify-content: space-between`): bold quote from Casey Yoneyama + top-bordered uppercase attribution (`3/7`, mobile `7/10`).
+     - Full-span showcase image (`20/24 offset-2/24`, tablet `24/24`, mobile `12/12`, `margin-top: 130px`, mobile `40px`): `yonex-showcase.jpg` (`2960×1665`, `16:9`) wrapped in `<Link href="/work/yonex-astrox-88sd-launch-campaign">` with masked `1.05` hover zoom + floating `10.4vw` white circular cursor (`VIEW / PROJECT / →`).
+   - **Chapter 3**:
+     - Eyebrow `▸ CALL US IF` + title `YOU ARE L<i>O</i><i>O</i>KING F<i>O</i>R A PARTNER RATHER THAN A SUPPL<i>I</i>ER`.
+     - Stretch row (`margin-top: 325px`, tablet `150px`, mobile `0`): justified `[ WORKING COLLABORATIVELY towards a shared goal. ]` + paragraph on left; Kristopher Gasteratos (CAS Founder & CD) quote + attribution on right.
+     - Full-span showcase image (`20/24 offset-2/24`, `margin-top: 130px`, mobile `40px`): `cas-showcase.jpg` (`2960×1666`, `16:9`, non-interactive).
+   - **Bottom Cities Parallax**: identical horizontal parallax strip closing the dark band.
+5. **Recent Work Showcase (White section, `padding: 170px 0`, tablet `100px 0`, mobile `60px 0`, `overflow: hidden`)**:
+   - Centered `20/24` wrapper (`24/24` tablet, `12/12` mobile).
+   - Header (`border-top: 1px solid #000`, `padding-top: 30px`, `margin-bottom: 60px`, mobile `30px`):
+     - Left (`14/20`, mobile `12/12`): `What we could do together` (`.t-text`) + `RECENT W<i>O</i>RK` (`.t-h2` uppercase).
+     - Right (`6/20`, hidden mobile): black pill `<Link href="/work">` `DISCOVER ALL PROJECTS →`.
+   - 3-card showcase (`filteredProjects = catalog.projects.slice(0, 3)` -> Yonex EZONE, Barbour x Wallace & Gromit, Yonex Astrox 99):
+     - Desktop/Tablet: 3 cards side-by-side (`6/20` each, `offset-1/20` on cards 2 & 3 -> `30%` width, `5%` gaps), `1200/1435` (`119.58%`) cover + circular 2D-canvas brush reveal (`use-brush`), `1px solid #000` info rule, triangle/dot categories, uppercase `WorkType` `.t-h4` titles.
+     - Mobile (`<= 767px`): drag/touch horizontal slider (`.services-works-slider`), cards `75%` (`9/12`) with `8.333%` (`1/12`) left spacing, pointer/touch swipe with `0.1` lerp clamping (`DefaultSlider`).
+6. **Black Band #2 — Clients ("Partnerships we value", `.services-black--alt`, `padding: 160px 0`, mobile `60px 0`)**:
+   - Eyebrow `▸ CLIENTS` (`2/24`) + title `PARTNERSH<i>I</i>PS WE VALUE` (`9/24`).
+   - Logo grid (`13/24 offset-9/24`, tablet `18/24 offset-6/24`, mobile `10/12 offset-2/12`, `margin-top: 100px`, mobile `45px`):
+     - Desktop/Tablet (`>= 768px`): `3`-column CSS grid (`grid-template-columns: repeat(3, auto)`, `justify-content: space-between`, `row-gap: 35px`), height `84px` (`58px` `<= 979px`), `1px` full-row white horizontal divider line after every 3rd logo (3 rows × 3 logos = 9 logos, 3 divider lines).
+     - Mobile (`<= 767px`): `2`-column CSS grid (`row-gap: 20px`), height `46px`, `1px` divider line after every 2nd logo (4 full rows + 1 single logo row).
+7. **Media — Awards & Recognition (White section, `margin: 200px 0`, tablet `100px 0`, mobile `60px 0`)**:
+   - Top `1px solid #000` rule, `padding-top: 75px` (mobile `30px`).
+   - Eyebrow `▸ MEDIA` (`2/24`) + title `AWARDS & REC<i>O</i>GNITI<i>O</i>N` (`9/24`).
+   - Body row (`margin-top: 140px`, mobile `60px`):
+     - Left (`4/24 offset-2/24`, tablet `4/24 offset-0`, mobile `8/12`): justified `[   STORIES    THAT                      SPREAD  ]`.
+     - Right (`13/24 offset-3/24`, tablet `18/24 offset-2/24`, mobile `12/12`): 18-row linked table (`border-top/bottom: 1px solid #7f7f7f`, bottom border removed mobile), each row `padding: 25px 0` (mobile `18px 0`), columns `2/13` formatted `Month YYYY` (`en-GB`, hidden mobile), `10/13` split `5/10` uppercase bold type + `5/10` regular name (stacked `12/12` mobile), `1/13` (`2/12` mobile) right-aligned `↗` arrow. Hover shifts inner `.row` `translateX(10px)` over `0.6s var(--ease)`.
+     - Centered black pill button (`margin-top: 60px`): `VISIT OUR PRESS PAGE →` (`https://monopo.london/press`).
+8. **Contact CTA Section (White section, `margin: 200px 0`, tablet `100px 0`, mobile `60px 0`)**:
+   - Top `1px solid #000` rule, `padding-top: 75px` (mobile `30px`).
+   - Eyebrow `▸ CONTACT` (`2/24`) + title `LET’S W<i>O</i>RK\n→ T<i>O</i>GETHER` (`9/24`).
+   - Right (`10/24 offset-1/24`, tablet `14/24`, mobile `12/12`):
+     - `CirclesLottie` (`circles-white.json`, `width: 23.22vw` centered, mobile `52vw; margin-top: 30px`, plays once via `IntersectionObserver` using `lottie-web` canvas renderer).
+     - Contact card (`margin-top: 60px`, mobile `30px`; `padding-top: 15px`; `border-top: 1px solid #7f7f7f`): flex `between` row with muted `.t-text` (`3/10`, mobile `12/12`) on left and bold `contact@monopo.london ↗` (`.t-link-secondary`, `5/10`, mobile `12/12`) on right (`flex-end`, mobile `flex-start; margin-top: 10px`).
+     - Black pill CTA (`margin-top: 45px`): `GO TO THE CONTACT PAGE →` (`https://monopo.london/contact`).
+9. **Shared Footer + Cookie Banner + Preloader**:
+   - Identical shared `<Footer>` (with scroll-reveal parallax on non-touch desktop), `<Navigation compact>`, cookie banner, and preloader; `navigation` in `app/lib/projects.ts` updated so `Services` links directly to `/services` (`aria-current="page"` highlighted across header & footer).
+
+## 22. Complete `/services` motion & interaction inventory
+
+| Element / interaction | Trigger | Exact parameters |
+|---|---|---|
+| Preloader dismissal | Fonts ready + mount | `opacity` & `visibility` `.6s cubic-bezier(.77,0,.175,1) .2s` |
+| Smooth wheel scroll | Non-touch wheel | Lenis `1.1.20`, `smoothWheel: !reducedMotion` |
+| Hero title entrance (`.services-intro-line`) | Page ready (`.is-ready`) | Line 0 `translateX(-2vw) → 0`, Line 1 `translateX(2vw) → 0`, `opacity 0 → 1`, `1.2s cubic-bezier(.165,.84,.44,1) .4s` |
+| Hero baseline entrance | Page ready (`.is-ready`) | `opacity 0 → 1`, `1.2s cubic-bezier(.165,.84,.44,1) .4s` |
+| Hero `IntroGradient` + dual rulers | `pointermove` over hero | `force = 5 * x/w`, `seed = 2 * y/h - 1`, `.1` lerp/frame; left ruler cursor `translateY(y * rulerH)`, right ruler cursor `translateY(x * rulerH)`, CSS `transform .8s var(--ease)` |
+| Scroll down arrow | Click | Smooth scroll to `stageHeight`, `0.6s`, quartic easeInOut |
+| Sticky `▸ SERVICES` eyebrow | Scroll through intro section | CSS `position: sticky; top: 70px` |
+| Pillar vertical rules (`AppearObject`) | Scroll reaches `offsetTop - 0.8 * winH` (`ratio: 0.2`, `once: true`) | `scaleY(0 → 1)` from `transform-origin: top`, `1.2s cubic-bezier(.25,.46,.45,.94)`, staggered delays `.1s`, `.2s`, `.3s` (immediate on touch / reduced motion) |
+| Cities marquee parallax (`CitiesParallax`) | Scroll while in `[offsetTop - winH, offsetTop + elH]` | `translateX(-0.2 * (scroll - triggerTop)px)` (`0` on reduced motion) |
+| Yonex showcase image hover + cursor | Non-touch `pointerenter` / `pointermove` / `pointerleave` | Image inner `scale(1 → 1.05)` `.6s cubic-bezier(.165,.84,.44,1)` masked inside overflow-hidden frame; `10.4vw` white circle cursor `VIEW / PROJECT / →`, `scale(0 → 1)` `.8s` in / `.3s` out, `.1` XY lerp |
+| Recent Work card circular brush reveal | Non-touch mouse hover | 2D canvas `destination-in` arc `r = 60 * smoothScale`, velocity scale `1 + max(|dx|,|dy|)/100`, `.1` lerp; `.6s` quartic fade out on leave |
+| Recent Work mobile slider (`DefaultSlider`) | Pointer/touch horizontal drag (`<= 767px`) | Drag threshold `10px`, touch multiplier `1.6`, lerp `0.1`, clamped `[-(contentW - containerW), 0]` (plus native horizontal scroll accessibility) |
+| Awards row hover | Hover | Inner `.row` `translateX(0 → 10px)`, `.6s cubic-bezier(.165,.84,.44,1)` |
+| `CirclesLottie` geometric animation | `IntersectionObserver` (`isIntersecting`) | `lottie-web` canvas renderer loading `/services/circles-white.json` (`896×449`, `60fps`, `109` frames), `loop: false`, `play()` in view, `pause()` out of view (static final frame under `prefers-reduced-motion`) |
+| Pill buttons (`t-btn-primary--black`) | Pointer hover (`hover:hover`) | Expanding `60px` circle `scale(4)` fill `#000`, text `#000 → #fff`, `.6s var(--ease)` |
+| Footer reveal parallax | Non-touch scroll | `translate3d(0, min(0, 0.5 * (scroll - footerTop + winH - innerH)), 0)` |
+
+## 23. `/services` local asset inventory & Next.js 16.5 contract
+
+- **Downloaded `/services`-specific local assets** (`scripts/download-services-assets.mjs` -> `.reference/services/asset-dimensions.json`, structured in `public/services/data.json`):
+  - `public/services/team.jpg` (`792×1292`, JPEG, `170 KB`, blurDataURL embedded)
+  - `public/services/yonex-showcase.jpg` (`2960×1665`, JPEG, `262 KB`, blurDataURL embedded)
+  - `public/services/cas-showcase.jpg` (`2960×1666`, JPEG, `665 KB`, blurDataURL embedded)
+  - `public/services/logos/yonex.png` (`296×168`, PNG) — display `148×84`
+  - `public/services/logos/musiversal.png` (`521×168`, PNG) — display `261×84`
+  - `public/services/logos/jfoodo.png` (`352×168`, PNG) — display `176×84`
+  - `public/services/logos/yamaha.png` (`334×168`, PNG) — display `167×84`
+  - `public/services/logos/cas.png` (`362×168`, PNG) — display `181×84`
+  - `public/services/logos/canada-goose.png` (`479×168`, PNG) — display `240×84`
+  - `public/services/logos/onefinestay.png` (`394×168`, PNG) — display `197×84`
+  - `public/services/logos/third.png` (`274×168`, PNG) — display `137×84`
+  - `public/services/logos/apeiron.png` (`394×168`, PNG) — display `197×84`
+  - `public/services/circles-white.json` (`896×449`, Lottie JSON, 60fps, 109 frames, 10 shape layers)
+- **Reused local assets**:
+  - `public/fonts/Roobert-*.woff2`, `public/images/monopo-logo.svg`, `public/images/arrow-scroll.png` (`34×105`), `public/images/footer-circles.svg` (`36×18`), `public/shaders/gradient.{vert,frag}`, and first 3 project cover + reveal images in `public/work/`.
+- **Next.js 16.5 implementation contract**:
+  - Route: `app/services/page.tsx` (Server Component exporting `metadata`) + `app/services/services.css` + modular client components (`Services.tsx`, `ServicesIntro.tsx`, `ServicesPoints.tsx`, `ServicesCallUs.tsx`, `ServicesWorks.tsx`, `ServicesClients.tsx`, `ServicesAwards.tsx`, `ServicesContact.tsx`, `CirclesLottie.tsx`).
+  - `IntroGradient.tsx` extended with optional `ruler?: boolean` prop for the dual left/right pointer-tracking vertical rulers on `/services` (zero breaking change to `/work` and `/work/[slug]`).
+  - `app/lib/projects.ts`: update `Services` nav link from `https://monopo.london/services` to `/services`.
+  - Use `next/image` with exact intrinsic `width`/`height` + `sizes` + `placeholder="blur"` for photos and `unoptimized` for static SVGs; use `preload` (Next.js 16.5) instead of deprecated `priority`.

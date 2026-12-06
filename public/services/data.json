@@ -1,0 +1,342 @@
+{
+  "metaTitle": "Services | monopo london | Branding, Digital design and Communications",
+  "metaDescription": "monopo london is a tokyo-born design-driven creative agency working accross branding, digital design and advertising.",
+  "hero": {
+    "lineOne": "We build",
+    "lineTwo": "expressive brands",
+    "baseline": "[ Across branding, communications and digital. ]",
+    "gradient": {
+      "color1": "#f5e1a4",
+      "color2": "#ee7f27",
+      "color3": "#bc162a",
+      "color4": "#231a1c",
+      "colorSize": 0.58,
+      "colorSpacing": 0.52,
+      "colorRotation": -0.381592653589793,
+      "colorSpread": 4.52,
+      "colorOffset": [
+        -0.7741174697875977,
+        -0.20644775390624992
+      ],
+      "displacement": 4.66,
+      "seed": -0.06,
+      "transformPosition": [
+        -0.2816110610961914,
+        -0.43914794921875
+      ],
+      "zoom": 0.72,
+      "spacing": 4.27
+    }
+  },
+  "intro": {
+    "text": [
+      "We help brands be their most inspiring selves. Own their quirks - their edge - their culture. Help them be confidently attractive. At home, and abroad."
+    ],
+    "ctaLabel": "Discover all projects",
+    "pillars": [
+      {
+        "number": "01",
+        "title": "Branding",
+        "items": [
+          "Brand strategy",
+          "Visual identity",
+          "Copywriting",
+          "Creative Direction"
+        ]
+      },
+      {
+        "number": "02",
+        "title": "Communications",
+        "items": [
+          "Advertising",
+          "Print",
+          "Social media",
+          "Photography & Film",
+          "Art Direction",
+          "Retail",
+          "Assets production"
+        ]
+      },
+      {
+        "number": "03",
+        "title": "Digital",
+        "items": [
+          "Web design",
+          "Augmented reality",
+          "Digital experiences",
+          "Installations"
+        ]
+      }
+    ]
+  },
+  "citiesText": "new york ↔ london ↔ tokyo ↔ new york ↔ london ↔ tokyo ↔ new york ↔ london ↔ tokyo ",
+  "callUs": {
+    "one": {
+      "title": "you need a fresh\n→ perspective",
+      "baseline": "[ Uniting different perspectives, in and around the agency. ]",
+      "paragraphs": [
+        "Born in Tokyo, growing up online, we have worked for over a decade to grow a diverse community of talent that we love to work with. What it means for you is that by definition, we’ll bring a different perspective. A view from a different place, a different discipline, a different angle. A crucial ingredient, we feel, to develop creative work that feels truly fresh."
+      ],
+      "teamLabel": "Meet the team",
+      "credits": "Monopo London ©2021",
+      "image": {
+        "src": "/services/team.jpg",
+        "width": 792,
+        "height": 1292,
+        "blurDataURL": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQEASABIAAD/4gHwSUNDX1BST0ZJTEUAAQEAAAHgbGNtcwQgAABtbnRyUkdCIFhZWiAH4gADABQACQAOAB1hY3NwTVNGVAAAAABzYXdzY3RybAAAAAAAAAAAAAAAAAAA9tYAAQAAAADTLWhhbmR56b9WWj4BtoMjhVVG90+qAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAApkZXNjAAAA/AAAACRjcHJ0AAABIAAAACJ3dHB0AAABRAAAABRjaGFkAAABWAAAACxyWFlaAAABhAAAABRnWFlaAAABmAAAABRiWFlaAAABrAAAABRyVFJDAAABwAAAACBnVFJDAAABwAAAACBiVFJDAAABwAAAACBtbHVjAAAAAAAAAAEAAAAMZW5VUwAAAAgAAAAcAHMAUgBHAEJtbHVjAAAAAAAAAAEAAAAMZW5VUwAAAAYAAAAcAEMAQwAwAABYWVogAAAAAAAA9tYAAQAAAADTLXNmMzIAAAAAAAEMPwAABd3///MmAAAHkAAA/ZL///uh///9ogAAA9wAAMBxWFlaIAAAAAAAAG+gAAA48gAAA49YWVogAAAAAAAAYpYAALeJAAAY2lhZWiAAAAAAAAAkoAAAD4UAALbEcGFyYQAAAAAAAwAAAAJmaQAA8qcAAA1ZAAAT0AAAClv/2wCEAAUGBgcJBwoLCwoNDg0ODRMSEBASEx0VFhUWFR0rGyAbGyAbKyYuJiMmLiZENjAwNkRPQj9CT19VVV94cnicnNIBBQYGBwkHCgsLCg0ODQ4NExIQEBITHRUWFRYVHSsbIBsbIBsrJi4mIyYuJkQ2MDA2RE9CP0JPX1VVX3hyeJyc0v/CABEIAAcABAMBIgACEQEDEQH/xAAnAAEBAAAAAAAAAAAAAAAAAAAABQEBAAAAAAAAAAAAAAAAAAAABP/aAAwDAQACEAMQAAAAoAzP/8QAHRAAAgEEAwAAAAAAAAAAAAAAAQIEABETIQMiMf/aAAgBAQABPwB50ocUfIkdjgS3TQUCwA15X//EABcRAAMBAAAAAAAAAAAAAAAAAAACElH/2gAIAQIBAT8AptP/xAAYEQACAwAAAAAAAAAAAAAAAAAAAQIRUv/aAAgBAwEBPwCo5R//2Q==",
+        "alt": "monopo london team"
+      }
+    },
+    "two": {
+      "title": "YOU WANT TO CAPTURE\n→ THE IMAGINATION",
+      "baseline": "[ WE ARE DESIGN - DRIVEN ]",
+      "paragraphs": [
+        "We approach problems visually. In a scroll-through world, we aim for instant visceral impact. Our work is designed to speak to the imagination of global audiences.",
+        "Design-driven work allows us to inject personality into every interaction. To bring character to an otherwise templated world. To challenge the codes of a category and establish the brand as a leader within it."
+      ],
+      "quote": [
+        "“We believe in visual ideas that travel globally and work instantly. monopo is able to boil down our innovation stories into striking visuals that resonate in any culture.”"
+      ],
+      "quoteAuthor": [
+        "Casey Yoneyama,\nbrand director at YONEX"
+      ],
+      "projectSlug": "yonex-astrox-88sd-launch-campaign",
+      "image": {
+        "src": "/services/yonex-showcase.jpg",
+        "width": 2960,
+        "height": 1665,
+        "blurDataURL": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQEASABIAAD/4gHwSUNDX1BST0ZJTEUAAQEAAAHgbGNtcwQgAABtbnRyUkdCIFhZWiAH4gADABQACQAOAB1hY3NwTVNGVAAAAABzYXdzY3RybAAAAAAAAAAAAAAAAAAA9tYAAQAAAADTLWhhbmR56b9WWj4BtoMjhVVG90+qAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAApkZXNjAAAA/AAAACRjcHJ0AAABIAAAACJ3dHB0AAABRAAAABRjaGFkAAABWAAAACxyWFlaAAABhAAAABRnWFlaAAABmAAAABRiWFlaAAABrAAAABRyVFJDAAABwAAAACBnVFJDAAABwAAAACBiVFJDAAABwAAAACBtbHVjAAAAAAAAAAEAAAAMZW5VUwAAAAgAAAAcAHMAUgBHAEJtbHVjAAAAAAAAAAEAAAAMZW5VUwAAAAYAAAAcAEMAQwAwAABYWVogAAAAAAAA9tYAAQAAAADTLXNmMzIAAAAAAAEMPwAABd3///MmAAAHkAAA/ZL///uh///9ogAAA9wAAMBxWFlaIAAAAAAAAG+gAAA48gAAA49YWVogAAAAAAAAYpYAALeJAAAY2lhZWiAAAAAAAAAkoAAAD4UAALbEcGFyYQAAAAAAAwAAAAJmaQAA8qcAAA1ZAAAT0AAAClv/2wCEAAUGBgcJBwoLCwoNDg0ODRMSEBASEx0VFhUWFR0rGyAbGyAbKyYuJiMmLiZENjAwNkRPQj9CT19VVV94cnicnNIBBQYGBwkHCgsLCg0ODQ4NExIQEBITHRUWFRYVHSsbIBsbIBsrJi4mIyYuJkQ2MDA2RE9CP0JPX1VVX3hyeJyc0v/CABEIAAIABAMBIgACEQEDEQH/xAAnAAEBAAAAAAAAAAAAAAAAAAAACAEBAAAAAAAAAAAAAAAAAAAAAf/aAAwDAQACEAMQAAAAqwJ//8QAGhAAAQUBAAAAAAAAAAAAAAAAAQADBDFzsf/aAAgBAQABPwCPbuh4F//EABYRAAMAAAAAAAAAAAAAAAAAAAABMf/aAAgBAgEBPwBQ/8QAFBEBAAAAAAAAAAAAAAAAAAAAAP/aAAgBAwEBPwB//9k=",
+        "alt": "Yonex Astrox 88 S/D campaign"
+      }
+    },
+    "three": {
+      "title": "You are looking for a partner rather than a supplier",
+      "baseline": "[ WORKING COLLABORATIVELY towards a shared goal. ]",
+      "paragraphs": [
+        "Working together means building a creative relationship that is collaborative rather than hostile. While we do a lot of making, we do even more listening. We don’t pretend to know everything about everything. So let’s work together, combine our strengths and welcome fresh perspectives."
+      ],
+      "quote": [
+        "“From the start, monopo has been a true partner to CAS. Happily sharing perspectives beyond the core of the project and helping us think more broadly about the brand.”"
+      ],
+      "quoteAuthor": [
+        "KRISTOPHER GASTERATOS\nCAS Founder & CD"
+      ],
+      "image": {
+        "src": "/services/cas-showcase.jpg",
+        "width": 2960,
+        "height": 1666,
+        "blurDataURL": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQEASABIAAD/4gHwSUNDX1BST0ZJTEUAAQEAAAHgbGNtcwQgAABtbnRyUkdCIFhZWiAH4gADABQACQAOAB1hY3NwTVNGVAAAAABzYXdzY3RybAAAAAAAAAAAAAAAAAAA9tYAAQAAAADTLWhhbmR56b9WWj4BtoMjhVVG90+qAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAApkZXNjAAAA/AAAACRjcHJ0AAABIAAAACJ3dHB0AAABRAAAABRjaGFkAAABWAAAACxyWFlaAAABhAAAABRnWFlaAAABmAAAABRiWFlaAAABrAAAABRyVFJDAAABwAAAACBnVFJDAAABwAAAACBiVFJDAAABwAAAACBtbHVjAAAAAAAAAAEAAAAMZW5VUwAAAAgAAAAcAHMAUgBHAEJtbHVjAAAAAAAAAAEAAAAMZW5VUwAAAAYAAAAcAEMAQwAwAABYWVogAAAAAAAA9tYAAQAAAADTLXNmMzIAAAAAAAEMPwAABd3///MmAAAHkAAA/ZL///uh///9ogAAA9wAAMBxWFlaIAAAAAAAAG+gAAA48gAAA49YWVogAAAAAAAAYpYAALeJAAAY2lhZWiAAAAAAAAAkoAAAD4UAALbEcGFyYQAAAAAAAwAAAAJmaQAA8qcAAA1ZAAAT0AAAClv/2wCEAAUGBgcJBwoLCwoNDg0ODRMSEBASEx0VFhUWFR0rGyAbGyAbKyYuJiMmLiZENjAwNkRPQj9CT19VVV94cnicnNIBBQYGBwkHCgsLCg0ODQ4NExIQEBITHRUWFRYVHSsbIBsbIBsrJi4mIyYuJkQ2MDA2RE9CP0JPX1VVX3hyeJyc0v/CABEIAAIABAMBIgACEQEDEQH/xAAnAAEBAAAAAAAAAAAAAAAAAAAABQEBAAAAAAAAAAAAAAAAAAAABf/aAAwDAQACEAMQAAAAsA9T/8QAGxABAAICAwAAAAAAAAAAAAAAAQIEAAMFETH/2gAIAQEAAT8ApcjelRqMrO5XRDtZq+Z//8QAFBEBAAAAAAAAAAAAAAAAAAAAAP/aAAgBAgEBPwB//8QAFhEBAQEAAAAAAAAAAAAAAAAAAQAx/9oACAEDAQE/ADC//9k=",
+        "alt": "Cellular Agriculture Society showcase"
+      }
+    }
+  },
+  "clients": {
+    "title": "Partnerships we value",
+    "logos": [
+      {
+        "slug": "yonex",
+        "name": "Yonex",
+        "src": "/services/logos/yonex.png",
+        "width": 296,
+        "height": 168,
+        "displayWidth": 148,
+        "displayHeight": 84
+      },
+      {
+        "slug": "musiversal",
+        "name": "Musiversal",
+        "src": "/services/logos/musiversal.png",
+        "width": 521,
+        "height": 168,
+        "displayWidth": 261,
+        "displayHeight": 84
+      },
+      {
+        "slug": "jfoodo",
+        "name": "JFOODO",
+        "src": "/services/logos/jfoodo.png",
+        "width": 352,
+        "height": 168,
+        "displayWidth": 176,
+        "displayHeight": 84
+      },
+      {
+        "slug": "yamaha",
+        "name": "Yamaha",
+        "src": "/services/logos/yamaha.png",
+        "width": 334,
+        "height": 168,
+        "displayWidth": 167,
+        "displayHeight": 84
+      },
+      {
+        "slug": "cas",
+        "name": "Cellular Agriculture Society",
+        "src": "/services/logos/cas.png",
+        "width": 362,
+        "height": 168,
+        "displayWidth": 181,
+        "displayHeight": 84
+      },
+      {
+        "slug": "canada-goose",
+        "name": "Canada Goose",
+        "src": "/services/logos/canada-goose.png",
+        "width": 479,
+        "height": 168,
+        "displayWidth": 240,
+        "displayHeight": 84
+      },
+      {
+        "slug": "onefinestay",
+        "name": "onefinestay",
+        "src": "/services/logos/onefinestay.png",
+        "width": 394,
+        "height": 168,
+        "displayWidth": 197,
+        "displayHeight": 84
+      },
+      {
+        "slug": "third",
+        "name": "Third",
+        "src": "/services/logos/third.png",
+        "width": 274,
+        "height": 168,
+        "displayWidth": 137,
+        "displayHeight": 84
+      },
+      {
+        "slug": "apeiron",
+        "name": "Apeiron",
+        "src": "/services/logos/apeiron.png",
+        "width": 394,
+        "height": 168,
+        "displayWidth": 197,
+        "displayHeight": 84
+      }
+    ]
+  },
+  "awards": {
+    "title": "Awards & recognition",
+    "baseline": "[   STORIES    THAT                      SPREAD  ]",
+    "items": [
+      {
+        "date": "2022-03-14",
+        "type": "Design Week - Article",
+        "name": "Arcsaber 11 visual identity",
+        "url": "https://www.designweek.co.uk/issues/14-20-march-2022/yonex/"
+      },
+      {
+        "date": "2022-03-07",
+        "type": "It's Nice That - Article",
+        "name": "Arcsaber 11 visual identity",
+        "url": "https://www.itsnicethat.com/news/monopo-london-yonex-arcsaber-11-identity-graphic-design-070322"
+      },
+      {
+        "date": "2021-10-29",
+        "type": "Awwwards - Site of the Day",
+        "name": "monopo.london portfolio",
+        "url": "https://www.awwwards.com/sites/monopo-london"
+      },
+      {
+        "date": "2021-09-30",
+        "type": "FWA - Site of the Day",
+        "name": "monopo.london portfolio",
+        "url": "https://thefwa.com/cases/monopo-london"
+      },
+      {
+        "date": "2021-10-12",
+        "type": "CSS Design Awards - Site of the Day",
+        "name": "monopo.london portfolio",
+        "url": "https://www.cssdesignawards.com/sites/monopo-london/39854/"
+      },
+      {
+        "date": "2021-07-04",
+        "type": "Awwwards - Site of the Day",
+        "name": "Third by Kenjiro",
+        "url": "https://www.awwwards.com/sites/third-by-kenjiro"
+      },
+      {
+        "date": "2021-07-01",
+        "type": "FWA - Site of the Day",
+        "name": "Third by Kenjiro",
+        "url": "https://thefwa.com/cases/third"
+      },
+      {
+        "date": "2021-04-08",
+        "type": "Awwwards - Honorable mention",
+        "name": "Smollan Space",
+        "url": "https://www.awwwards.com/sites/smollan-space"
+      },
+      {
+        "date": "2021-04-05",
+        "type": "Top interactive agencies",
+        "name": "Interview with Melanie hubert",
+        "url": "https://www.topinteractiveagencies.com/digital/agency/founders-ceos/melanie-hubert-crozet-monopo-london-its-important-that-everybody-feels-creatively-fulfilled/"
+      },
+      {
+        "date": "2021-04-28",
+        "type": "Abduzeedo",
+        "name": "Super Dan Origin",
+        "url": "https://abduzeedo.com/super-dan-origin-swipeable-graphic-novel-instagram-age"
+      },
+      {
+        "date": "2021-01-05",
+        "type": "Awwwards - Annual Awards 2020",
+        "name": "Agency of the year - nominee",
+        "url": "https://www.awwwards.com/"
+      },
+      {
+        "date": "2021-08-20",
+        "type": "CSS Design Awards Annual 2020",
+        "name": "Designer of the Year - nominee",
+        "url": "https://www.cssdesignawards.com/doty2020"
+      },
+      {
+        "date": "2020-12-15",
+        "type": "Communications Arts - Webpicks",
+        "name": "The Memories We Shared",
+        "url": "https://www.commarts.com/webpicks/the-memories-we-shared"
+      },
+      {
+        "date": "2020-11-06",
+        "type": "Awwwards - Honorable mention",
+        "name": "The Memories We Shared",
+        "url": "https://www.awwwards.com/sites/the-memories-we-shared"
+      },
+      {
+        "date": "2020-04-15",
+        "type": "Commucations Arts - Webpicks",
+        "name": "The Legend's Vision of Badminton",
+        "url": "https://www.commarts.com/webpicks/the-legends-vision-of-badminton"
+      },
+      {
+        "date": "2020-05-13",
+        "type": "CSS Design Awards - Site of the day",
+        "name": "The Legend's Vision",
+        "url": "https://www.cssdesignawards.com/sites/the-legends-vision/37099/"
+      },
+      {
+        "date": "2020-03-30",
+        "type": "Awwwards - Site of the Day",
+        "name": "Cellular Agriculture Society",
+        "url": "https://www.awwwards.com/sites/cellular-agriculture-society"
+      },
+      {
+        "date": "2020-04-03",
+        "type": "CSS Design Awards - Site of the Day",
+        "name": "Cellular Agriculture Society",
+        "url": "https://www.cssdesignawards.com/sites/cellular-agriculture-society/36836/"
+      }
+    ]
+  },
+  "contact": {
+    "title": "Let’s work\n→ together",
+    "text": [
+      "Feel free to reach out if you want to collaborate with us, or simply have a chat."
+    ],
+    "emailLabel": "contact@monopo.london",
+    "emailHref": "mailto:contact@monopo.london",
+    "ctaLabel": "GO TO THE CONTACT PAGE"
+  }
+}

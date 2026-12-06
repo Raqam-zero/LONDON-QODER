@@ -23,7 +23,7 @@ function Content({ overlay=false, compact=false, expanded=false, backHref, onNav
     <div className="col col-6 header-logo"><Link href="/" aria-label="monopo london home" onClick={onNavigate}><Image src="/images/monopo-logo.svg" width={158} height={27.81} alt="monopo london" unoptimized preload /></Link></div>
     <div className="col col-16 header-inner" inert={compact&&!expanded}><div className="header-grid">
       <nav className="header-nav" aria-label={overlay?'Expanded navigation':'Main navigation'}>{[navigation.slice(0,3),navigation.slice(3)].map((group,index)=><ul className="nav-list micro" key={index}>{group.map(item=><li key={item.label}><Link className={`nav-link${item.href===pathname?' is-current':''}`} aria-current={item.href===pathname?'page':undefined} href={item.href} onClick={onNavigate}>{item.label}</Link></li>)}</ul>)}</nav>
-      <div className="header-clocks"><Image className="mobile-clock-mark" src="/images/footer-circles.svg" width={36} height={18} alt="" unoptimized /><Clocks /></div>
+      <div className="header-clocks"><Image className="mobile-clock-mark" src="/images/footer-circles.svg" width={36} height={18} alt="" unoptimized loading="eager" /><Clocks /></div>
     </div></div>
     {compact&&<div className="col col-2 work-header-control"><button className="work-header-toggle micro" onClick={toggle} aria-label={expanded?'Close header menu':'Open header menu'} aria-expanded={expanded}><span>Menu</span><span className="menu-bars"><i/><i/><i/></span></button></div>}
   </div>{!overlay&&backHref&&<Link href={backHref} className="header-back tertiary-link small" inert={expanded}><span className="tertiary-link-icon header-back-arrow">←</span><span className="tertiary-link-label">BACK TO THE WORK LIST</span></Link>}</div>;
