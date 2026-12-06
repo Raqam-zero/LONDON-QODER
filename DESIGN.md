@@ -942,3 +942,45 @@ Extracted directly from `https://monopo.london/press` on 2026-12-06:
   - `app/press/page.tsx` + `app/press/press.css` + `app/components/Press.tsx`, `app/components/PressItem.tsx`, `app/components/PressSeries.tsx`.
   - `app/lib/projects.ts` updated so `Press & News` navigation link points to `/press`.
   - Uses `next/image` with exact intrinsic dimensions, `preload` for above-the-fold featured images, and `loading="eager"` on responsive/stacked series images so zero images report `naturalWidth === 0`.
+
+---
+
+## 39. `/policy` reference extraction (live HTML, bundle, Prismic payload & Chrome CDP)
+
+Extracted directly from `https://monopo.london/policy` on 2026-12-06:
+- **Production bundle & payload**:
+  - Route chunk `4a6a338.js` (`Policy` page `mod-578.js`, `IntroGradient` `mod-455.js`, plus CSS modules `mod-547.css` and `mod-461.css`) and `policy/payload.js` (`cookie_policy` Prismic document with 25 rich-text blocks).
+- **Live Chrome CDP measurements (`scripts/capture-policy-reference.mjs`)**:
+  - **Desktop (`1440×900`, non-touch)**: `scrollHeight = 6189px` (`5413px` main + `776px` footer), `overflowX = 0`, H1 `86.25px / 80.56px`, H3 `26.25px / 29.24px`, H4 `22.5px / 26.1px` bold uppercase, P `26.25px / 35px`.
+  - **Tablet (`768×1024`, touch)**: `scrollHeight = 6873px`, `overflowX = 0`, H1 `47px`, H3 `23px`, H4 `18px`, P `23px / 30.67px`.
+  - **Mobile (`390×844`, touch)**: `scrollHeight = 6897px`, `overflowX = 0`, H1 `48.88px`, H3 `23.92px`, H4 `18.72px`, P `18px / 24px`.
+
+## 40. `/policy` design tokens, layout & typography
+
+- **Theme**: Full dark `#000000` canvas with `#ffffff` ink throughout (Header, IntroGradient Hero, Rich Text Policy Body, Footer).
+- **WebGL Hero Gradient (`IntroGradient`, `ruler={false}`)**:
+  - Uses the warm `#CF0F02` / `#FFBB4D` / `#65D7E1` / `#017FF7` shader preset (`colorSize: 0.75`, `colorSpacing: 0.52`, `colorRotation: -0.381592653589793`, `colorSpread: 4.52`, `displacement: 4.66`, `seed: -0.06`, `zoom: 0.72`, `spacing: 4.27`) with pointer-reactive force/seed warping on non-touch devices.
+- **24-column / 18-column / 12-column Grid**:
+  - Hero & content column span `col-18 start-2` (`18/24` starting at column 2 on desktop/tablet, `12/12` full width on mobile `<= 767px`).
+  - Subtitle sits inside a nested `grid-18` (`col-14` desktop/tablet, `col-sm-12` mobile) beneath a `1px solid #fff` hairline rule (`margin-top: 135px; padding-top: 40px`; mobile `margin-top: 75px`).
+- **Typography scale (Roobert)**:
+  - H1: `max(5.9895833333vw, 47px)` desktop, `max(12.5333333333vw, 47px)` mobile, `line-height: 0.934`.
+  - Subtitle H2: `max(3.125vw, 25px)` desktop, `max(6.6666666667vw, 25px)` mobile, `line-height: 1.087`.
+  - Policy H3 (`PRIVACY POLICY FOR MONOPO LONDON`): `max(1.8229166667vw, 23px)` desktop, `max(6.1333333333vw, 23px)` mobile, `line-height: 1.114`, uppercase, `border-bottom: 1px solid #fff; padding-bottom: 24px; margin-top: 80px`.
+  - Policy H4 (`WHAT ARE COOKIES`, `CONSENT`, etc.): `max(1.5625vw, 18px)` desktop, `max(4.8vw, 18px)` mobile, `line-height: 1.16`, `font-weight: 700`, uppercase, `margin-top: 50px` (`0` on `:first-child`).
+  - Policy P: inherits `max(1.8229166667vw, 23px)` desktop/tablet (`18px` mobile), `line-height: 1.3333333333`, `text-transform: none`, `margin-top: 50px`, preserving Prismic `\n` line breaks as `<br />`.
+  - Links (`contact@monopo.london →`): `font-weight: 400; text-decoration: underline` (`none` on hover).
+
+## 41. `/policy` section-by-section structure & motion inventory
+
+1. **Header (`Navigation compact` dark variant)**: White logo + `MENU | ||` toggle.
+2. **Hero (`IntroGradient`, `ruler={false}`)**: Pointer-reactive WebGL gradient backdrop, `COOKIE POLICY FOR MONOPO LONDON` H1, hairline rule, and `This is the Cookie Policy for monopo london, accessible from monopo.london` H2 subtitle.
+3. **Policy Rich Text Body (`.policy-content`)**: 25 structured blocks covering Cookie Policy (`What Are Cookies`, `How We Use Cookies`, `Disabling Cookies`, `Forms related cookies`, `More Information`, `mailto:contact@monopo.london`) and Privacy Policy (`Privacy Policy for MONOPO LONDON`, `Consent`, `Cookies and Web Beacons`, `Advertising Partners Privacy Policies`, `GDPR Data Protection Rights`).
+4. **Shared Footer + Cookie Banner + Preloader** (with Footer `Privacy policy` link updated to internal `/policy` route and `aria-current="page"`).
+
+## 42. `/policy` local asset inventory & Next.js 16.5 contract
+
+- **Local assets**: Zero external image dependencies; uses structured `public/policy/data.json` + existing shared WebGL shader (`app/lib/gradient.ts`) and `IntroGradient` component.
+- **Next.js 16.5 contract**:
+  - `app/policy/page.tsx` + `app/policy/policy.css` + `app/components/Policy.tsx`.
+  - `app/components/Footer.tsx` updated so `Privacy policy` routes internally to `/policy`.

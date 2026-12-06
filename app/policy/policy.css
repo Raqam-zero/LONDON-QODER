@@ -1,0 +1,199 @@
+/* /policy page styles — extracted from monopo.london/policy */
+
+.policy-page {
+  background: #000;
+  color: #fff;
+}
+
+.policy-page .site-header,
+.policy-page .footer,
+.policy-page .cookie-banner,
+.policy-page .preloader {
+  color: #fff;
+}
+
+.policy-root {
+  position: relative;
+  background: #000;
+}
+
+/* Grid primitives */
+.policy-grid-24 {
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(24, 1fr);
+  gap: 30px;
+}
+
+.policy-grid-18 {
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(18, 1fr);
+  gap: 30px;
+}
+
+.policy-col-18 {
+  grid-column: auto / span 18;
+}
+
+.policy-col-14 {
+  grid-column: auto / span 14;
+}
+
+.policy-start-2 {
+  grid-column-start: 2;
+}
+
+/* Hero IntroGradient */
+.policy-intro {
+  padding-top: 180px;
+  padding-bottom: 65px;
+  background: #000;
+  color: #fff;
+}
+
+.policy-intro-inner {
+  position: relative;
+  z-index: 1;
+}
+
+.policy-h1 {
+  display: block;
+  margin: 0;
+  min-height: 0;
+  font-family: var(--font-roobert), Helvetica, Roboto, Arial, sans-serif;
+  font-size: max(5.9895833333vw, 47px);
+  line-height: 0.934;
+  font-weight: 400;
+}
+
+.policy-h2 {
+  display: block;
+  margin: 0;
+  min-height: 0;
+  font-family: var(--font-roobert), Helvetica, Roboto, Arial, sans-serif;
+  font-size: max(3.125vw, 25px);
+  line-height: 1.087;
+  font-weight: 400;
+}
+
+.policy-intro-subtitle {
+  margin-top: 135px;
+  padding-top: 40px;
+  border-top: 1px solid #fff;
+}
+
+/* Rich Text Policy Body */
+.policy-content {
+  padding-top: 50px;
+  padding-bottom: 100px;
+}
+
+.policy-wysiwyg {
+  font-family: var(--font-roobert), Helvetica, Roboto, Arial, sans-serif;
+  font-size: max(1.8229166667vw, 23px);
+  line-height: 1.114;
+  font-weight: 400;
+  text-transform: uppercase;
+}
+
+.policy-wysiwyg h3 {
+  display: block;
+  margin: 80px 0 0;
+  font-family: var(--font-roobert), Helvetica, Roboto, Arial, sans-serif;
+  font-size: max(1.8229166667vw, 23px);
+  line-height: 1.114;
+  font-weight: 400;
+  text-transform: uppercase;
+  border-bottom: 1px solid currentColor;
+  padding-bottom: 24px;
+}
+
+.policy-wysiwyg h3:first-child {
+  margin-top: 0;
+}
+
+.policy-wysiwyg h4 {
+  display: block;
+  margin: 50px 0 0;
+  font-family: var(--font-roobert), Helvetica, Roboto, Arial, sans-serif;
+  font-size: max(1.5625vw, 18px);
+  line-height: 1.16;
+  font-weight: 700;
+}
+
+.policy-wysiwyg p {
+  margin: 50px 0 0;
+  font-style: normal;
+  font-weight: 400;
+  text-transform: none;
+  line-height: 1.3333333333;
+}
+
+.policy-wysiwyg h4:first-child,
+.policy-wysiwyg p:first-child {
+  margin-top: 0;
+}
+
+.policy-wysiwyg a {
+  color: inherit;
+  font-weight: 400;
+  text-decoration: underline;
+  outline: 0;
+}
+
+.policy-wysiwyg a:hover {
+  text-decoration: none;
+}
+
+/* Mobile breakpoint <= 767px */
+@media only screen and (max-width: 767px) {
+  .policy-grid-24,
+  .policy-grid-18 {
+    grid-template-columns: repeat(12, 1fr);
+    gap: 6px;
+  }
+
+  .policy-col-sm-12 {
+    grid-column: auto / span 12;
+  }
+
+  .policy-start-2 {
+    grid-column-start: auto;
+  }
+
+  .policy-intro {
+    padding-top: 100px;
+    padding-bottom: 50px;
+  }
+
+  .policy-h1 {
+    font-size: max(12.5333333333vw, 47px);
+  }
+
+  .policy-h2 {
+    font-size: max(6.6666666667vw, 25px);
+  }
+
+  .policy-intro-subtitle {
+    margin-top: 75px;
+  }
+
+  .policy-wysiwyg {
+    font-size: max(6.1333333333vw, 23px);
+    letter-spacing: normal;
+  }
+
+  .policy-wysiwyg h3 {
+    font-size: max(6.1333333333vw, 23px);
+    letter-spacing: normal;
+  }
+
+  .policy-wysiwyg h4 {
+    font-size: max(4.8vw, 18px);
+  }
+
+  .policy-wysiwyg p {
+    font-size: 18px;
+  }
+}
