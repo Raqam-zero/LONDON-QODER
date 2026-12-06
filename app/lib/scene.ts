@@ -156,7 +156,7 @@ export async function createScene(root: HTMLElement, gradientCanvas: HTMLCanvasE
       if(bulge) bulge.uniforms.strength=bulgeStrength;
       imageStage.visible=scroll>0&&scroll<5*height;
     }
-    if(footerInner&&!touch&&!reduced){const footerTop=5*height;const footerHeight=footerInner.offsetHeight;footerInner.style.transform=`translateY(${.5*(scroll-footerTop+innerHeight-footerHeight)}px)`;}
+    if(footerInner&&!touch&&!reduced){const footerTop=5*height;const footerHeight=footerInner.offsetHeight;footerInner.style.transform=`translate3d(0,${Math.min(0,.5*(scroll-footerTop+innerHeight-footerHeight))}px,0)`;}
     if(cursor) cursor.style.transform=`translate(${pointer.x}px,${pointer.y}px)`;
     app?.renderer.render(app.stage);
     frame=requestAnimationFrame(render);

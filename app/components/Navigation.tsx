@@ -17,7 +17,7 @@ function Clocks() {
   return <ul className="clock-list micro">{times.map((time,index)=><li key={index}><Link className={`nav-link${index===0?' is-current':''}`} href={['/','https://monopo.co.jp/','https://monopo.nyc/'][index]} aria-label={`${['London','Tokyo','New York'][index]}: ${time}`}>{time}</Link></li>)}</ul>;
 }
 
-function Content({ overlay=false, compact=false, expanded=false, onNavigate, toggle }: { overlay?: boolean; compact?: boolean; expanded?: boolean; onNavigate?: () => void; toggle?: () => void }) {
+function Content({ overlay=false, compact=false, expanded=false, backHref, onNavigate, toggle }: { overlay?: boolean; compact?: boolean; expanded?: boolean; backHref?: string; onNavigate?: () => void; toggle?: () => void }) {
   const pathname=usePathname();
   return <div className={`header-content container${overlay?' is-overlay':''}`}><div className="row">
     <div className="col col-6 header-logo"><Link href="/" aria-label="monopo london home" onClick={onNavigate}><Image src="/images/monopo-logo.svg" width={158} height={27.81} alt="monopo london" unoptimized preload /></Link></div>
@@ -26,14 +26,14 @@ function Content({ overlay=false, compact=false, expanded=false, onNavigate, tog
       <div className="header-clocks"><Image className="mobile-clock-mark" src="/images/footer-circles.svg" width={36} height={18} alt="" unoptimized /><Clocks /></div>
     </div></div>
     {compact&&<div className="col col-2 work-header-control"><button className="work-header-toggle micro" onClick={toggle} aria-label={expanded?'Close header menu':'Open header menu'} aria-expanded={expanded}><span>Menu</span><span className="menu-bars"><i/><i/><i/></span></button></div>}
-  </div></div>;
+  </div>{!overlay&&backHref&&<Link href={backHref} className="header-back tertiary-link small" inert={expanded}><span className="tertiary-link-icon header-back-arrow">←</span><span className="tertiary-link-label">BACK TO THE WORK LIST</span></Link>}</div>;
 }
 
-export default function Navigation({ open, visible, toggle, close, compact=false }: { open: boolean; visible: boolean; toggle: () => void; close: () => void; compact?: boolean }) {
+export default function Navigation({ open, visible, toggle, close, compact=false, backHref }: { open: boolean; visible: boolean; toggle: () => void; close: () => void; compact?: boolean; backHref?: string }) {
   const inlineOpen=compact&&open&&!visible;
   const overlayOpen=open&&!inlineOpen;
   return <>
-    <header className={`site-header${compact?' is-compact':''}${inlineOpen?' is-expanded':''}`}><Content compact={compact} expanded={inlineOpen} toggle={toggle} onNavigate={close} /></header>
+    <header className={`site-header${compact?' is-compact':''}${inlineOpen?' is-expanded':''}`}><Content compact={compact} expanded={inlineOpen} backHref={backHref} toggle={toggle} onNavigate={close} /></header>
     <div className={`navigation${visible?' is-visible':''}${overlayOpen?' is-open':''}`}>
       <button className="menu-backdrop" aria-label="Close navigation" onClick={close} tabIndex={-1} />
       <div className="menu-panel" id="site-navigation" role="dialog" aria-label="Navigation menu" aria-modal={overlayOpen} inert={!overlayOpen}><Content overlay onNavigate={close} /></div>

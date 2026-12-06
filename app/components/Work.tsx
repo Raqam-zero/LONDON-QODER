@@ -42,7 +42,8 @@ export default function Work() {
         element.querySelectorAll<HTMLElement>('.work-catalog .work-card:nth-child(even) .work-card-inner').forEach(card=>{card.style.transform=`translate3d(0,${-.1*instance.animatedScroll}px,0)`;});
         const footer=element.querySelector<HTMLElement>('.footer')!;
         const inner=element.querySelector<HTMLElement>('.footer-inner')!;
-        inner.style.transform=`translateY(${.5*(instance.animatedScroll-footer.offsetTop+innerHeight-inner.offsetHeight)}px)`;
+        const y=Math.min(0,.5*(instance.animatedScroll-footer.offsetTop+innerHeight-inner.offsetHeight));
+        inner.style.transform=`translate3d(0,${Math.round(y*100)/100}px,0)`;
       }
     };
     const resize=()=>{
@@ -54,6 +55,8 @@ export default function Work() {
       if(reduced.matches) element.querySelectorAll<HTMLElement>('.work-card-inner,.footer-inner').forEach(card=>card.style.removeProperty('transform'));
       onScroll();
     };
+    const bodyObserver=new ResizeObserver(()=>{instance.resize();onScroll();});
+    bodyObserver.observe(document.body);
     instance.on('scroll',onScroll);
     window.addEventListener('scroll',onScroll,{passive:true});window.addEventListener('resize',resize);reduced.addEventListener('change',motionChange);
     let frame=0;
@@ -63,7 +66,7 @@ export default function Work() {
       if(cancelled) return;
       element.classList.add('is-ready');setReady(true);setCookies(localStorage.getItem('monopo-cookie-accepted')!=='yes');onScroll();
     });
-    return()=>{cancelled=true;cancelAnimationFrame(frame);instance.destroy();lenis.current=null;window.removeEventListener('scroll',onScroll);window.removeEventListener('resize',resize);reduced.removeEventListener('change',motionChange);if(filterTimer.current)clearTimeout(filterTimer.current);};
+    return()=>{cancelled=true;cancelAnimationFrame(frame);bodyObserver.disconnect();instance.destroy();lenis.current=null;window.removeEventListener('scroll',onScroll);window.removeEventListener('resize',resize);reduced.removeEventListener('change',motionChange);if(filterTimer.current)clearTimeout(filterTimer.current);};
   },[]);
   useEffect(()=>{
     if(!menuOpen) return;

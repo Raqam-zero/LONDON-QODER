@@ -447,3 +447,97 @@ Evidence: `.reference/work/rebuild/browser-report.json` and responsive state scr
 - A pre-existing homepage initialization failure was isolated to `document.fonts.load()` requesting the entire next/font stack, including unavailable local fallback faces. `app/lib/scene.ts` now explicitly loads the actual first Roobert/Japanese family; existing fallback styling and canvas architecture are unchanged.
 - Homepage regression screenshots have0 overflow, all images loaded, zero runtime errors/warnings/network failures, and passing navigation/cookie/scroll/keyboard interactions. **Its full regression command is not green**: desktop hover-cursor and canvas-resize assertions fail because this sandbox Chromium reports WebGL disabled and no GL renderer. Direct WebGL2 probes and browser `SystemInfo.getInfo` confirmed the limitation; the existing static fallback renders. GPU-dependent homepage rendering still requires validation in a WebGL-capable browser. The `/work` circular reveal uses Canvas2D and was independently verified.
 - No external Preview, deployment or merge has been verified. A source archive was delivered separately. The user subsequently requested GitHub publication; the authorized destination is `mahmoudkhamisdev/london-qoder`, branch `qoder/general-session-r8kg5p`, not `main`.
+
+
+---
+
+# /work/[slug] + Live WebGL Re-Audit of /work & Footer
+
+## 14. Live WebGL re-audit of `/work` and shared `Footer` (2026-12-06)
+
+Captured live against `https://monopo.london/work` and representative `/work/[slug]` pages using real Windows Chrome Headless CDP with WebGL2 enabled (`scripts/capture-slug-reference.mjs`), stored in `.reference/live-audit/` (`work-audit.json`, `footer-audit.json`, `slug-measurements.json`, and 24 Desktop `1440×900` / Tablet `768×1024` / Mobile `390×844` screenshots).
+
+### Discrepancies identified and scheduled for correction
+
+1. **`/work` Hero `IntroGradient` (major mismatch in prior non-WebGL capture)**:
+   - Prior Linux sandbox Chromium had WebGL disabled, causing `<monopo-gradient>` to appear pure black (`DESIGN.md` §8). In real WebGL Chrome (`work-desktop-hero.png`, `work-audit.json`), `<monopo-gradient>` renders a `1440×585` procedural WebGL canvas inside `.c-Works-intro` (`color1="#CF0F02"`, `color2="#FFBB4D"`, `color3="#65D7E1"`, `color4="#017FF7"`, `colorSize=0.75`, `colorSpacing=0.52`, `colorRotation=-0.381592653589793`, `colorSpread=4.52`, `colorOffset=[-0.7741174697875977, -0.20644775390624992]`, `transformPosition=[-0.2816110610961914, -0.43914794921875]`, `zoom=0.72`, `spacing=4.27`, initial `displacement=5`, `seed=0.18`, pointer-reactive lerp `.1/frame`).
+2. **`/work` Sidebar Filter Ruler height & tick alignment**:
+   - Production `.c-Works-filters-ruler` renders 7 `.c-Works-filters-ruler-cm` groups of 4 `.c-Works-filters-ruler-mm` ticks (`8px` spacing, first `7px`) plus a closing `.c-Works-filters-ruler-cm`, measuring `260px` tall (`y: 735..995` inside `272px` filter list `735..1007`). The prior CSS `repeating-linear-gradient` overshot `ILLUSTRATION`; replacing it with exact DOM ticks matches production `260px` geometry.
+3. **`/work` and `/` Project Card Destinations**:
+   - `WorkCard` (catalogue + collections) and homepage `ProjectShowcase` previously linked externally to `https://monopo.london/work/<uid>`. All 35 slugs now resolve locally via Next.js `<Link href="/work/<uid>">`.
+4. **Shared `Footer` issues**:
+   - **Heading `v-italic` (`WorkType`)**: Production `<h4 class="c-Footer-title t-h2" v-italic>` italicizes `o` in `WOULD`, `LOVE`, `TO`, `FROM` (`We w<i>o</i>uld l<i>o</i>ve t<i>o</i>&nbsp;hear fr<i>o</i>m you.`), whereas `Footer.tsx` rendered unitalicized text.
+   - **External tertiary links (`↗ MONOPO TKY`, `↗ MONOPO NYC`, `↗ POWERED BY TOKYO`)**: In `footer-audit.json` (`1440px`), `.t-link-tertiary` is `inline-flex` (`align-items: center`), `.t-link-tertiary-icon` (`↗`) is `#7f7f7f` at `max(0.8854166667vw, 16px)` (`16px` tall, `9.58px` wide) with `margin-right: 5px` (`icon x=951.58`, `label x=966.16`), and `.t-link-tertiary-label` is `#ffffff` on **all** pages (previously gray `#7f7f7f` on `/` and missing the `5px` gap, `16px` icon scale, and `.6s` hover shift + underline reveal).
+   - **`.footer-top` (`TOP ↑`)**: Production `.c-Footer-top` uses `display: flex; align-items: center; justify-content: center` inside the `65×65` ring (`white-space: nowrap` prevents wrapping on narrow viewports).
+   - **Global mobile `.text` size**: `.t-text` at `≤767px` is `max(3.7333333333vw, 14px)` globally (`inline.pretty.css:1059`), previously scoped only to `.work-page .text`.
+   - **Footer scroll parallax clamping & `ResizeObserver`**: Observe `document.body` resize so dynamic slice/image heights keep `Lenis` and footer parallax synchronized, clamping at `0px` at max scroll.
+
+## 15. `/work/[slug]` reference evidence and tokens
+
+- **Sources**: `.reference/work-slug/{yonex-ezone-espresso-brown,onitsuka-tiger-finish-line-cafe,ghost-messaging-app-brand-identity,1337-world-building,lin-dan-x-yonex-the-memories-we-shared}.html`, embedded stylesheet `.reference/work-slug/inline.pretty.css`, route bundle `_nuxt/d3ebf4f.js` (`d3ebf4f.pretty.js`), shared bundle `_nuxt/aaa3fb1.pretty.js`, and full 35-project Nuxt/Prismic state `.reference/work/state.js`.
+- **Tokens**: Inherits global Roobert / Noto Sans CJK JP font faces, fluid `max(vw, px)` scale, 24-column desktop/tablet & 12-column mobile grid, and `cubic-bezier(.165,.84,.44,1)` / `cubic-bezier(.77,0,.175,1)` easings from §1.
+- **Case-study specific tokens**:
+  - Page surface `.c-Project`: `#ffffff`, text `#000000`.
+  - Per-project accent `document.color || '#FFFFFF'`: applied to Intro metadata headings (`CLIENT`, `ROLE`, `DELIVERABLES`, `DATE`, `RECOGNITIONS`), numbered text-slice `<h2>` subtitle (`/01 CHALLENGE`, while `/01` index itself stays `#000000` weight `400`), audio player icon (`mix-blend-mode: difference`), and `CREDITS` label.
+  - Per-project `monopo-gradient`: parsed per slug from `document.gradient` (`color1..4`, `colorsize`, `colorspacing`, `colorrotation`, `colorspread`, `coloroffset`, `displacement`, `seed`, `position`, `zoom`, `spacing || 5`), rendered in **both** `.c-Project-intro` and `.c-Project-credits` (`ruler: false`).
+  - Type additions: `.t-h5--bold` (`font-weight: 600` on subintro, text-slice `h3`, credits `The team` / `Partners`); `.t-wysiwyg p + p` (`margin-top: 24px`), `strong` (`font-weight: 800`), `a` (`font-weight: 800`, hover underline); `.t-btn-primary--black.t-btn-primary--inverse` (`color: #000`, `border: 1px solid #000`, `padding: 14px 24px 13px 14px`, `:before` `#000`, hover text `#fff`).
+
+## 16. `/work/[slug]` top-to-bottom section structure
+
+1. **Header (`Navigation` compact + back link)**:
+   - Absolute top header (`35px` desktop/tablet, `20px` mobile) with white `monopo | london` logo (`6/24`), expandable inline nav/clocks (`16/24`), inline `MENU` toggle (`2/24`), plus centered `<Link href="/work">` (`← BACK TO THE WORK LIST`, `left: 50%; top: 35px; transform: translateX(-50%)`, hidden when inline menu expands and `display: none` at `≤767px`). Floating `55×55` round burger appears after `scrollY > innerHeight / 2` (always active on mobile with `mix-blend-mode: difference`).
+2. **Project Intro (`.c-Project-intro` on `IntroGradient`)**:
+   - `padding-top: 220px` desktop, `120px` tablet (`≤979px`), `60px` mobile (`≤767px`); text `#fff`.
+   - Head row (`.row.bottom.between`): `12/24` (`12/12` mobile) `<h1 class="t-h2 t-h2--upper">` with `WorkType` italicization; `4/24` (`12/12` mobile, `margin-top: 30px`, full-width centered pill on mobile) optional `SEE LIVE ↗` pill (`document.live.url`).
+   - Inner split (`padding: 100px 0 175px` desktop; `60px 0 80px` + `column-reverse` tablet; `30px 0 40px` + `column-reverse` mobile):
+     - Left `31.1%` (`padding-left: 3.9vw; padding-right: 1.08vw`; `100%` width with `24px` gutters & `margin-top: 60px` tablet; `3.65vw` gutters & `margin-top: 40px` mobile): two `3/7` (`6/12` mobile) columns — Col 1: `Client` + `Role`; Col 2: `Deliverables` + `Date` (`en-GB` `DD MMM YYYY` uppercase) + optional `Recognitions` (linked with `.t-link-default` when URL present). Info blocks spaced by `42px`; list `margin-top: 10px; line-height: 1.53; text-transform: uppercase`.
+     - Right `68.9%` (`100%` `≤979px`, flush to right viewport edge): cover image box (`padding-top: 56.2688821752%`, `1324×745` ratio) with blur placeholder and `.8s` opacity fade.
+3. **Optional Sticky Audio Player (`.c-Project-player`)**:
+   - Rendered when `document.audio` exists (e.g. `ghost-messaging-app-brand-identity`). Desktop: `position: absolute; top: calc(100vh - 54px); left: 3.9vw; mix-blend-mode: difference`, sticky through `.js-sticky-container` (`gapBottom: -96`); `≤979px`: `position: fixed; bottom: 40px; left: var(--gutter)`. Play triangle (`8×10px`) / dual-bar pause icon + `LISTEN` + `16×10px` `SinusCanvas` waveform.
+4. **Subintro (`.c-Project-subintro.container`)**:
+   - `margin: 150px 0` (`100px` tablet, `60px` mobile). Left `6/24 offset-4/24` (`8/24 offset-2/24` tablet, `12/12` mobile) and optional Right `6/24 offset-1/24` (`8/24 offset-2/24` tablet, `12/12` mobile, zero vertical gap on mobile so left `1px solid #000` borders form one continuous rule); `t-h5 t-h5--bold`, `padding-left: 15px; border-left: 1px solid #000`.
+5. **Dynamic Body Slices (`document.body`, each `margin: 150px 0` / `100px` tablet / `60px` mobile)**:
+   - `full-width_image`: edge-to-edge 100% width, items `margin-top: 10px`; renders `VideoAutoplay` (`56.25%`) or responsive image (`height/width * 100%`) with optional 2D circular reveal `reveal_image`.
+   - `text`: optional left column (`5/24 offset-4/24`, tablet `7/24 offset-2/24`, mobile `12/12`) with `/01` numbered `h2` (`t-h6--spacing` in `document.color`, `/01` in `#000` weight `400`) + `h3` (`t-h5--bold`); right body column (`7/24` with `offset-2/24` if left column present else `offset-11/24`; tablet `10/24`; mobile `12/12` with `margin-top: 15px` when following heading) rendering Prismic rich text (`paragraphs`, `strong`, `em`, `hyperlink`).
+   - `in-margin_image`: `20/24 offset-2/24` (`22/24 offset-1/24` tablet, `12/12` mobile), items `margin-top: 30px`; `VideoAutoplay` (`56.25%`) or image with optional circular reveal.
+   - `two_columns`: rows `margin-top: 25px`; left `10/24 offset-2/24` (`11/24 offset-1/24` tablet, `6/12` mobile) + right `10/24` (`11/24` tablet, `6/12` mobile — remains side-by-side 2-up on mobile); each cell renders `VideoAutoplay` or image at its intrinsic aspect ratio (fallback `1824/1460`).
+   - `video`: `20/24 offset-2/24` (`22/24 offset-1/24` tablet, `12/12` mobile); `16:9` poster cover + `10.4vw` circular white-ring play button (`hover scale(1.1)`), mounting `https://player.vimeo.com/video/<id>?autoplay=1` iframe on click.
+   - `gallery`: `20/24 offset-2/24` (`22/24 offset-1/24` tablet, `12/12` mobile); `16:9` (`56.25%`) crossfading slide stage, left/right 50% hit areas triggering directional `10.4vw` white circular arrow cursor (`prev` `rotate(90deg)`, `next` `rotate(-90deg)`), plus `01 / NN` counter (`margin-top: 12px`, `#7f7f7f`).
+6. **Credits (`.c-Project-credits.container` on `IntroGradient`)**:
+   - `padding: 180px 3.9vw 175px` (`100px 24px` tablet, `60px 3.65vw` mobile), `#fff` over interactive `document.gradient`.
+   - `CREDITS` (`6/24 offset-4/24`, tablet `10/24 offset-1/24`, mobile `12/12`, `t-h6--spacing` in `document.color`, `margin-bottom: 10px`).
+   - `The team` (`6/24 offset-4/24`, tablet `10/24 offset-1/24`, mobile `12/12`) and optional `Partners` (`7/24 offset-1/24`, tablet `10/24`, mobile `12/12` with `margin-top: 28px`), lists `margin-top: 28px; line-height: 1.4375`, items `role: name`.
+7. **Discover More Projects (`.c-PixiRelatedProjects.container`)**:
+   - `padding: 150px 3.9vw` (`100px 24px` tablet, `60px 3.65vw` mobile), `text-align: center`.
+   - `DISCOVER MORE PROJECTS` (`t-h6--spacing`), followed by first 5 other visible projects in `t-h2` uppercase (`margin: 25px 0 50px`), separated by `—` (`margin: 0 1.1875vw; opacity: .1`, `1` on mobile), links `opacity: .1` (`1` on hover and `1` on mobile) with `WorkType` italicization.
+   - Pointer hover reveals a PIXI displacement-filtered floating thumbnail (`5/24` width contain-fit, `/images/4226-bump.jpg` `scale=2.5`, `DisplacementFilter` `scale=60`, `.6s` alpha fade, `.1` pointer lerp) behind the typography.
+   - Inverse black pill `<Link href="/work">` (`← BACK TO THE WORK LIST`).
+8. **Shared Footer & Cookie Banner**.
+
+## 17. `/work/[slug]` motion & interaction inventory
+
+| Element / interaction | Trigger | Parameters |
+|---|---|---|
+| Preloader readiness | Fonts ready + mount | `.6s cubic-bezier(.77,0,.175,1)` with `.2s` delay |
+| Smooth wheel scroll | Non-touch wheel | Lenis `1.1.20` (`smoothWheel: !reducedMotion`) |
+| `IntroGradient` (Intro & Credits) | `pointermove` on section | `force = 5 * x/w`, `seed = 2 * y/h - 1`, lerp `.1/frame`, WebGL2/WebGL1 shader |
+| Header `← BACK TO THE WORK LIST` | Hover | `←` `#7f7f7f → #fff`, label underline `scaleX(0 → 1)`, `.6s var(--ease)` |
+| Lazy images | Viewport intersect / load | Blur placeholder → `opacity 0 → 1`, `.8s var(--ease)` |
+| Slice circular reveal (`use-brush`) | Mouse enter / move / leave | 2D `destination-in` circle `60 * smoothScale`, velocity scale `1 + max(|dx|,|dy|)/100`, `.1` lerp; `.6s` Quart-out shrink on leave |
+| `VideoAutoplay` | `IntersectionObserver` | Muted loop `playsInline`; `play()` in view, `pause()` out of view; hides poster once `playing` |
+| `VideoIframe` | Play button click | Ring hover `scale(1.1)` `.6s`; cover fades `opacity 1 → 0` `.8s` and mounts Vimeo iframe |
+| `PixiGallery` + directional cursor | Prev/next hover & click | Slide crossfade `.6s`/`.8s`; `10.4vw` white circle `scale(0 → 1)` `.8s` in / `.3s` out, `.1` pointer lerp, arrow `±90deg` |
+| Sticky audio player + `SinusCanvas` | Scroll / click `LISTEN` | Sticky `calc(100vh - 54px)` through body slices; `16×10px` sine wave `amp=3`, `freq=2`, `time += 0.3`/frame while playing |
+| `PixiRelatedProjects` preview | Link `pointerenter` / `pointermove` | PIXI `DisplacementFilter` (`/images/4226-bump.jpg`, `scale=60`), `.6s` alpha `0 → 1`, `.1` XY lerp |
+| Footer reveal parallax | Non-touch scroll | `translateY(min(0, .5 * (S - footerTop + winH - innerH)))`, `ResizeObserver` synced |
+
+## 18. Case-study local asset inventory & Next.js 16.5 contract
+
+- **Local assets downloaded (`scripts/download-case-study-assets.mjs`)**: **757 files (151.46 MB)** recorded with exact intrinsic dimensions and byte sizes in `public/work/project-assets.json`, structured for all 35 routes in `public/work/projects.json`:
+  - `718` original case-study images (`public/work/projects/img-*.{jpg,png}`, exact `sharp` `width × height` + `8×8` base64 `blurDataURL`), covering 100% of covers, full-width, in-margin, two-column, reveal, Vimeo poster, and gallery images across **all 35 projects**.
+  - `36` local MP4 videos (`public/work/projects/vid-*.mp4`) for the flagship & homepage case studies (`yonex-ezone-espresso-brown`, `onitsuka-tiger-finish-line-cafe`, `nkora-coffee`, `barbour-wallace-gromit-christmas`, `ghost-messaging-app-brand-identity`, `canada-goose-the-art-of-film-berlin-2021`); remaining secondary project videos keep their local `next/image` posters and verified MP4 sources.
+  - `1` local voiceover MP3 (`public/work/projects/aud-da17fe61e7d0.mp3`, `1,522,989` bytes) for `ghost-messaging-app-brand-identity`.
+  - `public/images/4226-bump.jpg` (`512×512`, `32,768` bytes) and `public/images/cursor-arrow.svg` (`16.6×51.7`, `viewBox 0 0 33.2 103.4`).
+- **Next.js 16.5 App Router contract**:
+  - `app/work/[slug]/page.tsx`: Server Component using `generateStaticParams()` for all 35 slugs, `generateMetadata({ params }: { params: Promise<{ slug: string }> })`, async `params` resolution (`const { slug } = await params`), and `notFound()` for unknown slugs.
+  - Reusable `<IntroGradient>` component powering `/work` hero, `/work/[slug]` intro, and `/work/[slug]` credits without shader duplication.
