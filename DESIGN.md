@@ -853,3 +853,92 @@ Captured live against `https://monopo.london/work` and representative `/work/[sl
   - `app/contact/page.tsx` + `app/contact/contact.css` + `app/components/Contact.tsx` + `app/api/contact/route.ts`.
   - `CirclesLottie.tsx` extended with optional `white?: boolean` prop (default `true`).
   - `app/lib/projects.ts` and `app/components/ServicesContact.tsx` updated so `Contact` links point directly to `/contact`.
+
+---
+
+## 34. `/press` reference extraction (live HTML, bundles, Prismic payload & Chrome CDP)
+
+Extracted directly from `https://monopo.london/press` on 2026-12-06:
+- **Production bundles & payload**:
+  - Route bundle `24fd9b3.js` (`Press` page `mod-579.js`, `PressItem` `mod-541.js`, `CircleMask` `mod-469.js`, `CollapseObject` `mod-514.js`, plus CSS modules `mod-554.css`, `mod-497.css`, `mod-493.css`, `mod-473.css`).
+  - Series chunk `ada9993.js` (`PressSeries` `mod-540.js`, `CursorTrigger` `mod-450.js`, `PixiColor` `mod-458.js`, plus CSS module `mod-552.css`).
+  - Prismic payload (`press/payload.js`) + Vuex news state (`press/state.js`): 49 total news articles across 4 categories (`News [13]`, `Events [5]`, `Features [25]`, `Articles [6]`), 2 featured articles, 1 three-volume series (`Designing for the future`), and press contact/media kit CTA.
+- **Live Chrome CDP measurements (`scripts/capture-press-reference.mjs`)**:
+  - **Desktop (`1440×900`, non-touch)**: `scrollHeight = 12066px`, `overflowX = 0`, 18 initial cards rendered (2 featured + 16 non-featured), H1 `86.25px / 80.56px`, `.c-Press-intro` `475px`, `.c-Press-featured` `1186px`, `.c-Press-content--1` `1939px`, `.c-PressSeries` `2700px` (`3 × 900vh`), `.c-Press-content--2` `1997px`, `.c-Press-contact` `851px`.
+  - **Tablet (`768×1024`, touch)**: `scrollHeight = 9754px`, `overflowX = 0`, 18 initial cards.
+  - **Mobile (`390×844`, touch)**: `scrollHeight = 16714px`, `overflowX = 0`, 18 initial cards, collapsible `CATEGORIES +` accordion collapsed by default.
+
+## 35. `/press` design tokens, grid system & typography
+
+- **Theme rhythm (dark/light alternation)**:
+  - Dark `#000000` canvas (`#ffffff` ink): Header, `.press-intro`, `.press-featured`, `.press-series`, and shared `Footer`.
+  - Light `#ffffff` canvas (`#000000` ink): `.press-content--1`, `.press-content--2`, `.press-content` (3-column archive), `.press-more`, and `.press-contact`.
+  - Note: on live `monopo.london/press`, `PixiColor` drew `#000` rectangles on non-touch desktop while CSS only set `background: #000` below `767px`; setting `background: #000` directly on `.press-featured` and `.press-series` matches desktop & mobile 1:1 while also fixing the live touch-tablet white-on-white contrast gap.
+- **24-column / 3-column / 12-column CSS Grid system**:
+  - `.press-grid-24`: `display: grid; grid-template-columns: repeat(24, 1fr); gap: 30px;` (mobile `<= 767px`: `repeat(12, 1fr); gap: 6px;`).
+  - `.press-grid-3`: `display: grid; grid-template-columns: repeat(3, 1fr); gap: 30px;` (mobile `<= 767px`: `repeat(12, 1fr); gap: 50px 0;`).
+  - Asymmetric band 1 (`.press-content--1`, 5 items): `span 11`, `span 13` (row 1); `span 7`, `span 10`, `span 7` (row 2).
+  - Asymmetric band 2 (`.press-content--2`, 5 items): `span 7`, `span 10`, `span 7` (row 1); `span 13`, `span 11` (row 2).
+  - Archive band (`.press-content`, items 10..`pageLength`): equal 3-column grid (`grid-3`), all items `span 12` on mobile.
+- **Typography scale (Roobert + `WorkType` selective italic)**:
+  - Intro H1 (`.press-h1`): `max(5.9895833333vw, 47px)` desktop (`86.25px` @ 1440), `line-height: 0.934`; mobile `max(12.5333333333vw, 47px)`.
+  - Category links & Load More (`.press-h3`): `max(2.34375vw, 24px)` (`33.75px` @ 1440), `line-height: 1.2`; mobile `max(6.4vw, 24px)`. Small count badge `font-size: 40%; font-weight: 700; vertical-align: top; padding-top: 0.3em`.
+  - Card titles & Series head (`.press-h4`): `max(1.8229166667vw, 23px)` (`26.25px` @ 1440), `line-height: 1.114`, uppercase; mobile `max(6.1333333333vw, 23px)`.
+  - Series volume title (`.press-h2`): `max(3.125vw, 25px)` (`45px` @ 1440), `line-height: 1.087`, uppercase; mobile `max(6.6666666667vw, 25px)`.
+  - Card header meta (`.press-text-sm`): `max(0.6770833333vw, 12px)`, `line-height: 1.23`, `font-weight: 600`, uppercase, UK dotted date `DD.MM.YYYY`.
+  - Contact giant title (`.press-contact-title`): `13.5vw` (`194.4px` @ 1440), `line-height: 0.934`, uppercase flex row with inline `CirclesLottie` (`width: 18vw`) replacing the `O` in `CONTACT US`.
+  - Contact description (`.press-text-lg`): `max(0.9895833333vw, 17px)`, `line-height: 1.157`, uppercase (`col-8 start-17` on desktop).
+  - Contact pill links (`.press-contact-links-item`): `font-size: 5.7vw`, `padding: 2.7vw 0 2.7vw 5vw`, `border-radius: 5.8vw`; mobile `padding: 5.3vw 6vw; border-radius: 10.6vw; border: 2px solid #000`.
+
+## 36. `/press` section-by-section structure (top to bottom)
+
+1. **Header (`Navigation compact` dark variant)**: White logo + `MENU | ||` toggle, `Press` highlighted `aria-current="page"`.
+2. **Intro & Category Filter Bar (`.press-intro`, dark `#000`)**:
+   - Left (`col-13 col-sm-12`): `PRESS & NEWS` H1.
+   - Right (`col-11 col-sm-12`): `CollapseObject` (`CATEGORIES +` toggle visible on mobile `<= 767px`, auto-expanded on `>= 768px`) containing a 2-column grid of 6 filter buttons with bottom `1px solid #fff` dividers:
+     - `→ ALL` (default active), `SER<i>I</i>ES` (resets category and smooth-scrolls to `.press-series`), `NEWS [13]`, `EVENTS [5]`, `FEATURES [25]`, `ART<i>I</i>CLES [6]`.
+3. **Featured Row (`.press-featured`, dark `#000`, `padding-bottom: 160px`, mobile `75px`)**:
+   - Unfiltered (`ALL`): 2-column asymmetric `col-13` + `col-11` grid showing `FEATURED ON THE BRAND IDENTITY ‣ NKORA COFFEE` and `MONOPO NIGHT VOL.11 ‣ ‘BEACH PLEASE’`.
+   - Filtered (when a category is active): 3-column `grid-3` showing the first 3 filtered items on `#000`, followed by remaining items (`3..pageLength`) in a light `grid-3` section.
+4. **Asymmetric News Band 1 (`.press-content--1`, light `#fff`, items `0..5` of non-featured news)**:
+   - 5 `PressItem` cards arranged `11/13` then `7/10/7`.
+5. **Interactive 3D Series Showcase (`.press-series`, dark `#000`, height `3 × var(--stage-height)`)**:
+   - Sticky `100vh` viewport with top bordered header (`▸ SERIES` + pill `DESIGNING FOR THE FUTURE`), right-edge 3-bar vertical pagination indicator (`width: 140px`), centered 3D perspective card deck (`perspective: 100vw`, `width: 50%` desktop `54.37%` ratio, `width: 70%` mobile `109.85%` ratio), and left-aligned sliding volume titles (`Vol 01`..`Vol 03`).
+   - Hovering the card deck on pointer devices reveals the circular white `DISCOVER` custom cursor (`10.4vw`).
+6. **Asymmetric News Band 2 (`.press-content--2`, light `#fff`, items `5..10`)**:
+   - 5 `PressItem` cards arranged `7/10/7` then `13/11`.
+7. **Archive Grid (`.press-content`, light `#fff`, items `10..pageLength`)**:
+   - Equal 3-column grid (`grid-3`), initially showing 6 items (`pageLength = 16`, total 18 visible cards with featured).
+8. **Load More CTA (`.press-more`, light `#fff`)**:
+   - Centered `↓↓  LOAD MORE  ↓↓` button incrementing `pageLength` by `+6` per click until all articles in the current view are displayed.
+9. **Press Contact & Media Kit CTA (`.press-contact`, light `#fff`, `border-top: 1px solid #000`)**:
+   - Full-width `C [CirclesLottie] NTACT US` headline (`13.5vw`).
+   - Right-aligned uppercase caption `[ If you're looking for a fresh perspective, don't hesitate to reach out ]`.
+   - Two full-width pill CTAs with clip-path pill-to-circle hover morph (`PRESS@MONOPO.LONDON →` and `DOWNLOAD OUR PRESS KIT ↓`).
+10. **Shared Footer + Cookie Banner + Preloader**.
+
+## 37. Complete `/press` motion & interaction inventory
+
+| Element / interaction | Trigger | Exact parameters |
+|---|---|---|
+| Category filter hover / active | Hover (`pointer: fine`) or `.is-active` | Left `→` icon slides `-1em -> 0`, label shifts `0 -> 1em`, `0.6s cubic-bezier(.165,.84,.44,1)` |
+| Mobile `CATEGORIES +` accordion | Click (mobile `<= 767px`) | Plus icon vertical bar rotates `45deg` + fades `opacity: 0` (`0.6s`); drawer animates height `0 ↔ scrollHeight` (`0.8s`) |
+| `Series` quick-jump button | Click | Resets active category to `ALL` and smooth-scrolls via Lenis to `.press-series` (`0.8s`) |
+| `PressItem` `CircleMask` hover reveal | Pointer enter / move / leave (`pointer: fine`) | 2D DPR-scaled `<canvas>` renders `imageReveal` masked by `destination-in` circle (`radius = 60 * smoothScale`, velocity scale `1 + max(|dx|,|dy|)/100`, cursor lerp `0.1`, leave scale eases `-> 0` over `0.6s`) |
+| `PressSeries` 3D card stack | Scroll through `[offsetTop - H, offsetTop + 2H]` | Each card translates `translate3d(0, y, z)` (`z`: `0 -> 500px` desktop / `200px` mobile; `y`: `-50 -> 50px` / `-45 -> 45px`), opacity `0.5 -> 1 -> 0` |
+| `PressSeries` titles & pagination | Active volume index changes | Pagination indicator scales `scaleX(0.5) -> 1` + arrow fades in (`0.8s`); titles crossfade with `±40px` vertical slide (`0.4s` exit, `0.8s` delayed `0.4s` enter) |
+| `PressSeries` `DISCOVER` cursor | Pointer hover over series deck (`pointer: fine`) | `10.4vw` white circular cursor follows pointer with `0.15` lerp and scales `0 -> 1` (`0.8s`) |
+| `LOAD MORE` pagination | Click | Appends `+6` articles (`pageLength = min(pageLength + 6, list.length)`) |
+| Contact pill links hover | Hover (`pointer: fine`) | Outer & inner `clip-path: inset(...)` morphs full pill into right-edge `10.69vw` circle around icon (`0.6s cubic-bezier(.165,.84,.44,1)`) |
+| `CirclesLottie` in `C○NTACT US` | `IntersectionObserver` | `/services/circles-white.json` (black strokes on `#fff` canvas) |
+
+## 38. `/press` local asset inventory & Next.js 16.5 contract
+
+- **Downloaded `/press`-specific local assets (`scripts/download-press-assets.mjs`)**:
+  - `public/press/news/<id>-main.{jpg,png}` & `<id>-reveal.{jpg,png}`: 98 retina images (`1424×1780`, exact 4:5 ratio, 0 dimension mismatches) covering all 49 articles.
+  - `public/press/series/s1-vol0{1,2,3}-desktop.{jpg,png}` (`1464×796`) & `-mobile.{jpg,png}` (`670×736`): 6 retina series images.
+  - Structured CMS payload: `public/press/data.json`.
+- **Next.js 16.5 contract**:
+  - `app/press/page.tsx` + `app/press/press.css` + `app/components/Press.tsx`, `app/components/PressItem.tsx`, `app/components/PressSeries.tsx`.
+  - `app/lib/projects.ts` updated so `Press & News` navigation link points to `/press`.
+  - Uses `next/image` with exact intrinsic dimensions, `preload` for above-the-fold featured images, and `loading="eager"` on responsive/stacked series images so zero images report `naturalWidth === 0`.

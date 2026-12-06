@@ -1,0 +1,1067 @@
+{
+  "metaTitle": "monopo london | Press & news",
+  "metaDescription": "Press, news, events, features, and articles from monopo london.",
+  "title": "PRESS & NEWS",
+  "categories": [
+    {
+      "uid": "news",
+      "name": "News"
+    },
+    {
+      "uid": "events",
+      "name": "Events"
+    },
+    {
+      "uid": "features",
+      "name": "Features"
+    },
+    {
+      "uid": "articles",
+      "name": "Articles"
+    }
+  ],
+  "featuredIds": [
+    "aP-k3hUAACIA-KiQ",
+    "aP--FBUAACQA-M0E"
+  ],
+  "news": [
+    {
+      "id": "aTsBKxAAACIACEbI",
+      "date": "2025-11-26",
+      "category": {
+        "uid": "features",
+        "name": "Features"
+      },
+      "title": "FEATURED ON DESIGN WEEK ‣ NKORA COFFEE",
+      "url": "https://www.designweek.co.uk/monopos-rebrand-for-nkora-puts-the-calm-back-into-coffee-culture/",
+      "image": {
+        "src": "/press/news/aTsBKxAAACIACEbI-main.jpg",
+        "width": 1424,
+        "height": 1780
+      },
+      "imageReveal": {
+        "src": "/press/news/aTsBKxAAACIACEbI-reveal.jpg",
+        "width": 1424,
+        "height": 1780
+      }
+    },
+    {
+      "id": "aP-k3hUAACIA-KiQ",
+      "date": "2025-10-27",
+      "category": {
+        "uid": "features",
+        "name": "Features"
+      },
+      "title": "FEATURED ON THE BRAND IDENTITY ‣ NKORA COFFEE",
+      "url": "https://the-brandidentity.com/project/monopos-lino-carved-mascot-brings-walking-rituals-to-nkora-coffee",
+      "image": {
+        "src": "/press/news/aP-k3hUAACIA-KiQ-main.jpg",
+        "width": 1424,
+        "height": 1780
+      },
+      "imageReveal": {
+        "src": "/press/news/aP-k3hUAACIA-KiQ-reveal.jpg",
+        "width": 1424,
+        "height": 1780
+      }
+    },
+    {
+      "id": "aTwGwhAAACMACdQt",
+      "date": "2025-09-03",
+      "category": {
+        "uid": "news",
+        "name": "News"
+      },
+      "title": "NEW MONOPO MERCH ‣ LE CABARET DE L'ENFER",
+      "url": "https://www.instagram.com/p/DOJFdLWCFmE/?img_index=1",
+      "image": {
+        "src": "/press/news/aTwGwhAAACMACdQt-main.jpg",
+        "width": 1424,
+        "height": 1780
+      },
+      "imageReveal": {
+        "src": "/press/news/aTwGwhAAACMACdQt-reveal.jpg",
+        "width": 1424,
+        "height": 1780
+      }
+    },
+    {
+      "id": "aTwBcxAAACIACcn2",
+      "date": "2025-08-07",
+      "category": {
+        "uid": "news",
+        "name": "News"
+      },
+      "title": "NEW MONOPO MEMBER ‣ KAI SATO LAUGHLIN, ACCOUNT MANAGER & PRODUCER",
+      "url": "https://monopo.london/team/kai-sato-laughlin/",
+      "image": {
+        "src": "/press/news/aTwBcxAAACIACcn2-main.jpg",
+        "width": 1424,
+        "height": 1780
+      },
+      "imageReveal": {
+        "src": "/press/news/aTwBcxAAACIACcn2-reveal.jpg",
+        "width": 1424,
+        "height": 1780
+      }
+    },
+    {
+      "id": "aTwAGRAAACEACceE",
+      "date": "2025-07-10",
+      "category": {
+        "uid": "events",
+        "name": "Events"
+      },
+      "title": "MONOPO LONDON VISITS ‣ US BY NIGHT",
+      "url": "https://www.instagram.com/p/DPgW1wXiNpF/?img_index=1",
+      "image": {
+        "src": "/press/news/aTwAGRAAACEACceE-main.jpg",
+        "width": 1424,
+        "height": 1780
+      },
+      "imageReveal": {
+        "src": "/press/news/aTwAGRAAACEACceE-reveal.jpg",
+        "width": 1424,
+        "height": 1780
+      }
+    },
+    {
+      "id": "aP--FBUAACQA-M0E",
+      "date": "2025-05-30",
+      "category": {
+        "uid": "events",
+        "name": "Events"
+      },
+      "title": "MONOPO NIGHT VOL.11 ‣ ‘BEACH PLEASE’",
+      "url": "https://www.instagram.com/p/DLFK1MxsCyD/?img_index=1",
+      "image": {
+        "src": "/press/news/aP--FBUAACQA-M0E-main.jpg",
+        "width": 1424,
+        "height": 1780
+      },
+      "imageReveal": {
+        "src": "/press/news/aP--FBUAACQA-M0E-reveal.jpg",
+        "width": 1424,
+        "height": 1780
+      }
+    },
+    {
+      "id": "aTv9fBAAACIACcMk",
+      "date": "2025-04-28",
+      "category": {
+        "uid": "news",
+        "name": "News"
+      },
+      "title": "NEW MONOPO MEMBER ‣ JOSH GAN, CREATIVE PRODUCER",
+      "url": "https://monopo.london/team/josh-gan",
+      "image": {
+        "src": "/press/news/aTv9fBAAACIACcMk-main.jpg",
+        "width": 1424,
+        "height": 1780
+      },
+      "imageReveal": {
+        "src": "/press/news/aTv9fBAAACIACcMk-reveal.jpg",
+        "width": 1424,
+        "height": 1780
+      }
+    },
+    {
+      "id": "aTv8FRAAACEACcDK",
+      "date": "2025-04-06",
+      "category": {
+        "uid": "news",
+        "name": "News"
+      },
+      "title": "NEW MONOPO MEMBER ‣ SAM BEATON, GRAPHIC DESIGNER",
+      "url": "https://monopo.london/team/sam-beaton/",
+      "image": {
+        "src": "/press/news/aTv8FRAAACEACcDK-main.jpg",
+        "width": 1424,
+        "height": 1780
+      },
+      "imageReveal": {
+        "src": "/press/news/aTv8FRAAACEACcDK-reveal.jpg",
+        "width": 1424,
+        "height": 1780
+      }
+    },
+    {
+      "id": "Z0nD2xUAACYA2dmL",
+      "date": "2024-11-27",
+      "category": {
+        "uid": "features",
+        "name": "Features"
+      },
+      "title": "FEATURED ON CREATIVE REVIEW ‣ OUTFRY BRAND IDENTITY",
+      "url": "https://www.creativereview.co.uk/outfry-korean-fried-chicken-food-brand/",
+      "image": {
+        "src": "/press/news/Z0nD2xUAACYA2dmL-main.jpg",
+        "width": 1424,
+        "height": 1780
+      },
+      "imageReveal": {
+        "src": "/press/news/Z0nD2xUAACYA2dmL-reveal.jpg",
+        "width": 1424,
+        "height": 1780
+      }
+    },
+    {
+      "id": "Z0im3BUAAInI2Dts",
+      "date": "2024-11-21",
+      "category": {
+        "uid": "features",
+        "name": "Features"
+      },
+      "title": "FEATURED ON DESIGN WEEK ‣ OUTFRY BRAND IDENTITY",
+      "url": "https://www.designweek.co.uk/how-monopos-outfry-rebrand-used-world-building-to-attract-gen-z/",
+      "image": {
+        "src": "/press/news/Z0im3BUAAInI2Dts-main.jpg",
+        "width": 1424,
+        "height": 1780
+      },
+      "imageReveal": {
+        "src": "/press/news/Z0im3BUAAInI2Dts-reveal.jpg",
+        "width": 1424,
+        "height": 1780
+      }
+    },
+    {
+      "id": "aTv6pRAAACIACb5y",
+      "date": "2024-11-20",
+      "category": {
+        "uid": "news",
+        "name": "News"
+      },
+      "title": "NEW MONOPO MEMBER ‣ KEEO LU, GRAPHIC & 3D/MOTION DESIGNER",
+      "url": "https://monopo.london/team/keeo-lu/",
+      "image": {
+        "src": "/press/news/aTv6pRAAACIACb5y-main.jpg",
+        "width": 1424,
+        "height": 1780
+      },
+      "imageReveal": {
+        "src": "/press/news/aTv6pRAAACIACb5y-reveal.jpg",
+        "width": 1424,
+        "height": 1780
+      }
+    },
+    {
+      "id": "Z0ijYRUAAInI2DaI",
+      "date": "2024-11-18",
+      "category": {
+        "uid": "features",
+        "name": "Features"
+      },
+      "title": "FEATURED ON IT’S NICE THAT ‣ OUTFRY BRAND IDENTITY",
+      "url": "https://www.itsnicethat.com/articles/monopo-london-outfry-rebrand-graphic-design-project-181124",
+      "image": {
+        "src": "/press/news/Z0ijYRUAAInI2DaI-main.jpg",
+        "width": 1424,
+        "height": 1780
+      },
+      "imageReveal": {
+        "src": "/press/news/Z0ijYRUAAInI2DaI-reveal.jpg",
+        "width": 1424,
+        "height": 1780
+      }
+    },
+    {
+      "id": "Z0iTFhUAAInI2B4o",
+      "date": "2024-10-31",
+      "category": {
+        "uid": "events",
+        "name": "Events"
+      },
+      "title": "MONOPO NIGHT VOL.10 ‣ ‘FOLKLORE HALLOWEEN HARVEST’",
+      "url": "https://www.instagram.com/p/DCHlB0yig1x/?img_index=1",
+      "image": {
+        "src": "/press/news/Z0iTFhUAAInI2B4o-main.jpg",
+        "width": 1424,
+        "height": 1780
+      },
+      "imageReveal": {
+        "src": "/press/news/Z0iTFhUAAInI2B4o-reveal.jpg",
+        "width": 1424,
+        "height": 1780
+      }
+    },
+    {
+      "id": "Z0ifJhUAACYA2DBe",
+      "date": "2024-09-16",
+      "category": {
+        "uid": "features",
+        "name": "Features"
+      },
+      "title": "FEATURED ON ABDZ ‣ KODAMA BRAND IDENTITY",
+      "url": "https://abduzeedo.com/kodama-capital-branding-legacy-through-japanese-tradition",
+      "image": {
+        "src": "/press/news/Z0ifJhUAACYA2DBe-main.jpg",
+        "width": 1424,
+        "height": 1780
+      },
+      "imageReveal": {
+        "src": "/press/news/Z0ifJhUAACYA2DBe-reveal.jpg",
+        "width": 1424,
+        "height": 1780
+      }
+    },
+    {
+      "id": "ZuLwqREAACAA5E_D",
+      "date": "2024-09-09",
+      "category": {
+        "uid": "news",
+        "name": "News"
+      },
+      "title": "NEW MONOPO MEMBER ‣ KARIM KADI, ART DIRECTOR",
+      "url": "#",
+      "image": {
+        "src": "/press/news/ZuLwqREAACAA5E_D-main.jpg",
+        "width": 1424,
+        "height": 1780
+      },
+      "imageReveal": {
+        "src": "/press/news/ZuLwqREAACAA5E_D-reveal.jpg",
+        "width": 1424,
+        "height": 1780
+      }
+    },
+    {
+      "id": "ZXoBRREAAPwab_Fz",
+      "date": "2023-12-10",
+      "category": {
+        "uid": "features",
+        "name": "Features"
+      },
+      "title": "FEATURED ON LOMOGRAPHY ‣ BARBICAN SERIES",
+      "url": "https://www.lomography.com/magazine/352123-a-day-out-with-monopo-and-the-lomochrome-films",
+      "image": {
+        "src": "/press/news/ZXoBRREAAPwab_Fz-main.jpg",
+        "width": 1424,
+        "height": 1780
+      },
+      "imageReveal": {
+        "src": "/press/news/ZXoBRREAAPwab_Fz-reveal.jpg",
+        "width": 1424,
+        "height": 1780
+      }
+    },
+    {
+      "id": "ZWiLixAAAB8ALUE6",
+      "date": "2023-11-03",
+      "category": {
+        "uid": "events",
+        "name": "Events"
+      },
+      "title": "MONOPO NIGHT VOL.08 ‣ ‘NEON SPACE RAVE’",
+      "url": "https://www.instagram.com/p/CzoPZx3Iy-o/?img_index=1",
+      "image": {
+        "src": "/press/news/ZWiLixAAAB8ALUE6-main.jpg",
+        "width": 1424,
+        "height": 1780
+      },
+      "imageReveal": {
+        "src": "/press/news/ZWiLixAAAB8ALUE6-reveal.jpg",
+        "width": 1424,
+        "height": 1780
+      }
+    },
+    {
+      "id": "ZWiYIBAAACAALXmc",
+      "date": "2023-09-29",
+      "category": {
+        "uid": "features",
+        "name": "Features"
+      },
+      "title": "FEATURED ON ABDZ ‣ Yonex All England Rebrand",
+      "url": "https://abduzeedo.com/yonex-all-englands-vibrant-branding-refresh",
+      "image": {
+        "src": "/press/news/ZWiYIBAAACAALXmc-main.jpg",
+        "width": 1424,
+        "height": 1780
+      },
+      "imageReveal": {
+        "src": "/press/news/ZWiYIBAAACAALXmc-reveal.jpg",
+        "width": 1424,
+        "height": 1780
+      }
+    },
+    {
+      "id": "ZWiWkhAAAB8ALXLQ",
+      "date": "2023-09-27",
+      "category": {
+        "uid": "features",
+        "name": "Features"
+      },
+      "title": "FEATURED ON IT'S NICE THAT ‣ Yonex All England Rebrand",
+      "url": "https://www.itsnicethat.com/news/monopo-london-yonex-all-england-graphic-design-270923",
+      "image": {
+        "src": "/press/news/ZWiWkhAAAB8ALXLQ-main.jpg",
+        "width": 1424,
+        "height": 1780
+      },
+      "imageReveal": {
+        "src": "/press/news/ZWiWkhAAAB8ALXLQ-reveal.jpg",
+        "width": 1424,
+        "height": 1780
+      }
+    },
+    {
+      "id": "ZPr-GBEAACMARI6I",
+      "date": "2023-08-29",
+      "category": {
+        "uid": "news",
+        "name": "News"
+      },
+      "title": "TOKYO GUIDO ‣ THE MONOPO CITY GUIDE",
+      "url": "https://tokyoguido.monopo.co.jp",
+      "image": {
+        "src": "/press/news/ZPr-GBEAACMARI6I-main.jpg",
+        "width": 1424,
+        "height": 1780
+      },
+      "imageReveal": {
+        "src": "/press/news/ZPr-GBEAACMARI6I-reveal.jpg",
+        "width": 1424,
+        "height": 1780
+      }
+    },
+    {
+      "id": "ZPr22hEAACEARG29",
+      "date": "2023-08-16",
+      "category": {
+        "uid": "news",
+        "name": "News"
+      },
+      "title": "NEW CITY UNLOCKED ‣ MONOPO PARIS OPENING AUTUMN 2023",
+      "url": "https://www.instagram.com/monopo_paris/",
+      "image": {
+        "src": "/press/news/ZPr22hEAACEARG29-main.jpg",
+        "width": 1424,
+        "height": 1780
+      },
+      "imageReveal": {
+        "src": "/press/news/ZPr22hEAACEARG29-reveal.jpg",
+        "width": 1424,
+        "height": 1780
+      }
+    },
+    {
+      "id": "ZMkyKhEAACQApAnE",
+      "date": "2023-08-01",
+      "category": {
+        "uid": "articles",
+        "name": "Articles"
+      },
+      "title": "INTERVIEW ‣ Stella Grotti speaks with Top Interactive Agencies",
+      "url": "https://topinteractiveagencies.com/digital/agency/profiles/stella-grotti-we-choose-organic-collaborations-rather-than-rigid-rules/",
+      "image": {
+        "src": "/press/news/ZMkyKhEAACQApAnE-main.jpg",
+        "width": 1424,
+        "height": 1780
+      },
+      "imageReveal": {
+        "src": "/press/news/ZMkyKhEAACQApAnE-reveal.jpg",
+        "width": 1424,
+        "height": 1780
+      }
+    },
+    {
+      "id": "ZLWEYhEAACcAT8mc",
+      "date": "2023-07-16",
+      "category": {
+        "uid": "features",
+        "name": "Features"
+      },
+      "title": "FEATURED ON THE BRAND IDENTITY ‣ BABETTE'S BRANDING",
+      "url": "https://the-brandidentity.com/project/monopos-renaissance-ready-identity-for-babette-warmly-welcomes-a-return-to-culinary-indulgence",
+      "image": {
+        "src": "/press/news/ZLWEYhEAACcAT8mc-main.jpg",
+        "width": 1424,
+        "height": 1780
+      },
+      "imageReveal": {
+        "src": "/press/news/ZLWEYhEAACcAT8mc-reveal.jpg",
+        "width": 1424,
+        "height": 1780
+      }
+    },
+    {
+      "id": "ZWiIchAAAB8ALTLk",
+      "date": "2023-07-03",
+      "category": {
+        "uid": "news",
+        "name": "News"
+      },
+      "title": "MONOPO FM ‣ The soundtrack of monopo",
+      "url": "https://open.spotify.com/user/31c3aec7hvi7jxethpdyspkpnyt4?si=9dcd7f1f082f4cfc",
+      "image": {
+        "src": "/press/news/ZWiIchAAAB8ALTLk-main.jpg",
+        "width": 1424,
+        "height": 1780
+      },
+      "imageReveal": {
+        "src": "/press/news/ZWiIchAAAB8ALTLk-reveal.jpg",
+        "width": 1424,
+        "height": 1780
+      }
+    },
+    {
+      "id": "ZMpp_BEAACcAqW_g",
+      "date": "2023-04-25",
+      "category": {
+        "uid": "features",
+        "name": "Features"
+      },
+      "title": "FEATURED ON BRAND NEW ‣ Ghost Brand Identity",
+      "url": "https://www.underconsideration.com/brandnew/archives/new_logo_and_identity_for_ghost_by_monopo_london.php",
+      "image": {
+        "src": "/press/news/ZMpp_BEAACcAqW_g-main.jpg",
+        "width": 1424,
+        "height": 1780
+      },
+      "imageReveal": {
+        "src": "/press/news/ZMpp_BEAACcAqW_g-reveal.jpg",
+        "width": 1424,
+        "height": 1780
+      }
+    },
+    {
+      "id": "ZLlPQhEAACYAYGPL",
+      "date": "2023-04-25",
+      "category": {
+        "uid": "features",
+        "name": "Features"
+      },
+      "title": "FEATURED ON ABDZ ‣ Ghost Brand Identity",
+      "url": "https://abduzeedo.com/brand-identity-app-messaging-platform-ghost",
+      "image": {
+        "src": "/press/news/ZLlPQhEAACYAYGPL-main.jpg",
+        "width": 1424,
+        "height": 1780
+      },
+      "imageReveal": {
+        "src": "/press/news/ZLlPQhEAACYAYGPL-reveal.jpg",
+        "width": 1424,
+        "height": 1780
+      }
+    },
+    {
+      "id": "ZNEHCBEAAH0HxaQI",
+      "date": "2023-03-30",
+      "category": {
+        "uid": "news",
+        "name": "News"
+      },
+      "title": "MONOPO GLOBAL TEAM PHOTO ‣ SHIBUYA, TOKYO",
+      "url": "https://www.instagram.com/p/CtJgOt7Nu4N/?img_index=1",
+      "image": {
+        "src": "/press/news/ZNEHCBEAAH0HxaQI-main.jpg",
+        "width": 1424,
+        "height": 1780
+      },
+      "imageReveal": {
+        "src": "/press/news/ZNEHCBEAAH0HxaQI-reveal.jpg",
+        "width": 1424,
+        "height": 1780
+      }
+    },
+    {
+      "id": "ZPdGwxEAACIAM9oC",
+      "date": "2023-03-13",
+      "category": {
+        "uid": "news",
+        "name": "News"
+      },
+      "title": "NEW MONOPO MEMBER ‣ Mary Wu, Project Manager",
+      "url": "https://monopo.london/team/mary-wu/",
+      "image": {
+        "src": "/press/news/ZPdGwxEAACIAM9oC-main.jpg",
+        "width": 1424,
+        "height": 1780
+      },
+      "imageReveal": {
+        "src": "/press/news/ZPdGwxEAACIAM9oC-reveal.jpg",
+        "width": 1424,
+        "height": 1780
+      }
+    },
+    {
+      "id": "ZMoxDBEAACQAqHBK",
+      "date": "2023-03-09",
+      "category": {
+        "uid": "features",
+        "name": "Features"
+      },
+      "title": "FEATURED ON CREATIVE BOOM ‣ Meridian by Matt DesLauriers, Art Book Design",
+      "url": "https://www.creativeboom.com/features/monopo-london-designs-matt-deslauriers-debut-book/",
+      "image": {
+        "src": "/press/news/ZMoxDBEAACQAqHBK-main.jpg",
+        "width": 1424,
+        "height": 1780
+      },
+      "imageReveal": {
+        "src": "/press/news/ZMoxDBEAACQAqHBK-reveal.jpg",
+        "width": 1424,
+        "height": 1780
+      }
+    },
+    {
+      "id": "ZPdBShEAACAAM8Cd",
+      "date": "2023-02-01",
+      "category": {
+        "uid": "news",
+        "name": "News"
+      },
+      "title": "NEW MONOPO MEMBER ‣ Jack MacKinnon, Graphic Designer",
+      "url": "https://monopo.london/team/jack-mackinnon/",
+      "image": {
+        "src": "/press/news/ZPdBShEAACAAM8Cd-main.jpg",
+        "width": 1424,
+        "height": 1780
+      },
+      "imageReveal": {
+        "src": "/press/news/ZPdBShEAACAAM8Cd-reveal.jpg",
+        "width": 1424,
+        "height": 1780
+      }
+    },
+    {
+      "id": "ZPdCwBEAACAAM8cL",
+      "date": "2023-02-01",
+      "category": {
+        "uid": "news",
+        "name": "News"
+      },
+      "title": "NEW MONOPO MEMBER ‣ Luna Gooriah, Creative",
+      "url": "https://monopo.london/team/luna-gooriah/",
+      "image": {
+        "src": "/press/news/ZPdCwBEAACAAM8cL-main.jpg",
+        "width": 1424,
+        "height": 1780
+      },
+      "imageReveal": {
+        "src": "/press/news/ZPdCwBEAACAAM8cL-reveal.jpg",
+        "width": 1424,
+        "height": 1780
+      }
+    },
+    {
+      "id": "ZMk2chEAACYApB2U",
+      "date": "2022-11-08",
+      "category": {
+        "uid": "articles",
+        "name": "Articles"
+      },
+      "title": "PERSPECTIVE ‣ Mattijs Devroedt on the growing importance of physicals within digital activations",
+      "url": "https://techround.co.uk/news/the-growing-role-of-physicals-physical-components-within-nft-projects/",
+      "image": {
+        "src": "/press/news/ZMk2chEAACYApB2U-main.jpg",
+        "width": 1424,
+        "height": 1780
+      },
+      "imageReveal": {
+        "src": "/press/news/ZMk2chEAACYApB2U-reveal.jpg",
+        "width": 1424,
+        "height": 1780
+      }
+    },
+    {
+      "id": "ZMkR0REAACYAo3lw",
+      "date": "2022-06-28",
+      "category": {
+        "uid": "articles",
+        "name": "Articles"
+      },
+      "title": "INTERVIEW ‣ Mélanie Hubert-Crozet speaks with ThisDesignLife",
+      "url": "https://www.thisdesignlife.net/interview/melanie-hubert-crozet/",
+      "image": {
+        "src": "/press/news/ZMkR0REAACYAo3lw-main.jpg",
+        "width": 1424,
+        "height": 1780
+      },
+      "imageReveal": {
+        "src": "/press/news/ZMkR0REAACYAo3lw-reveal.jpg",
+        "width": 1424,
+        "height": 1780
+      }
+    },
+    {
+      "id": "ZMjl5xEAACYAorea",
+      "date": "2022-06-12",
+      "category": {
+        "uid": "articles",
+        "name": "Articles"
+      },
+      "title": "INTERVIEW ‣ Mattijs Devroedt speaks with InTheWritersMind",
+      "url": "https://inthewritersmind.com/2022/06/13/career-conversations-with-mattijs-devroedt/",
+      "image": {
+        "src": "/press/news/ZMjl5xEAACYAorea-main.jpg",
+        "width": 1424,
+        "height": 1780
+      },
+      "imageReveal": {
+        "src": "/press/news/ZMjl5xEAACYAorea-reveal.jpg",
+        "width": 1424,
+        "height": 1780
+      }
+    },
+    {
+      "id": "ZMjrvhEAACYAotC_",
+      "date": "2022-06-06",
+      "category": {
+        "uid": "articles",
+        "name": "Articles"
+      },
+      "title": "PERSPECTIVE ‣ Mélanie Hubert-Crozet on letting go of Minimalism",
+      "url": "https://www.creativereview.co.uk/why-brands-need-to-let-go-of-minimalism/",
+      "image": {
+        "src": "/press/news/ZMjrvhEAACYAotC_-main.jpg",
+        "width": 1424,
+        "height": 1780
+      },
+      "imageReveal": {
+        "src": "/press/news/ZMjrvhEAACYAotC_-reveal.jpg",
+        "width": 1424,
+        "height": 1780
+      }
+    },
+    {
+      "id": "ZMkqmREAACQAo-cy",
+      "date": "2022-05-24",
+      "category": {
+        "uid": "features",
+        "name": "Features"
+      },
+      "title": "FEATURED ON CREATIVE BOOM ‣ monopo london team portraits",
+      "url": "https://www.creativeboom.com/features/monopo-on-its-new-team-portraits-by-fred-mouniguet/",
+      "image": {
+        "src": "/press/news/ZMkqmREAACQAo-cy-main.jpg",
+        "width": 1424,
+        "height": 1780
+      },
+      "imageReveal": {
+        "src": "/press/news/ZMkqmREAACQAo-cy-reveal.jpg",
+        "width": 1424,
+        "height": 1780
+      }
+    },
+    {
+      "id": "ZNEk5xEAACQAxe7Q",
+      "date": "2022-05-20",
+      "category": {
+        "uid": "events",
+        "name": "Events"
+      },
+      "title": "MONOPO NIGHT VOL.05 ‣ ‘HAPPI NIGHT’",
+      "url": "https://www.instagram.com/p/Ce3Y8jWItzC/?img_index=1",
+      "image": {
+        "src": "/press/news/ZNEk5xEAACQAxe7Q-main.jpg",
+        "width": 1424,
+        "height": 1780
+      },
+      "imageReveal": {
+        "src": "/press/news/ZNEk5xEAACQAxe7Q-reveal.jpg",
+        "width": 1424,
+        "height": 1780
+      }
+    },
+    {
+      "id": "ZZ_7pBIAAAMFfxrm",
+      "date": "2022-03-16",
+      "category": {
+        "uid": "features",
+        "name": "Features"
+      },
+      "title": "FEATURED ON DESIGNWEEK ‣ YONEX ARCSABER 11 IDENTITY",
+      "url": "https://www.designweek.co.uk/issues/14-20-march-2022/yonex/",
+      "image": {
+        "src": "/press/news/ZZ_7pBIAAAMFfxrm-main.jpg",
+        "width": 1424,
+        "height": 1780
+      },
+      "imageReveal": {
+        "src": "/press/news/ZZ_7pBIAAAMFfxrm-reveal.jpg",
+        "width": 1424,
+        "height": 1780
+      }
+    },
+    {
+      "id": "ZIh24RIAACQAQvoF",
+      "date": "2022-03-07",
+      "category": {
+        "uid": "features",
+        "name": "Features"
+      },
+      "title": "FEATURED ON IT'S NICE THAT ‣ YONEX ARCSABER 11 IDENTITY",
+      "url": "https://www.itsnicethat.com/news/monopo-london-yonex-arcsaber-11-identity-graphic-design-070322",
+      "image": {
+        "src": "/press/news/ZIh24RIAACQAQvoF-main.jpg",
+        "width": 1424,
+        "height": 1780
+      },
+      "imageReveal": {
+        "src": "/press/news/ZIh24RIAACQAQvoF-reveal.jpg",
+        "width": 1424,
+        "height": 1780
+      }
+    },
+    {
+      "id": "ZP9C2BEAACAAV3Yq",
+      "date": "2021-10-29",
+      "category": {
+        "uid": "features",
+        "name": "Features"
+      },
+      "title": "Awwwards site of the day ‣ MONOPO.LONDON PORTFOLIO",
+      "url": "https://www.awwwards.com/sites/monopo-london",
+      "image": {
+        "src": "/press/news/ZP9C2BEAACAAV3Yq-main.jpg",
+        "width": 1424,
+        "height": 1780
+      },
+      "imageReveal": {
+        "src": "/press/news/ZP9C2BEAACAAV3Yq-reveal.jpg",
+        "width": 1424,
+        "height": 1780
+      }
+    },
+    {
+      "id": "ZP82ihEAACIAVz0R",
+      "date": "2021-09-30",
+      "category": {
+        "uid": "features",
+        "name": "Features"
+      },
+      "title": "FWA of the day Award ‣ MONOPO.LONDON PORTFOLIO",
+      "url": "https://thefwa.com/cases/monopo-london",
+      "image": {
+        "src": "/press/news/ZP82ihEAACIAVz0R-main.jpg",
+        "width": 1424,
+        "height": 1780
+      },
+      "imageReveal": {
+        "src": "/press/news/ZP82ihEAACIAVz0R-reveal.jpg",
+        "width": 1424,
+        "height": 1780
+      }
+    },
+    {
+      "id": "ZP80PREAACAAVzKB",
+      "date": "2021-07-01",
+      "category": {
+        "uid": "features",
+        "name": "Features"
+      },
+      "title": "FWA of the Day Award ‣ Third by Kenjiro",
+      "url": "https://thefwa.com/cases/third",
+      "image": {
+        "src": "/press/news/ZP80PREAACAAVzKB-main.jpg",
+        "width": 1424,
+        "height": 1780
+      },
+      "imageReveal": {
+        "src": "/press/news/ZP80PREAACAAVzKB-reveal.jpg",
+        "width": 1424,
+        "height": 1780
+      }
+    },
+    {
+      "id": "ZL7D9BEAACYAd-oH",
+      "date": "2021-04-28",
+      "category": {
+        "uid": "features",
+        "name": "Features"
+      },
+      "title": "FEATURED ON ABDZ ‣ Super Dan Origin Graphic Novel",
+      "url": "https://abduzeedo.com/super-dan-origin-swipeable-graphic-novel-instagram-age",
+      "image": {
+        "src": "/press/news/ZL7D9BEAACYAd-oH-main.jpg",
+        "width": 1424,
+        "height": 1780
+      },
+      "imageReveal": {
+        "src": "/press/news/ZL7D9BEAACYAd-oH-reveal.jpg",
+        "width": 1424,
+        "height": 1780
+      }
+    },
+    {
+      "id": "ZInJ5xIAACUASNB1",
+      "date": "2021-04-05",
+      "category": {
+        "uid": "articles",
+        "name": "Articles"
+      },
+      "title": "INTERVIEW ‣ Mélanie Hubert-Crozet speaks with Top Interactive Agencies",
+      "url": "https://topinteractiveagencies.com/digital/agency/founders-ceos/melanie-hubert-crozet-monopo-london-its-important-that-everybody-feels-creatively-fulfilled/",
+      "image": {
+        "src": "/press/news/ZInJ5xIAACUASNB1-main.jpg",
+        "width": 1424,
+        "height": 1780
+      },
+      "imageReveal": {
+        "src": "/press/news/ZInJ5xIAACUASNB1-reveal.jpg",
+        "width": 1424,
+        "height": 1780
+      }
+    },
+    {
+      "id": "ZL6lQREAACcAd2Hk",
+      "date": "2020-12-01",
+      "category": {
+        "uid": "features",
+        "name": "Features"
+      },
+      "title": "CSS Designer of the Year Nominee ‣ monopo",
+      "url": "https://www.cssdesignawards.com/doty2020",
+      "image": {
+        "src": "/press/news/ZL6lQREAACcAd2Hk-main.jpg",
+        "width": 1424,
+        "height": 1780
+      },
+      "imageReveal": {
+        "src": "/press/news/ZL6lQREAACcAd2Hk-reveal.jpg",
+        "width": 1424,
+        "height": 1780
+      }
+    },
+    {
+      "id": "ZL6iWxEAACYAd1TL",
+      "date": "2020-05-20",
+      "category": {
+        "uid": "features",
+        "name": "Features"
+      },
+      "title": "CSS WEBSITE OF THE DAY AWARD ‣ The Legends' Vision",
+      "url": "https://www.cssdesignawards.com/sites/the-legends-vision/37099/",
+      "image": {
+        "src": "/press/news/ZL6iWxEAACYAd1TL-main.jpg",
+        "width": 1424,
+        "height": 1780
+      },
+      "imageReveal": {
+        "src": "/press/news/ZL6iWxEAACYAd1TL-reveal.jpg",
+        "width": 1424,
+        "height": 1780
+      }
+    },
+    {
+      "id": "ZL6juxEAACUAd1r6",
+      "date": "2020-05-13",
+      "category": {
+        "uid": "features",
+        "name": "Features"
+      },
+      "title": "AWWWARDS HONORABLE MENTION ‣ THE LEGENDS' VISION",
+      "url": "https://www.awwwards.com/sites/the-legends-vision",
+      "image": {
+        "src": "/press/news/ZL6juxEAACUAd1r6-main.jpg",
+        "width": 1424,
+        "height": 1780
+      },
+      "imageReveal": {
+        "src": "/press/news/ZL6juxEAACUAd1r6-reveal.jpg",
+        "width": 1424,
+        "height": 1780
+      }
+    },
+    {
+      "id": "ZL6CPBEAACQAdsJJ",
+      "date": "2020-04-24",
+      "category": {
+        "uid": "features",
+        "name": "Features"
+      },
+      "title": "Awwwards Site of the Day ‣ Cellular Agriculture Society",
+      "url": "https://www.cssdesignawards.com/sites/cellular-agriculture-society/36836/",
+      "image": {
+        "src": "/press/news/ZL6CPBEAACQAdsJJ-main.jpg",
+        "width": 1424,
+        "height": 1780
+      },
+      "imageReveal": {
+        "src": "/press/news/ZL6CPBEAACQAdsJJ-reveal.jpg",
+        "width": 1424,
+        "height": 1780
+      }
+    },
+    {
+      "id": "ZL6fWhEAACYAd0cr",
+      "date": "2020-04-03",
+      "category": {
+        "uid": "features",
+        "name": "Features"
+      },
+      "title": "CSS Website of the Day Award ‣ CELLULAR AGRICULTURE SOCIETY",
+      "url": "https://www.cssdesignawards.com/sites/cellular-agriculture-society/36836/",
+      "image": {
+        "src": "/press/news/ZL6fWhEAACYAd0cr-main.jpg",
+        "width": 1424,
+        "height": 1780
+      },
+      "imageReveal": {
+        "src": "/press/news/ZL6fWhEAACYAd0cr-reveal.jpg",
+        "width": 1424,
+        "height": 1780
+      }
+    }
+  ],
+  "series": [
+    {
+      "id": "ZIrRyhIAACUATWKC",
+      "name": "Designing for the future",
+      "date": "2023-06-15",
+      "volumes": [
+        {
+          "title": "Creative is the powerful fuel to new energy",
+          "url": "https://www.linkedin.com/pulse/creative-powerful-fuel-new-energy-designing-our-future-series-monopo-/",
+          "image": {
+            "src": "/press/series/s1-vol01-desktop.jpg",
+            "width": 1464,
+            "height": 796
+          },
+          "imageMobile": {
+            "src": "/press/series/s1-vol01-mobile.jpg",
+            "width": 670,
+            "height": 736
+          }
+        },
+        {
+          "title": "Sustainability in Fashion",
+          "url": "https://www.linkedin.com/pulse/sustainability-fashion-designing-our-future-series-monopo-monopo/",
+          "image": {
+            "src": "/press/series/s1-vol02-desktop.jpg",
+            "width": 1464,
+            "height": 796
+          },
+          "imageMobile": {
+            "src": "/press/series/s1-vol02-mobile.jpg",
+            "width": 670,
+            "height": 736
+          }
+        },
+        {
+          "title": "Designing for the future of food",
+          "url": "https://www.linkedin.com/pulse/future-food-designing-our-series-monopo-monopo/",
+          "image": {
+            "src": "/press/series/s1-vol03-desktop.jpg",
+            "width": 1464,
+            "height": 796
+          },
+          "imageMobile": {
+            "src": "/press/series/s1-vol03-mobile.jpg",
+            "width": 670,
+            "height": 736
+          }
+        }
+      ]
+    }
+  ],
+  "contact": {
+    "description": "[ If you're looking for a fresh perspective, don't hesitate to reach out ]",
+    "emailLabel": "press@monopo.london",
+    "emailUrl": "mailto:press@monopo.london",
+    "pressKitLabel": "DOWNLOAD OUR PRESS KIT",
+    "pressKitUrl": "https://monopolondon.cdn.prismic.io/monopolondon/b2ce2428-0d9c-4b98-bbb8-78646420e418_monopolondon_pressmediapack_2024.zip?auto=compress,format"
+  }
+}

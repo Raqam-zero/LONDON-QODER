@@ -1,5 +1,6 @@
 'use client';
 
+import Link from 'next/link';
 import WorkType from './WorkType';
 
 interface AwardItem {
@@ -80,15 +81,10 @@ export default function ServicesAwards({
               ))}
             </ul>
             <div className="services-media-btn">
-              <a
-                href="https://monopo.london/press"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="pill is-black"
-              >
+              <Link href="/press" className="pill is-black">
                 <span>VISIT OUR PRESS PAGE</span>
                 <span className="services-pill-arrow" aria-hidden="true">→</span>
-              </a>
+              </Link>
             </div>
           </div>
         </div>
