@@ -5,9 +5,9 @@ import { launchChrome, settle } from './cdp.mjs';
 const outDir = '.reference/services/rebuild';
 await mkdir(outDir, { recursive: true });
 
-const port = 3015;
+const port = 3025;
 const baseUrl = `http://127.0.0.1:${port}`;
-const server = spawn('npx', ['next', 'start', '-p', String(port), '-H', '127.0.0.1'], {
+const server = spawn(process.execPath, ['node_modules/next/dist/bin/next', 'start', '-p', String(port), '-H', '127.0.0.1'], {
   stdio: ['ignore', 'pipe', 'pipe'],
 });
 
