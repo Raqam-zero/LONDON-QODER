@@ -1,5 +1,6 @@
 'use client';
 
+import Link from 'next/link';
 import CirclesLottie from './CirclesLottie';
 import WorkType from './WorkType';
 
@@ -49,15 +50,13 @@ export default function ServicesContact({
                 </div>
               </div>
             </div>
-            <a
-              href="https://monopo.london/contact"
-              target="_blank"
-              rel="noopener noreferrer"
+            <Link
+              href="/contact"
               className="services-section-btn pill is-black"
             >
               <span>{ctaLabel}</span>
               <span className="services-pill-arrow" aria-hidden="true">→</span>
-            </a>
+            </Link>
           </div>
         </div>
       </div>

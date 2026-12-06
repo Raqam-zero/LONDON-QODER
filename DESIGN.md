@@ -778,3 +778,78 @@ Captured live against `https://monopo.london/work` and representative `/work/[sl
 - **Next.js 16.5 contract**:
   - Route: `app/team/page.tsx` + `app/team/team.css` + modular components (`Team.tsx`, `TeamIntro.tsx`, `TeamMembers.tsx`, `TeamWeAre.tsx`, `TeamFounders.tsx`, `TeamNetwork.tsx`, `TeamCommunity.tsx`, `TeamStudio.tsx`, `TeamJobs.tsx`).
   - `app/lib/projects.ts` + `app/components/ServicesCallUs.tsx`: update `Team` navigation and `Meet the team` links to local `/team` route.
+
+# /contact — deep extraction completed before component implementation
+
+## 29. `/contact` reference evidence and provenance
+
+- **Live route audited**: `https://monopo.london/contact` (Nuxt 2 static build + Prismic CMS payload `contact/payload.js` + route chunk `6d58c99.js` + `lottie-web` chunk `c052d3a.js`).
+- **Captured local reference artifacts** (`.reference/contact/`):
+  - `index.html` (`131,472` bytes), `payload.json` (contact copy, email, address, Google Maps link, form heading/copy, careers & freelance rich text, SEO metadata).
+  - Unpacked webpack modules in `.reference/contact/modules/`: `mod-513.js` (`WordSwap`), `mod-545.css` (304-line `.c-Contact` stylesheet), `mod-577.js` (`Contact` Vue component).
+  - Live Headless Chrome CDP captures & DOM measurements (`scripts/capture-contact-reference.mjs` -> `.reference/contact/measurements.json` + 12 PNG screenshots):
+    - Desktop `1440×900` (non-touch): `scrollHeight = 3476px` (`2700px` 3×900vh + `776px` footer), `overflowX = 0`.
+    - Tablet `768×1024` (touch): `scrollHeight = 2922px`, `overflowX = 0`.
+    - Mobile `390×844` (touch): `scrollHeight = 3699px`, `overflowX = 0`.
+
+## 30. `/contact` design tokens, fluid typography & grid
+
+- **Surfaces & Theme Inversion**:
+  - Light default surface: `#ffffff` canvas, `#000000` ink, `#000000` top header (`.contact-page .site-header { color: #000 }` with inverted black logo SVG).
+  - Section 2 dark inversion (`.is-section-1` on desktop `>= 980px`): fixed full-viewport `::before` backdrop (`background: #000`) fades `opacity: 0 → 1` over `0.8s cubic-bezier(.165,.84,.44,1)`, inverting the sticky H1 and 3-stop vertical ruler from `#000` to `#fff`. On tablet/mobile (`<= 979px`), Section 2 has static `background: #000; color: #fff` while the top stacked title stays `#000` on `#fff`.
+  - Muted info copy `.t-text--gray`: `opacity: 0.4`; divider rules `#7f7f7f`; form field underlines `inset 0 -1px 0 #7f7f7f` (`#fff` when focused `2px`).
+- **Typography scale (Roobert)**:
+  - Sticky H1 (`.contact-title`): `max(5.9895833333vw, 47px)` desktop (`86.25px` / `line-height: 0.934` = `80.56px` @ 1440), `max(10vw, 47px)` tablet/mobile (`76.8px` @ 768, `47px` @ 390), `padding-left: 15px` mobile.
+  - Form / Careers headings (`.t-h5.t-h5--bold`): `max(1.5625vw, 18px)` (`22.5px` @ 1440), `font-weight: 600`, `line-height: 1.16`.
+  - Labels & tertiary links (`.micro`): `max(0.6770833333vw, 12px)`, `font-weight: 800`, uppercase.
+  - Inputs & textarea (`.t-input--text`, `.t-textarea`): `max(0.8333333333vw, 14px)`, `line-height: 1.75`, transparent background, bottom `box-shadow` underline (`1px` -> `2px` `#fff` on focus).
+
+## 31. `/contact` section-by-section structure (top to bottom)
+
+1. **Header (`Navigation compact` light variant)**:
+   - Black logo (`filter: invert(1)`), black `MENU | ||` toggle, `Contact` highlighted `aria-current="page"`.
+2. **Sticky Left Panel (`.contact-left`, desktop `width: 50%; position: absolute; inset: 0 auto 0 0;`, tablet/mobile `order: -1; width: 100%; padding-top: 125px`)**:
+   - Sticky container (`position: sticky; top: 0; height: var(--stage-height); display: flex; align-items: center`).
+   - 3-stop vertical ruler (`1/11`, tablet `2/24`, mobile `1/12`): 2 cm groups × 16 mm ticks (`margin-top: 0.9375vw`, mobile `7px`) + closing cm tick; triangle cursor slides `translateY(rulerSectionHeight * currentIndex)` over `0.8s var(--ease)` and inverts `#000 ↔ #fff` on Section 2.
+   - `WordSwap` H1 (`7/11`, tablet `18/24`, mobile `7/12`):
+     - Section 0 & 2: `We w<i>o</i>uld l<i>o</i>ve / t<i>o</i> hear fr<i>o</i>m / → you.`
+     - Section 1: `We w<i>o</i>uld l<i>o</i>ve / t<i>o</i> w<i>o</i>rk w<i>i</i>th / → you.`
+3. **Section 1 — Direct Contact & Address (`100vh` desktop, right `11/24 offset-12/24`, tablet `24/24`, mobile `12/12`)**:
+   - `CirclesLottie` (`white: true` -> `/services/circles-white.json`, `width: 23.22vw`, mobile `52vw`).
+   - Row 1 (`margin-top: 60px; padding-top: 15px; border-top: 1px solid #7f7f7f`): muted copy (`3/11`, mobile `7/12`) + black tertiary link `CONTACT@MONOPO.LONDON ↗` (`5/11`, mobile `12/12`).
+   - Row 2: muted address (`Unit 16C, Perseverance Works / 38 Kingsland Road / E2 8DD, London / United Kingdom`) + black tertiary link `VIEW ON GOOGLE MAPS ↗`.
+   - Bottom-right black scroll-down arrow (`/images/arrow-scroll-black.png`, `17×52.5px`, hidden mobile), smooth scrolls to Section 2 (`height`).
+4. **Section 2 — Dark Project Inquiry Form (`100vh` desktop, `.contact-section--2`)**:
+   - Header row (`row is-middle`): left-bordered `Let’s make your pr<i>o</i>ject a real<i>i</i>ty` + copy (`5/11`, mobile `12/12`) + `CirclesLottie` (`white: false` -> `/services/circles-black.json`, `width: 11.98vw`, hidden mobile).
+   - 2-column form (`margin-top: 65px`, mobile `60px`):
+     - Left (`5/11`, mobile `12/12`): `FIRST NAME*`, `LAST NAME *`, `EMAIL*`, `PHONE NUMBER` (`margin-bottom: 42px`).
+     - Right (`5/11 offset-1/11`, mobile `12/12` `margin-top: 60px`): `YOUR MESSAGE*` full-height textarea (`200px` mobile).
+   - Form footer (`margin-top: 38px`): white pill `SUBMIT →` button + status feedback (`Thank you for your message` / `Sorry, an error occured... please try again`), backed by Next.js Route Handler `POST /api/contact`.
+5. **Section 3 — Careers & Freelance (`100vh` desktop, `.contact-section--3`)**:
+   - Two left-bordered columns: `Open appl<i>i</i>cat<i>i</i>ons` (`6/11`, bold `jobs@monopo.london.`) and `Freelance c<i>o</i>llab<i>o</i>rat<i>o</i>rs` (`4/11 offset-1/11`, mobile `margin-top: 60px`, bold `freelance@monopo.london.`).
+   - `CirclesLottie` (`white: true`, `margin-top: 80px`, mobile `60px`).
+6. **Shared Footer + Cookie Banner + Preloader**.
+
+## 32. Complete `/contact` motion & interaction inventory
+
+| Element / interaction | Trigger | Exact parameters |
+|---|---|---|
+| Active section detection | Scroll across `[sectionTop - halfH, nextSectionTop - halfH]` | Updates `currentIndex` (`0`, `1`, `2`) driving `.is-section-1`, ruler cursor, and `WordSwap` |
+| Page background & ink inversion | `currentIndex === 1` (desktop `>= 980px`) | Fixed `#000` `::before` `opacity 0 ↔ 1`, title color `#000 ↔ #fff`, ruler ticks `#000 ↔ #fff`, `0.8s var(--ease)` |
+| 3-stop vertical ruler cursor | `currentIndex` change | `translateY((rulerH / 2) * currentIndex)`, `0.8s var(--ease)` |
+| `WordSwap` headline words | `currentIndex` change | `.is-prev` `translateY(-100%) opacity: 0`, `.is-active` `translateY(0) opacity: 1`, `.is-next` `translateY(100%) opacity: 0`, `0.8s var(--ease)` |
+| Wheel section snap | Non-touch wheel pause (`100ms` debounce, desktop `>= 980px`, above footer) | Smooth scroll to active section top over `0.3s` |
+| Scroll down arrow | Click | Smooth scroll to `innerHeight` (`0.6s`) |
+| `CirclesLottie` (3 instances) | `IntersectionObserver` | Section 1 & 3 load `/services/circles-white.json`; Section 2 loads `/services/circles-black.json` (white strokes on dark) |
+| Contact form submit | Form submit | `POST /api/contact`, validates required fields, resets form & displays `"Thank you for your message"` |
+
+## 33. `/contact` local asset inventory & Next.js 16.5 contract
+
+- **Downloaded `/contact`-specific local assets**:
+  - `public/images/arrow-scroll-black.png` (`34×105`, PNG, `1,370` bytes)
+  - `public/services/circles-black.json` (`896×449`, Lottie JSON, 60fps, 103 frames, 10 layers, `20 KB`)
+  - Structured CMS payload: `public/contact/data.json`
+- **Next.js 16.5 contract**:
+  - `app/contact/page.tsx` + `app/contact/contact.css` + `app/components/Contact.tsx` + `app/api/contact/route.ts`.
+  - `CirclesLottie.tsx` extended with optional `white?: boolean` prop (default `true`).
+  - `app/lib/projects.ts` and `app/components/ServicesContact.tsx` updated so `Contact` links point directly to `/contact`.

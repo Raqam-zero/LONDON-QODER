@@ -1,0 +1,56 @@
+{
+  "metaTitle": "monopo london | Contact us",
+  "metaDescription": "monopo london Unit 16C, Perseverance Works, 38 Kingsland Road E2 8DD, London, United Kingdom",
+  "contactText": [
+    "Feel free to reach out if you want to collaborate with us, or simply have a chat."
+  ],
+  "contactEmail": {
+    "label": "contact@monopo.london",
+    "href": "mailto:contact@monopo.london"
+  },
+  "address": "Unit 16C, Perseverance Works\n38 Kingsland Road\nE2 8DD, London\nUnited Kingdom",
+  "googleMaps": {
+    "label": "view on google maps",
+    "href": "https://maps.app.goo.gl/vsSyAh9DhDPe9X6c9"
+  },
+  "form": {
+    "title": "Let’s make your project a reality",
+    "paragraphs": [
+      "Feel free to reach out if you want to collaborate with us, or simply have a chat."
+    ]
+  },
+  "careers": {
+    "title": "Open applications",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "text": "We don’t have open vacancies at the moment, but that can change quickly. If you are interested in submitting an open application, we very much look forward to receiving it. You can share your CV, portfolio and cover letter via jobs@monopo.london.",
+        "spans": [
+          {
+            "start": 227,
+            "end": 246,
+            "type": "strong"
+          }
+        ],
+        "direction": "ltr"
+      }
+    ]
+  },
+  "freelance": {
+    "title": "Freelance collaborators",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "text": "We are always looking for talented freelance collaborators. Please get in touch with us if you are a freelance designer, photographer, developer, director, copywriter, juggler, meme artist, or influencer. We want to hear about your skills and passions, no matter how niche they are. You can reach us via freelance@monopo.london.",
+        "spans": [
+          {
+            "start": 304,
+            "end": 328,
+            "type": "strong"
+          }
+        ],
+        "direction": "ltr"
+      }
+    ]
+  }
+}

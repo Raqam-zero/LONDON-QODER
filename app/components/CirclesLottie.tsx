@@ -3,7 +3,7 @@
 import { useEffect, useRef } from 'react';
 import type { AnimationItem } from 'lottie-web';
 
-export default function CirclesLottie({ className = '' }: { className?: string }) {
+export default function CirclesLottie({ className = '', white = true }: { className?: string; white?: boolean }) {
   const containerRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
@@ -23,7 +23,7 @@ export default function CirclesLottie({ className = '' }: { className?: string }
         renderer: 'canvas',
         loop: false,
         autoplay: false,
-        path: '/services/circles-white.json',
+        path: white ? '/services/circles-white.json' : '/services/circles-black.json',
       });
 
       if (reduced) {
@@ -50,7 +50,7 @@ export default function CirclesLottie({ className = '' }: { className?: string }
       animation?.destroy();
       animation = null;
     };
-  }, []);
+  }, [white]);
 
   return <div ref={containerRef} className={`services-circles-lottie${className ? ` ${className}` : ''}`} aria-hidden="true" />;
 }
