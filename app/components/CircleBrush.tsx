@@ -135,8 +135,14 @@ export default function CircleBrush({
       const img = ensureReveal();
       if (scale > 0.002 && img.complete && img.naturalWidth > 0 && img.naturalHeight > 0) {
         const fit = coverFit(img.naturalWidth, img.naturalHeight, rect.width, rect.height);
+        const pScale = parseFloat(box.dataset.parallaxScale || '1') || 1;
+        const pY = parseFloat(box.dataset.parallaxY || '0') || 0;
+        const drawW = fit.width * pScale;
+        const drawH = fit.height * pScale;
+        const drawX = 0.5 * (rect.width - drawW);
+        const drawY = 0.5 * (rect.height - drawH) + pY;
         context.save();
-        context.drawImage(img, fit.offsetX, fit.offsetY, fit.width, fit.height);
+        context.drawImage(img, drawX, drawY, drawW, drawH);
         context.globalCompositeOperation = 'destination-in';
         context.beginPath();
         context.arc(smoothX, smoothY, 60 * scale, 0, Math.PI * 2, false);

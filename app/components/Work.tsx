@@ -89,7 +89,7 @@ export default function Work() {
   const changeCategory=(value:string)=>{
     if(filterTimer.current)clearTimeout(filterTimer.current);
     setSelected(value);setFiltering(true);scrollTo(innerHeight*.65);
-    filterTimer.current=setTimeout(()=>{setCategory(value);setFiltering(false);requestAnimationFrame(()=>lenis.current?.resize());},matchMedia('(prefers-reduced-motion: reduce)').matches?0:800);
+    filterTimer.current=setTimeout(()=>{setCategory(value);setFiltering(false);requestAnimationFrame(()=>{lenis.current?.resize();window.dispatchEvent(new Event('scroll'));});},matchMedia('(prefers-reduced-motion: reduce)').matches?0:800);
   };
   const toggleMenu=()=>{openedScroll.current=scrollY;setMenuOpen(value=>!value);};
   const closeMenu=()=>{setMenuOpen(false);root.current?.querySelector<HTMLButtonElement>(menuVisible?'.menu-button':'.work-header-toggle')?.focus();};

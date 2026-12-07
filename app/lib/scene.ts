@@ -154,6 +154,14 @@ export async function createScene(root: HTMLElement, gradientCanvas: HTMLCanvasE
       inverseCircle?.position.set(smoothPointer.x-width/2,smoothPointer.y-height/2);
       if(!entranceActive()) textLines.forEach((lines,index)=>lines.forEach((line,i)=>{line.x=origins[index][i]+scroll*(i===1?.05:-.05);}));
     }
+    const rulerEl = root.querySelector<HTMLElement>('.ruler');
+    const rulerMarker = root.querySelector<HTMLElement>('.ruler-marker');
+    if (rulerEl && rulerMarker && !reduced) {
+      const progress = Math.max(0, Math.min(projects.length - 1, (scroll - height) / height));
+      const y = Math.round((progress / (projects.length - 1)) * rulerEl.offsetHeight * 100) / 100;
+      rulerMarker.dataset.scrub = 'true';
+      rulerMarker.style.transform = `translateY(${y}px) translateZ(0)`;
+    }
     if (imageFrame && imageStage) {
       const progress=Math.max(0,Math.min(3,(scroll-height)/height));
       imageFrame.x=imageX;imageFrame.y=(height-imageHeight)/2+Math.max(height-scroll,Math.min(0,4*height-scroll));

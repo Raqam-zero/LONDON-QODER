@@ -128,6 +128,16 @@ export default function Contact() {
         }
       }
 
+      if (!reduced.matches && rulerRef.current && innerWidth >= 980) {
+        const cursor = element.querySelector<HTMLElement>('.contact-ruler-cursor');
+        if (cursor && innerHeight > 0) {
+          const progress = Math.max(0, Math.min(2, scroll / innerHeight));
+          const y = Math.round(((rulerRef.current.offsetHeight / 2) * progress) * 100) / 100;
+          cursor.dataset.scrub = 'true';
+          cursor.style.transform = `translateY(${y}px) translateZ(0)`;
+        }
+      }
+
       if (!touch && !reduced.matches) {
         const footer = element.querySelector<HTMLElement>('.footer');
         const inner = element.querySelector<HTMLElement>('.footer-inner');

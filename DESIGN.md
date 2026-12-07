@@ -1002,3 +1002,18 @@ Extracted directly from `monopo.london`'s shared app bundle (`aaa3fb1.js` `mod-1
   - Uses exact `60 * smoothScale` circular `destination-in` mask, `0.1` cursor lerp, `1 + max(|dx|,|dy|) / 100` velocity scaling, `600ms` quartic collapse on leave, exact `object-fit: cover` draw geometry, and eager `IntersectionObserver` image preloading.
 - **Hybrid Touchscreen Laptop Fix (`app/lib/device.ts`)**:
   - Replaced `navigator.maxTouchPoints > 0` / `'ontouchstart' in document.documentElement` checks across all pages with `isTouchOnlyDevice()` (`(pointer: coarse) && !(pointer: fine)`), ensuring Windows/macOS touchscreen laptops with a mouse/trackpad get full hover brush reveals, custom cursors, Pixi displacement, and pointer-reactive WebGL gradients while phones/tablets stay in touch mode.
+
+---
+
+## 44. Global Scroll-Linked Animation Engine (`ScrollEffects`) across all pages
+
+- **Global Engine (`app/components/ScrollEffects.tsx` mounted in `app/layout.tsx`)**:
+  - **Continuous Scroll-Scrubbed Inner Image Parallax**: Tracks normalized viewport progress `[-1, +1]` per visible media frame across `/work`, `/work/[slug]`, `/services`, `/team`, and `/press`, smoothly translating each inner cover photo `±5.5%` inside a `scale(1.12)` `overflow: hidden` frame (`--scroll-parallax-y`, `--scroll-parallax-scale`), synced 1:1 with `CircleBrush` via `dataset.parallaxY` & `dataset.parallaxScale` so hover reveal masks never drift from the underlying photo.
+  - **Scroll-Velocity Bulge/Pinch Warp**: Replicates live `PixiApp` (`mod-183`) scroll velocity physics (`0.1` lerp toward `clamp(|delta| / 140, 0, 0.3)` + signed velocity tilt), warping visible media containers organically while scrolling and cleanly relaxing to `transform: ''` at rest (zero idle RAF when stationary).
+  - **Continuous Horizontal & Ruler Scrubs**:
+    - `/` (`ProjectShowcase` in `app/lib/scene.ts`): Vertical ruler marker continuously scrubs across measured `ruler.offsetHeight` alongside the 4-project image deck and WebGL `BulgePinchFilter`.
+    - `/contact` (`Contact.tsx`): Vertical 3-stop ruler cursor scrubs continuously with scroll progress across sections 1–3.
+    - `/team` (`ScrollEffects.tsx` + `Team.tsx`): `WE ARE A COLLECTIVE OF CREATIVE MINDS` display lines scrub horizontally in alternating directions (`±48px` passing through `0` at center), alongside `TeamCircles` concentric ring rotation.
+    - `/services` (`Services.tsx`): `CitiesParallax` bands scrub horizontally (`-0.2 × delta`).
+    - `/work` (`Work.tsx`): Even-column project cards scrub vertically (`-0.1 × scroll`), re-synced immediately on category filter changes.
+    - `/press` (`PressSeries.tsx`): Sticky `3 × 100vh` 3D perspective card deck scrubs `translate3d(0, y, z)` and `opacity` directly to scroll.

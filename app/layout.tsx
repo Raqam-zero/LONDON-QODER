@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import localFont from 'next/font/local';
 import RouteTransition from './components/RouteTransition';
+import ScrollEffects from './components/ScrollEffects';
 import './globals.css';
 
 const roobert = localFont({
@@ -28,6 +29,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
     <html lang="en" className={`${roobert.variable} ${japanese.variable}`}>
       <body>
         {children}
+        <ScrollEffects />
         <RouteTransition />
       </body>
     </html>

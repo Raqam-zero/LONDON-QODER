@@ -125,4 +125,8 @@ main{position:relative;z-index:2}
 .app-transition.is-active{opacity:1;visibility:visible;pointer-events:auto;transition:opacity .6s cubic-bezier(.165,.84,.44,1),visibility .6s cubic-bezier(.165,.84,.44,1)}
 .app-transition-canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
 .circle-brush-canvas{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:2}
-@media(prefers-reduced-motion:reduce){*,*:before,*:after{transition-duration:.01ms!important;animation-duration:.01ms!important;scroll-behavior:auto!important}.app-transition{display:none}}
+[data-scroll-parallax="active"]{will-change:transform}
+[data-scroll-parallax="active"]>img{transform:translate3d(0,var(--scroll-parallax-y,0px),0) scale(var(--scroll-parallax-scale,1.12));will-change:transform}
+@media(hover:hover) and (pointer:fine){.team-item:hover .team-item-img[data-scroll-parallax="active"]>.team-photo,.services-callus-imgbig.is-interactive:hover[data-scroll-parallax="active"]>.services-photo{transform:translate3d(0,var(--scroll-parallax-y,0px),0) scale(calc(var(--scroll-parallax-scale,1.12) * 1.05))}}
+.ruler-marker[data-scrub="true"],.contact-ruler-cursor[data-scrub="true"]{transition:none}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{transition-duration:.01ms!important;animation-duration:.01ms!important;scroll-behavior:auto!important}.app-transition{display:none}[data-scroll-parallax="active"]>img{transform:none!important}}
