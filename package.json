@@ -6,8 +6,7 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint app --max-warnings=0",
-    "verify:browser": "node scripts/verify-browser.mjs"
+    "lint": "eslint app --max-warnings=0"
   },
   "dependencies": {
     "gsap": "3.15.1",
