@@ -197,3 +197,22 @@
     font-size: 18px;
   }
 }
+
+/* Locale fonts & RTL */
+html[lang="ar"] .policy-h1,
+html[lang="ar"] .policy-h2,
+html[lang="ar"] .policy-wysiwyg,
+html[lang="ar"] .policy-wysiwyg h3,
+html[lang="ar"] .policy-wysiwyg h4 {
+  font-family: var(--font-arabic), var(--font-roobert), sans-serif;
+  text-transform: none;
+  letter-spacing: 0;
+}
+html[lang="ja"] .policy-h1,
+html[lang="ja"] .policy-h2,
+html[lang="ja"] .policy-wysiwyg,
+html[lang="ja"] .policy-wysiwyg h3,
+html[lang="ja"] .policy-wysiwyg h4 {
+  font-family: var(--font-japanese), var(--font-roobert), sans-serif;
+}
+

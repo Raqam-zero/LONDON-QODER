@@ -978,3 +978,34 @@
     display: none;
   }
 }
+
+/* Locale fonts & RTL layout adjustments */
+html[lang="ar"] .press-h1,
+html[lang="ar"] .press-h2,
+html[lang="ar"] .press-h3,
+html[lang="ar"] .press-h4,
+html[lang="ar"] .press-h6,
+html[lang="ar"] .press-item-foot-btn {
+  font-family: var(--font-arabic), var(--font-roobert), sans-serif;
+  text-transform: none;
+  letter-spacing: 0;
+}
+html[lang="ja"] .press-h1,
+html[lang="ja"] .press-h2,
+html[lang="ja"] .press-h3,
+html[lang="ja"] .press-h4,
+html[lang="ja"] .press-h6,
+html[lang="ja"] .press-item-foot-btn {
+  font-family: var(--font-japanese), var(--font-roobert), sans-serif;
+}
+html[dir="rtl"] .press-collapse-header,
+html[dir="rtl"] .press-intro-link { text-align: right; }
+html[dir="rtl"] .press-intro-link-icon { left: auto; right: 0; }
+html[dir="rtl"] .press-item-foot-icon::before { border-left: 0; border-right: 5px solid; margin-right: 0; margin-left: 2px; }
+html[dir="rtl"] .press-series-head-title::before { border-left: 0; border-right: 7px solid; margin-right: 0; margin-left: 10px; }
+html[dir="rtl"] .press-series-pagination { right: auto; left: 0; }
+html[dir="rtl"] .press-series-pagination-item::before { border-left: 0; border-right: 7px solid; margin-right: 0; margin-left: 10px; }
+html[dir="rtl"] .press-series-pagination-item::after { transform-origin: left; }
+html[dir="rtl"] .press-series-titles-item { left: auto; right: 0; }
+html[dir="rtl"] .press-contact-title { direction: rtl; }
+

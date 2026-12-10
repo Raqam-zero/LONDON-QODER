@@ -6,7 +6,7 @@
     "roles": [
       "Direction artistique",
       "Design graphique",
-      "Illustration",
+      "Création illustrée",
       "Photographie"
     ],
     "deliverables": [
@@ -21,7 +21,7 @@
     ],
     "textSlices": {
       "1": {
-        "subtitle": "BRIEF",
+        "subtitle": "CONTEXTE",
         "title": "Créer l’identité d’une nouvelle gamme de cocktails en canette",
         "paragraphs": [
           "Tacos Padre est porté par le prodige culinaire Nick Fitzgerald, qui a fait ses armes au sein de l’institution gastronomique Pujol, à Mexico. Avec Tacos Padre, Nick s’est donné pour mission de faire découvrir à Londres les saveurs authentiques de la véritable street food mexicaine.\n\nCes saveurs s’expriment non seulement dans les plats, mais aussi dans les cocktails artisanaux finement équilibrés servis au QG de Tacos Padre à Borough Market. En apportant aux boissons la même exigence en matière d’ingrédients et de sophistication aromatique, les cocktails de Tacos Padre ont rapidement rencontré un vif succès. Pour capitaliser sur cet engouement, le restaurant a décidé de les décliner en une gamme de cocktails en canette à emporter — disponibles à la taqueria, bien sûr, mais aussi en ligne et chez une sélection de revendeurs.\n\nPour accompagner Tacos Padre dans le développement de cette offre, monopo a été invité à concevoir un système graphique d’étiquettes capable de s’adapter à une grande diversité de parfums et de formats, tout en restant fidèle à la sophistication et à l’authenticité de la marque."
@@ -35,7 +35,7 @@
         ]
       },
       "13": {
-        "subtitle": "ALTERNATIVE",
+        "subtitle": "AUTRES PISTES",
         "title": "Une piste créative non retenue, pour les curieux",
         "paragraphs": [
           "Tout en élaborant le système graphique de la gamme de boissons, nous avons également exploré la place que l’illustration pourrait occuper dans l’identité visuelle. Inspirés par le design mid-century et les illustrations de Saul Bass, nous avons imaginé un style graphique permettant de décliner facilement une grande variété de visuels, aujourd’hui comme demain. Ces pistes exploraient la manière de représenter les ingrédients clés de chaque recette, dans un registre spontané dialoguant avec la typographie brisée emblématique de Tacos Padre."
@@ -56,16 +56,16 @@
     "metaDescription": "Identité de marque et site web de lancement pour le nouveau fonds d’investissement Presight Partners.",
     "roles": [
       "Stratégie",
-      "Branding",
-      "Concept",
+      "Identité de marque",
+      "Concept créatif",
       "Direction artistique",
       "Design web",
-      "Production"
+      "Production créative"
     ],
     "deliverables": [
       "SITE WEB",
       "IDENTITÉ DE MARQUE",
-      "ILLUSTRATIONS"
+      "ILLUSTRATIONS ORIGINALES"
     ],
     "recognitions": [],
     "introLeft": [
@@ -90,7 +90,7 @@
         ]
       },
       "7": {
-        "subtitle": "Illustrations",
+        "subtitle": "Illustrations originales",
         "title": "Des illustrations métaphysiques : abstraites et symboliques.",
         "paragraphs": [
           "Au cœur du système de marque, nous avons créé une série d’illustrations qui incarnent les valeurs de Presight Partners et dotent la marque d’une personnalité singulière. Pour représenter le méta-concept du « fonds de fonds », nous avons puisé dans le symbolisme d’Escher et les tableaux métaphysiques de Dalí. Chaque illustration est une scène composée d’éléments et d’objets symboliques évoquant différents aspects du métier, donnant naissance à un univers surréaliste et métaphysique.\n\nLe visuel principal capture l’essence de Presight Partners : en tant que fonds de fonds, il agit comme un partenaire fédérateur pour d’autres fonds. Tel un pont, Presight Partners relie les investisseurs aux différents fonds. Le deuxième visuel s’articule autour de l’idée de croissance et de progression, un pilier central de Presight Partners — qu’il s’agisse d’accompagner des jeunes pousses en phase d’amorçage ou des fonds établis, l’ambition reste de générer de la croissance. Enfin, le dernier visuel illustre la notion de partenariat, en véhiculant un message de collaboration et de soutien, fondements essentiels de toute relation durable."
@@ -127,9 +127,9 @@
     "metaTitle": "Canada Goose - The Art of Film Berlin | WebAR, VR, site web, print & vidéo | Projets | monopo london",
     "metaDescription": "The Art of Film est une application web invitant le public à explorer 5 lieux emblématiques du cinéma à Berlin et à découvrir les artisans du septième art grâce à des contenus en réalité augmentée sur mobile.",
     "roles": [
-      "Conception",
+      "Conception créative",
       "Direction créative",
-      "Design",
+      "Design visuel",
       "Production digitale",
       "Production vidéo",
       "Production print"
@@ -149,22 +149,22 @@
     ],
     "textSlices": {
       "1": {
-        "subtitle": "Brief",
+        "subtitle": "Contexte",
         "title": "Célébrer dix années de soutien de Canada Goose au cinéma à travers une expérience immersive pendant le Festival de Berlin",
         "paragraphs": [
           "Canada Goose est un partenaire fidèle de l’industrie cinématographique depuis des années : ses vêtements d’hiver protègent les équipes de tournage dans les conditions les plus extrêmes. Cette relation privilégiée avec les artisans du septième art est célébrée chaque année lors du Festival international du film de Berlin. Aux côtés de son partenaire Studio Babelsberg, Canada Goose imagine des initiatives qui mettent en lumière les talents œuvrant derrière la caméra. Cette année-là, le festival ne pouvant se tenir physiquement, le défi consistait à créer une expérience virtuelle permettant aux Berlinois comme au public international de continuer à découvrir la magie du cinéma en dehors du cadre traditionnel du festival."
         ]
       },
       "3": {
-        "subtitle": "Concept",
-        "title": "The Art of Film Tour Berlin 2021",
+        "subtitle": "Concept créatif",
+        "title": "Parcours The Art of Film — Berlin 2021",
         "paragraphs": [
           "L’idée était de concevoir un parcours en réalité augmentée guidant les utilisateurs à travers cinq lieux emblématiques du cinéma berlinois et leur dévoilant les coulisses des films qui y ont été tournés. Nous avons conçu et développé l’application web « Canada Goose : The Art of Film », déployée à la fois à Berlin pour les habitants et sur les réseaux sociaux pour les visiteurs à distance."
         ]
       },
       "6": {
         "subtitle": "L’EXPÉRIENCE",
-        "title": "Live in the open",
+        "title": "Vivre au grand air",
         "paragraphs": [
           "Avec « Live in the Open » comme signature de Canada Goose, nous voulions encourager le public à sortir. L’application web guide les visiteurs à travers cinq lieux où se déclenchent des contenus exclusifs sur les coulisses des tournages. Les habitants de Berlin pouvaient retirer gratuitement une carte postale dans la boutique Canada Goose de la ville et l’utiliser comme déclencheur AR pour découvrir les contenus à l’endroit exact où les films avaient été tournés.\n\nPour ne pas exclure le public en dehors de Berlin, nous avons également intégré un environnement VR à l’application. Les visiteurs du monde entier pouvaient ainsi suivre un parcours similaire en réalité virtuelle, depuis chez eux, et accéder aux mêmes contenus sans être sur place.\n\nEn guise de récompense supplémentaire, les participants avaient la possibilité de remporter une visite des coulisses des studios Babelsberg à Berlin."
         ]
@@ -214,19 +214,19 @@
     "metaDescription": "Identité de marque et site web pour le family office Third by Kenjiro. monopo a conçu une identité visuelle et des interactions web autour du coup de pinceau, faisant écho aux racines de THIRD dans l’art et la construction.",
     "roles": [
       "Stratégie",
-      "Branding",
-      "Concept",
+      "Identité de marque",
+      "Concept créatif",
       "Direction artistique",
       "Design web",
-      "Production"
+      "Production créative"
     ],
     "deliverables": [
       "Identité visuelle",
       "Site web"
     ],
     "recognitions": [
-      "AWWWARDS Site Of The Day",
-      "FWA Of The Day"
+      "AWWWARDS — Site du jour",
+      "FWA du jour"
     ],
     "introLeft": [
       "THIRD entend redonner une dimension humaine à la finance en aidant les family offices du monde entier à collaborer. Nous avons été invités à créer de toutes pièces l’identité visuelle et le site web de cette nouvelle marque."
@@ -245,7 +245,7 @@
         ]
       },
       "3": {
-        "subtitle": "Concept",
+        "subtitle": "Concept créatif",
         "title": "THIRD est là pour bâtir",
         "paragraphs": [
           "Nous avons voulu créer une marque qui ne ressemble à rien de ce qui existe dans la finance. La clé résidait dans le fait d’insuffler l’histoire véritable et la personnalité d’Akira et de sa famille au cœur de l’identité. Fort de racines à la fois dans la construction et dans l’art, le concept s’est vite imposé : bâtir un autre avenir. THIRD incarne ainsi une génération prête à mettre la main à la pâte pour construire quelque chose de neuf."
@@ -277,7 +277,7 @@
       "Directeur du planning stratégique",
       "Concept, Direction artistique & Design",
       "Design web",
-      "Production"
+      "Production créative"
     ],
     "partnerRoles": [
       "Développement",
@@ -290,10 +290,10 @@
     "metaDescription": "Pour le lancement des nouvelles raquettes de badminton Yonex Astrox 88 S & D, monopo a conçu une campagne intégrée comprenant un film teaser, des contenus sociaux, un visuel clé, une annonce presse et un film technologique.",
     "roles": [
       "Stratégie",
-      "Concept",
+      "Concept créatif",
       "Direction artistique",
-      "Design",
-      "Production"
+      "Design visuel",
+      "Production créative"
     ],
     "deliverables": [
       "Campagne intégrée",
@@ -322,7 +322,7 @@
         ]
       },
       "3": {
-        "subtitle": "Concept",
+        "subtitle": "Concept créatif",
         "title": "Prenez l’évolution en main",
         "paragraphs": [
           "Avec cette campagne, nous avons voulu célébrer la transformation du badminton en double et imposer les ASTROX 88 S & D comme les raquettes incontournables pour quiconque souhaite dicter lui-même le rythme de cette évolution.",
@@ -350,7 +350,7 @@
         ]
       },
       "10": {
-        "subtitle": "Social",
+        "subtitle": "Réseaux sociaux",
         "title": "Susciter la curiosité et l’impatience directement sur les comptes des athlètes",
         "paragraphs": [
           "Nous avons donné le coup d’envoi de la campagne avec une série de teasers publiés sur les comptes Instagram du duo de double le plus populaire du circuit, Marcus et Kevin.",
@@ -361,7 +361,7 @@
         ]
       },
       "14": {
-        "subtitle": "Film",
+        "subtitle": "Le film",
         "title": "Accélérer le cycle de l’évolution",
         "paragraphs": [
           "Pièce maîtresse de la campagne, un film rythmé de 30 secondes met en scène l’accélération et l’intensification de l’évolution. Plutôt que de subir le tempo du changement, le film invite les joueurs à prendre l’évolution en main avec les nouvelles ASTROX 88 S et D.",
@@ -383,7 +383,7 @@
       "Directeur de création",
       "Directeur de la stratégie",
       "Concept, Direction artistique & Design",
-      "Production",
+      "Production créative",
       "Conception-rédaction JP"
     ],
     "partnerRoles": [
@@ -399,10 +399,10 @@
     "metaTitle": "Super Dan Origin - Roman graphique digital | Campagne de lancement Instagram de Lin Dan | Design graphique & illustration | Projets | monopo london",
     "metaDescription": "Pour lancer le compte Instagram du champion chinois de badminton Lin Dan, monopo a imaginé un roman graphique pensé pour l’ère numérique : à faire défiler, swiper et partager. Une Origin Story en neuf épisodes retraçant l’ascension de Lin Dan de sa naissance jusqu’au statut de super-héros.",
     "roles": [
-      "Conception",
+      "Conception créative",
       "Direction créative",
       "Direction artistique",
-      "Design"
+      "Design visuel"
     ],
     "deliverables": [
       "Concept de lancement Instagram",
@@ -462,7 +462,7 @@
       "Producteur"
     ],
     "partnerRoles": [
-      "Illustration",
+      "Création illustrée",
       "Scénario et conception-rédaction"
     ]
   },
@@ -471,10 +471,10 @@
     "metaTitle": "Lin Dan x Yonex - The Memories We Shared | Site expérientiel et campagne sociale | Projets | monopo london",
     "metaDescription": "Yonex et monopo se sont associés pour créer une campagne hommage et un site web dédiés à la légende du badminton Lin Dan. Les souvenirs des fans et des athlètes ont été rassemblés au sein d’une constellation numérique dorée.",
     "roles": [
-      "Concept",
+      "Concept créatif",
       "Direction créative",
       "Direction artistique",
-      "Design",
+      "Design visuel",
       "Production digitale"
     ],
     "deliverables": [
@@ -493,7 +493,7 @@
     ],
     "textSlices": {
       "1": {
-        "subtitle": "Brief",
+        "subtitle": "Contexte",
         "title": "Un hommage collectif au plus grand joueur de badminton de tous les temps.",
         "paragraphs": [
           "À l’été 2020, Lin Dan a annoncé son départ de l’équipe nationale chinoise de badminton. Une triste nouvelle dans une année déjà éprouvante pour le sport : la discipline s’apprêtait à perdre son plus grand héros, l’unique joueur de badminton à avoir jamais conservé son titre olympique.\n\nLeader mondial du badminton et sponsor historique de Lin Dan, Yonex a immédiatement mesuré la portée de cet instant. La marque souhaitait en faire une occasion de rassembler une communauté longtemps tenue éloignée de son sport par la pandémie.\n\nLe brief : créer un moment de communion permettant à la communauté du badminton de se retrouver autour de son amour et de son respect partagés pour Lin Dan."
@@ -501,7 +501,7 @@
       },
       "3": {
         "subtitle": "Idée",
-        "title": "The memories we shared shall continue until the end of the world",
+        "title": "Les souvenirs partagés dureront jusqu’à la fin du monde",
         "paragraphs": [
           "Inspiré par le titre de l’autobiographie de Lin Dan — « The memories we shared shall continue until the end of the world » —, monopo London a conçu une campagne sociale invitant ses fans à raconter leurs souvenirs de sa carrière : le jour où ils l’ont rencontré, vu jouer ou été inspirés par ses exploits. Nous voulions offrir aux fans un moment cathartique, permettant à toute la communauté de se réunir à travers la nostalgie."
         ]
@@ -538,7 +538,7 @@
     "teamRoles": [
       "Directeur de la stratégie",
       "Directeur de création",
-      "Designer",
+      "Designer graphique",
       "Producteur web",
       "Producteur de contenu"
     ],
@@ -556,7 +556,7 @@
     "metaDescription": "Pour soutenir la campagne publicitaire de JETRO dédiée à la promotion du thé vert japonais aux États-Unis, monopo a conçu un site web et assuré la direction photographique afin de parler à une génération plus jeune.",
     "roles": [
       "DIRECTION ARTISTIQUE",
-      "DESIGN",
+      "DESIGN VISUEL",
       "DÉVELOPPEMENT",
       "PHOTOGRAPHIE"
     ],
@@ -617,7 +617,7 @@
     },
     "teamRoles": [
       "Directeur artistique & Designer",
-      "Designer",
+      "Designer graphique",
       "Producteur"
     ],
     "partnerRoles": [
@@ -631,7 +631,7 @@
     ]
   },
   "musiversal-brand-identity-video": {
-    "title": "Musiversal ‣ Make more music",
+    "title": "Musiversal ‣ Créez plus de musique",
     "metaTitle": "Musiversal : make more music | Branding et vidéo | Projets | monopo london",
     "metaDescription": "Stratégie de marque, identité visuelle et films promotionnels pour la start-up de production musicale Musiversal.",
     "roles": [
@@ -661,7 +661,7 @@
       },
       "3": {
         "subtitle": "Concept de marque",
-        "title": "Make more music",
+        "title": "Créez plus de musique",
         "paragraphs": [
           "Si des tarifs plus accessibles sont toujours un atout, nous avons voulu recentrer l’idée de marque sur ce que ces prix signifient concrètement pour un artiste travaillant depuis chez lui. Enregistrer dix fois moins cher, c’est aussi pouvoir enregistrer dix fois plus d’idées. Nous avons donc positionné Musiversal comme la marque qui vous permet de devenir prolifique — celle qui vous donne les moyens de faire sortir toutes vos idées de votre tête pour les partager au monde. Une promesse résumée en une signature simple : make more music."
         ]
@@ -681,7 +681,7 @@
         ]
       },
       "12": {
-        "subtitle": "Film",
+        "subtitle": "Le film",
         "title": "Des solutions à distance pour produire les films promotionnels",
         "paragraphs": [
           "Cerise sur le gâteau, le projet d’identité s’est enrichi de la réalisation de deux films promotionnels. Les confinements étant en vigueur dans la plupart des pays au moment de la production, nous avons conçu des films mêlant prises de vues réelles tournées à distance et séquences 3D. Dans ces films, les musiciens de Musiversal invitent les créatifs du monde entier à collaborer avec eux via la plateforme. Dans le prolongement de l’identité visuelle, chaque artiste est défini par une couleur et une forme associées à son genre musical."
@@ -769,7 +769,7 @@
         ]
       },
       "7": {
-        "subtitle": "Navigation",
+        "subtitle": "Parcours & navigation",
         "title": "Une page d’accueil narrative en quatre chapitres",
         "paragraphs": [
           "La page d’accueil a été imaginée comme une introduction en une page à l’agriculture cellulaire et à CAS — un point d’entrée idéal pour tout néophyte curieux du sujet. Pour éviter de submerger un nouveau public sous un flot d’informations, nous avons conçu un système de navigation qui raconte l’histoire de CAS en quatre chapitres simples, captant l’attention des visiteurs et l’entretenant d’un chapitre à l’autre. Chacun peut suivre le récit de manière linéaire ou sauter directement au chapitre qui l’intéresse grâce à la navigation répartie sur les quatre bords de l’écran. La page d’accueil ouvre ensuite sur des pages secondaires détaillant l’action de CAS en tant qu’organisation ainsi que l’équipe qui œuvre en coulisses."
@@ -783,7 +783,7 @@
         ]
       },
       "11": {
-        "subtitle": "Collaboration",
+        "subtitle": "Travail collaboratif",
         "title": "Créativité collective au-delà des frontières et des rôles client/agence",
         "paragraphs": [
           "Ce projet a été une aventure transfrontalière menée avec passion par trois équipes : CAS à San Francisco aux États-Unis, monopo London au Royaume-Uni (direction créative/artistique et design) et monopo Tokyo au Japon (développement digital). Un jeu de fuseaux horaires habituellement complexe à orchestrer, mais une collaboration singulière qui a permis de faire naître un site que seule la rencontre de ces trois regards complémentaires pouvait produire."
@@ -812,7 +812,7 @@
     "metaDescription": "Pour susciter l’enthousiasme autour de l’ouverture des nouvelles boutiques Canada Goose à Milan, Paris et Shanghai, monopo a conçu, dessiné et produit une série de guides d’excursion urbaine.",
     "roles": [
       "Direction créative",
-      "Conception",
+      "Conception créative",
       "Direction artistique",
       "Design graphique",
       "Production print"
@@ -843,7 +843,7 @@
         ]
       },
       "6": {
-        "subtitle": "Format",
+        "subtitle": "Format éditorial",
         "title": "Un dialogue permanent entre le guide et le lecteur",
         "paragraphs": [
           "Notre guide d’excursion urbaine City Sense invite les lecteurs à partir en mini-expéditions pour découvrir 6 lieux à Milan, Paris et Shanghai. Ces adresses ont été sélectionnées par des artistes locaux qui savent où ressentir la nature en pleine ville. Pour chaque lieu, City Sense propose des repères factuels, une description et une illustration réalisée par l’artiste local, mais encourage aussi le lecteur à prendre ses propres notes et à consigner son ressenti personnel : lever les yeux vers les nuages, dessiner la végétation ou revenir à différentes saisons. Il pousse ainsi le lecteur à vivre sa propre expérience plutôt qu’à se contenter de celle décrite dans les pages."
@@ -874,7 +874,7 @@
     "teamRoles": [
       "Directeur créatif & artistique",
       "Stratégie & Gestion de compte",
-      "Conception",
+      "Conception créative",
       "Designer graphique",
       "Producteur & Photographe"
     ],

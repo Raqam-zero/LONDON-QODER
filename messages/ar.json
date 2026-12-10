@@ -55,19 +55,19 @@
     "viewProjectAria": "عرض {title}",
     "projects": {
       "yonex-ezone-espresso-brown": {
-        "title": "YONEX ‣ حملة EZONE ESPRESSO BROWN",
+        "title": "يونيكس ‣ حملة إيزون إسبريسو براون",
         "categories": ["حملة إعلانية", "فيديو"]
       },
       "onitsuka-tiger-finish-line-cafe": {
-        "title": "ONITSUKA TIGER ‣ مقهى FINISH LINE — تجربة مؤقتة",
+        "title": "أونيتسوكا تايغر ‣ مقهى فينيش لاين — تجربة مؤقتة",
         "categories": ["تصميم مكاني"]
       },
       "nkora-coffee": {
-        "title": "NKORA COFFEE ‣ الهوية البصرية للعلامة",
+        "title": "نكورا كوفي ‣ الهوية البصرية للعلامة",
         "categories": ["تصميم الهوية"]
       },
       "barbour-wallace-gromit-christmas": {
-        "title": "BARBOUR X WALLACE & GROMIT ‣ حملة وتجربة عيد الميلاد",
+        "title": "باربور × والاس وغروميت ‣ حملة وتجربة موسم الأعياد",
         "categories": ["تصميم مكاني", "حملة إعلانية"]
       }
     }
@@ -77,16 +77,16 @@
     "description": "لا تتردد في التواصل معنا إذا كنت ترغب في التعاون معنا، أو لمجرد تبادل الحديث.",
     "ourAddress": "عنواننا",
     "addressLines": [
-      "Unit 16C, Perseverance Works",
-      "38 Kingsland Road",
-      "E2 8DD، لندن",
+      "الوحدة 16C، بيرسيفيرانس ووركس",
+      "38 طريق كينغزلاند",
+      "لندن، E2 8DD",
       "المملكة المتحدة"
     ],
     "vat": "الرقم الضريبي: 319656475",
     "companyNo": "رقم الشركة: 11843590",
     "registered": "مسجلة في إنجلترا وويلز",
     "followUs": "تابعنا",
-    "copyright": "© MONOPO LONDON LTD 2024 جميع الحقوق محفوظة",
+    "copyright": "© مونوبو لندن المحدودة 2024 جميع الحقوق محفوظة",
     "top": "أعلى ↑"
   },
   "cookie": {

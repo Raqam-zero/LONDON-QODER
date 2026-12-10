@@ -149,3 +149,39 @@
 @media(prefers-reduced-motion:reduce){
   .project-page .footer-inner,.project-page .project-player{transform:none!important}
 }
+
+/* RTL layout adjustments */
+html[dir="rtl"] .project-intro-title h1,html[dir="rtl"] .project-info-list,html[dir="rtl"] .project-player-label,html[dir="rtl"] .project-related-list{text-transform:none}
+html[dir="rtl"] .project-info-heading,html[dir="rtl"] .project-text-label,html[dir="rtl"] .project-credits-label,html[dir="rtl"] .project-related-heading{letter-spacing:0}
+html[dir="rtl"] .project-intro-left{padding-left:1.08vw;padding-right:var(--gutter)}
+html[dir="rtl"] .project-player{left:auto;right:3.9vw}
+html[dir="rtl"] .project-player-icon{margin-right:0;margin-left:7px}
+html[dir="rtl"] .project-player-wave{margin-left:0;margin-right:7px}
+html[dir="rtl"] .project-subintro-left{margin-left:0;margin-right:16.6666666667%}
+html[dir="rtl"] .project-subintro-right{margin-left:0;margin-right:4.1666666667%}
+html[dir="rtl"] .project-subintro-body{padding-left:0;padding-right:15px;border-left:0;border-right:1px solid #000}
+html[dir="rtl"] .project-richtext ul,html[dir="rtl"] .project-richtext ol{padding-left:0;padding-right:24px}
+html[dir="rtl"] .project-richtext ul li:before{left:auto;right:-14px}
+html[dir="rtl"] .project-richtext ol li:before{left:auto;right:-20px}
+html[dir="rtl"] .project-text-head{margin-left:0;margin-right:16.6666666667%}
+html[dir="rtl"] .project-text-index{margin-right:0;margin-left:10px}
+html[dir="rtl"] .project-text-body{margin-left:0;margin-right:8.3333333333%}
+html[dir="rtl"] .project-text-body.is-solo{margin-left:0;margin-right:45.8333333333%}
+html[dir="rtl"] .project-wide-col{margin-left:0;margin-right:8.3333333333%}
+html[dir="rtl"] .project-twocol-left{margin-left:0;margin-right:8.3333333333%}
+html[dir="rtl"] .project-credits-team{margin-left:0;margin-right:16.6666666667%}
+html[dir="rtl"] .project-credits-partners{margin-left:0;margin-right:4.1666666667%}
+@media(max-width:979px){
+  html[dir="rtl"] .project-intro-left{padding:0 24px}
+  html[dir="rtl"] .project-player{left:auto;right:24px}
+  html[dir="rtl"] .project-subintro-left,html[dir="rtl"] .project-subintro-right,html[dir="rtl"] .project-text-head,html[dir="rtl"] .project-text-body{margin-left:0;margin-right:8.3333333333%}
+  html[dir="rtl"] .project-text-body.is-solo{margin-left:0;margin-right:45.8333333333%}
+  html[dir="rtl"] .project-wide-col,html[dir="rtl"] .project-twocol-left,html[dir="rtl"] .project-credits-team,html[dir="rtl"] .project-credits-partners{margin-left:0;margin-right:4.1666666667%}
+}
+@media(max-width:767px){
+  html[dir="rtl"] .project-page .menu-button{margin-right:0;margin-left:-16px}
+  html[dir="rtl"] .project-intro-left{padding:0 3.65vw}
+  html[dir="rtl"] .project-player{left:auto;right:3.65vw}
+  html[dir="rtl"] .project-subintro-left,html[dir="rtl"] .project-subintro-right,html[dir="rtl"] .project-text-head,html[dir="rtl"] .project-text-body,html[dir="rtl"] .project-text-body.is-solo,html[dir="rtl"] .project-wide-col,html[dir="rtl"] .project-twocol-left,html[dir="rtl"] .project-credits-team,html[dir="rtl"] .project-credits-partners{margin-right:0}
+}
+

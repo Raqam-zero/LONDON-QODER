@@ -531,3 +531,105 @@
     transform: none !important;
   }
 }
+
+/* RTL layout adjustments */
+html[dir="rtl"] .tertiary-link--black .contact-tertiary-icon {
+  margin-left: 0;
+  margin-right: 5px;
+}
+html[dir="rtl"] .tertiary-link--black:hover .contact-tertiary-icon {
+  transform: translateX(-5px);
+}
+html[dir="rtl"] .contact-left {
+  left: auto;
+  right: 0;
+  padding-right: var(--gutter);
+  padding-left: 0;
+}
+html[dir="rtl"] .contact-left-sticky {
+  left: auto;
+  right: 0;
+}
+html[dir="rtl"] .contact-word-item {
+  left: auto;
+  right: 0;
+}
+html[dir="rtl"] .contact-ruler {
+  padding-left: 0;
+  padding-right: 15px;
+}
+html[dir="rtl"] .contact-ruler-cursor {
+  left: auto;
+  right: 0;
+  border-left: 0;
+  border-right: 5px solid #000;
+  transition: transform 0.8s var(--ease), border-right-color 0.8s var(--ease);
+}
+html[dir="rtl"] .is-section-1 .contact-ruler-cursor {
+  border-right-color: #fff;
+}
+html[dir="rtl"] .contact-ruler-cm:before,
+html[dir="rtl"] .contact-ruler-cm:after {
+  left: auto;
+  right: 0;
+}
+html[dir="rtl"] .contact-main-col {
+  margin-left: 0;
+  margin-right: 50%;
+}
+html[dir="rtl"] .contact-scroll-arrow {
+  right: auto;
+  left: 3.9vw;
+}
+html[dir="rtl"] .contact-item-link {
+  text-align: left;
+}
+html[dir="rtl"] .contact-form-circles,
+html[dir="rtl"] .contact-form-right-col,
+html[dir="rtl"] .contact-freelance-col {
+  margin-left: 0;
+  margin-right: 9.0909090909%;
+}
+html[dir="rtl"] .contact-form-info {
+  padding-left: 0;
+  padding-right: 12px;
+  border-left: 0;
+  border-right: 1px solid currentColor;
+}
+html[dir="rtl"] .contact-form-error,
+html[dir="rtl"] .contact-form-valid {
+  margin-left: 0;
+  margin-right: 20px;
+}
+@media (max-width: 979px) {
+  html[dir="rtl"] .contact-left {
+    padding-left: var(--gutter);
+    padding-right: var(--gutter);
+  }
+  html[dir="rtl"] .is-section-1 .contact-ruler-cursor {
+    border-right-color: #000;
+  }
+  html[dir="rtl"] .contact-main-col {
+    margin-right: 0;
+  }
+}
+@media (max-width: 767px) {
+  html[dir="rtl"] .contact-page .menu-button {
+    margin-right: 0;
+    margin-left: -16px;
+  }
+  html[dir="rtl"] .contact-title {
+    padding-left: 0;
+    padding-right: 15px;
+  }
+  html[dir="rtl"] .contact-item-link {
+    text-align: right;
+  }
+  html[dir="rtl"] .contact-form-half,
+  html[dir="rtl"] .contact-form-right-col,
+  html[dir="rtl"] .contact-careers-col,
+  html[dir="rtl"] .contact-freelance-col {
+    margin-right: 0;
+  }
+}
+

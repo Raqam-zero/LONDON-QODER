@@ -2,13 +2,13 @@
   "title": "Nous choisissons un autre → point de départ",
   "paragraph": "Chaque projet est une occasion d’explorer de nouvelles voies. De porter un regard neuf. De faire quelque chose pour la première fois.",
   "categories": {
-    "spatial": "SPATIAL",
+    "spatial": "DESIGN SPATIAL",
     "campaigns": "Campagne",
     "photography": "Photographie",
     "brand-design": "Design de marque",
     "video": "Vidéo",
-    "digital": "Digital",
-    "illustration": "Illustration"
+    "digital": "Numérique",
+    "illustration": "Illustrations"
   },
   "projects": {
     "yonex-ezone-espresso-brown": "YONEX ‣ CAMPAGNE EZONE ESPRESSO BROWN",
@@ -17,8 +17,8 @@
     "nkora-coffee": "NKORA COFFEE ‣ IDENTITÉ DE MARQUE",
     "yonex-players-lounge-paris": "CHAMPIONNATS DU MONDE DE PARIS ‣ YONEX PLAYERS LOUNGE",
     "yonex-viktor-axelsen-collection-launch-campaign": "YONEX ‣ VIKTOR AXELSEN \nCAMPAGNE DE LANCEMENT DE COLLECTION",
-    "onitsuka-tiger-finish-line-cafe": "ONITSUKA TIGER ‣ FINISH LINE CAFE — POP-UP",
-    "yonex-all-england-athlete-clubhouse": "YONEX ALL ENGLAND ‣ ATHLETE CLUBHOUSE",
+    "onitsuka-tiger-finish-line-cafe": "ONITSUKA TIGER ‣ CAFÉ FINISH LINE — POP-UP",
+    "yonex-all-england-athlete-clubhouse": "YONEX ALL ENGLAND ‣ CLUBHOUSE DES ATHLÈTES",
     "barbour-icons-in-quilting": "BARBOUR ‣ ICONS IN QUILTING - ACTIVATION DIGITALE",
     "1337-world-building": "1337 AI UNIVERSE ‣ CRÉATION D’UNIVERS",
     "outfry-korean-fried-chicken-branding": "OUTFRY — KOREAN FRIED CHICKEN\n‣ BRANDING",
@@ -26,7 +26,7 @@
     "hotel-onitsuka-tiger": "HOTEL ONITSUKA TIGER ‣ Activation de marque",
     "quest-portal-brand-universe": "QUEST PORTAL  ‣ UNIVERS DE MARQUE",
     "yonex-astrox-88-sd-launch-campaign": "YONEX ASTROX 88 S&D ‣ Campagne de lancement",
-    "yonex-athlete-lounge": "YONEX ALL ENGLAND ‣ PLAYERS LOUNGE",
+    "yonex-athlete-lounge": "YONEX ALL ENGLAND ‣ SALON DES JOUEURS",
     "onitsuka-tiger-astro-boy": "ONITSUKA TIGER ‣ Événement de lancement Astro Boy",
     "yonex-all-england-brand-identity": "Yonex All England ‣ Univers de marque",
     "ghost-messaging-app-brand-identity": "Ghost Messaging ‣ Univers de marque",
@@ -43,7 +43,7 @@
     "super-dan-origin": "SUPER DAN ORIGIN ‣ ROMAN GRAPHIQUE DIGITAL",
     "lin-dan-x-yonex-the-memories-we-shared": "Lin Dan x Yonex ‣ Campagne The Memories We Shared",
     "ocha-jetro-japanese-green-tea": "JETRO Japanese Green Tea ‣ Site de campagne américain",
-    "musiversal-brand-identity-video": "Musiversal ‣ Make more music",
+    "musiversal-brand-identity-video": "Musiversal ‣ Créez plus de musique",
     "cellular-agriculture-society-website": "Cellular Agriculture Society ‣ Site web",
     "canada-goose-city-sense-urban-excursion-guides": "Canada Goose ‣ City Sense : guides d’excursions urbaines"
   },

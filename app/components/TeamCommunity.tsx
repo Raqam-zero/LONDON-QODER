@@ -1,6 +1,7 @@
 'use client';
 
 import Image from 'next/image';
+import { useTranslations } from 'next-intl';
 import { useState } from 'react';
 import WorkType from './WorkType';
 
@@ -21,6 +22,7 @@ export default function TeamCommunity({
     alt: string;
   };
 }) {
+  const tNav = useTranslations('nav');
   const [loaded, setLoaded] = useState(false);
 
   return (
@@ -29,11 +31,11 @@ export default function TeamCommunity({
         <div className="row">
           <div className="col team-col-eyebrow">
             <span className="team-section-info text">
-              LDN
+              {tNav('cities.london')}
               <br />
-              TKY
+              {tNav('cities.tokyo')}
               <br />
-              NYC
+              {tNav('cities.newYork')}
             </span>
           </div>
           <div className="col team-col-founders-body">

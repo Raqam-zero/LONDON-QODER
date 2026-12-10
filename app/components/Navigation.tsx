@@ -3,7 +3,7 @@
 import Image from 'next/image';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
-import { useTranslations } from 'next-intl';
+import { useLocale, useTranslations } from 'next-intl';
 import { useEffect, useState } from 'react';
 import { navigation } from '../lib/projects';
 import LanguageSwitcher from './LanguageSwitcher';
@@ -17,23 +17,33 @@ const NAV_KEYS: Record<string, string> = {
   '/press': 'press',
 };
 
+const CLOCK_LOCALES: Record<string, string> = {
+  en: 'en-US',
+  ar: 'ar-EG',
+  fr: 'fr-FR',
+  ja: 'ja-JP',
+};
+
 function Clocks() {
+  const locale = useLocale();
   const t = useTranslations('nav');
   const [times, setTimes] = useState(['—', '—', '—']);
   useEffect(() => {
+    const clockLocale = CLOCK_LOCALES[locale] ?? 'en-US';
+    const hour12 = locale === 'en' || locale === 'ar';
     const update = () =>
       setTimes(
         ['Europe/London', 'Asia/Tokyo', 'America/New_York'].map(timeZone =>
-          new Date().toLocaleTimeString('en-US', { timeZone, hour: '2-digit', minute: '2-digit', hour12: true }),
+          new Date().toLocaleTimeString(clockLocale, { timeZone, hour: '2-digit', minute: '2-digit', hour12 }),
         ),
       );
     queueMicrotask(update);
     const timer = setInterval(update, 30000);
     return () => clearInterval(timer);
-  }, []);
+  }, [locale]);
   const cityLabels = [t('cities.london'), t('cities.tokyo'), t('cities.newYork')];
   return (
-    <ul className="clock-list micro" dir="ltr">
+    <ul className="clock-list micro">
       {times.map((time, index) => (
         <li key={index}>
           <Link
@@ -65,7 +75,9 @@ function Content({
   toggle?: () => void;
 }) {
   const pathname = usePathname();
+  const locale = useLocale();
   const t = useTranslations('nav');
+  const isRtl = locale === 'ar';
   return (
     <div className={`header-content container${overlay ? ' is-overlay' : ''}`}>
       <div className="row">
@@ -105,25 +117,28 @@ function Content({
         </div>
         {compact && (
           <div className="col col-2 work-header-control">
-            <button
-              className="work-header-toggle micro"
-              onClick={toggle}
-              aria-label={expanded ? t('closeHeaderMenu') : t('openHeaderMenu')}
-              aria-expanded={expanded}
-            >
-              <span>{t('menu')}</span>
-              <span className="menu-bars">
-                <i />
-                <i />
-                <i />
-              </span>
-            </button>
+            <div className="work-header-actions">
+              {!expanded && <LanguageSwitcher />}
+              <button
+                className="work-header-toggle micro"
+                onClick={toggle}
+                aria-label={expanded ? t('closeHeaderMenu') : t('openHeaderMenu')}
+                aria-expanded={expanded}
+              >
+                <span>{t('menu')}</span>
+                <span className="menu-bars">
+                  <i />
+                  <i />
+                  <i />
+                </span>
+              </button>
+            </div>
           </div>
         )}
       </div>
       {!overlay && backHref && (
         <Link href={backHref} className="header-back tertiary-link small" inert={expanded}>
-          <span className="tertiary-link-icon header-back-arrow">←</span>
+          <span className="tertiary-link-icon header-back-arrow">{isRtl ? '→' : '←'}</span>
           <span className="tertiary-link-label">{t('backToWork')}</span>
         </Link>
       )}

@@ -4,7 +4,7 @@
     "metaTitle": "HÔTEL ONITSUKA TIGER ‣ ACTIVATION DE MARQUE | Projets | monopo london",
     "metaDescription": "Une expérience d’hôtel éphémère sur les Champs-Élysées à Paris à l’occasion des Jeux olympiques de Paris 2024.",
     "roles": [
-      "CONCEPTION",
+      "CONCEPTION CRÉATIVE",
       "DIRECTION ARTISTIQUE",
       "DESIGN SPATIAL",
       "COMMUNICATION",
@@ -12,7 +12,7 @@
       "PRODUCTION VIDÉO"
     ],
     "deliverables": [
-      "CONCEPT",
+      "CONCEPT CRÉATIF",
       "VISUEL CLÉ",
       "PAPETERIE & OBJETS D’HÔTEL",
       "VIDÉO"
@@ -45,7 +45,7 @@
         ]
       },
       "6": {
-        "subtitle": "CONCEPT",
+        "subtitle": "CONCEPT CRÉATIF",
         "title": "Les Hôtes de l’Hôtel Onitsuka Tiger",
         "paragraphs": [
           "Pour créer un niveau d’intrigue et d’excitation encore plus fort, nous avons choisi de centrer toute la narration sur les hôtes singuliers et mystérieux qui arpentent les couloirs de l’Hôtel Onitsuka Tiger. Cette idée est née d’un constat simple : ce sont les clients qui rendent un hôtel magique, voire mythique. Se demander qui l’on va croiser au petit-déjeuner. Imaginer qui d’autre parcourt ces couloirs. Rêver à ceux qui ont séjourné dans cette même chambre avant nous."
@@ -121,7 +121,7 @@
     "partnerRoles": [
       "Production événementielle",
       "Photographie et vidéo",
-      "Illustration",
+      "Création illustrée",
       "Production des produits d’accueil"
     ]
   },
@@ -130,11 +130,11 @@
     "metaTitle": "Quest Portal ‣ Univers de marque",
     "metaDescription": "Une identité de marque mystérieuse et fantastique ainsi que des activations sociales pour la plateforme de jeu de rôle sur table virtuel (VTT) Quest Portal.",
     "roles": [
-      "BRANDING",
+      "IDENTITÉ DE MARQUE",
       "STRATÉGIE",
       "DIRECTION ARTISTIQUE",
-      "DESIGN",
-      "CONCEPTION",
+      "DESIGN VISUEL",
+      "CONCEPTION CRÉATIVE",
       "PROMPTING IA"
     ],
     "deliverables": [
@@ -234,7 +234,7 @@
         ]
       },
       "30": {
-        "subtitle": "ACTIVATION",
+        "subtitle": "ACTIVATION DE MARQUE",
         "title": "Deux campagnes pour brouiller la frontière entre réalité et fiction",
         "paragraphs": [
           "Avec une marque ancrée dans l’imagination sans limites, nous avons conçu deux campagnes sociales marquantes pour son lancement, pensées pour s’adresser à l’ensemble de la communauté TTRPG.\n\nLa première activation met à l’honneur la signature « What do you do? » afin de susciter une irrésistible envie de jouer. Une série de paysages mystérieux générés par IA happe le spectateur, tandis qu’un texte lumineux l’invite à choisir son prochain mouvement : « Vous arrivez à l’adresse indiquée sur la lettre. La lanterne autrefois brisée dans votre main se met à vaciller. Que faites-vous ? ». Ce déclencheur narratif s’adresse aussi bien aux curieux qu’aux passionnés de jeu de rôle."
@@ -252,11 +252,11 @@
       "Directrice de création / Directrice artistique",
       "Directeur de la stratégie",
       "Producteur",
-      "Designer"
+      "Designer graphique"
     ],
     "partnerRoles": [
       "Concepteur-rédacteur",
-      "Motion Design",
+      "Animation motion",
       "Quest Portal — PDG & Co-fondateur",
       "Quest Portal — Co-fondateur et Développeur produit",
       "Quest Portal — Lead Designer",
@@ -269,10 +269,10 @@
     "metaDescription": "Pour le lancement des nouvelles raquettes de badminton Yonex Astrox 88 S & D Gen3, monopo a conçu une campagne intégrée comprenant film hype, contenus sociaux, série d’athlètes, visuel clé, annonce presse et film technique.",
     "roles": [
       "STRATÉGIE",
-      "CONCEPT",
+      "CONCEPT CRÉATIF",
       "DIRECTION ARTISTIQUE",
-      "DESIGN",
-      "PRODUCTION"
+      "DESIGN VISUEL",
+      "PRODUCTION CRÉATIVE"
     ],
     "deliverables": [
       "CAMPAGNE INTÉGRÉE",
@@ -298,7 +298,7 @@
         ]
       },
       "3": {
-        "subtitle": "CONCEPT",
+        "subtitle": "CONCEPT CRÉATIF",
         "title": "Une nouvelle aube pour le double",
         "paragraphs": [
           "La troisième génération d’ASTROX 88 S&D marque un véritable bond en avant par rapport à l’édition précédente. Bien plus qu’un nouveau coloris, elle s’adapte intégralement à l’évolution récente du style de jeu en double. Bien maîtrisée, elle offre une puissance redoutable aux joueurs de fond de court et une agilité remarquable aux joueurs de filet.\n\nCe n’est pas seulement un nouveau coloris. C’est une nouvelle ère pour le badminton en double.\n\nNous avons présenté les nouvelles ASTROX 88 S&D comme une génération entièrement inédite de raquettes, à la hauteur de la nouvelle génération de jeu en double qui s’illustre aujourd’hui sur les courts. Un duo de raquettes d’une grande précision, calibré pour répondre aux exigences des athlètes qui dominent la discipline.\n\nLa campagne pose un jalon clair : ce qui précède appartient au passé, et ce qui arrive aujourd’hui définira l’avenir de notre sport."
@@ -312,7 +312,7 @@
         ]
       },
       "7": {
-        "subtitle": "TEASER",
+        "subtitle": "BANDE-ANNONCE",
         "title": "Annoncer l’arrivée d’une nouvelle aube mystérieuse",
         "paragraphs": [
           "Forts du succès des deux premières générations d’ASTROX 88 S&D, nous souhaitions mobiliser la communauté de fans avant même toute annonce officielle. Nous avons ainsi orchestré le teasing de cette nouvelle aube à travers une série de courtes publications animées, instaurant une aura de mystère et d’impatience."
@@ -355,17 +355,17 @@
       "Directeur de la stratégie"
     ],
     "partnerRoles": [
-      "Motion Designer",
+      "Animateur motion",
       "Designer 3D & Motion"
     ]
   },
   "yonex-athlete-lounge": {
-    "title": "YONEX ALL ENGLAND ‣ PLAYERS LOUNGE",
+    "title": "YONEX ALL ENGLAND ‣ SALON DES JOUEURS",
     "metaTitle": "YONEX ALL ENGLAND ‣ PLAYERS LOUNGE | Design spatial | monopo london",
     "metaDescription": "Conception, design spatial et production du Yonex Players Lounge éphémère lors des Yonex All England Open Badminton Championships 2023 et 2024.",
     "roles": [
-      "CONCEPTION",
-      "PRODUCTION",
+      "CONCEPTION CRÉATIVE",
+      "PRODUCTION CRÉATIVE",
       "STRATÉGIE",
       "DIRECTION ARTISTIQUE",
       "DESIGN SPATIAL",
@@ -385,7 +385,7 @@
     ],
     "textSlices": {
       "1": {
-        "subtitle": "BRIEF",
+        "subtitle": "CONTEXTE",
         "title": "Sublimer l’expérience des athlètes au cœur du tournoi le plus prestigieux.",
         "paragraphs": [
           "Les Yonex All England Open Badminton Championships sont le plus ancien tournoi de badminton au monde. Fondé en 1899 et riche de plus d’un siècle d’histoire, il réunit chaque année l’élite mondiale venue se disputer le titre de champion. 155 matchs et 50 heures de badminton en direct s’y jouent devant un public international passionné.\n\nSponsor principal du tournoi, Yonex a fait appel à nous pour apporter un regard neuf à l’édition 2023 en rehaussant l’expérience réservée aux athlètes. L’un des leviers essentiels pour créer une expérience plus marquante résidait non seulement dans la compétition elle-même, mais dans tout ce qui se joue entre les matchs — sur le court comme en coulisses."
@@ -400,7 +400,7 @@
         ]
       },
       "5": {
-        "subtitle": "CONCEPT",
+        "subtitle": "CONCEPT CRÉATIF",
         "title": "Concevoir un espace où les athlètes ont réellement envie de s’attarder.",
         "paragraphs": [
           "Nous avons entrepris de transformer le salon des athlètes en un lieu vivant, accueillant et fortement identitaire, cultivant à la fois le prestige du tournoi et l’esprit d’omotenashi — ce concept japonais qui signifie « accueillir et prendre soin de ses hôtes avec tout son cœur ». Notre ambition ne se limitait pas à répondre aux besoins essentiels des joueurs, mais à dépasser largement l’ordinaire.\n\nLe salon s’articule autour de cinq zones distinctes, chacune dédiée à un usage clé. Notre première préoccupation a été de penser l’ensemble de manière holistique afin que chaque espace remplisse une vraie fonction tout en contribuant à l’expérience globale, relié par un design fort et une identité de marque fluide."
@@ -414,7 +414,7 @@
         ]
       },
       "10": {
-        "subtitle": "ZONE 1",
+        "subtitle": "ESPACE 1",
         "title": "Le Mur de Motivation",
         "paragraphs": [
           "En 2023, dès leur entrée dans le salon, les athlètes étaient accueillis par le Mur de Motivation arborant la devise « Beyond What I See », prêt à se couvrir de leurs Polaroïds et signatures. Cette formule, qui évoque la capacité à se dépasser pour accomplir ce qui semblait impossible, est d’ailleurs devenue une signature forte pour Yonex tout au long de l’année. Pour les joueurs, se photographier, signer leur cliché et « laisser leur empreinte » sur le mur valait engagement à incarner pleinement l’esprit Yonex — tout en offrant un contenu idéal à partager sur leurs propres réseaux sociaux."
@@ -428,7 +428,7 @@
         ]
       },
       "14": {
-        "subtitle": "ZONE 2",
+        "subtitle": "ESPACE 2",
         "title": "Le Pilier Central",
         "paragraphs": [
           "Au cœur du salon trônait le Pilier Central : une structure métallique sur mesure habillée de raquettes vintage, de photographies d’archives et de repères historiques imprimés sur des panneaux en plexiglas. Pensé à 360°, ce pilier invitait les joueurs à en faire le tour pour célébrer les 40 ans de partenariat historique entre Yonex et le tournoi All England.",
@@ -444,28 +444,28 @@
         ]
       },
       "18": {
-        "subtitle": "ZONE 3",
+        "subtitle": "ESPACE 3",
         "title": "L’Espace Support Joueurs",
         "paragraphs": [
           "L’espace « Player Support », où les athlètes venaient récupérer leur matériel, a été transformé en une expérience digne d’une boutique premium, avec un représentant Yonex dédié pour leur remettre leur équipement.\n\nNous avons renforcé visuellement cette zone en adoptant l’identité Yonex Apparel Innovations — déployée dans les boutiques Yonex à travers le monde — qui célèbre la technicité des produits grâce à un graphisme net et affirmé, des textures macro et une iconographie précise."
         ]
       },
       "21": {
-        "subtitle": "ZONE 4",
+        "subtitle": "ESPACE 4",
         "title": "L’espace détente",
         "paragraphs": [
           "Pour favoriser des échanges conviviaux et offrir aux joueurs un véritable sentiment d’attention, nous avons aménagé un espace de détente avec diffusion en direct des matchs sur écran. Chaque détail — des canapés aux jardinières jusqu’aux tapis — a été sélectionné avec soin pour prolonger et sublimer l’univers de marque de Yonex."
         ]
       },
       "24": {
-        "subtitle": "ZONE 5",
+        "subtitle": "ESPACE 5",
         "title": "L’Espace Jeux",
         "paragraphs": [
           "Enfin, le Games Center, équipé d’une Nintendo Switch et illuminé de néons bleus, encourageait une compétition amicale hors des courts entre les athlètes."
         ]
       },
       "26": {
-        "subtitle": "ENGAGEMENT",
+        "subtitle": "ENGAGEMENT DU PUBLIC",
         "title": "Comment le tournoi est devenu une source d’inspiration partagée",
         "paragraphs": [
           "Bien que le Players Lounge soit réservé exclusivement aux joueurs et fermé au public, la communauté badminton a pu y prendre part grâce aux partages sur les réseaux sociaux.\n\nBadminton England, Yonex et les athlètes eux-mêmes ont fait découvrir les coulisses du salon à leurs audiences à travers des visites guidées, des selfies et des vidéos spontanées."
@@ -523,7 +523,7 @@
         ]
       },
       "4": {
-        "subtitle": "CONCEPT",
+        "subtitle": "CONCEPT CRÉATIF",
         "title": "Astro Boy fait voyager sa marque préférée de Tokyo à Paris",
         "paragraphs": [
           "Nous avons choisi de concevoir chaque élément de la campagne à travers les yeux d’Astro Boy. Décollant du Japon vers Paris grâce à ses bottes-fusées, Astro Boy emporte dans ses bagages sa marque favorite pour la faire découvrir à ses nouveaux amis français. Le point de vue d’Astro Boy irrigue chaque recoin de l’expérience, multipliant les clins d’œil inattendus : de l’invitation imaginée comme un billet d’embarquement pour sa fusée jusqu’au film récapitulatif, qui suit en vue subjective le vol d’Astro Boy dans les rues de Paris jusqu’à La Samaritaine."
@@ -585,7 +585,7 @@
       "Chef de projet",
       "Directrice de création",
       "Directeur artistique",
-      "Designer"
+      "Designer graphique"
     ],
     "partnerRoles": [
       "Producteur événementiel",
@@ -604,11 +604,11 @@
     "metaDescription": "Une nouvelle identité visuelle électrisante pour les prestigieux YONEX All England Open Badminton Championships.",
     "roles": [
       "STRATÉGIE",
-      "BRANDING",
+      "IDENTITÉ DE MARQUE",
       "DIRECTION ARTISTIQUE",
-      "DESIGN",
-      "MOTION DESIGN",
-      "PRODUCTION"
+      "DESIGN VISUEL",
+      "ANIMATION MOTION",
+      "PRODUCTION CRÉATIVE"
     ],
     "deliverables": [
       "IDENTITÉ DE MARQUE",
@@ -716,11 +716,11 @@
       "Direction artistique",
       "Design de marque",
       "Webdesign",
-      "Illustration",
-      "Motion Design",
+      "Création illustrée",
+      "Animation motion",
       "Développement",
-      "Production",
-      "Sound Design"
+      "Production créative",
+      "Design sonore"
     ],
     "deliverables": [
       "Identité de marque",
@@ -737,7 +737,7 @@
     "textSlices": {
       "1": {
         "subtitle": "PROJET",
-        "title": "Ghost your Messages",
+        "title": "Des messages en toute discrétion",
         "paragraphs": [
           "Ghost est une nouvelle application de messagerie grand public reposant sur le Web3, ChatGPT et les primitives ZK. Son mode unique « Ghost Messaging » permet d’envoyer des messages anonymes dans des groupes privés, favorisant des échanges plus sûrs, plus sincères et plus joueurs. L’application facilite le partage de pensées gênantes ou franches et insuffle une véritable dimension ludique dans les discussions entre amis."
         ]
@@ -751,7 +751,7 @@
       },
       "5": {
         "subtitle": "STRATÉGIE",
-        "title": "Ghost your voice",
+        "title": "Une voix de marque qui vous ressemble",
         "paragraphs": [
           "Avec une audience principalement issue de la génération Z, Ghost devait s’adresser à un public habitué à exprimer et protéger son identité en ligne, tout en gardant une saine méfiance envers les grandes plateformes numériques. Nous avons donc développé un discours plein d’autodérision, porté par le ton espiègle et malicieux de Ghost."
         ]
@@ -765,7 +765,7 @@
       },
       "11": {
         "subtitle": "IDENTITÉ VISUELLE",
-        "title": "Ghost your Guidelines",
+        "title": "Une charte graphique sur mesure",
         "paragraphs": [
           "Déjà familiers de l’écosystème Web3, nous savions qu’une identité accessible et humaine était indispensable pour capter l’attention d’un public jeune. Nous nous sommes affranchis des clichés habituels des marques tech pour bâtir un univers fun, joueur et coloré qui semble appartenir directement à sa communauté."
         ]
@@ -806,8 +806,8 @@
         ]
       },
       "25": {
-        "subtitle": "DIGITAL",
-        "title": "Ghost your Website",
+        "subtitle": "NUMÉRIQUE",
+        "title": "Un site web à l’image de Ghost",
         "paragraphs": [
           "Pour accompagner le lancement, monopo london a conçu la page « Coming Soon » de Ghost afin d’introduire d’emblée l’esprit espiègle de la marque. Foisonnant d’interactions et d’animations, le site offre un avant-goût digital de ce que l’on ressent en entrant dans l’univers de Ghost.\n\nUn site web complet et pleinement interactif verra le jour au début de l’été 2023."
         ]
@@ -838,10 +838,10 @@
     ],
     "partnerRoles": [
       "Fondateur de Ghost",
-      "Motion designer",
+      "Animateur motion",
       "Développeur",
       "Concepteur-rédacteur",
-      "Sound designer"
+      "Designer sonore"
     ]
   },
   "meridian-book": {
@@ -850,8 +850,8 @@
     "metaDescription": "monopo a collaboré avec le célèbre artiste génératif Matt DesLauriers pour concevoir son premier livre consacré à sa collection d’art génératif Meridian, publié par Vetro Editions.",
     "roles": [
       "DIRECTION ARTISTIQUE",
-      "DESIGN",
-      "PRODUCTION"
+      "DESIGN ÉDITORIAL",
+      "PRODUCTION ÉDITORIALE"
     ],
     "deliverables": [
       "DESIGN ÉDITORIAL",
@@ -917,7 +917,7 @@
     },
     "teamRoles": [
       "Directeur artistique",
-      "Designer",
+      "Designer graphique",
       "Producteur"
     ],
     "partnerRoles": [
@@ -933,11 +933,11 @@
       "DIRECTION ARTISTIQUE",
       "DESIGN GRAPHIQUE",
       "WEBDESIGN",
-      "ILLUSTRATION"
+      "CRÉATION ILLUSTRÉE"
     ],
     "deliverables": [
       "SITE WEB",
-      "ILLUSTRATIONS",
+      "ILLUSTRATIONS ORIGINALES",
       "TAMPONS GRAPHIQUES"
     ],
     "recognitions": [],
@@ -956,7 +956,7 @@
         ]
       },
       "4": {
-        "subtitle": "AMBITION",
+        "subtitle": "NOTRE AMBITION",
         "title": "Bâtir une marque alimentaire plutôt qu’une marque tech",
         "paragraphs": [
           "Aux côtés de l’équipe interne, nous avons entrepris de faire évoluer la marque vers une identité plus savoureuse, accompagnée d’une expérience web capable de porter la vision de Mission Barns avec plus de sens. L’enjeu clé était de créer un univers chaleureux, évoquant la familiarité réconfortante d’une marque culinaire de famille, loin de tout imaginaire scientifique ou froidement technique. Nous voulions que l’identité visuelle comme le site respirent la gourmandise, la sophistication et le goût avant tout, afin de susciter l’empathie et l’adhésion à leur mission."
@@ -1015,7 +1015,7 @@
       "IDENTITÉ VISUELLE"
     ],
     "deliverables": [
-      "BRANDING",
+      "IDENTITÉ DE MARQUE",
       "PACK START-UP"
     ],
     "recognitions": [],
@@ -1072,17 +1072,17 @@
     "metaDescription": "Le premier festival digital de badminton au monde : un happening social imaginé pour le lancement de la nouvelle Arcsaber 7.",
     "roles": [
       "Stratégie",
-      "Conception",
+      "Conception créative",
       "Direction artistique",
-      "Design",
-      "Production"
+      "Design visuel",
+      "Production créative"
     ],
     "deliverables": [
       "Campagne intégrée",
       "Film technique",
       "Visuel clé",
       "Création d’affiches",
-      "Merchandising",
+      "Produits dérivés",
       "Teasers sociaux"
     ],
     "recognitions": [],
@@ -1115,7 +1115,7 @@
         ]
       },
       "10": {
-        "subtitle": "FESTIVAL",
+        "subtitle": "LE FESTIVAL",
         "title": "Une semaine de programmation sur Instagram, YouTube et Spotify",
         "paragraphs": [
           "Pendant toute une semaine, une multitude de contenus anime les scènes en ligne : l’histoire du badminton sur les comptes Instagram de Yonex, des conseils techniques portés par des créateurs YouTube, des playlists « Get in the game » sur une chaîne Spotify dédiée baptisée ARCRADIO, sans oublier un espace merch accompagné d’un jeu-concours."
@@ -1130,18 +1130,18 @@
       }
     },
     "teamRoles": [
-      "Concept",
+      "Concept créatif",
       "Directrice de création",
       "Directeur de la stratégie",
       "Productrice créative",
       "Lead graphiste",
       "Graphiste",
-      "Motion design"
+      "Animation motion"
     ],
     "partnerRoles": [
-      "Motion design",
+      "Animation motion",
       "Motion designer film",
-      "Sound designer",
+      "Designer sonore",
       "Photographie"
     ]
   },
@@ -1151,17 +1151,17 @@
     "metaDescription": "Yonex a invité monopo à lancer une identité visuelle et une campagne nourries par la sous-culture badminton pour la sortie de sa nouvelle raquette ARCSABER 11 : affiches, pack de stickers, film technique, visuel clé et contenus sociaux.",
     "roles": [
       "Stratégie",
-      "Conception",
+      "Conception créative",
       "Direction artistique",
-      "Design",
-      "Production"
+      "Design visuel",
+      "Production créative"
     ],
     "deliverables": [
       "Campagne intégrée",
       "Film technique",
       "Visuel clé",
       "Affiches",
-      "Merchandising",
+      "Produits dérivés",
       "Teasers sociaux"
     ],
     "recognitions": [],
@@ -1180,7 +1180,7 @@
         ]
       },
       "4": {
-        "subtitle": "DESIGN THINKING",
+        "subtitle": "DÉMARCHE CRÉATIVE",
         "title": "Créer un nouveau langage visuel pour les fans d’ARCSABER, inspiré par la technologie de maintien du volant",
         "paragraphs": [
           "Imaginer une identité à la croisée de la fonctionnalité et du savoir-faire représente toujours un défi passionnant. Nous nous sommes directement inspirés de la raquette elle-même pour concevoir un système symbolique qui explique aux joueurs la technologie de maintien du volant tout en traduisant les sensations qu’elle procure en jeu.\n\nNous avons créé des formes graphiques abstraites formant un véritable langage visuel dédié à cette technologie et au toucher si particulier d’une frappe avec une raquette ARCSABER. Inspirés par les lignes du cordage, nous en avons fait une grille où chaque intersection devient un point d’ancrage circulaire. Le tamis s’est ainsi transformé en toile sur laquelle bâtir toute l’identité et la campagne de lancement."
@@ -1214,12 +1214,12 @@
       "Producteur",
       "Lead graphiste",
       "Graphiste",
-      "Motion designer"
+      "Animateur motion"
     ],
     "partnerRoles": [
       "Motion designer film",
-      "Motion designer",
-      "Sound designer",
+      "Animateur motion",
+      "Designer sonore",
       "Photographie"
     ]
   }

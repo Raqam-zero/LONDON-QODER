@@ -14,7 +14,7 @@
     "pillars": [
       {
         "number": "01",
-        "title": "Branding",
+        "title": "Identité de marque",
         "items": [
           "Stratégie de marque",
           "Identité visuelle",
@@ -27,27 +27,27 @@
         "title": "Communication",
         "items": [
           "Publicité",
-          "Print",
+          "Édition & Print",
           "Réseaux sociaux",
           "Photographie & Film",
           "Direction artistique",
-          "Retail",
+          "Commerce & Retail",
           "Production de contenus"
         ]
       },
       {
         "number": "03",
-        "title": "Digital",
+        "title": "Numérique",
         "items": [
           "Design web",
           "Réalité augmentée",
           "Expériences digitales",
-          "Installations"
+          "Installations immersives"
         ]
       }
     ]
   },
-  "citiesText": "new york ↔ london ↔ tokyo ↔ new york ↔ london ↔ tokyo ↔ new york ↔ london ↔ tokyo ",
+  "citiesText": "new york ↔ londres ↔ tokyo ↔ new york ↔ londres ↔ tokyo ↔ new york ↔ londres ↔ tokyo ",
   "callUs": {
     "one": {
       "title": "vous cherchez un\n→ regard neuf",
@@ -56,7 +56,7 @@
         "Née à Tokyo et façonnée par la culture numérique, notre agence cultive depuis plus de dix ans une communauté internationale de talents avec lesquels nous adorons collaborer. Pour vous, cela signifie par essence un regard différent — venu d’un autre lieu, d’une autre discipline, d’un autre angle. Un ingrédient essentiel, selon nous, pour créer des projets véritablement singuliers."
       ],
       "teamLabel": "Rencontrer l’équipe",
-      "credits": "Monopo London ©2021"
+      "credits": "monopo london ©2021"
     },
     "two": {
       "title": "VOUS VOULEZ MARQUER\n→ LES IMAGINAIRES",
@@ -92,35 +92,35 @@
     "baseline": "[   DES HISTOIRES    QUI                      RAYONNENT  ]",
     "items": [
       {
-        "type": "Design Week - Article",
+        "type": "Design Week — Article",
         "name": "Identité visuelle Arcsaber 11"
       },
       {
-        "type": "It's Nice That - Article",
+        "type": "It's Nice That — Article",
         "name": "Identité visuelle Arcsaber 11"
       },
       {
-        "type": "Awwwards - Site of the Day",
+        "type": "Awwwards — Site du jour",
         "name": "Portfolio monopo.london"
       },
       {
-        "type": "FWA - Site of the Day",
+        "type": "FWA — Site du jour",
         "name": "Portfolio monopo.london"
       },
       {
-        "type": "CSS Design Awards - Site of the Day",
+        "type": "CSS Design Awards — Site du jour",
         "name": "Portfolio monopo.london"
       },
       {
-        "type": "Awwwards - Site of the Day",
-        "name": "Third by Kenjiro"
+        "type": "Awwwards — Site du jour",
+        "name": "Third par Kenjiro"
       },
       {
-        "type": "FWA - Site of the Day",
-        "name": "Third by Kenjiro"
+        "type": "FWA — Site du jour",
+        "name": "Third par Kenjiro"
       },
       {
-        "type": "Awwwards - Honorable Mention",
+        "type": "Awwwards — Mention honorable",
         "name": "Smollan Space"
       },
       {
@@ -132,35 +132,35 @@
         "name": "Super Dan Origin"
       },
       {
-        "type": "Awwwards - Annual Awards 2020",
+        "type": "Awwwards — Prix annuels 2020",
         "name": "Agence de l’année - nommée"
       },
       {
-        "type": "CSS Design Awards Annual 2020",
+        "type": "CSS Design Awards — Prix annuels 2020",
         "name": "Designer de l’année - nommé"
       },
       {
-        "type": "Communication Arts - Webpicks",
+        "type": "Communication Arts — Webpicks",
         "name": "The Memories We Shared"
       },
       {
-        "type": "Awwwards - Honorable Mention",
+        "type": "Awwwards — Mention honorable",
         "name": "The Memories We Shared"
       },
       {
-        "type": "Communication Arts - Webpicks",
+        "type": "Communication Arts — Webpicks",
         "name": "The Legend's Vision of Badminton"
       },
       {
-        "type": "CSS Design Awards - Site of the Day",
+        "type": "CSS Design Awards — Site du jour",
         "name": "The Legend's Vision"
       },
       {
-        "type": "Awwwards - Site of the Day",
+        "type": "Awwwards — Site du jour",
         "name": "Cellular Agriculture Society"
       },
       {
-        "type": "CSS Design Awards - Site of the Day",
+        "type": "CSS Design Awards — Site du jour",
         "name": "Cellular Agriculture Society"
       }
     ]
