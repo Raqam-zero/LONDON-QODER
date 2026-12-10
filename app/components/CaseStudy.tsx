@@ -1,11 +1,14 @@
 'use client';
 
 import Image from 'next/image';
+import { useTranslations } from 'next-intl';
 import { isTouchOnlyDevice } from '../lib/device';
 import Lenis from 'lenis';
-import { useEffect, useRef, useState } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import type { CaseStudyProject } from '../lib/caseStudies';
 import { formatProjectDate } from '../lib/caseStudies';
+import { getLocalizedProject, getLocalizedProjects } from '../lib/localizedData';
+import { useAppLocale } from './LocaleProvider';
 import Navigation from './Navigation';
 import Footer from './Footer';
 import IntroGradient from './IntroGradient';
@@ -13,7 +16,12 @@ import WorkType from './WorkType';
 import RelatedProjects from './RelatedProjects';
 import { AudioPlayer, AutoplayVideo, ProjectGallery, RevealImage, RichText, VimeoEmbed } from './ProjectMedia';
 
-export default function CaseStudy({ project, related }: { project: CaseStudyProject; related: CaseStudyProject[] }) {
+export default function CaseStudy({ project: baseProject, related: baseRelated }: { project: CaseStudyProject; related: CaseStudyProject[] }) {
+  const { locale } = useAppLocale();
+  const t = useTranslations('caseStudy');
+  const tCookie = useTranslations('cookie');
+  const project = useMemo(() => getLocalizedProject(baseProject, locale), [baseProject, locale]);
+  const related = useMemo(() => getLocalizedProjects(baseRelated, locale), [baseRelated, locale]);
   const rootRef = useRef<HTMLDivElement>(null);
   const stickyWrapRef = useRef<HTMLDivElement>(null);
   const playerRef = useRef<HTMLDivElement>(null);
@@ -159,7 +167,7 @@ export default function CaseStudy({ project, related }: { project: CaseStudyProj
                 <div className="col project-intro-live">
                   {project.liveUrl && (
                     <a href={project.liveUrl} target="_blank" rel="noopener noreferrer" className="pill">
-                      <span>See live</span>
+                      <span>{t('seeLive')}</span>
                       <span>↗</span>
                     </a>
                   )}
@@ -172,13 +180,13 @@ export default function CaseStudy({ project, related }: { project: CaseStudyProj
                   <div className="col project-meta-col">
                     {project.client && (
                       <div className="project-info">
-                        <h2 className="micro project-info-heading" style={{ color: accent }}>Client</h2>
+                        <h2 className="micro project-info-heading" style={{ color: accent }}>{t('client')}</h2>
                         <ul className="project-info-list small"><li>{project.client}</li></ul>
                       </div>
                     )}
                     {project.roles.length > 0 && (
                       <div className="project-info">
-                        <h2 className="micro project-info-heading" style={{ color: accent }}>Role</h2>
+                        <h2 className="micro project-info-heading" style={{ color: accent }}>{t('role')}</h2>
                         <ul className="project-info-list small">{project.roles.map((role, idx) => <li key={idx}>{role}</li>)}</ul>
                       </div>
                     )}
@@ -186,19 +194,19 @@ export default function CaseStudy({ project, related }: { project: CaseStudyProj
                   <div className="col project-meta-col">
                     {project.deliverables.length > 0 && (
                       <div className="project-info">
-                        <h2 className="micro project-info-heading" style={{ color: accent }}>Deliverables</h2>
+                        <h2 className="micro project-info-heading" style={{ color: accent }}>{t('deliverables')}</h2>
                         <ul className="project-info-list small">{project.deliverables.map((item, idx) => <li key={idx}>{item}</li>)}</ul>
                       </div>
                     )}
                     {project.date && (
                       <div className="project-info">
-                        <h2 className="micro project-info-heading" style={{ color: accent }}>Date</h2>
-                        <ul className="project-info-list small"><li>{formatProjectDate(project.date)}</li></ul>
+                        <h2 className="micro project-info-heading" style={{ color: accent }}>{t('date')}</h2>
+                        <ul className="project-info-list small"><li>{formatProjectDate(project.date, locale)}</li></ul>
                       </div>
                     )}
                     {project.recognitions.length > 0 && (
                       <div className="project-info">
-                        <h2 className="micro project-info-heading" style={{ color: accent }}>Recognitions</h2>
+                        <h2 className="micro project-info-heading" style={{ color: accent }}>{t('recognitions')}</h2>
                         <ul className="project-info-list small">
                           {project.recognitions.map((rec, idx) => (
                             <li key={idx}>
@@ -225,7 +233,7 @@ export default function CaseStudy({ project, related }: { project: CaseStudyProj
           </IntroGradient>
 
           {(project.introLeft.length > 0 || project.introRight.length > 0) && (
-            <section className="project-subintro container" aria-label="Project overview">
+            <section className="project-subintro container" aria-label={t('overviewAria')}>
               <div className="row">
                 {project.introLeft.length > 0 && (
                   <div className="col project-subintro-left">
@@ -352,12 +360,12 @@ export default function CaseStudy({ project, related }: { project: CaseStudyProj
           <div className="project-credits-inner">
             <div className="row">
               <div className="col project-credits-team">
-                <h2 id="credits-heading" className="micro project-credits-label" style={{ color: accent }}>Credits</h2>
+                <h2 id="credits-heading" className="micro project-credits-label" style={{ color: accent }}>{t('credits')}</h2>
               </div>
             </div>
             <div className="row">
               <div className="col project-credits-team">
-                <h3 className="h5 project-credits-heading">The team</h3>
+                <h3 className="h5 project-credits-heading">{t('theTeam')}</h3>
                 <ul className="project-credits-list text">
                   {project.team.map((member, idx) => (
                     <li key={idx}>{member.role}: {member.name}</li>
@@ -366,7 +374,7 @@ export default function CaseStudy({ project, related }: { project: CaseStudyProj
               </div>
               {project.partners.length > 0 && (
                 <div className="col project-credits-partners">
-                  <h3 className="h5 project-credits-heading">Partners</h3>
+                  <h3 className="h5 project-credits-heading">{t('partners')}</h3>
                   <ul className="project-credits-list text">
                     {project.partners.map((partner, idx) => (
                       <li key={idx}>{partner.role}: {partner.name}</li>
@@ -381,10 +389,10 @@ export default function CaseStudy({ project, related }: { project: CaseStudyProj
         <RelatedProjects projects={related} />
       </main>
       <Footer onTop={() => scrollTo(0, 1.2)} />
-      <div className={`cookie-banner${cookies ? ' is-active' : ''}`} role="region" aria-label="Cookie notice" inert={!cookies}>
+      <div className={`cookie-banner${cookies ? ' is-active' : ''}`} role="region" aria-label={tCookie('ariaLabel')} inert={!cookies}>
         <div className="cookie-inner text">
-          <p>This website uses cookies.<br /><a href="https://monopolondon.cdn.prismic.io/monopolondon/15c780b4-65bd-44e6-affe-2c90529c046c_Cookie-Policy-monopo.london.pdf" target="_blank" rel="noopener noreferrer">Learn more.</a></p>
-          <button type="button" className="pill" onClick={acceptCookies}><span>Accept</span></button>
+          <p>{tCookie('text')}<br /><a href="https://monopolondon.cdn.prismic.io/monopolondon/15c780b4-65bd-44e6-affe-2c90529c046c_Cookie-Policy-monopo.london.pdf" target="_blank" rel="noopener noreferrer">{tCookie('learnMore')}</a></p>
+          <button type="button" className="pill" onClick={acceptCookies}><span>{tCookie('accept')}</span></button>
         </div>
       </div>
       <div className={`preloader${ready ? ' is-finished' : ''}`} aria-hidden="true">

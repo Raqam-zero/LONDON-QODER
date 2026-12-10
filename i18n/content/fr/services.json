@@ -1,0 +1,175 @@
+{
+  "metaTitle": "Services | monopo london | Branding, design digital et communication",
+  "metaDescription": "monopo london est une agence créative née à Tokyo et guidée par le design, intervenant en branding, design digital et publicité.",
+  "hero": {
+    "lineOne": "Nous façonnons",
+    "lineTwo": "des marques expressives",
+    "baseline": "[ En branding, communication et digital. ]"
+  },
+  "intro": {
+    "text": [
+      "Nous aidons les marques à révéler leur version la plus inspirante. À assumer leurs singularités, leur audace, leur culture. À séduire avec assurance — ici comme à l’international."
+    ],
+    "ctaLabel": "Découvrir tous les projets",
+    "pillars": [
+      {
+        "number": "01",
+        "title": "Branding",
+        "items": [
+          "Stratégie de marque",
+          "Identité visuelle",
+          "Conception-rédaction",
+          "Direction créative"
+        ]
+      },
+      {
+        "number": "02",
+        "title": "Communication",
+        "items": [
+          "Publicité",
+          "Print",
+          "Réseaux sociaux",
+          "Photographie & Film",
+          "Direction artistique",
+          "Retail",
+          "Production de contenus"
+        ]
+      },
+      {
+        "number": "03",
+        "title": "Digital",
+        "items": [
+          "Design web",
+          "Réalité augmentée",
+          "Expériences digitales",
+          "Installations"
+        ]
+      }
+    ]
+  },
+  "citiesText": "new york ↔ london ↔ tokyo ↔ new york ↔ london ↔ tokyo ↔ new york ↔ london ↔ tokyo ",
+  "callUs": {
+    "one": {
+      "title": "vous cherchez un\n→ regard neuf",
+      "baseline": "[ Réunir des perspectives plurielles, au sein et autour de l’agence. ]",
+      "paragraphs": [
+        "Née à Tokyo et façonnée par la culture numérique, notre agence cultive depuis plus de dix ans une communauté internationale de talents avec lesquels nous adorons collaborer. Pour vous, cela signifie par essence un regard différent — venu d’un autre lieu, d’une autre discipline, d’un autre angle. Un ingrédient essentiel, selon nous, pour créer des projets véritablement singuliers."
+      ],
+      "teamLabel": "Rencontrer l’équipe",
+      "credits": "Monopo London ©2021"
+    },
+    "two": {
+      "title": "VOUS VOULEZ MARQUER\n→ LES IMAGINAIRES",
+      "baseline": "[ GUIDÉS PAR LE DESIGN ]",
+      "paragraphs": [
+        "Nous abordons chaque enjeu par l’image. Dans un monde où tout défile en un instant, nous visons un impact viscéral immédiat. Nos créations sont pensées pour parler à l’imaginaire d’audiences internationales.",
+        "Une approche portée par le design nous permet d’insuffler de la personnalité dans chaque interaction. De donner du caractère à un univers souvent formaté. De bousculer les codes d’une catégorie et d’installer la marque en véritable leader."
+      ],
+      "quote": [
+        "« Nous croyons aux idées visuelles qui voyagent à travers le monde et frappent instantanément. monopo sait condenser nos récits d’innovation en images saisissantes qui résonnent dans toutes les cultures. »"
+      ],
+      "quoteAuthor": [
+        "Casey Yoneyama,\ndirecteur de marque chez YONEX"
+      ]
+    },
+    "three": {
+      "title": "Vous cherchez un partenaire plutôt qu’un prestataire",
+      "baseline": "[ COLLABORER ÉTROITEMENT vers un objectif commun. ]",
+      "paragraphs": [
+        "Travailler ensemble, c’est bâtir une relation créative fondée sur la collaboration plutôt que sur la confrontation. Si nous créons beaucoup, nous écoutons encore davantage. Nous ne prétendons pas tout savoir sur tout : avançons ensemble, unissons nos forces et accueillons des regards nouveaux."
+      ],
+      "quote": [
+        "« Dès le début, monopo a été un véritable partenaire pour CAS — partageant généreusement des idées au-delà du périmètre initial du projet et nous aidant à penser la marque plus largement. »"
+      ],
+      "quoteAuthor": [
+        "KRISTOPHER GASTERATOS\nFondateur & DC de CAS"
+      ]
+    }
+  },
+  "clientsTitle": "Des partenariats qui comptent",
+  "awards": {
+    "title": "Prix & distinctions",
+    "baseline": "[   DES HISTOIRES    QUI                      RAYONNENT  ]",
+    "items": [
+      {
+        "type": "Design Week - Article",
+        "name": "Identité visuelle Arcsaber 11"
+      },
+      {
+        "type": "It's Nice That - Article",
+        "name": "Identité visuelle Arcsaber 11"
+      },
+      {
+        "type": "Awwwards - Site of the Day",
+        "name": "Portfolio monopo.london"
+      },
+      {
+        "type": "FWA - Site of the Day",
+        "name": "Portfolio monopo.london"
+      },
+      {
+        "type": "CSS Design Awards - Site of the Day",
+        "name": "Portfolio monopo.london"
+      },
+      {
+        "type": "Awwwards - Site of the Day",
+        "name": "Third by Kenjiro"
+      },
+      {
+        "type": "FWA - Site of the Day",
+        "name": "Third by Kenjiro"
+      },
+      {
+        "type": "Awwwards - Honorable Mention",
+        "name": "Smollan Space"
+      },
+      {
+        "type": "Top Interactive Agencies",
+        "name": "Entretien avec Mélanie Hubert-Crozet"
+      },
+      {
+        "type": "Abduzeedo",
+        "name": "Super Dan Origin"
+      },
+      {
+        "type": "Awwwards - Annual Awards 2020",
+        "name": "Agence de l’année - nommée"
+      },
+      {
+        "type": "CSS Design Awards Annual 2020",
+        "name": "Designer de l’année - nommé"
+      },
+      {
+        "type": "Communication Arts - Webpicks",
+        "name": "The Memories We Shared"
+      },
+      {
+        "type": "Awwwards - Honorable Mention",
+        "name": "The Memories We Shared"
+      },
+      {
+        "type": "Communication Arts - Webpicks",
+        "name": "The Legend's Vision of Badminton"
+      },
+      {
+        "type": "CSS Design Awards - Site of the Day",
+        "name": "The Legend's Vision"
+      },
+      {
+        "type": "Awwwards - Site of the Day",
+        "name": "Cellular Agriculture Society"
+      },
+      {
+        "type": "CSS Design Awards - Site of the Day",
+        "name": "Cellular Agriculture Society"
+      }
+    ]
+  },
+  "contact": {
+    "title": "Travaillons\n→ ensemble",
+    "text": [
+      "N’hésitez pas à nous écrire si vous souhaitez collaborer avec nous ou simplement échanger."
+    ],
+    "ctaLabel": "ALLER À LA PAGE CONTACT"
+  }
+}

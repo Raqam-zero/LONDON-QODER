@@ -1,6 +1,7 @@
 'use client';
 
 import Link from 'next/link';
+import { useTranslations } from 'next-intl';
 import { isTouchOnlyDevice } from '../lib/device';
 import { useEffect, useRef, useState } from 'react';
 
@@ -19,6 +20,7 @@ export default function ServicesPoints({
   ctaLabel: string;
   pillars: Pillar[];
 }) {
+  const t = useTranslations('services');
   const pointsRef = useRef<HTMLDivElement>(null);
   const [appeared, setAppeared] = useState(false);
 
@@ -50,7 +52,7 @@ export default function ServicesPoints({
         <div className="row">
           <div className="col services-col-eyebrow">
             <div id="services-eyebrow" className="services-section-info services-section-info--sticky small">
-              SERVICES
+              {t('eyebrow')}
             </div>
           </div>
           <div className="col services-col-main">

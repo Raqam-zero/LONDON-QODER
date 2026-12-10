@@ -1,0 +1,197 @@
+{
+  "metadata": {
+    "homeTitle": "monopo london | Agence créative née à Tokyo, guidée par le design.",
+    "homeDescription": "Nous sommes une agence créative guidée par le design, spécialisée en branding, design digital et communication. Basée à Londres, née à Tokyo.",
+    "workTitle": "Projets | monopo london",
+    "workDescription": "Chaque projet est une occasion d’explorer de nouvelles voies. Découvrez les réalisations de monopo london en branding, campagnes, expériences spatiales et design digital.",
+    "notFoundTitle": "Page introuvable | monopo london"
+  },
+  "nav": {
+    "home": "Accueil",
+    "work": "Projets",
+    "services": "Services",
+    "team": "Équipe",
+    "contact": "Contact",
+    "press": "Presse & Actualités",
+    "policy": "Politique de confidentialité",
+    "menu": "Menu",
+    "backToWork": "RETOUR À LA LISTE DES PROJETS",
+    "homeAria": "Accueil monopo london",
+    "mainNavAria": "Navigation principale",
+    "expandedNavAria": "Navigation étendue",
+    "footerNavAria": "Navigation du pied de page",
+    "navMenuAria": "Menu de navigation",
+    "openMenu": "Ouvrir le menu",
+    "closeMenu": "Fermer le menu",
+    "openHeaderMenu": "Ouvrir le menu d’en-tête",
+    "closeHeaderMenu": "Fermer le menu d’en-tête",
+    "closeNavigation": "Fermer la navigation",
+    "languageSwitcher": "Sélecteur de langue",
+    "cities": {
+      "london": "Londres",
+      "tokyo": "Tokyo",
+      "newYork": "New York"
+    }
+  },
+  "hero": {
+    "ariaLabel": "Présentation de monopo london",
+    "line1": "Nous sommes une marque",
+    "line2": "de créativité",
+    "line3": "collective",
+    "manifesto1Strong": "Basés à Londres",
+    "manifesto1Span": "Nés à Tokyo",
+    "manifesto2Strong": "Guidés par le design",
+    "manifesto2Span": "agence créative",
+    "manifesto3Strong": "Branding, digital",
+    "manifesto3Span": "et communication",
+    "scrollArrowAria": "Défiler vers les projets récents"
+  },
+  "showcase": {
+    "ariaLabel": "Projets récents",
+    "recentWork": "PROJETS RÉCENTS",
+    "discoverAll": "Découvrir tous les projets",
+    "viewCaseStudyLine1": "Voir",
+    "viewCaseStudyLine2": "l’étude de cas",
+    "viewProjectAria": "Voir {title}",
+    "projects": {
+      "yonex-ezone-espresso-brown": {
+        "title": "YONEX ‣ CAMPAGNE EZONE ESPRESSO BROWN",
+        "categories": ["Campagne", "Vidéo"]
+      },
+      "onitsuka-tiger-finish-line-cafe": {
+        "title": "ONITSUKA TIGER ‣ FINISH LINE CAFE — POP-UP",
+        "categories": ["Spatial"]
+      },
+      "nkora-coffee": {
+        "title": "NKORA COFFEE ‣ IDENTITÉ DE MARQUE",
+        "categories": ["Design de marque"]
+      },
+      "barbour-wallace-gromit-christmas": {
+        "title": "BARBOUR X WALLACE & GROMIT ‣ ACTIVATION DE NOËL",
+        "categories": ["Spatial", "Campagne"]
+      }
+    }
+  },
+  "footer": {
+    "heading": "Nous serions ravis\u00a0d’échanger avec vous.",
+    "description": "N’hésitez pas à nous contacter si vous souhaitez collaborer avec nous ou simplement discuter.",
+    "ourAddress": "Notre adresse",
+    "addressLines": [
+      "Unit 16C, Perseverance Works",
+      "38 Kingsland Road",
+      "E2 8DD, Londres",
+      "Royaume-Uni"
+    ],
+    "vat": "TVA : 319656475",
+    "companyNo": "N° d’entreprise : 11843590",
+    "registered": "Enregistrée en Angleterre et au Pays de Galles",
+    "followUs": "Suivez-nous",
+    "copyright": "© MONOPO LONDON LTD 2024 Tous droits réservés",
+    "top": "haut ↑"
+  },
+  "cookie": {
+    "ariaLabel": "Avis sur les cookies",
+    "text": "Ce site utilise des cookies.",
+    "learnMore": "En savoir plus.",
+    "accept": "Accepter"
+  },
+  "work": {
+    "introLines": ["Nous choisissons un", "point de départ →", "différent"],
+    "scrollArrowAria": "Défiler vers tous les projets",
+    "allProjectsAria": "Tous les projets",
+    "allFilter": "Tous",
+    "filterSelectLabel": "Filtrer les projets par catégorie",
+    "projectsCount": "{count} projets",
+    "collectionsAria": "Ce que nous pourrions créer ensemble",
+    "discoverMoreCollectionsAria": "Découvrir d’autres collections",
+    "refreshLine1": "Cliquez ici pour découvrir",
+    "refreshLine2": "d’autres collections",
+    "collectionProjectsAria": "Projets {title}"
+  },
+  "caseStudy": {
+    "seeLive": "Voir en ligne",
+    "client": "Client",
+    "role": "Rôle",
+    "deliverables": "Livrables",
+    "date": "Date",
+    "recognitions": "Distinctions",
+    "overviewAria": "Aperçu du projet",
+    "credits": "Crédits",
+    "theTeam": "L’équipe",
+    "partners": "Partenaires",
+    "discoverMore": "DÉCOUVRIR PLUS DE PROJETS",
+    "backToWork": "RETOUR À LA LISTE DES PROJETS",
+    "listen": "ÉCOUTER",
+    "playVideo": "Lire la vidéo",
+    "projectVideoTitle": "Vidéo du projet",
+    "videoCoverAlt": "Couverture vidéo",
+    "previousSlide": "Diapositive précédente",
+    "nextSlide": "Diapositive suivante",
+    "slideOf": "Diapositive {index} sur {total}"
+  },
+  "services": {
+    "scrollArrowAria": "Défiler vers les services",
+    "eyebrow": "SERVICES",
+    "callUsIf": "Appelez-nous si",
+    "clientsEyebrow": "CLIENTS",
+    "mediaEyebrow": "Médias",
+    "visitPress": "VISITER NOTRE PAGE PRESSE",
+    "contactEyebrow": "contact",
+    "whatWeCouldDo": "Ce que nous pourrions faire ensemble",
+    "recentWork": "Projets récents",
+    "discoverAll": "Découvrir tous les projets",
+    "viewProjectLine1": "Voir",
+    "viewProjectLine2": "le projet",
+    "yonexShowcaseAria": "Voir le projet de campagne de lancement Yonex Astrox 88 S/D"
+  },
+  "team": {
+    "scrollArrowAria": "Défiler vers l’équipe",
+    "networkAria": "Réseau mondial monopo",
+    "studioLifeLine1": "VIE AU",
+    "studioLifeLine2": "STUDIO",
+    "previousPhoto": "Photo de studio précédente",
+    "nextPhoto": "Photo de studio suivante",
+    "jobsEyebrow": "CARRIÈRES"
+  },
+  "press": {
+    "filtersAria": "Filtres Presse et Actualités",
+    "categories": "CATÉGORIES",
+    "all": "tout",
+    "series": "Séries",
+    "filteredAria": "Articles de presse filtrés",
+    "moreFilteredAria": "Plus d’articles filtrés",
+    "featuredAria": "À la une",
+    "recentAria": "Articles récents",
+    "archiveAria": "Archives éditoriales",
+    "moreAria": "Plus d’articles de presse",
+    "loadMore": "↓↓  VOIR PLUS  ↓↓",
+    "contactAria": "Contact presse et dossier média",
+    "contactPrefix": "c",
+    "contactSuffix": "ntactez-nous",
+    "discover": "Découvrir",
+    "readMore": "Lire la suite",
+    "seriesAria": "Série : {name}",
+    "readVolumeAria": "Lire Vol {vol} : {title}",
+    "vol": "Vol"
+  },
+  "contact": {
+    "directAria": "Contact direct et adresse",
+    "scrollToFormAria": "Défiler vers le formulaire de projet",
+    "careersAria": "Carrières et collaborations freelance",
+    "firstName": "PRÉNOM*",
+    "lastName": "NOM *",
+    "email": "E-MAIL*",
+    "phone": "TÉLÉPHONE",
+    "message": "VOTRE MESSAGE*",
+    "submit": "ENVOYER",
+    "error": "Désolé, une erreur s’est produite... veuillez réessayer",
+    "success": "Merci pour votre message",
+    "titlePrefix": "Nous serions ravis\nde",
+    "swap1": ["parler", "créer", "parler"],
+    "swap2": ["avec", "avec", "avec"],
+    "titleSuffix": "→ vous."
+  },
+  "policy": {
+    "detailsAria": "Détails de la politique de confidentialité et des cookies"
+  }
+}

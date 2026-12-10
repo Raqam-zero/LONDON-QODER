@@ -1,6 +1,7 @@
 'use client';
 
 import Image from 'next/image';
+import { useTranslations } from 'next-intl';
 import { useRef } from 'react';
 import CircleBrush from './CircleBrush';
 
@@ -40,6 +41,7 @@ export default function PressItem({
   preload?: boolean;
   sizes?: string;
 }) {
+  const t = useTranslations('press');
   const maskRef = useRef<HTMLDivElement>(null);
 
   return (
@@ -77,7 +79,7 @@ export default function PressItem({
         <div className="press-h4">{article.title}</div>
         <div className="press-item-foot-btn">
           <span className="press-item-foot-icon" aria-hidden="true" />
-          <span className="press-item-foot-label">Read more</span>
+          <span className="press-item-foot-label">{t('readMore')}</span>
         </div>
       </div>
     </a>

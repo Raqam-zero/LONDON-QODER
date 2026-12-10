@@ -1,0 +1,27 @@
+{
+  "metaTitle": "monopo london | お問い合わせ",
+  "metaDescription": "monopo london Unit 16C, Perseverance Works, 38 Kingsland Road E2 8DD, London, United Kingdom",
+  "contactText": [
+    "プロジェクトのご相談からちょっとした雑談まで、どうぞお気軽にご連絡ください。"
+  ],
+  "address": "Unit 16C, Perseverance Works\n38 Kingsland Road\nE2 8DD, London\nUnited Kingdom",
+  "googleMapsLabel": "Googleマップで見る",
+  "form": {
+    "title": "あなたのプロジェクトを形にしませんか",
+    "paragraphs": [
+      "プロジェクトのご相談からちょっとした雑談まで、どうぞお気軽にご連絡ください。"
+    ]
+  },
+  "careers": {
+    "title": "オープンポジション応募",
+    "blocks": [
+      "現在募集中のポジションはありませんが、状況は日々変化しています。オープンポジションでのご応募を歓迎しておりますので、ご興味のある方はぜひ履歴書・ポートフォリオ・カバーレターを jobs@monopo.london までお送りください。"
+    ]
+  },
+  "freelance": {
+    "title": "フリーランスパートナー募集",
+    "blocks": [
+      "私たちは常に才能あふれるフリーランスのパートナーを探しています。デザイナー、フォトグラファー、デベロッパー、ディレクター、コピーライター、ジャグラー、ミームアーティスト、インフルエンサーまで、どんなにニッチな分野でも構いません。あなたのスキルや情熱について、ぜひ freelance@monopo.london までご連絡ください。"
+    ]
+  }
+}

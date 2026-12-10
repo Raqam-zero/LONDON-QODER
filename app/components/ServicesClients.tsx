@@ -1,6 +1,7 @@
 'use client';
 
 import Image from 'next/image';
+import { useTranslations } from 'next-intl';
 import { Fragment } from 'react';
 import WorkType from './WorkType';
 
@@ -21,12 +22,13 @@ export default function ServicesClients({
   title: string;
   logos: ClientLogo[];
 }) {
+  const t = useTranslations('services');
   return (
     <div className="services-black services-black--alt">
       <section className="container" aria-labelledby="services-clients-title">
         <div className="row is-stretch">
           <div className="col services-col-eyebrow">
-            <span className="services-section-info small">CLIENTS</span>
+            <span className="services-section-info small">{t('clientsEyebrow')}</span>
           </div>
           <div className="col services-col-narrow-title">
             <h2 id="services-clients-title" className="services-section-title h2">

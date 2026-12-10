@@ -1,6 +1,7 @@
 'use client';
 
 import Link from 'next/link';
+import { useTranslations } from 'next-intl';
 import CirclesLottie from './CirclesLottie';
 import WorkType from './WorkType';
 
@@ -17,12 +18,13 @@ export default function ServicesContact({
   emailHref: string;
   ctaLabel: string;
 }) {
+  const t = useTranslations('services');
   return (
     <section className="services-section container" aria-labelledby="services-contact-title">
       <div className="services-section-inner">
         <div className="row">
           <div className="col services-col-eyebrow">
-            <span className="services-section-info small">contact</span>
+            <span className="services-section-info small">{t('contactEyebrow')}</span>
           </div>
           <div className="col services-col-narrow-title">
             <h2 id="services-contact-title" className="services-section-title h2">

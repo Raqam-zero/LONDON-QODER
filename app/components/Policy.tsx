@@ -1,14 +1,17 @@
 'use client';
 
 import Image from 'next/image';
+import { useTranslations } from 'next-intl';
 import { isTouchOnlyDevice } from '../lib/device';
 import Lenis from 'lenis';
-import { Fragment, useEffect, useRef, useState } from 'react';
+import { Fragment, useEffect, useMemo, useRef, useState } from 'react';
 import type { ReactNode } from 'react';
-import policyData from '../../public/policy/data.json';
+import basePolicyData from '../../public/policy/data.json';
+import { getLocalizedPolicyData } from '../lib/localizedData';
 import type { GradientOptions } from '../lib/gradient';
 import Footer from './Footer';
 import IntroGradient from './IntroGradient';
+import { useAppLocale } from './LocaleProvider';
 import Navigation from './Navigation';
 
 interface PolicySpan {
@@ -25,9 +28,9 @@ interface PolicyBlock {
 }
 
 const gradientOptions: GradientOptions = {
-  ...policyData.gradient,
-  colorOffset: [policyData.gradient.colorOffset[0], policyData.gradient.colorOffset[1]],
-  transformPosition: [policyData.gradient.transformPosition[0], policyData.gradient.transformPosition[1]],
+  ...basePolicyData.gradient,
+  colorOffset: [basePolicyData.gradient.colorOffset[0], basePolicyData.gradient.colorOffset[1]],
+  transformPosition: [basePolicyData.gradient.transformPosition[0], basePolicyData.gradient.transformPosition[1]],
 };
 
 function renderWithLineBreaks(text: string): ReactNode {
@@ -90,6 +93,10 @@ function renderPolicyBlock(block: PolicyBlock, index: number) {
 }
 
 export default function Policy() {
+  const { locale } = useAppLocale();
+  const t = useTranslations('policy');
+  const tCookie = useTranslations('cookie');
+  const policyData = useMemo(() => getLocalizedPolicyData(locale), [locale]);
   const root = useRef<HTMLDivElement>(null);
   const lenis = useRef<Lenis | null>(null);
   const openedScroll = useRef(0);
@@ -250,7 +257,7 @@ export default function Policy() {
           </div>
         </IntroGradient>
 
-        <section className="policy-content container policy-grid-24" aria-label="Cookie and Privacy Policy details">
+        <section className="policy-content container policy-grid-24" aria-label={t('detailsAria')}>
           <div className="policy-wysiwyg policy-col-18 policy-start-2 policy-col-sm-12">
             {(policyData.blocks as PolicyBlock[]).map((block, index) => renderPolicyBlock(block, index))}
           </div>
@@ -258,21 +265,21 @@ export default function Policy() {
       </main>
 
       <Footer onTop={() => scrollTo(0, 1.2)} />
-      <div className={`cookie-banner${cookies ? ' is-active' : ''}`} role="region" aria-label="Cookie notice" inert={!cookies}>
+      <div className={`cookie-banner${cookies ? ' is-active' : ''}`} role="region" aria-label={tCookie('ariaLabel')} inert={!cookies}>
         <div className="cookie-inner text">
           <p>
-            This website uses cookies.
+            {tCookie('text')}
             <br />
             <a
               href="https://monopolondon.cdn.prismic.io/monopolondon/15c780b4-65bd-44e6-affe-2c90529c046c_Cookie-Policy-monopo.london.pdf"
               target="_blank"
               rel="noopener noreferrer"
             >
-              Learn more.
+              {tCookie('learnMore')}
             </a>
           </p>
           <button type="button" className="pill" onClick={acceptCookies}>
-            <span>Accept</span>
+            <span>{tCookie('accept')}</span>
           </button>
         </div>
       </div>

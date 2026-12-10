@@ -1,0 +1,68 @@
+{
+  "title": "Nous choisissons un autre → point de départ",
+  "paragraph": "Chaque projet est une occasion d’explorer de nouvelles voies. De porter un regard neuf. De faire quelque chose pour la première fois.",
+  "categories": {
+    "spatial": "SPATIAL",
+    "campaigns": "Campagne",
+    "photography": "Photographie",
+    "brand-design": "Design de marque",
+    "video": "Vidéo",
+    "digital": "Digital",
+    "illustration": "Illustration"
+  },
+  "projects": {
+    "yonex-ezone-espresso-brown": "YONEX ‣ CAMPAGNE EZONE ESPRESSO BROWN",
+    "barbour-wallace-gromit-christmas": "BARBOUR x WALLACE & GROMIT ‣ ACTIVATION DE NOËL",
+    "astrox-99-launch-campaign": "YONEX ASTROX 99 ‣ Campagne de lancement",
+    "nkora-coffee": "NKORA COFFEE ‣ IDENTITÉ DE MARQUE",
+    "yonex-players-lounge-paris": "CHAMPIONNATS DU MONDE DE PARIS ‣ YONEX PLAYERS LOUNGE",
+    "yonex-viktor-axelsen-collection-launch-campaign": "YONEX ‣ VIKTOR AXELSEN \nCAMPAGNE DE LANCEMENT DE COLLECTION",
+    "onitsuka-tiger-finish-line-cafe": "ONITSUKA TIGER ‣ FINISH LINE CAFE — POP-UP",
+    "yonex-all-england-athlete-clubhouse": "YONEX ALL ENGLAND ‣ ATHLETE CLUBHOUSE",
+    "barbour-icons-in-quilting": "BARBOUR ‣ ICONS IN QUILTING - ACTIVATION DIGITALE",
+    "1337-world-building": "1337 AI UNIVERSE ‣ CRÉATION D’UNIVERS",
+    "outfry-korean-fried-chicken-branding": "OUTFRY — KOREAN FRIED CHICKEN\n‣ BRANDING",
+    "kodama-capital": "KODAMA CAPITAL\n‣ BRANDING",
+    "hotel-onitsuka-tiger": "HOTEL ONITSUKA TIGER ‣ Activation de marque",
+    "quest-portal-brand-universe": "QUEST PORTAL  ‣ UNIVERS DE MARQUE",
+    "yonex-astrox-88-sd-launch-campaign": "YONEX ASTROX 88 S&D ‣ Campagne de lancement",
+    "yonex-athlete-lounge": "YONEX ALL ENGLAND ‣ PLAYERS LOUNGE",
+    "onitsuka-tiger-astro-boy": "ONITSUKA TIGER ‣ Événement de lancement Astro Boy",
+    "yonex-all-england-brand-identity": "Yonex All England ‣ Univers de marque",
+    "ghost-messaging-app-brand-identity": "Ghost Messaging ‣ Univers de marque",
+    "meridian-book": "Meridian ‣ Design éditorial",
+    "mission-barns-cultivated-meat": "Mission Barns ‣ Viande cultivée",
+    "babettesbranding": "BABETTE'S ‣ IDENTITÉ DE MARQUE",
+    "arcfest-badminton-digital-festival": "ARCFEST ‣ YONEX ARCSABER 7 ‣ Activation sociale",
+    "yonex-arcsaber-11-launch-campaign": "YONEX ARCSABER 11 ‣ CAMPAGNE DE LANCEMENT",
+    "tacos-padre-canned-cocktails": "Tacos Padre ‣ Design d’étiquettes de cocktails",
+    "presight-partners-website-branding": "PRESIGHT PARTNERS ‣ SITE WEB ET IDENTITÉ DE MARQUE",
+    "canada-goose-the-art-of-film-berlin-2021": "Canada Goose ‣ The Art of Film, parcours RA à Berlin",
+    "we-are-third-website": "We Are Third ‣ Identité de marque et site web",
+    "yonex-astrox-88sd-launch-campaign": "YONEX ASTROX 88 S&D Campagne de lancement",
+    "super-dan-origin": "SUPER DAN ORIGIN ‣ ROMAN GRAPHIQUE DIGITAL",
+    "lin-dan-x-yonex-the-memories-we-shared": "Lin Dan x Yonex ‣ Campagne The Memories We Shared",
+    "ocha-jetro-japanese-green-tea": "JETRO Japanese Green Tea ‣ Site de campagne américain",
+    "musiversal-brand-identity-video": "Musiversal ‣ Make more music",
+    "cellular-agriculture-society-website": "Cellular Agriculture Society ‣ Site web",
+    "canada-goose-city-sense-urban-excursion-guides": "Canada Goose ‣ City Sense : guides d’excursions urbaines"
+  },
+  "collections": [
+    {
+      "subtitle": "Ce que nous pourrions créer ensemble",
+      "title": "Campagnes intégrées"
+    },
+    {
+      "subtitle": "Ce que nous pourrions créer ensemble",
+      "title": "Concevoir des espaces immersifs"
+    },
+    {
+      "subtitle": "Ce que nous pourrions créer ensemble",
+      "title": "Bâtir des univers de marque"
+    },
+    {
+      "subtitle": "Ce que nous pourrions créer ensemble",
+      "title": "Insuffler de la personnalité au digital"
+    }
+  ]
+}

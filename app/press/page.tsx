@@ -1,12 +1,19 @@
 import type { Metadata } from 'next';
+import { getLocale } from 'next-intl/server';
+import { defaultLocale, isValidLocale, type Locale } from '../../i18n/config';
 import Press from '../components/Press';
-import pressData from '../../public/press/data.json';
+import { getLocalizedPressData } from '../lib/localizedData';
 import './press.css';
 
-export const metadata: Metadata = {
-  title: pressData.metaTitle,
-  description: pressData.metaDescription,
-};
+export async function generateMetadata(): Promise<Metadata> {
+  const rawLocale = await getLocale();
+  const locale: Locale = isValidLocale(rawLocale) ? rawLocale : defaultLocale;
+  const data = getLocalizedPressData(locale);
+  return {
+    title: data.metaTitle,
+    description: data.metaDescription,
+  };
+}
 
 export default function PressPage() {
   return <Press />;

@@ -1,5 +1,6 @@
 'use client';
 
+import { useTranslations } from 'next-intl';
 import { Fragment } from 'react';
 import type { ReactNode } from 'react';
 import CirclesLottie from './CirclesLottie';
@@ -68,12 +69,13 @@ export default function TeamJobs({
   careers: { title: string; blocks: RichBlock[] };
   freelance: { title: string; blocks: RichBlock[] };
 }) {
+  const t = useTranslations('team');
   return (
     <section className="team-section container" aria-labelledby="team-jobs-title">
       <div className="team-section-inner">
         <div className="row">
           <div className="col team-col-eyebrow">
-            <span className="team-section-info text">JOBS</span>
+            <span className="team-section-info text">{t('jobsEyebrow')}</span>
           </div>
           <div className="col team-jobs-title-col">
             <h2 id="team-jobs-title" className="team-section-title h2">

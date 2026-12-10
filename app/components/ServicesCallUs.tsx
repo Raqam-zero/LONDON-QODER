@@ -2,6 +2,7 @@
 
 import Image from 'next/image';
 import Link from 'next/link';
+import { useTranslations } from 'next-intl';
 import { Fragment, useState } from 'react';
 import WorkType from './WorkType';
 
@@ -87,6 +88,7 @@ export default function ServicesCallUs({
   onProjectCursorEnter: () => void;
   onProjectCursorLeave: () => void;
 }) {
+  const t = useTranslations('services');
   const { one, two, three } = callUs;
 
   return (
@@ -100,7 +102,7 @@ export default function ServicesCallUs({
         <div className="services-section-inner">
           <div className="row is-stretch">
             <div className="col services-col-eyebrow">
-              <span className="services-section-info small">Call us if</span>
+              <span className="services-section-info small">{t('callUsIf')}</span>
             </div>
             <div className="col services-col-title">
               <h2 id="callus-1-title" className="services-section-title h2">
@@ -161,7 +163,7 @@ export default function ServicesCallUs({
         <div className="services-section-inner">
           <div className="row is-stretch">
             <div className="col services-col-eyebrow">
-              <span className="services-section-info small">Call us if</span>
+              <span className="services-section-info small">{t('callUsIf')}</span>
             </div>
             <div className="col services-col-title">
               <h2 id="callus-2-title" className="services-section-title h2">
@@ -211,7 +213,7 @@ export default function ServicesCallUs({
                 }}
                 onPointerEnter={onProjectCursorEnter}
                 onPointerLeave={onProjectCursorLeave}
-                aria-label="View Yonex Astrox 88 S/D launch campaign project"
+                aria-label={t('yonexShowcaseAria')}
               >
                 <FadePhoto image={two.image} sizes="(max-width: 979px) 94vw, 80vw" />
               </Link>
@@ -225,7 +227,7 @@ export default function ServicesCallUs({
         <div className="services-section-inner">
           <div className="row is-stretch">
             <div className="col services-col-eyebrow">
-              <span className="services-section-info small">Call us if</span>
+              <span className="services-section-info small">{t('callUsIf')}</span>
             </div>
             <div className="col services-col-title">
               <h2 id="callus-3-title" className="services-section-title h2">

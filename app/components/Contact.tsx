@@ -1,13 +1,15 @@
 'use client';
 
 import Image from 'next/image';
+import { useTranslations } from 'next-intl';
 import { isTouchOnlyDevice } from '../lib/device';
 import Lenis from 'lenis';
-import { Fragment, useEffect, useRef, useState } from 'react';
+import { Fragment, useEffect, useMemo, useRef, useState } from 'react';
 import type { FormEvent, ReactNode } from 'react';
-import contactData from '../../public/contact/data.json';
+import { getLocalizedContactData } from '../lib/localizedData';
 import CirclesLottie from './CirclesLottie';
 import Footer from './Footer';
+import { useAppLocale } from './LocaleProvider';
 import Navigation from './Navigation';
 import WordSwap from './WordSwap';
 import WorkType from './WorkType';
@@ -63,6 +65,12 @@ function documentTop(element: HTMLElement) {
 }
 
 export default function Contact() {
+  const { locale } = useAppLocale();
+  const t = useTranslations('contact');
+  const tCookie = useTranslations('cookie');
+  const contactData = useMemo(() => getLocalizedContactData(locale), [locale]);
+  const swap1 = t.raw('swap1') as string[];
+  const swap2 = t.raw('swap2') as string[];
   const root = useRef<HTMLDivElement>(null);
   const lenis = useRef<Lenis | null>(null);
   const rulerRef = useRef<HTMLDivElement>(null);
@@ -302,7 +310,7 @@ export default function Contact() {
       <main>
         <div className={`contact-stage is-section-${currentIndex}`}>
           {/* Section 1: Direct contact & address */}
-          <section className="contact-section contact-section--1 container" aria-label="Direct contact and address">
+          <section className="contact-section contact-section--1 container" aria-label={t('directAria')}>
             <div className="contact-section-inner">
               <div className="row">
                 <div className="col contact-main-col">
@@ -356,7 +364,7 @@ export default function Contact() {
               type="button"
               className="contact-scroll-arrow"
               onClick={() => scrollTo(innerHeight, 0.6)}
-              aria-label="Scroll to project inquiry form"
+              aria-label={t('scrollToFormAria')}
             >
               <Image src="/images/arrow-scroll-black.png" width={34} height={105} alt="" preload />
             </button>
@@ -394,7 +402,7 @@ export default function Contact() {
                     <div className="contact-form-content row">
                       <div className="col contact-form-half">
                         <div className="contact-form-line">
-                          <label className="micro" htmlFor="firstname">FIRST NAME*</label>
+                          <label className="micro" htmlFor="firstname">{t('firstName')}</label>
                           <input
                             id="firstname"
                             name="firstname"
@@ -406,7 +414,7 @@ export default function Contact() {
                           />
                         </div>
                         <div className="contact-form-line">
-                          <label className="micro" htmlFor="lastname">LAST NAME *</label>
+                          <label className="micro" htmlFor="lastname">{t('lastName')}</label>
                           <input
                             id="lastname"
                             name="lastname"
@@ -418,7 +426,7 @@ export default function Contact() {
                           />
                         </div>
                         <div className="contact-form-line">
-                          <label className="micro" htmlFor="email">EMAIL*</label>
+                          <label className="micro" htmlFor="email">{t('email')}</label>
                           <input
                             id="email"
                             name="email"
@@ -430,7 +438,7 @@ export default function Contact() {
                           />
                         </div>
                         <div className="contact-form-line">
-                          <label className="micro" htmlFor="phone">PHONE NUMBER</label>
+                          <label className="micro" htmlFor="phone">{t('phone')}</label>
                           <input
                             id="phone"
                             name="phone"
@@ -443,7 +451,7 @@ export default function Contact() {
                       </div>
                       <div className="col contact-form-right-col">
                         <div className="contact-form-right contact-form-line">
-                          <label className="micro" htmlFor="message">YOUR MESSAGE*</label>
+                          <label className="micro" htmlFor="message">{t('message')}</label>
                           <textarea
                             id="message"
                             name="message"
@@ -458,14 +466,14 @@ export default function Contact() {
 
                     <div className="contact-form-foot">
                       <button type="submit" className="pill" disabled={submitting}>
-                        <span>SUBMIT</span>
+                        <span>{t('submit')}</span>
                         <span aria-hidden="true">→</span>
                       </button>
                       <p className="contact-form-error text" role="alert">
-                        Sorry, an error occured... please try again
+                        {t('error')}
                       </p>
                       <p className="contact-form-valid text" role="status">
-                        Thank you for your message
+                        {t('success')}
                       </p>
                     </div>
                   </form>
@@ -475,7 +483,7 @@ export default function Contact() {
           </section>
 
           {/* Section 3: Careers & Freelance */}
-          <section className="contact-section contact-section--3 container" aria-label="Careers and freelance collaborations">
+          <section className="contact-section contact-section--3 container" aria-label={t('careersAria')}>
             <div className="contact-section-inner">
               <div className="row">
                 <div className="col contact-main-col">
@@ -527,13 +535,13 @@ export default function Contact() {
                   <div className="col contact-title-col">
                     <h1 className="contact-title">
                       <span>
-                        <WorkType text={'We would love\nto'} />{' '}
+                        <WorkType text={t('titlePrefix')} />{' '}
                       </span>
-                      <WordSwap words={['hear', 'work', 'hear']} currentIndex={currentIndex} />{' '}
-                      <WordSwap words={['from', 'with', 'from']} currentIndex={currentIndex} />
+                      <WordSwap words={swap1} currentIndex={currentIndex} />{' '}
+                      <WordSwap words={swap2} currentIndex={currentIndex} />
                       <span>
                         <br />
-                        → you.
+                        {t('titleSuffix')}
                       </span>
                     </h1>
                   </div>
@@ -544,21 +552,21 @@ export default function Contact() {
         </div>
       </main>
       <Footer onTop={() => scrollTo(0, 1.2)} />
-      <div className={`cookie-banner${cookies ? ' is-active' : ''}`} role="region" aria-label="Cookie notice" inert={!cookies}>
+      <div className={`cookie-banner${cookies ? ' is-active' : ''}`} role="region" aria-label={tCookie('ariaLabel')} inert={!cookies}>
         <div className="cookie-inner text">
           <p>
-            This website uses cookies.
+            {tCookie('text')}
             <br />
             <a
               href="https://monopolondon.cdn.prismic.io/monopolondon/15c780b4-65bd-44e6-affe-2c90529c046c_Cookie-Policy-monopo.london.pdf"
               target="_blank"
               rel="noopener noreferrer"
             >
-              Learn more.
+              {tCookie('learnMore')}
             </a>
           </p>
           <button type="button" className="pill" onClick={acceptCookies}>
-            <span>Accept</span>
+            <span>{tCookie('accept')}</span>
           </button>
         </div>
       </div>

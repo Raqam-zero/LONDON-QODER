@@ -1,0 +1,68 @@
+{
+  "title": "نختار نقطة بداية → مختلفة",
+  "paragraph": "كل مشروع هو فرصة لتجربة شيء جديد؛ للنظر إلى الأشياء بمنظور متجدد، وخوض تجربة للمرة الأولى.",
+  "categories": {
+    "spatial": "التصميم المكاني",
+    "campaigns": "الحملات",
+    "photography": "التصوير الفوتوغرافي",
+    "brand-design": "تصميم العلامات التجارية",
+    "video": "الفيديو",
+    "digital": "التجارب الرقمية",
+    "illustration": "الرسوم التوضيحية"
+  },
+  "projects": {
+    "yonex-ezone-espresso-brown": "YONEX ‣ حملة EZONE ESPRESSO BROWN",
+    "barbour-wallace-gromit-christmas": "BARBOUR x WALLACE & GROMIT ‣ فعالية موسم الأعياد",
+    "astrox-99-launch-campaign": "YONEX ASTROX 99 ‣ حملة الإطلاق",
+    "nkora-coffee": "NKORA COFFEE ‣ الهوية البصرية",
+    "yonex-players-lounge-paris": "بطولة العالم في باريس ‣ صالة لاعبي YONEX",
+    "yonex-viktor-axelsen-collection-launch-campaign": "YONEX ‣ حملة إطلاق\nمجموعة VIKTOR AXELSEN",
+    "onitsuka-tiger-finish-line-cafe": "ONITSUKA TIGER ‣ مقهى FINISH LINE — مساحة مؤقتة",
+    "yonex-all-england-athlete-clubhouse": "YONEX ALL ENGLAND ‣ نادي الرياضيين",
+    "barbour-icons-in-quilting": "BARBOUR ‣ ICONS IN QUILTING — تفعيل رقمي",
+    "1337-world-building": "1337 AI UNIVERSE ‣ بناء العالم الإبداعي",
+    "outfry-korean-fried-chicken-branding": "OUTFRY — الدجاج الكوري المقلي ‣ بناء الهوية",
+    "kodama-capital": "KODAMA CAPITAL ‣ بناء الهوية",
+    "hotel-onitsuka-tiger": "HOTEL ONITSUKA TIGER ‣ تفعيل العلامة التجارية",
+    "quest-portal-brand-universe": "QUEST PORTAL ‣ عالم العلامة التجارية",
+    "yonex-astrox-88-sd-launch-campaign": "YONEX ASTROX 88 S&D ‣ حملة الإطلاق",
+    "yonex-athlete-lounge": "YONEX ALL ENGLAND ‣ صالة اللاعبين",
+    "onitsuka-tiger-astro-boy": "ONITSUKA TIGER ‣ فعالية إطلاق Astro Boy",
+    "yonex-all-england-brand-identity": "Yonex All England ‣ عالم العلامة التجارية",
+    "ghost-messaging-app-brand-identity": "Ghost Messaging ‣ عالم العلامة التجارية",
+    "meridian-book": "Meridian ‣ تصميم الكتاب",
+    "mission-barns-cultivated-meat": "Mission Barns ‣ اللحوم المستزرعة",
+    "babettesbranding": "BABETTE'S ‣ الهوية البصرية",
+    "arcfest-badminton-digital-festival": "ARCFEST ‣ YONEX ARCSABER 7 ‣ تفعيل اجتماعي",
+    "yonex-arcsaber-11-launch-campaign": "YONEX ARCSABER 11 ‣ حملة الإطلاق",
+    "tacos-padre-canned-cocktails": "Tacos Padre ‣ تصميم ملصقات الكوكتيلات",
+    "presight-partners-website-branding": "PRESIGHT PARTNERS ‣ الموقع الإلكتروني والهوية البصرية",
+    "canada-goose-the-art-of-film-berlin-2021": "Canada Goose ‣ جولة الواقع المعزّز The Art of Film في برلين",
+    "we-are-third-website": "We Are Third ‣ الهوية البصرية والموقع الإلكتروني",
+    "yonex-astrox-88sd-launch-campaign": "حملة إطلاق YONEX ASTROX 88 S&D",
+    "super-dan-origin": "SUPER DAN ORIGIN ‣ رواية مصوّرة رقمية",
+    "lin-dan-x-yonex-the-memories-we-shared": "Lin Dan x Yonex ‣ حملة The Memories We Shared",
+    "ocha-jetro-japanese-green-tea": "JETRO للشاي الأخضر الياباني ‣ موقع الحملة الأمريكية",
+    "musiversal-brand-identity-video": "Musiversal ‣ اصنع المزيد من الموسيقى",
+    "cellular-agriculture-society-website": "Cellular Agriculture Society ‣ الموقع الإلكتروني",
+    "canada-goose-city-sense-urban-excursion-guides": "Canada Goose ‣ City Sense: أدلة الاستكشاف الحضري"
+  },
+  "collections": [
+    {
+      "subtitle": "ما يمكننا إنجازه معاً",
+      "title": "الحملات المتكاملة"
+    },
+    {
+      "subtitle": "ما يمكننا إنجازه معاً",
+      "title": "ابتكار مساحات غامرة"
+    },
+    {
+      "subtitle": "ما يمكننا إنجازه معاً",
+      "title": "بناء عوالم العلامات التجارية"
+    },
+    {
+      "subtitle": "ما يمكننا إنجازه معاً",
+      "title": "بثّ الشخصية في التجارب الرقمية"
+    }
+  ]
+}

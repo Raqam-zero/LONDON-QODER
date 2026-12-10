@@ -2,24 +2,18 @@
 
 import Image from 'next/image';
 import Lenis from 'lenis';
+import { useTranslations } from 'next-intl';
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
-import pressData from '../../public/press/data.json';
 import { isTouchOnlyDevice } from '../lib/device';
+import { getLocalizedPressData } from '../lib/localizedData';
 import CirclesLottie from './CirclesLottie';
 import Footer from './Footer';
+import { useAppLocale } from './LocaleProvider';
 import Navigation from './Navigation';
 import PressItem from './PressItem';
 import type { PressArticle } from './PressItem';
 import PressSeries from './PressSeries';
 import WorkType from './WorkType';
-
-const allArticles: PressArticle[] = pressData.news;
-const featuredSet = new Set(pressData.featuredIds);
-const featuredArticles = pressData.featuredIds
-  .map(id => allArticles.find(item => item.id === id))
-  .filter((item): item is PressArticle => Boolean(item));
-const nonFeaturedArticles = allArticles.filter(item => !featuredSet.has(item.id));
-const primarySeries = pressData.series[0];
 
 function documentTop(element: HTMLElement) {
   let top = 0;
@@ -32,6 +26,25 @@ function documentTop(element: HTMLElement) {
 }
 
 export default function Press() {
+  const { locale } = useAppLocale();
+  const t = useTranslations('press');
+  const tCookie = useTranslations('cookie');
+  const pressData = useMemo(() => getLocalizedPressData(locale), [locale]);
+  const allArticles: PressArticle[] = pressData.news;
+  const featuredSet = useMemo(() => new Set(pressData.featuredIds), [pressData]);
+  const featuredArticles = useMemo(
+    () =>
+      pressData.featuredIds
+        .map(id => allArticles.find(item => item.id === id))
+        .filter((item): item is PressArticle => Boolean(item)),
+    [pressData, allArticles],
+  );
+  const nonFeaturedArticles = useMemo(
+    () => allArticles.filter(item => !featuredSet.has(item.id)),
+    [allArticles, featuredSet],
+  );
+  const primarySeries = pressData.series[0];
+
   const root = useRef<HTMLDivElement>(null);
   const lenis = useRef<Lenis | null>(null);
   const touchRef = useRef(false);
@@ -57,12 +70,12 @@ export default function Press() {
       counts[item.category.uid] = (counts[item.category.uid] || 0) + 1;
     }
     return counts;
-  }, []);
+  }, [allArticles]);
 
   const filteredArticles = useMemo(() => {
     if (!currentCategory) return allArticles;
     return allArticles.filter(item => item.category.uid === currentCategory);
-  }, [currentCategory]);
+  }, [currentCategory, allArticles]);
 
   const getScroll = useCallback(() => {
     if (touchRef.current || !lenis.current) return typeof window !== 'undefined' ? window.scrollY : 0;
@@ -283,7 +296,7 @@ export default function Press() {
       <main>
         <div className="press-root">
           {/* Intro & Category Filter Bar */}
-          <section className="press-intro container" aria-label="Press and News filters">
+          <section className="press-intro container" aria-label={t('filtersAria')}>
             <div className="press-intro-content press-grid-24">
               <div className="press-col-13 press-col-sm-12">
                 <h1 className="press-h1">{pressData.title}</h1>
@@ -299,7 +312,7 @@ export default function Press() {
                     onClick={() => setCategoriesOpen(prev => !prev)}
                   >
                     <span className="press-h4">
-                      <WorkType text="CATEGORIES" />
+                      <WorkType text={t('categories')} />
                     </span>
                     <span className="press-collapse-header-icon" aria-hidden="true" />
                   </button>
@@ -320,7 +333,7 @@ export default function Press() {
                             onClick={() => selectCategory('')}
                           >
                             <span className="press-intro-link-icon" aria-hidden="true">→</span>
-                            <span className="press-intro-link-label">all</span>
+                            <span className="press-intro-link-label">{t('all')}</span>
                           </button>
                         </li>
                         <li className="press-intro-list-item">
@@ -331,7 +344,7 @@ export default function Press() {
                           >
                             <span className="press-intro-link-icon" aria-hidden="true">→</span>
                             <span className="press-intro-link-label">
-                              <WorkType text="Series" />
+                              <WorkType text={t('series')} />
                             </span>
                           </button>
                         </li>
@@ -366,7 +379,7 @@ export default function Press() {
           {/* Main Articles Feed (Filtered vs Unfiltered Editorial Layout) */}
           {currentCategory ? (
             <>
-              <section className="press-featured container" aria-label="Filtered press articles">
+              <section className="press-featured container" aria-label={t('filteredAria')}>
                 <div className="press-featured-content press-grid-3">
                   {filteredArticles.slice(0, 3).map((article, idx) => (
                     <div key={article.id} className="press-content-item">
@@ -376,7 +389,7 @@ export default function Press() {
                 </div>
               </section>
               {filteredArticles.length > 3 ? (
-                <section className="press-content container press-grid-3" aria-label="More filtered articles">
+                <section className="press-content container press-grid-3" aria-label={t('moreFilteredAria')}>
                   {filteredArticles.slice(3, pageLength).map(article => (
                     <div key={article.id} className="press-content-item">
                       <PressItem article={article} sizes="(max-width: 767px) 92vw, 31vw" />
@@ -388,7 +401,7 @@ export default function Press() {
           ) : (
             <>
               {featuredArticles.length > 0 ? (
-                <section className="press-featured container" aria-label="Featured press highlights">
+                <section className="press-featured container" aria-label={t('featuredAria')}>
                   <div className="press-featured-content press-grid-24">
                     {featuredArticles[0] ? (
                       <div className="press-col-13 press-col-sm-12">
@@ -413,7 +426,7 @@ export default function Press() {
               ) : null}
 
               {nonFeaturedArticles.length > 0 ? (
-                <section className="press-content press-content--1 container press-grid-24" aria-label="Recent press articles">
+                <section className="press-content press-content--1 container press-grid-24" aria-label={t('recentAria')}>
                   {nonFeaturedArticles.slice(0, 5).map(article => (
                     <div key={article.id} className="press-content-item">
                       <PressItem article={article} sizes="(max-width: 767px) 92vw, 48vw" />
@@ -432,7 +445,7 @@ export default function Press() {
               ) : null}
 
               {nonFeaturedArticles.length > 5 ? (
-                <section className="press-content press-content--2 container press-grid-24" aria-label="Editorial archive">
+                <section className="press-content press-content--2 container press-grid-24" aria-label={t('archiveAria')}>
                   {nonFeaturedArticles.slice(5, 10).map(article => (
                     <div key={article.id} className="press-content-item">
                       <PressItem article={article} sizes="(max-width: 767px) 92vw, 48vw" />
@@ -442,7 +455,7 @@ export default function Press() {
               ) : null}
 
               {nonFeaturedArticles.length > 10 ? (
-                <section className="press-content container press-grid-3" aria-label="More press articles">
+                <section className="press-content container press-grid-3" aria-label={t('moreAria')}>
                   {nonFeaturedArticles.slice(10, pageLength).map(article => (
                     <div key={article.id} className="press-content-item">
                       <PressItem article={article} sizes="(max-width: 767px) 92vw, 31vw" />
@@ -457,18 +470,18 @@ export default function Press() {
           {hasMore ? (
             <section className="press-more container">
               <button type="button" className="press-more-btn press-h3" onClick={onLoadMore}>
-                ↓↓  LOAD MORE  ↓↓
+                {t('loadMore')}
               </button>
             </section>
           ) : null}
 
           {/* Press Contact & Media Kit CTA */}
-          <section className="container" aria-label="Press contact and media kit">
+          <section className="container" aria-label={t('contactAria')}>
             <div className="press-contact">
               <div className="press-contact-title press-h1">
-                <span>c</span>
+                <span>{t('contactPrefix')}</span>
                 <CirclesLottie className="press-contact-title-circles" white />
-                <span>ntact us</span>
+                <span>{t('contactSuffix')}</span>
               </div>
               <div className="press-grid-24">
                 <div className="press-col-8 press-start-17 press-col-sm-12">
@@ -539,26 +552,26 @@ export default function Press() {
         aria-hidden="true"
       >
         <div className="press-cursor-circle press-h6">
-          <span>Discover</span>
+          <span>{t('discover')}</span>
         </div>
       </div>
 
       <Footer onTop={() => scrollTo(0, 1.2)} />
-      <div className={`cookie-banner${cookies ? ' is-active' : ''}`} role="region" aria-label="Cookie notice" inert={!cookies}>
+      <div className={`cookie-banner${cookies ? ' is-active' : ''}`} role="region" aria-label={tCookie('ariaLabel')} inert={!cookies}>
         <div className="cookie-inner text">
           <p>
-            This website uses cookies.
+            {tCookie('text')}
             <br />
             <a
               href="https://monopolondon.cdn.prismic.io/monopolondon/15c780b4-65bd-44e6-affe-2c90529c046c_Cookie-Policy-monopo.london.pdf"
               target="_blank"
               rel="noopener noreferrer"
             >
-              Learn more.
+              {tCookie('learnMore')}
             </a>
           </p>
           <button type="button" className="pill" onClick={acceptCookies}>
-            <span>Accept</span>
+            <span>{tCookie('accept')}</span>
           </button>
         </div>
       </div>

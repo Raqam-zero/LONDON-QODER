@@ -2,14 +2,25 @@
 
 import Image from 'next/image';
 import Link from 'next/link';
-import { useRef, useState } from 'react';
-import catalog from '../../public/work/catalog.json';
+import { useTranslations } from 'next-intl';
+import { useMemo, useRef, useState } from 'react';
+import type baseCatalog from '../../public/work/catalog.json';
+import { getLocalizedCatalogData } from '../lib/localizedData';
+import { useAppLocale } from './LocaleProvider';
 import CircleBrush from './CircleBrush';
 import WorkType from './WorkType';
 
-type CatalogProject = (typeof catalog.projects)[number];
+type CatalogProject = (typeof baseCatalog.projects)[number];
 
-function RecentWorkCard({ project, index }: { project: CatalogProject; index: number }) {
+function RecentWorkCard({
+  project,
+  index,
+  categories,
+}: {
+  project: CatalogProject;
+  index: number;
+  categories: (typeof baseCatalog.categories);
+}) {
   const [loaded, setLoaded] = useState(false);
   const imageBox = useRef<HTMLDivElement>(null);
 
@@ -43,7 +54,7 @@ function RecentWorkCard({ project, index }: { project: CatalogProject; index: nu
       <div className="services-works-item-info">
         <ul className="services-works-categories micro">
           {project.categories.map(uid => (
-            <li key={uid}>{catalog.categories.find(category => category.uid === uid)?.name ?? uid}</li>
+            <li key={uid}>{categories.find(category => category.uid === uid)?.name ?? uid}</li>
           ))}
         </ul>
         <h3 className="services-works-item-title services-h4">
@@ -55,6 +66,9 @@ function RecentWorkCard({ project, index }: { project: CatalogProject; index: nu
 }
 
 export default function ServicesWorks() {
+  const { locale } = useAppLocale();
+  const t = useTranslations('services');
+  const catalog = useMemo(() => getLocalizedCatalogData(locale), [locale]);
   const sliderRef = useRef<HTMLDivElement>(null);
   const [dragging, setDragging] = useState(false);
   const dragState = useRef({ active: false, moved: false, startX: 0, startScroll: 0 });
@@ -98,14 +112,14 @@ export default function ServicesWorks() {
           <div className="services-works-head">
             <div className="row is-middle">
               <div className="col services-works-head-left">
-                <h2 className="text">What we could do together</h2>
+                <h2 className="text">{t('whatWeCouldDo')}</h2>
                 <h3 id="services-recent-work" className="services-works-title h2">
-                  <WorkType text="Recent work" />
+                  <WorkType text={t('recentWork')} />
                 </h3>
               </div>
               <div className="col services-works-head-right">
                 <Link href="/work" className="services-works-btn pill is-black">
-                  <span>Discover all projects</span>
+                  <span>{t('discoverAll')}</span>
                   <span className="services-pill-arrow" aria-hidden="true">→</span>
                 </Link>
               </div>
@@ -122,7 +136,7 @@ export default function ServicesWorks() {
             onClickCapture={onClickCapture}
           >
             {recentProjects.map((project, index) => (
-              <RecentWorkCard key={project.uid} project={project} index={index} />
+              <RecentWorkCard key={project.uid} project={project} index={index} categories={catalog.categories} />
             ))}
           </div>
         </div>

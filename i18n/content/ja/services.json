@@ -1,0 +1,175 @@
+{
+  "metaTitle": "サービス | monopo london | ブランディング、デジタルデザイン、コミュニケーション",
+  "metaDescription": "monopo london は、東京で生まれロンドンを拠点とするデザインドリブンなクリエイティブエージェンシーです。ブランディング、デジタルデザイン、広告の領域で活動しています。",
+  "hero": {
+    "lineOne": "豊かな表現力を持つ",
+    "lineTwo": "ブランドを創る",
+    "baseline": "[ ブランディング、コミュニケーション、デジタルを横断して。 ]"
+  },
+  "intro": {
+    "text": [
+      "私たちは、ブランドが最も魅力的な本来の姿を引き出すお手伝いをします。その個性やエッジ、カルチャーを誇りとし、国内外を問わず揺るぎない魅力を放つブランドへと導きます。"
+    ],
+    "ctaLabel": "すべてのプロジェクトを見る",
+    "pillars": [
+      {
+        "number": "01",
+        "title": "ブランディング",
+        "items": [
+          "ブランド戦略",
+          "ビジュアルアイデンティティ",
+          "コピーライティング",
+          "クリエイティブディレクション"
+        ]
+      },
+      {
+        "number": "02",
+        "title": "コミュニケーション",
+        "items": [
+          "広告",
+          "グラフィック・印刷物",
+          "ソーシャルメディア",
+          "写真・映像制作",
+          "アートディレクション",
+          "リテール体験",
+          "アセット制作"
+        ]
+      },
+      {
+        "number": "03",
+        "title": "デジタル",
+        "items": [
+          "ウェブデザイン",
+          "AR（拡張現実）",
+          "デジタルエクスペリエンス",
+          "インスタレーション"
+        ]
+      }
+    ]
+  },
+  "citiesText": "ニューヨーク ↔ ロンドン ↔ 東京 ↔ ニューヨーク ↔ ロンドン ↔ 東京 ↔ ニューヨーク ↔ ロンドン ↔ 東京 ",
+  "callUs": {
+    "one": {
+      "title": "新しい視点が\n→ 必要なとき",
+      "baseline": "[ エージェンシー内外の多様な視点をひとつに。 ]",
+      "paragraphs": [
+        "東京で生まれ、インターネットとともに育った私たちは、10年以上にわたり一緒に仕事をしたいと思える多様な才能のコミュニティを築いてきました。だからこそ、私たちがもたらすのは常に「異なる視点」です。異なる場所、異なる領域、異なる角度からのまなざし。それこそが、真にフレッシュなクリエイティブを生み出す不可欠な要素だと信じています。"
+      ],
+      "teamLabel": "チームを見る",
+      "credits": "Monopo London ©2021"
+    },
+    "two": {
+      "title": "人々の想像力を\n→ 惹きつけたいとき",
+      "baseline": "[ デザインドリブンなアプローチ ]",
+      "paragraphs": [
+        "私たちは課題をビジュアルから捉えます。情報が次々とスクロールされる現代において、一瞬で直感に響くインパクトを目指し、グローバルなオーディエンスの想像力に語りかける表現をデザインします。",
+        "デザインドリブンなアプローチによって、あらゆる接点にブランドならではの個性を吹き込むことができます。画一化されがちな世界に確かなキャラクターをもたらし、カテゴリーの常識に挑みながら、ブランドをリーダーへと押し上げます。"
+      ],
+      "quote": [
+        "「私たちは、国境を越えて瞬時に伝わるビジュアルアイデアの力を信じています。monopo は、私たちのイノベーションの物語を、どの文化圏にも響く印象的なビジュアルへと昇華させてくれます。」"
+      ],
+      "quoteAuthor": [
+        "Casey Yoneyama,\nYONEX ブランドディレクター"
+      ]
+    },
+    "three": {
+      "title": "単なる外注先ではなく、真のパートナーを探しているとき",
+      "baseline": "[ 共通のゴールに向けた共創 ]",
+      "paragraphs": [
+        "ともに働くということは、対立ではなく共創によるクリエイティブな関係を築くことです。私たちは手を動かして創る以上に、耳を傾けることを大切にしています。すべてを知り尽くしているふりはしません。互いの強みを掛け合わせ、新しい視点を歓迎しながら、一緒に創り上げていきましょう。"
+      ],
+      "quote": [
+        "「最初から monopo は CAS にとって真のパートナーでした。プロジェクトの枠を超えた視点を惜しみなく共有し、ブランドをより広い視野で考える手助けをしてくれました。」"
+      ],
+      "quoteAuthor": [
+        "KRISTOPHER GASTERATOS\nCAS ファウンダー & クリエイティブディレクター"
+      ]
+    }
+  },
+  "clientsTitle": "私たちが大切にするパートナーシップ",
+  "awards": {
+    "title": "受賞歴・メディア掲載",
+    "baseline": "[   世界へ広がる    物語   ]",
+    "items": [
+      {
+        "type": "Design Week - 記事掲載",
+        "name": "Arcsaber 11 ビジュアルアイデンティティ"
+      },
+      {
+        "type": "It's Nice That - 記事掲載",
+        "name": "Arcsaber 11 ビジュアルアイデンティティ"
+      },
+      {
+        "type": "Awwwards - Site of the Day",
+        "name": "monopo.london ポートフォリオ"
+      },
+      {
+        "type": "FWA - Site of the Day",
+        "name": "monopo.london ポートフォリオ"
+      },
+      {
+        "type": "CSS Design Awards - Site of the Day",
+        "name": "monopo.london ポートフォリオ"
+      },
+      {
+        "type": "Awwwards - Site of the Day",
+        "name": "Third by Kenjiro"
+      },
+      {
+        "type": "FWA - Site of the Day",
+        "name": "Third by Kenjiro"
+      },
+      {
+        "type": "Awwwards - Honorable Mention",
+        "name": "Smollan Space"
+      },
+      {
+        "type": "Top Interactive Agencies",
+        "name": "Mélanie Hubert インタビュー"
+      },
+      {
+        "type": "Abduzeedo",
+        "name": "Super Dan Origin"
+      },
+      {
+        "type": "Awwwards - Annual Awards 2020",
+        "name": "Agency of the Year ノミネート"
+      },
+      {
+        "type": "CSS Design Awards Annual 2020",
+        "name": "Designer of the Year ノミネート"
+      },
+      {
+        "type": "Communications Arts - Webpicks",
+        "name": "The Memories We Shared"
+      },
+      {
+        "type": "Awwwards - Honorable Mention",
+        "name": "The Memories We Shared"
+      },
+      {
+        "type": "Communications Arts - Webpicks",
+        "name": "The Legend's Vision of Badminton"
+      },
+      {
+        "type": "CSS Design Awards - Site of the Day",
+        "name": "The Legend's Vision"
+      },
+      {
+        "type": "Awwwards - Site of the Day",
+        "name": "Cellular Agriculture Society"
+      },
+      {
+        "type": "CSS Design Awards - Site of the Day",
+        "name": "Cellular Agriculture Society"
+      }
+    ]
+  },
+  "contact": {
+    "title": "一緒にプロジェクトを\n→ 始めましょう",
+    "text": [
+      "プロジェクトのご相談からちょっとした雑談まで、どうぞお気軽にご連絡ください。"
+    ],
+    "ctaLabel": "お問い合わせページへ"
+  }
+}

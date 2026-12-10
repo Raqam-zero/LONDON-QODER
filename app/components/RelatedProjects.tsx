@@ -1,6 +1,7 @@
 'use client';
 
 import Link from 'next/link';
+import { useTranslations } from 'next-intl';
 import { gsap } from 'gsap';
 import { useEffect, useRef } from 'react';
 import type * as Pixi from 'pixi.js';
@@ -181,11 +182,13 @@ export default function RelatedProjects({ projects }: { projects: CaseStudyProje
     };
   }, [projects]);
 
+  const t = useTranslations('caseStudy');
+
   return (
     <section ref={sectionRef} className="project-related container" aria-labelledby="discover-more-heading">
       <canvas ref={canvasRef} className="project-related-canvas" aria-hidden="true" />
       <div className="project-related-inner">
-        <h2 id="discover-more-heading" className="micro project-related-heading">DISCOVER MORE PROJECTS</h2>
+        <h2 id="discover-more-heading" className="micro project-related-heading">{t('discoverMore')}</h2>
         <p className="project-related-list h2">
           {projects.map((item, idx) => (
             <span key={item.uid} className="project-related-item">
@@ -197,7 +200,7 @@ export default function RelatedProjects({ projects }: { projects: CaseStudyProje
         </p>
         <Link href="/work" className="pill is-black is-inverse">
           <span>←</span>
-          <span>BACK TO THE WORK LIST</span>
+          <span>{t('backToWork')}</span>
         </Link>
       </div>
     </section>

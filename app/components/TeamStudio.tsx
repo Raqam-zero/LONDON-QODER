@@ -1,6 +1,7 @@
 'use client';
 
 import Image from 'next/image';
+import { useTranslations } from 'next-intl';
 import { useState } from 'react';
 import WorkType from './WorkType';
 
@@ -23,6 +24,7 @@ export default function TeamStudio({
   gallery: GalleryImage[];
   onCursorDirection: (direction: 'prev' | 'next' | null) => void;
 }) {
+  const t = useTranslations('team');
   const [currentIndex, setCurrentIndex] = useState(0);
   const total = gallery.length;
 
@@ -35,9 +37,9 @@ export default function TeamStudio({
         <div className="row">
           <div className="col team-col-eyebrow">
             <span className="team-section-info text">
-              STUDIO
+              {t('studioLifeLine1')}
               <br />
-              LIFE
+              {t('studioLifeLine2')}
             </span>
           </div>
           <div className="col team-studio-title-col">
@@ -73,7 +75,7 @@ export default function TeamStudio({
                   onClick={goPrev}
                   onPointerEnter={() => onCursorDirection('prev')}
                   onPointerLeave={() => onCursorDirection(null)}
-                  aria-label="Previous studio photo"
+                  aria-label={t('previousPhoto')}
                 />
                 <button
                   type="button"
@@ -81,7 +83,7 @@ export default function TeamStudio({
                   onClick={goNext}
                   onPointerEnter={() => onCursorDirection('next')}
                   onPointerLeave={() => onCursorDirection(null)}
-                  aria-label="Next studio photo"
+                  aria-label={t('nextPhoto')}
                 />
               </div>
               <div className="team-gallery-legend small" aria-live="polite">

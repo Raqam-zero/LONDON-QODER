@@ -84,9 +84,16 @@ export function getRelatedProjects(currentSlug: string): CaseStudyProject[] {
   return projects.filter(project => project.uid !== currentSlug).slice(0, 5);
 }
 
-export function formatProjectDate(dateStr: string): string {
+const DATE_LOCALES: Record<string, string> = {
+  en: 'en-GB',
+  ar: 'ar',
+  fr: 'fr-FR',
+  ja: 'ja-JP',
+};
+
+export function formatProjectDate(dateStr: string, locale = 'en'): string {
   if (!dateStr) return '';
   const parsed = new Date(dateStr);
   if (Number.isNaN(parsed.getTime())) return dateStr;
-  return parsed.toLocaleDateString('en-GB', { year: 'numeric', month: 'short', day: '2-digit' });
+  return parsed.toLocaleDateString(DATE_LOCALES[locale] ?? 'en-GB', { year: 'numeric', month: 'short', day: '2-digit' });
 }

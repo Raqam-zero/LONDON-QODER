@@ -1,6 +1,7 @@
 'use client';
 
 import Link from 'next/link';
+import { useLocale, useTranslations } from 'next-intl';
 import WorkType from './WorkType';
 
 interface AwardItem {
@@ -10,15 +11,20 @@ interface AwardItem {
   url: string;
 }
 
-const dateFormatter = new Intl.DateTimeFormat('en-GB', {
-  year: 'numeric',
-  month: 'long',
-  timeZone: 'UTC',
-});
+const DATE_LOCALES: Record<string, string> = {
+  en: 'en-GB',
+  ar: 'ar',
+  fr: 'fr-FR',
+  ja: 'ja-JP',
+};
 
-function formatAwardDate(iso: string) {
+function formatAwardDate(iso: string, locale: string) {
   const [year, month, day] = iso.split('-').map(Number);
-  return dateFormatter.format(new Date(Date.UTC(year, (month || 1) - 1, day || 1)));
+  return new Intl.DateTimeFormat(DATE_LOCALES[locale] ?? 'en-GB', {
+    year: 'numeric',
+    month: 'long',
+    timeZone: 'UTC',
+  }).format(new Date(Date.UTC(year, (month || 1) - 1, day || 1)));
 }
 
 export default function ServicesAwards({
@@ -30,12 +36,15 @@ export default function ServicesAwards({
   baseline: string;
   items: AwardItem[];
 }) {
+  const locale = useLocale();
+  const t = useTranslations('services');
+
   return (
     <section className="services-section container" aria-labelledby="services-awards-title">
       <div className="services-section-inner">
         <div className="row is-stretch">
           <div className="col services-col-eyebrow">
-            <span className="services-section-info small">Media</span>
+            <span className="services-section-info small">{t('mediaEyebrow')}</span>
           </div>
           <div className="col services-col-narrow-title">
             <h2 id="services-awards-title" className="services-section-title h2">
@@ -60,7 +69,7 @@ export default function ServicesAwards({
                   >
                     <div className="row is-middle">
                       <div className="col services-media-date services-tracking">
-                        {formatAwardDate(award.date)}
+                        {formatAwardDate(award.date, locale)}
                       </div>
                       <div className="col services-media-main">
                         <div className="row">
@@ -82,7 +91,7 @@ export default function ServicesAwards({
             </ul>
             <div className="services-media-btn">
               <Link href="/press" className="pill is-black">
-                <span>VISIT OUR PRESS PAGE</span>
+                <span>{t('visitPress')}</span>
                 <span className="services-pill-arrow" aria-hidden="true">→</span>
               </Link>
             </div>

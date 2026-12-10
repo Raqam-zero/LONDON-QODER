@@ -5,7 +5,14 @@ import type * as Pixi from 'pixi.js';
 import { createGradient } from './gradient';
 import { projects } from './projects';
 
-export async function createScene(root: HTMLElement, gradientCanvas: HTMLCanvasElement, sceneCanvas: HTMLCanvasElement, onIndex: (index: number) => void) {
+export async function createScene(
+  root: HTMLElement,
+  gradientCanvas: HTMLCanvasElement,
+  sceneCanvas: HTMLCanvasElement,
+  onIndex: (index: number) => void,
+  initialHeroLines: [string, string, string] = ['We are a brand', 'of collective', 'creativity'],
+  initialLocale = 'en',
+) {
   await document.fonts.ready;
   const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   const touch = isTouchOnlyDevice();
@@ -21,6 +28,7 @@ export async function createScene(root: HTMLElement, gradientCanvas: HTMLCanvasE
   let targetForce = force;
   let targetSeed = seed;
   let currentIndex = 0;
+  let currentLocale = initialLocale;
   let app: Pixi.Application | undefined;
   let hero: Pixi.Container | undefined;
   let imageStage: Pixi.Container | undefined;
@@ -36,6 +44,7 @@ export async function createScene(root: HTMLElement, gradientCanvas: HTMLCanvasE
   const images: Pixi.Sprite[] = [];
   let textLines: Pixi.Text[][] = [];
   let origins: number[][] = [];
+  let updateHeroText: ((lines: [string, string, string], locale: string) => void) | undefined;
   let imageWidth = 0;
   let imageHeight = 0;
   let imageX = 0;
@@ -47,7 +56,18 @@ export async function createScene(root: HTMLElement, gradientCanvas: HTMLCanvasE
   const timelines: gsap.core.Timeline[] = [];
   const font = getComputedStyle(document.body).fontFamily.split(',')[0].trim();
   const japaneseFont = getComputedStyle(document.documentElement).getPropertyValue('--font-japanese').split(',')[0].trim();
-  await Promise.all([document.fonts.load(`400 80px ${font}`),document.fonts.load(`400 80px ${japaneseFont}`)]);
+  const arabicFont = getComputedStyle(document.documentElement).getPropertyValue('--font-arabic').split(',')[0].trim() || font;
+  await Promise.all([
+    document.fonts.load(`400 80px ${font}`),
+    document.fonts.load(`400 80px ${japaneseFont}`),
+    document.fonts.load(`400 80px ${arabicFont}`).catch(() => undefined),
+  ]);
+  const fontForLocale = (loc: string) => (loc === 'ja' ? japaneseFont : loc === 'ar' ? arabicFont : font);
+  const scaleForLocale = (loc: string) => (loc === 'ja' ? .05 : loc === 'ar' ? .052 : loc === 'fr' ? .051 : .059895833333);
+  const lensLinesForLocale = (loc: string): [string, string, string] =>
+    loc === 'ja' ? ['We are a brand', 'of collective', 'creativity'] : ['私たちは', '創造性を結集した', 'ブランド'];
+  const lensFontForLocale = (loc: string) => (loc === 'ja' ? font : japaneseFont);
+  const lensScaleForLocale = (loc: string) => (loc === 'ja' ? .055 : .05);
   const region = root.querySelector<HTMLElement>('.work-image-region');
   const footerInner = root.querySelector<HTMLElement>('.footer-inner');
   const heroDom = root.querySelector<HTMLElement>('.hero-inner');
@@ -90,14 +110,32 @@ export async function createScene(root: HTMLElement, gradientCanvas: HTMLCanvasE
     const filterVertex = `attribute vec2 aVertexPosition;attribute vec2 aTextureCoord;uniform mat3 projectionMatrix;varying vec2 vTextureCoord;void main(){gl_Position=vec4((projectionMatrix*vec3(aVertexPosition,1.)).xy,0.,1.);vTextureCoord=aTextureCoord;}`;
     const rgb = new PIXI.Filter(filterVertex, `precision mediump float;varying vec2 vTextureCoord;uniform sampler2D uSampler;uniform vec4 filterArea;void main(){gl_FragColor.r=texture2D(uSampler,vTextureCoord+vec2(-2.,2.)/filterArea.xy).r;gl_FragColor.g=texture2D(uSampler,vTextureCoord+vec2(1.,1.)/filterArea.xy).g;gl_FragColor.b=texture2D(uSampler,vTextureCoord+vec2(2.,-2.)/filterArea.xy).b;gl_FragColor.a=texture2D(uSampler,vTextureCoord).a;}`);
     japaneseSuper.filters=[distortion];effectsSuper.filters=[distortion,rgb];
-    const contents=[['We are a brand','of collective','creativity'],['私たちは','創造性を結集した','ブランド'],['私たちは','創造性を結集した','ブランド']];
-    textLines=contents.map((lines,index)=>lines.map(line=>new PIXI.Text(line,{fontFamily:index===0?font:japaneseFont,fontSize:width*(index===0?.059895833333:.05),fill:0xffffff,padding:50,trim:true})));
+    const initialLens = lensLinesForLocale(currentLocale);
+    const contents=[initialHeroLines,initialLens,initialLens];
+    textLines=contents.map((lines,index)=>lines.map(line=>new PIXI.Text(line,{fontFamily:index===0?fontForLocale(currentLocale):lensFontForLocale(currentLocale),fontSize:width*(index===0?scaleForLocale(currentLocale):lensScaleForLocale(currentLocale)),fill:0xffffff,padding:50,trim:true})));
     [english,japanese,effects].forEach((container,index)=>textLines[index].forEach(text=>container.addChild(text)));
     const positionText = () => {
-      textLines.forEach((lines,index)=>lines.forEach((line,i)=>{line.style.fontSize=width*(index===0?.059895833333:.05);line.x=[0,width*.1651,width*.10416][i];line.y=i*textLines[0][0].height*1.4;}));
+      textLines.forEach((lines,index)=>lines.forEach((line,i)=>{
+        line.style.fontFamily=index===0?fontForLocale(currentLocale):lensFontForLocale(currentLocale);
+        line.style.fontSize=width*(index===0?scaleForLocale(currentLocale):lensScaleForLocale(currentLocale));
+        const offsets = currentLocale === 'ar' && index === 0 ? [width * .12, width * .04, width * .08] : [0, width * .1651, width * .10416];
+        line.x=offsets[i];
+        line.y=i*textLines[0][0].height*1.4;
+      }));
       [english!,japanese,effects].forEach(container=>{container.x=width/2-container.width/2;container.y=height/2-container.height/2;});
       origins=textLines.map(lines=>lines.map(line=>line.x));
       inverseCircle!.clear().beginFill(0xffffff).drawRect(-width,-height,width*3,height*3).beginHole().drawCircle(width/2,height/2,125).endHole().endFill();
+    };
+    updateHeroText = (lines: [string, string, string], locale: string) => {
+      currentLocale = locale;
+      const lensLines = lensLinesForLocale(locale);
+      const nextContents = [lines, lensLines, lensLines];
+      textLines.forEach((group, groupIdx) => {
+        group.forEach((textNode, i) => {
+          textNode.text = nextContents[groupIdx][i] ?? '';
+        });
+      });
+      positionText();
     };
     positionText();
     const entrance=gsap.timeline({delay:.4});
@@ -180,6 +218,7 @@ export async function createScene(root: HTMLElement, gradientCanvas: HTMLCanvasE
   return {
     scrollTo(target: number, duration: number) { lenis.scrollTo(target,{duration:reduced?0:duration}); },
     height: () => height,
+    setHeroLines(lines: [string, string, string], locale: string) { updateHeroText?.(lines, locale); },
     destroy() {
       destroyed=true;cancelAnimationFrame(frame);root.dispatchEvent(new Event('scene:destroy'));lenis.destroy();timelines.forEach(timeline=>timeline.kill());window.removeEventListener('pointermove',pointerMove);window.removeEventListener('resize',resize);window.removeEventListener('monopo:transition',onTransition);region?.removeEventListener('pointerenter',pointerEnter);region?.removeEventListener('pointerleave',pointerLeave);app?.destroy(false,{children:true,texture:true,baseTexture:true});gradient?.destroy();
     },

@@ -1,6 +1,7 @@
 'use client';
 
 import Image from 'next/image';
+import { useTranslations } from 'next-intl';
 import { forwardRef, useEffect, useRef, useState } from 'react';
 import WorkType from './WorkType';
 
@@ -136,6 +137,7 @@ const PressSeries = forwardRef<HTMLDivElement, {
     else if (forwardedRef) forwardedRef.current = node;
   };
 
+  const t = useTranslations('press');
   const activeVolume = volumes[currentVolume] ?? volumes[0];
 
   return (
@@ -143,7 +145,7 @@ const PressSeries = forwardRef<HTMLDivElement, {
       ref={setRefs}
       className="press-series"
       style={{ height: `calc(${volumes.length} * var(--stage-height, 100vh))` }}
-      aria-label={`Series: ${series.name}`}
+      aria-label={t('seriesAria', { name: series.name })}
     >
       <div className="press-series-sticky container">
         <div className="press-series-pagination" aria-hidden="true">
@@ -158,7 +160,7 @@ const PressSeries = forwardRef<HTMLDivElement, {
             target="_blank"
             rel="noopener noreferrer"
             className="press-series-images-inner"
-            aria-label={`Read Vol ${String(currentVolume + 1).padStart(2, '0')}: ${activeVolume.title}`}
+            aria-label={t('readVolumeAria', { vol: String(currentVolume + 1).padStart(2, '0'), title: activeVolume.title })}
             onPointerEnter={event => {
               if (event.pointerType !== 'touch') onCursorChange?.(true);
             }}
@@ -166,7 +168,7 @@ const PressSeries = forwardRef<HTMLDivElement, {
           >
             {volumes.map((vol, i) => (
               <div
-                key={vol.title}
+                key={i}
                 ref={el => {
                   cardRefs.current[i] = el;
                 }}
@@ -199,7 +201,7 @@ const PressSeries = forwardRef<HTMLDivElement, {
         </div>
 
         <div className="press-series-head">
-          <h2 className="press-series-head-title press-h4">Series</h2>
+          <h2 className="press-series-head-title press-h4">{t('series')}</h2>
           <h3 className="press-series-head-tag press-h4">{series.name}</h3>
         </div>
 
@@ -209,7 +211,7 @@ const PressSeries = forwardRef<HTMLDivElement, {
               const stateClass = currentVolume === i ? ' is-active' : currentVolume > i ? ' is-prev' : ' is-next';
               return (
                 <a
-                  key={vol.title}
+                  key={i}
                   href={vol.url}
                   target="_blank"
                   rel="noopener noreferrer"
@@ -218,7 +220,7 @@ const PressSeries = forwardRef<HTMLDivElement, {
                   aria-hidden={currentVolume !== i}
                 >
                   <span className="press-series-titles-item-index press-h6">
-                    Vol {String(i + 1).padStart(2, '0')}
+                    {t('vol')} {String(i + 1).padStart(2, '0')}
                   </span>
                   <h4 className="press-h2">
                     <WorkType text={vol.title} />

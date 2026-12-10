@@ -1,6 +1,7 @@
 'use client';
 
 import Image from 'next/image';
+import { useTranslations } from 'next-intl';
 import { Fragment, useEffect, useRef, useState } from 'react';
 import type { ReactNode } from 'react';
 import type { MediaImage, RichTextBlock } from '../lib/caseStudies';
@@ -121,6 +122,7 @@ export function AutoplayVideo({ src, poster, ratio = 56.25, sizes }: { src: stri
 }
 
 export function VimeoEmbed({ videoId, poster }: { videoId: string; poster: MediaImage | null }) {
+  const t = useTranslations('caseStudy');
   const [playing, setPlaying] = useState(false);
   return (
     <div className="project-vimeo">
@@ -128,20 +130,21 @@ export function VimeoEmbed({ videoId, poster }: { videoId: string; poster: Media
         <iframe
           className="project-vimeo-iframe"
           src={`https://player.vimeo.com/video/${videoId}?autoplay=1`}
-          title="Project video"
+          title={t('projectVideoTitle')}
           allow="autoplay; fullscreen; picture-in-picture"
           allowFullScreen
         />
       )}
       <div className={`project-vimeo-cover${playing ? ' is-hidden' : ''}`} style={poster ? { backgroundImage: `url(${poster.blurDataURL})` } : undefined}>
-        {poster && <Image src={poster.src} width={poster.width} height={poster.height} alt={poster.alt || 'Video cover'} sizes="(max-width: 767px) 93vw, 84vw" draggable={false} />}
-        <button type="button" className="project-vimeo-play" aria-label="Play video" onClick={() => setPlaying(true)} />
+        {poster && <Image src={poster.src} width={poster.width} height={poster.height} alt={poster.alt || t('videoCoverAlt')} sizes="(max-width: 767px) 93vw, 84vw" draggable={false} />}
+        <button type="button" className="project-vimeo-play" aria-label={t('playVideo')} onClick={() => setPlaying(true)} />
       </div>
     </div>
   );
 }
 
 export function ProjectGallery({ items }: { items: MediaImage[] }) {
+  const t = useTranslations('caseStudy');
   const [index, setIndex] = useState(0);
   const [cursorDir, setCursorDir] = useState<'prev' | 'next' | null>(null);
   const cursorRef = useRef<HTMLDivElement>(null);
@@ -188,7 +191,7 @@ export function ProjectGallery({ items }: { items: MediaImage[] }) {
             src={img.src}
             width={img.width}
             height={img.height}
-            alt={img.alt || `Slide ${i + 1} of ${total}`}
+            alt={img.alt || t('slideOf', { index: i + 1, total })}
             sizes="(max-width: 767px) 93vw, 84vw"
             draggable={false}
           />
@@ -196,7 +199,7 @@ export function ProjectGallery({ items }: { items: MediaImage[] }) {
         <button
           type="button"
           className="project-gallery-hit is-prev"
-          aria-label="Previous slide"
+          aria-label={t('previousSlide')}
           onClick={() => setIndex((index - 1 + total) % total)}
           onPointerEnter={e => { if (e.pointerType === 'mouse') setCursorDir('prev'); }}
           onPointerLeave={() => setCursorDir(dir => (dir === 'prev' ? null : dir))}
@@ -204,7 +207,7 @@ export function ProjectGallery({ items }: { items: MediaImage[] }) {
         <button
           type="button"
           className="project-gallery-hit is-next"
-          aria-label="Next slide"
+          aria-label={t('nextSlide')}
           onClick={() => setIndex((index + 1) % total)}
           onPointerEnter={e => { if (e.pointerType === 'mouse') setCursorDir('next'); }}
           onPointerLeave={() => setCursorDir(dir => (dir === 'next' ? null : dir))}
@@ -223,6 +226,7 @@ export function ProjectGallery({ items }: { items: MediaImage[] }) {
 }
 
 export function AudioPlayer({ src, color, playerRef }: { src: string; color: string; playerRef: React.RefObject<HTMLDivElement | null> }) {
+  const t = useTranslations('caseStudy');
   const audioRef = useRef<HTMLAudioElement>(null);
   const waveRef = useRef<HTMLCanvasElement>(null);
   const [playing, setPlaying] = useState(false);
@@ -278,7 +282,7 @@ export function AudioPlayer({ src, color, playerRef }: { src: string; color: str
           <span className="project-player-play" />
           <span className="project-player-pause" />
         </span>
-        <span className="project-player-label">LISTEN</span>
+        <span className="project-player-label">{t('listen')}</span>
         <span className="project-player-wave" aria-hidden="true"><canvas ref={waveRef} /></span>
       </button>
       <audio ref={audioRef} src={src} onPlay={() => setPlaying(true)} onPause={() => setPlaying(false)} onEnded={() => setPlaying(false)} />

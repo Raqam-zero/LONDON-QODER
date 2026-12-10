@@ -1,0 +1,154 @@
+{
+  "metaTitle": "monopo london | Équipe",
+  "metaDescription": "Nous travaillons comme un collectif d’individus qui s’engagent pleinement dans chaque projet afin de créer ensemble ce qu’aucun d’entre nous ne pourrait réaliser seul.",
+  "hero": {
+    "lineOne": "Nous cultivons",
+    "lineTwo": "des regards",
+    "lineThree": "singuliers",
+    "baseline": "[ un réseau mondial ancré dans ses villes ]",
+    "introText": [
+      "Nous travaillons comme un collectif d’individus qui s’engagent pleinement dans chaque projet afin de créer ensemble ce qu’aucun d’entre nous ne pourrait réaliser seul."
+    ]
+  },
+  "membersTitle": "Rencontrez notre équipe londonienne",
+  "members": {
+    "melanie-hubert-crozet": {
+      "roles": [
+        "Directrice de création"
+      ]
+    },
+    "mattijs-devroedt": {
+      "roles": [
+        "Directeur général",
+        "Directeur du planning stratégique"
+      ]
+    },
+    "stella-grotti": {
+      "roles": [
+        "Directrice artistique",
+        "Designer"
+      ]
+    },
+    "luna-gooriah": {
+      "roles": [
+        "Directrice artistique",
+        "Créative"
+      ]
+    },
+    "karim-kadi": {
+      "roles": [
+        "DIRECTEUR ARTISTIQUE",
+        "DESIGNER"
+      ]
+    },
+    "keeo-lu": {
+      "roles": [
+        "DESIGNER GRAPHIQUE",
+        "DESIGNER 3D/MOTION"
+      ]
+    },
+    "sam-beaton": {
+      "roles": [
+        "DESIGNER GRAPHIQUE"
+      ]
+    },
+    "josh-gan": {
+      "roles": [
+        "PRODUCTEUR CRÉATIF"
+      ]
+    },
+    "ibu-hyuga": {
+      "roles": [
+        "ASSISTANT DE PRODUCTION"
+      ]
+    }
+  },
+  "weAre": {
+    "lines": [
+      "Nous sommes un collectif",
+      "pour les talents créatifs",
+      "du monde entier",
+      "en quête d’un port d’attache."
+    ],
+    "baseline": "[ Un espace de liberté pour les esprits indépendants. ]",
+    "paragraphs": [
+      "Notre organisation permet aux esprits créatifs d’apporter toute leur singularité aux projets. Nous fonctionnons selon une hiérarchie horizontale qui encourage chacun à approfondir son expertise tout en élargissant ses horizons."
+    ]
+  },
+  "tokyoFounders": {
+    "date": "2011",
+    "title": "Fondée à Tokyo par Yoshi & Shun",
+    "paragraphs": [
+      "monopo a été fondée à Tokyo en 2011 en tant qu’agence de design digital. Tous deux bassistes, Yoshi et Shun trouvaient que l’univers numérique perdait son groove — produisant des marques sans relief, des entreprises anonymes, un océan d’uniformité. Entourés d’un collectif d’artistes et d’ingénieurs, ils ont créé monopo pour redonner du caractère aux marques."
+    ]
+  },
+  "londonFounders": {
+    "date": "2019",
+    "title": "Bureau de Londres fondé par Mélanie & Mattijs",
+    "paragraphs": [
+      "Le bureau de Londres a été fondé en 2019 par Mélanie et Mattijs. Leurs parcours complémentaires, entre design digital et stratégie publicitaire, ont permis à monopo london d’attirer dès le départ une grande diversité de projets. Ayant tous deux vécu et travaillé plusieurs années à Tokyo comme à Londres, ils cherchent constamment à tisser un pont entre les deux villes."
+    ]
+  },
+  "networkPlaces": [
+    {
+      "text": "13 membres\nà Londres",
+      "linkLabel": null
+    },
+    {
+      "text": "40 membres\nà Tokyo",
+      "linkLabel": "visiter le site de tokyo"
+    },
+    {
+      "text": "3 membres\nà Paris",
+      "linkLabel": "visiter le site de Paris"
+    },
+    {
+      "text": "2 membres\nà New York",
+      "linkLabel": "visiter le site de NYC"
+    }
+  ],
+  "community": {
+    "title": "Une communauté d’esprits indépendants et talentueux",
+    "paragraphs": [
+      "C’est au sein de notre communauté que nous trouvons une diversité d’expertises impossible à réunir uniquement en interne. Nous collaborons avec des spécialistes qui apportent chacun un regard et un savoir-faire uniques."
+    ],
+    "list": [
+      "Développeurs",
+      "Artistes 3D",
+      "Illustrateurs",
+      "Motion designers",
+      "Photographes",
+      "Réalisateurs",
+      "Concepteurs-rédacteurs",
+      "Stratèges",
+      "Musiciens",
+      "Artistes",
+      "Mannequins",
+      "Influenceurs",
+      "Agences événementielles",
+      "Artistes",
+      "Agences événementielles",
+      "Agences RP",
+      "Instituts d’études",
+      "Agences médias",
+      "Architectes",
+      "Vous ?"
+    ]
+  },
+  "studioTitle": "Un aperçu de notre studio à Spitalfields →",
+  "jobs": {
+    "title": "Nous serions ravis de travailler avec vous.",
+    "careers": {
+      "title": "Candidatures spontanées",
+      "blocks": [
+        "Nous n’avons pas de poste ouvert pour le moment, mais cela peut vite évoluer. Si vous souhaitez nous envoyer une candidature spontanée, nous serons ravis de la découvrir. Vous pouvez nous transmettre votre CV, votre portfolio et votre lettre de motivation à jobs@monopo.london."
+      ]
+    },
+    "freelance": {
+      "title": "Collaborateurs freelances",
+      "blocks": [
+        "Nous sommes toujours à la recherche de collaborateurs freelances talentueux. N’hésitez pas à nous contacter si vous êtes designer, photographe, développeur, réalisateur, concepteur-rédacteur, jongleur, créateur de mèmes ou influenceur indépendant. Parlez-nous de vos savoir-faire et de vos passions, aussi singuliers soient-ils.\n\nVous pouvez nous écrire à freelance@monopo.london"
+      ]
+    }
+  }
+}

@@ -1,11 +1,13 @@
 'use client';
 
 import Image from 'next/image';
+import { useTranslations } from 'next-intl';
 import { isTouchOnlyDevice } from '../lib/device';
 import Lenis from 'lenis';
-import { useCallback, useEffect, useRef, useState } from 'react';
-import teamData from '../../public/team/data.json';
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
+import { getLocalizedTeamData } from '../lib/localizedData';
 import type { GradientOptions } from '../lib/gradient';
+import { useAppLocale } from './LocaleProvider';
 import Footer from './Footer';
 import Navigation from './Navigation';
 import TeamCommunity from './TeamCommunity';
@@ -28,6 +30,9 @@ function documentTop(element: HTMLElement) {
 }
 
 export default function Team() {
+  const { locale } = useAppLocale();
+  const tCookie = useTranslations('cookie');
+  const teamData = useMemo(() => getLocalizedTeamData(locale), [locale]);
   const root = useRef<HTMLDivElement>(null);
   const lenis = useRef<Lenis | null>(null);
   const cursorRef = useRef<HTMLDivElement>(null);
@@ -311,21 +316,21 @@ export default function Team() {
           />
         </div>
       </div>
-      <div className={`cookie-banner${cookies ? ' is-active' : ''}`} role="region" aria-label="Cookie notice" inert={!cookies}>
+      <div className={`cookie-banner${cookies ? ' is-active' : ''}`} role="region" aria-label={tCookie('ariaLabel')} inert={!cookies}>
         <div className="cookie-inner text">
           <p>
-            This website uses cookies.
+            {tCookie('text')}
             <br />
             <a
               href="https://monopolondon.cdn.prismic.io/monopolondon/15c780b4-65bd-44e6-affe-2c90529c046c_Cookie-Policy-monopo.london.pdf"
               target="_blank"
               rel="noopener noreferrer"
             >
-              Learn more.
+              {tCookie('learnMore')}
             </a>
           </p>
           <button type="button" className="pill" onClick={acceptCookies}>
-            <span>Accept</span>
+            <span>{tCookie('accept')}</span>
           </button>
         </div>
       </div>

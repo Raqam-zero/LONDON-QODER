@@ -1,0 +1,197 @@
+{
+  "metadata": {
+    "homeTitle": "monopo london | وكالة إبداعية محورها التصميم وُلدت في طوكيو.",
+    "homeDescription": "نحن وكالة إبداعية محورها التصميم نعمل في بناء الهويات البصرية والتصميم الرقمي والاتصال. مقرنا في لندن، وُلدنا في طوكيو.",
+    "workTitle": "أعمالنا | monopo london",
+    "workDescription": "كل مشروع هو فرصة لتجربة شيء جديد. استكشف أعمال monopo london في الهوية البصرية والحملات الإعلانية والتجارب المكانية والتصميم الرقمي.",
+    "notFoundTitle": "الصفحة غير موجودة | monopo london"
+  },
+  "nav": {
+    "home": "الرئيسية",
+    "work": "الأعمال",
+    "services": "الخدمات",
+    "team": "الفريق",
+    "contact": "تواصل معنا",
+    "press": "الصحافة والأخبار",
+    "policy": "سياسة الخصوصية",
+    "menu": "القائمة",
+    "backToWork": "العودة إلى قائمة الأعمال",
+    "homeAria": "الصفحة الرئيسية لـ monopo london",
+    "mainNavAria": "التنقل الرئيسي",
+    "expandedNavAria": "التنقل الموسع",
+    "footerNavAria": "تنقل التذييل",
+    "navMenuAria": "قائمة التنقل",
+    "openMenu": "فتح القائمة",
+    "closeMenu": "إغلاق القائمة",
+    "openHeaderMenu": "فتح قائمة الرأس",
+    "closeHeaderMenu": "إغلاق قائمة الرأس",
+    "closeNavigation": "إغلاق التنقل",
+    "languageSwitcher": "اختيار اللغة",
+    "cities": {
+      "london": "لندن",
+      "tokyo": "طوكيو",
+      "newYork": "نيويورك"
+    }
+  },
+  "hero": {
+    "ariaLabel": "مقدمة monopo london",
+    "line1": "نحن علامة تجارية",
+    "line2": "للإبداع",
+    "line3": "الجماعي",
+    "manifesto1Strong": "مقرنا في لندن",
+    "manifesto1Span": "وُلدنا في طوكيو",
+    "manifesto2Strong": "محورنا التصميم",
+    "manifesto2Span": "وكالة إبداعية",
+    "manifesto3Strong": "الهوية والرقمي",
+    "manifesto3Span": "والاتصال الإبداعي",
+    "scrollArrowAria": "التمرير لأسفل إلى أحدث الأعمال"
+  },
+  "showcase": {
+    "ariaLabel": "أحدث الأعمال",
+    "recentWork": "أحدث الأعمال",
+    "discoverAll": "اكتشف جميع المشاريع",
+    "viewCaseStudyLine1": "عرض",
+    "viewCaseStudyLine2": "دراسة الحالة",
+    "viewProjectAria": "عرض {title}",
+    "projects": {
+      "yonex-ezone-espresso-brown": {
+        "title": "YONEX ‣ حملة EZONE ESPRESSO BROWN",
+        "categories": ["حملة إعلانية", "فيديو"]
+      },
+      "onitsuka-tiger-finish-line-cafe": {
+        "title": "ONITSUKA TIGER ‣ مقهى FINISH LINE — تجربة مؤقتة",
+        "categories": ["تصميم مكاني"]
+      },
+      "nkora-coffee": {
+        "title": "NKORA COFFEE ‣ الهوية البصرية للعلامة",
+        "categories": ["تصميم الهوية"]
+      },
+      "barbour-wallace-gromit-christmas": {
+        "title": "BARBOUR X WALLACE & GROMIT ‣ حملة وتجربة عيد الميلاد",
+        "categories": ["تصميم مكاني", "حملة إعلانية"]
+      }
+    }
+  },
+  "footer": {
+    "heading": "يسعدنا دائماً\u00a0التواصل معكم.",
+    "description": "لا تتردد في التواصل معنا إذا كنت ترغب في التعاون معنا، أو لمجرد تبادل الحديث.",
+    "ourAddress": "عنواننا",
+    "addressLines": [
+      "Unit 16C, Perseverance Works",
+      "38 Kingsland Road",
+      "E2 8DD، لندن",
+      "المملكة المتحدة"
+    ],
+    "vat": "الرقم الضريبي: 319656475",
+    "companyNo": "رقم الشركة: 11843590",
+    "registered": "مسجلة في إنجلترا وويلز",
+    "followUs": "تابعنا",
+    "copyright": "© MONOPO LONDON LTD 2024 جميع الحقوق محفوظة",
+    "top": "أعلى ↑"
+  },
+  "cookie": {
+    "ariaLabel": "إشعار ملفات تعريف الارتباط",
+    "text": "يستخدم هذا الموقع ملفات تعريف الارتباط.",
+    "learnMore": "اعرف المزيد.",
+    "accept": "موافق"
+  },
+  "work": {
+    "introLines": ["نختار دائماً", "نقطة انطلاق ←", "مختلفة"],
+    "scrollArrowAria": "التمرير إلى جميع المشاريع",
+    "allProjectsAria": "جميع المشاريع",
+    "allFilter": "الكل",
+    "filterSelectLabel": "تصفية المشاريع حسب الفئة",
+    "projectsCount": "{count} مشروعاً",
+    "collectionsAria": "ما يمكننا إنجازه معاً",
+    "discoverMoreCollectionsAria": "اكتشف المزيد من المجموعات",
+    "refreshLine1": "انقر هنا لاكتشاف",
+    "refreshLine2": "المزيد من المجموعات",
+    "collectionProjectsAria": "مشاريع {title}"
+  },
+  "caseStudy": {
+    "seeLive": "معاينة مباشرة",
+    "client": "العميل",
+    "role": "الدور",
+    "deliverables": "المخرجات",
+    "date": "التاريخ",
+    "recognitions": "الجوائز والتكريمات",
+    "overviewAria": "نظرة عامة على المشروع",
+    "credits": "فريق العمل",
+    "theTeam": "الفريق",
+    "partners": "الشركاء",
+    "discoverMore": "اكتشف المزيد من المشاريع",
+    "backToWork": "العودة إلى قائمة الأعمال",
+    "listen": "استمع",
+    "playVideo": "تشغيل الفيديو",
+    "projectVideoTitle": "فيديو المشروع",
+    "videoCoverAlt": "غلاف الفيديو",
+    "previousSlide": "الشريحة السابقة",
+    "nextSlide": "الشريحة التالية",
+    "slideOf": "الشريحة {index} من {total}"
+  },
+  "services": {
+    "scrollArrowAria": "التمرير لأسفل إلى الخدمات",
+    "eyebrow": "الخدمات",
+    "callUsIf": "اتصل بنا إذا",
+    "clientsEyebrow": "العملاء",
+    "mediaEyebrow": "الإعلام",
+    "visitPress": "زيارة صفحة الصحافة",
+    "contactEyebrow": "تواصل معنا",
+    "whatWeCouldDo": "ما يمكننا إنجازه معاً",
+    "recentWork": "أحدث الأعمال",
+    "discoverAll": "اكتشف جميع المشاريع",
+    "viewProjectLine1": "عرض",
+    "viewProjectLine2": "المشروع",
+    "yonexShowcaseAria": "عرض مشروع حملة إطلاق Yonex Astrox 88 S/D"
+  },
+  "team": {
+    "scrollArrowAria": "التمرير لأسفل إلى الفريق",
+    "networkAria": "شبكة monopo العالمية",
+    "studioLifeLine1": "حياة",
+    "studioLifeLine2": "الاستوديو",
+    "previousPhoto": "الصورة السابقة للاستوديو",
+    "nextPhoto": "الصورة التالية للاستوديو",
+    "jobsEyebrow": "الوظائف"
+  },
+  "press": {
+    "filtersAria": "مرشحات الصحافة والأخبار",
+    "categories": "الفئات",
+    "all": "الكل",
+    "series": "السلاسل",
+    "filteredAria": "مقالات صحفية مصفاة",
+    "moreFilteredAria": "المزيد من المقالات المصفاة",
+    "featuredAria": "أبرز الأخبار الصحفية",
+    "recentAria": "أحدث المقالات الصحفية",
+    "archiveAria": "الأرشيف التحريري",
+    "moreAria": "المزيد من المقالات الصحفية",
+    "loadMore": "↓↓  تحميل المزيد  ↓↓",
+    "contactAria": "التواصل الصحفي والملف الإعلامي",
+    "contactPrefix": "ت",
+    "contactSuffix": "واصل معنا",
+    "discover": "اكتشف",
+    "readMore": "اقرأ المزيد",
+    "seriesAria": "سلسلة: {name}",
+    "readVolumeAria": "اقرأ العدد {vol}: {title}",
+    "vol": "العدد"
+  },
+  "contact": {
+    "directAria": "التواصل المباشر والعنوان",
+    "scrollToFormAria": "التمرير إلى نموذج استفسار المشروع",
+    "careersAria": "الوظائف والتعاون الحر",
+    "firstName": "الاسم الأول*",
+    "lastName": "اسم العائلة *",
+    "email": "البريد الإلكتروني*",
+    "phone": "رقم الهاتف",
+    "message": "رسالتك*",
+    "submit": "إرسال",
+    "error": "عذراً، حدث خطأ... يرجى المحاولة مرة أخرى",
+    "success": "شكراً لتواصلك معنا",
+    "titlePrefix": "يسعدنا دائماً\nأن",
+    "swap1": ["نسمع", "نعمل", "نسمع"],
+    "swap2": ["منك", "معك", "منك"],
+    "titleSuffix": "← دائماً."
+  },
+  "policy": {
+    "detailsAria": "تفاصيل سياسة ملفات تعريف الارتباط والخصوصية"
+  }
+}

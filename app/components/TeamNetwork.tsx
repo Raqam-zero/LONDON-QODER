@@ -1,6 +1,7 @@
 'use client';
 
 import Image from 'next/image';
+import { useTranslations } from 'next-intl';
 import { Fragment } from 'react';
 
 interface CircleAsset {
@@ -24,11 +25,12 @@ export default function TeamNetwork({
   logo: CircleAsset;
   places: Place[];
 }) {
+  const t = useTranslations('team');
   return (
     <div className="team-network container">
       <div className="row is-center">
         <div className="col team-network-circles-col">
-          <div className="team-circles" data-team-circles="true" aria-label="monopo global network">
+          <div className="team-circles" data-team-circles="true" aria-label={t('networkAria')}>
             {rings.map((ring, index) => (
               <Image
                 key={ring.src}

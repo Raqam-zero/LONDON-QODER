@@ -2,9 +2,11 @@
 
 import Image from 'next/image';
 import Link from 'next/link';
-import { useRef, useState } from 'react';
+import { useMemo, useRef, useState } from 'react';
 import type { CSSProperties } from 'react';
-import catalog from '../../public/work/catalog.json';
+import type baseCatalog from '../../public/work/catalog.json';
+import { getLocalizedCatalogData } from '../lib/localizedData';
+import { useAppLocale } from './LocaleProvider';
 import CircleBrush from './CircleBrush';
 import WorkType from './WorkType';
 
@@ -14,11 +16,13 @@ export default function WorkCard({
   index = 0,
   hidden = false,
 }: {
-  project: (typeof catalog.projects)[number];
+  project: (typeof baseCatalog.projects)[number];
   collection?: boolean;
   index?: number;
   hidden?: boolean;
 }) {
+  const { locale } = useAppLocale();
+  const catalog = useMemo(() => getLocalizedCatalogData(locale), [locale]);
   const [loaded, setLoaded] = useState(false);
   const imageBox = useRef<HTMLDivElement>(null);
   const sizes = collection
@@ -61,7 +65,7 @@ export default function WorkCard({
         <div className="work-card-info">
           <ul className="work-card-categories micro">
             {project.categories.map(uid => (
-              <li key={uid}>{catalog.categories.find(category => category.uid === uid)!.name}</li>
+              <li key={uid}>{catalog.categories.find(category => category.uid === uid)?.name ?? uid}</li>
             ))}
           </ul>
           <h3>

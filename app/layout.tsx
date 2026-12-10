@@ -1,5 +1,9 @@
 import type { Metadata } from 'next';
+import { Noto_Sans_Arabic } from 'next/font/google';
 import localFont from 'next/font/local';
+import { getLocale, getTranslations } from 'next-intl/server';
+import { isRtlLocale, isValidLocale, defaultLocale, type Locale } from '../i18n/config';
+import LocaleProvider from './components/LocaleProvider';
 import RouteTransition from './components/RouteTransition';
 import ScrollEffects from './components/ScrollEffects';
 import './globals.css';
@@ -17,20 +21,35 @@ const roobert = localFont({
   display: 'swap',
 });
 const japanese = localFont({ src: '../public/fonts/NotoSansCJKjp-Regular.woff2', variable: '--font-japanese', display: 'swap' });
+const arabic = Noto_Sans_Arabic({
+  subsets: ['arabic'],
+  weight: ['400', '600', '700'],
+  variable: '--font-arabic',
+  display: 'swap',
+});
 
-export const metadata: Metadata = {
-  title: 'monopo london | Tokyo-born design-driven creative agency.',
-  description: 'We are a design-driven creative agency working across branding, digital design and communications. Based in London, born in Tokyo.',
-  icons: { icon: '/favicon.png' },
-};
+export async function generateMetadata(): Promise<Metadata> {
+  const t = await getTranslations('metadata');
+  return {
+    title: t('homeTitle'),
+    description: t('homeDescription'),
+    icons: { icon: '/favicon.png' },
+  };
+}
 
-export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
+export default async function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
+  const rawLocale = await getLocale();
+  const locale: Locale = isValidLocale(rawLocale) ? rawLocale : defaultLocale;
+  const dir = isRtlLocale(locale) ? 'rtl' : 'ltr';
+
   return (
-    <html lang="en" className={`${roobert.variable} ${japanese.variable}`}>
+    <html lang={locale} dir={dir} className={`${roobert.variable} ${japanese.variable} ${arabic.variable}`}>
       <body>
-        {children}
-        <ScrollEffects />
-        <RouteTransition />
+        <LocaleProvider initialLocale={locale}>
+          {children}
+          <ScrollEffects />
+          <RouteTransition />
+        </LocaleProvider>
       </body>
     </html>
   );

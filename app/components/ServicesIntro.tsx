@@ -1,6 +1,7 @@
 'use client';
 
 import Image from 'next/image';
+import { useTranslations } from 'next-intl';
 import type { GradientOptions } from '../lib/gradient';
 import IntroGradient from './IntroGradient';
 import WorkType from './WorkType';
@@ -18,6 +19,7 @@ export default function ServicesIntro({
   gradient: GradientOptions;
   onScroll: () => void;
 }) {
+  const t = useTranslations('services');
   return (
     <IntroGradient options={gradient} ruler className="services-intro" ariaLabelledBy="services-title">
       <div className="services-intro-container container">
@@ -38,7 +40,7 @@ export default function ServicesIntro({
             </div>
           </div>
         </div>
-        <button type="button" className="services-intro-scroll" onClick={onScroll} aria-label="Scroll down to services">
+        <button type="button" className="services-intro-scroll" onClick={onScroll} aria-label={t('scrollArrowAria')}>
           <Image src="/images/arrow-scroll.png" width={34} height={105} alt="" preload />
         </button>
       </div>

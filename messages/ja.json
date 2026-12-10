@@ -1,0 +1,197 @@
+{
+  "metadata": {
+    "homeTitle": "monopo london | 東京発、デザイン主導のクリエイティブエージェンシー。",
+    "homeDescription": "ブランディング、デジタルデザイン、コミュニケーションを手がけるデザイン主導のクリエイティブエージェンシー。ロンドン拠点、東京生まれ。",
+    "workTitle": "制作実績 | monopo london",
+    "workDescription": "すべてのプロジェクトは新しい挑戦の機会です。monopo londonのブランディング、キャンペーン、空間体験、デジタル領域の実績をご覧ください。",
+    "notFoundTitle": "ページが見つかりません | monopo london"
+  },
+  "nav": {
+    "home": "ホーム",
+    "work": "制作実績",
+    "services": "サービス",
+    "team": "チーム",
+    "contact": "お問い合わせ",
+    "press": "プレス・ニュース",
+    "policy": "プライバシーポリシー",
+    "menu": "メニュー",
+    "backToWork": "制作実績一覧へ戻る",
+    "homeAria": "monopo london ホーム",
+    "mainNavAria": "メインナビゲーション",
+    "expandedNavAria": "展開ナビゲーション",
+    "footerNavAria": "フッターナビゲーション",
+    "navMenuAria": "ナビゲーションメニュー",
+    "openMenu": "メニューを開く",
+    "closeMenu": "メニューを閉じる",
+    "openHeaderMenu": "ヘッダーメニューを開く",
+    "closeHeaderMenu": "ヘッダーメニューを閉じる",
+    "closeNavigation": "ナビゲーションを閉じる",
+    "languageSwitcher": "言語切り替え",
+    "cities": {
+      "london": "ロンドン",
+      "tokyo": "東京",
+      "newYork": "ニューヨーク"
+    }
+  },
+  "hero": {
+    "ariaLabel": "monopo london イントロダクション",
+    "line1": "私たちは",
+    "line2": "創造性を結集した",
+    "line3": "ブランド",
+    "manifesto1Strong": "ロンドン拠点",
+    "manifesto1Span": "東京生まれ",
+    "manifesto2Strong": "デザイン主導の",
+    "manifesto2Span": "クリエイティブエージェンシー",
+    "manifesto3Strong": "ブランディング・デジタル",
+    "manifesto3Span": "コミュニケーション",
+    "scrollArrowAria": "最新の制作実績へスクロール"
+  },
+  "showcase": {
+    "ariaLabel": "最新の制作実績",
+    "recentWork": "最新の制作実績",
+    "discoverAll": "すべてのプロジェクトを見る",
+    "viewCaseStudyLine1": "ケーススタディを",
+    "viewCaseStudyLine2": "見る",
+    "viewProjectAria": "{title}を見る",
+    "projects": {
+      "yonex-ezone-espresso-brown": {
+        "title": "YONEX ‣ EZONE エスプレッソブラウン キャンペーン",
+        "categories": ["キャンペーン", "映像"]
+      },
+      "onitsuka-tiger-finish-line-cafe": {
+        "title": "ONITSUKA TIGER ‣ フィニッシュライン・カフェ — ポップアップ",
+        "categories": ["空間デザイン"]
+      },
+      "nkora-coffee": {
+        "title": "NKORA COFFEE ‣ ブランドアイデンティティ",
+        "categories": ["ブランドデザイン"]
+      },
+      "barbour-wallace-gromit-christmas": {
+        "title": "BARBOUR X WALLACE & GROMIT ‣ クリスマス・アクティベーション",
+        "categories": ["空間デザイン", "キャンペーン"]
+      }
+    }
+  },
+  "footer": {
+    "heading": "お気軽に\u00a0ご連絡ください。",
+    "description": "コラボレーションのご相談やちょっとした雑談まで、いつでもお気軽にご連絡ください。",
+    "ourAddress": "所在地",
+    "addressLines": [
+      "Unit 16C, Perseverance Works",
+      "38 Kingsland Road",
+      "E2 8DD, ロンドン",
+      "イギリス"
+    ],
+    "vat": "VAT: 319656475",
+    "companyNo": "法人番号: 11843590",
+    "registered": "イングランド＆ウェールズ登記",
+    "followUs": "フォローする",
+    "copyright": "© MONOPO LONDON LTD 2024 All rights reserved",
+    "top": "トップ ↑"
+  },
+  "cookie": {
+    "ariaLabel": "Cookieに関するお知らせ",
+    "text": "当ウェブサイトではCookieを使用しています。",
+    "learnMore": "詳細を見る。",
+    "accept": "同意する"
+  },
+  "work": {
+    "introLines": ["私たちは異なる", "出発点を →", "選びます"],
+    "scrollArrowAria": "すべてのプロジェクトへスクロール",
+    "allProjectsAria": "すべてのプロジェクト",
+    "allFilter": "すべて",
+    "filterSelectLabel": "カテゴリーでプロジェクトを絞り込む",
+    "projectsCount": "{count}件のプロジェクト",
+    "collectionsAria": "私たちが一緒にできること",
+    "discoverMoreCollectionsAria": "他のコレクションを見る",
+    "refreshLine1": "クリックして他の",
+    "refreshLine2": "コレクションを見る",
+    "collectionProjectsAria": "{title}のプロジェクト"
+  },
+  "caseStudy": {
+    "seeLive": "サイトを見る",
+    "client": "クライアント",
+    "role": "担当領域",
+    "deliverables": "制作物",
+    "date": "公開日",
+    "recognitions": "受賞・掲載",
+    "overviewAria": "プロジェクト概要",
+    "credits": "クレジット",
+    "theTeam": "チーム",
+    "partners": "パートナー",
+    "discoverMore": "他のプロジェクトを見る",
+    "backToWork": "制作実績一覧へ戻る",
+    "listen": "聴く",
+    "playVideo": "動画を再生",
+    "projectVideoTitle": "プロジェクト動画",
+    "videoCoverAlt": "動画カバー",
+    "previousSlide": "前のスライド",
+    "nextSlide": "次のスライド",
+    "slideOf": "スライド {index} / {total}"
+  },
+  "services": {
+    "scrollArrowAria": "サービス一覧へスクロール",
+    "eyebrow": "サービス",
+    "callUsIf": "こんな時はご相談ください",
+    "clientsEyebrow": "クライアント",
+    "mediaEyebrow": "メディア",
+    "visitPress": "プレスページを見る",
+    "contactEyebrow": "お問い合わせ",
+    "whatWeCouldDo": "私たちが一緒にできること",
+    "recentWork": "最新の制作実績",
+    "discoverAll": "すべてのプロジェクトを見る",
+    "viewProjectLine1": "プロジェクトを",
+    "viewProjectLine2": "見る",
+    "yonexShowcaseAria": "Yonex Astrox 88 S/D ローンチキャンペーンを見る"
+  },
+  "team": {
+    "scrollArrowAria": "チーム紹介へスクロール",
+    "networkAria": "monopo グローバルネットワーク",
+    "studioLifeLine1": "スタジオ",
+    "studioLifeLine2": "ライフ",
+    "previousPhoto": "前のスタジオ写真",
+    "nextPhoto": "次のスタジオ写真",
+    "jobsEyebrow": "採用情報"
+  },
+  "press": {
+    "filtersAria": "プレス・ニュースの絞り込み",
+    "categories": "カテゴリー",
+    "all": "すべて",
+    "series": "シリーズ",
+    "filteredAria": "絞り込んだプレス記事",
+    "moreFilteredAria": "さらに絞り込んだ記事",
+    "featuredAria": "注目のプレス記事",
+    "recentAria": "最新のプレス記事",
+    "archiveAria": "エディトリアル・アーカイブ",
+    "moreAria": "その他のプレス記事",
+    "loadMore": "↓↓  もっと見る  ↓↓",
+    "contactAria": "プレス窓口・メディアキット",
+    "contactPrefix": "お",
+    "contactSuffix": "問い合わせ",
+    "discover": "見る",
+    "readMore": "続きを読む",
+    "seriesAria": "シリーズ: {name}",
+    "readVolumeAria": "Vol {vol} を読む: {title}",
+    "vol": "Vol"
+  },
+  "contact": {
+    "directAria": "直接のお問い合わせと所在地",
+    "scrollToFormAria": "プロジェクトお問い合わせフォームへスクロール",
+    "careersAria": "採用およびフリーランス協業",
+    "firstName": "名*",
+    "lastName": "姓 *",
+    "email": "メールアドレス*",
+    "phone": "電話番号",
+    "message": "お問い合わせ内容*",
+    "submit": "送信する",
+    "error": "申し訳ございません。エラーが発生しました。もう一度お試しください。",
+    "success": "お問い合わせありがとうございます。",
+    "titlePrefix": "ぜひあなたと\n",
+    "swap1": ["お話し", "お仕事", "お話し"],
+    "swap2": ["したい", "したい", "したい"],
+    "titleSuffix": "→ です。"
+  },
+  "policy": {
+    "detailsAria": "Cookieおよびプライバシーポリシーの詳細"
+  }
+}
