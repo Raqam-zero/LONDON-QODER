@@ -137,12 +137,6 @@ main{position:relative;z-index:2}
 .lang-switcher-btn{position:relative;opacity:.5;transition:opacity .4s var(--ease);line-height:1.2;padding:2px 0;text-transform:none}
 .lang-switcher-btn:hover,.lang-switcher-btn.is-active{opacity:1}
 .lang-switcher-btn.is-active:after{content:'';position:absolute;left:0;right:0;bottom:-2px;height:1px;background:currentColor}
-.work-header-actions{display:flex;align-items:center;justify-content:flex-end;gap:20px;margin-left:auto;white-space:nowrap}
-.work-header-actions .lang-switcher{margin-top:0;flex-wrap:nowrap}
-.work-header-actions .work-header-toggle{margin-left:0}
-html[dir="rtl"] .work-header-actions{margin-left:0;margin-right:auto}
-html[dir="rtl"] .work-header-actions .work-header-toggle{margin-right:0}
-@media(max-width:979px){.work-header-actions{gap:12px}.work-header-actions .lang-switcher{gap:8px}}
 @media(max-width:767px){.menu-panel .header-clocks-group{display:flex;flex-direction:column;align-items:flex-end}.menu-panel .lang-switcher{margin-top:20px;gap:14px;font-size:max(3.4666666667vw,12px)}}
 
 /* Locale-specific typography */

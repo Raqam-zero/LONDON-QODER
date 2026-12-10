@@ -117,22 +117,19 @@ function Content({
         </div>
         {compact && (
           <div className="col col-2 work-header-control">
-            <div className="work-header-actions">
-              {!expanded && <LanguageSwitcher />}
-              <button
-                className="work-header-toggle micro"
-                onClick={toggle}
-                aria-label={expanded ? t('closeHeaderMenu') : t('openHeaderMenu')}
-                aria-expanded={expanded}
-              >
-                <span>{t('menu')}</span>
-                <span className="menu-bars">
-                  <i />
-                  <i />
-                  <i />
-                </span>
-              </button>
-            </div>
+            <button
+              className="work-header-toggle micro"
+              onClick={toggle}
+              aria-label={expanded ? t('closeHeaderMenu') : t('openHeaderMenu')}
+              aria-expanded={expanded}
+            >
+              <span>{t('menu')}</span>
+              <span className="menu-bars">
+                <i />
+                <i />
+                <i />
+              </span>
+            </button>
           </div>
         )}
       </div>
