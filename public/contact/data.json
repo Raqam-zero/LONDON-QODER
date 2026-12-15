@@ -1,22 +1,22 @@
 {
-  "metaTitle": "monopo london | Contact us",
-  "metaDescription": "monopo london Unit 16C, Perseverance Works, 38 Kingsland Road E2 8DD, London, United Kingdom",
+  "metaTitle": "RAQAM ZERO | Contact us",
+  "metaDescription": "Contact RAQAM ZERO in Cairo, Egypt for web applications, desktop software, and iOS & Android mobile app development.",
   "contactText": [
-    "Feel free to reach out if you want to collaborate with us, or simply have a chat."
+    "Have a software product in mind? Let’s discuss your web platform, desktop app, or iOS & Android mobile application."
   ],
   "contactEmail": {
-    "label": "contact@monopo.london",
-    "href": "mailto:contact@monopo.london"
+    "label": "contact@raqamzero.com",
+    "href": "mailto:contact@raqamzero.com"
   },
-  "address": "Unit 16C, Perseverance Works\n38 Kingsland Road\nE2 8DD, London\nUnited Kingdom",
+  "address": "Cairo, Egypt\nSoftware Engineering Studio",
   "googleMaps": {
     "label": "view on google maps",
-    "href": "https://maps.app.goo.gl/vsSyAh9DhDPe9X6c9"
+    "href": "https://maps.google.com/?q=Cairo,Egypt"
   },
   "form": {
-    "title": "Let’s make your project a reality",
+    "title": "Let’s engineer your product",
     "paragraphs": [
-      "Feel free to reach out if you want to collaborate with us, or simply have a chat."
+      "Tell us about your web app, desktop software, or mobile app idea and our team in Egypt will get back to you quickly."
     ]
   },
   "careers": {
@@ -24,11 +24,11 @@
     "blocks": [
       {
         "type": "paragraph",
-        "text": "We don’t have open vacancies at the moment, but that can change quickly. If you are interested in submitting an open application, we very much look forward to receiving it. You can share your CV, portfolio and cover letter via jobs@monopo.london.",
+        "text": "We are always excited to meet sharp software engineers, mobile developers, and product designers in Egypt and beyond. Send your CV and GitHub/portfolio to careers@raqamzero.com.",
         "spans": [
           {
-            "start": 227,
-            "end": 246,
+            "start": 155,
+            "end": 176,
             "type": "strong"
           }
         ],
@@ -41,11 +41,11 @@
     "blocks": [
       {
         "type": "paragraph",
-        "text": "We are always looking for talented freelance collaborators. Please get in touch with us if you are a freelance designer, photographer, developer, director, copywriter, juggler, meme artist, or influencer. We want to hear about your skills and passions, no matter how niche they are. You can reach us via freelance@monopo.london.",
+        "text": "Working independently in frontend, backend, Flutter, Swift, Kotlin, or desktop systems? Reach out to collaborate with RAQAM ZERO via contact@raqamzero.com.",
         "spans": [
           {
-            "start": 304,
-            "end": 328,
+            "start": 133,
+            "end": 154,
             "type": "strong"
           }
         ],

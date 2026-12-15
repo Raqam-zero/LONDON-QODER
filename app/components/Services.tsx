@@ -10,9 +10,7 @@ import type { GradientOptions } from '../lib/gradient';
 import { useAppLocale } from './LocaleProvider';
 import Footer from './Footer';
 import Navigation from './Navigation';
-import ServicesAwards from './ServicesAwards';
 import ServicesCallUs from './ServicesCallUs';
-import ServicesClients from './ServicesClients';
 import ServicesContact from './ServicesContact';
 import ServicesIntro from './ServicesIntro';
 import ServicesPoints from './ServicesPoints';
@@ -172,7 +170,7 @@ export default function Services() {
       if (cancelled) return;
       element.classList.add('is-ready');
       setReady(true);
-      setCookies(localStorage.getItem('monopo-cookie-accepted') !== 'yes');
+      setCookies(localStorage.getItem('raqamzero-cookie-accepted') !== 'yes');
       measureCities();
       onScroll();
     });
@@ -234,7 +232,7 @@ export default function Services() {
   };
 
   const acceptCookies = () => {
-    localStorage.setItem('monopo-cookie-accepted', 'yes');
+    localStorage.setItem('raqamzero-cookie-accepted', 'yes');
     setCookies(false);
   };
 
@@ -267,12 +265,6 @@ export default function Services() {
           onProjectCursorLeave={onProjectCursorLeave}
         />
         <ServicesWorks />
-        <ServicesClients title={servicesData.clients.title} logos={servicesData.clients.logos} />
-        <ServicesAwards
-          title={servicesData.awards.title}
-          baseline={servicesData.awards.baseline}
-          items={servicesData.awards.items}
-        />
         <ServicesContact
           title={servicesData.contact.title}
           text={servicesData.contact.text}
@@ -301,13 +293,7 @@ export default function Services() {
           <p>
             {tCookie('text')}
             <br />
-            <a
-              href="https://monopolondon.cdn.prismic.io/monopolondon/15c780b4-65bd-44e6-affe-2c90529c046c_Cookie-Policy-monopo.london.pdf"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              {tCookie('learnMore')}
-            </a>
+            <a href="/policy">{tCookie('learnMore')}</a>
           </p>
           <button type="button" className="pill" onClick={acceptCookies}>
             <span>{tCookie('accept')}</span>
@@ -315,7 +301,7 @@ export default function Services() {
         </div>
       </div>
       <div className={`preloader${ready ? ' is-finished' : ''}`} aria-hidden="true">
-        <Image src="/images/monopo-logo.svg" alt="" width={158} height={27.81} unoptimized preload />
+        <Image src="/images/raqam-zero-logo.png" alt="" width={160} height={35} unoptimized preload />
       </div>
     </div>
   );

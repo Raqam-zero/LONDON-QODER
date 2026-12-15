@@ -27,30 +27,28 @@ const CLOCK_LOCALES: Record<string, string> = {
 
 const FEATURED_PROJECT = projects[0];
 
-function useStudioClocks() {
+function useCairoClock() {
   const locale = useLocale();
-  const [times, setTimes] = useState(['—', '—', '—']);
+  const [time, setTime] = useState('—');
 
   useEffect(() => {
     const clockLocale = CLOCK_LOCALES[locale] ?? 'en-US';
     const hour12 = locale === 'en' || locale === 'ar';
     const update = () =>
-      setTimes(
-        ['Europe/London', 'Asia/Tokyo', 'America/New_York'].map(timeZone =>
-          new Date().toLocaleTimeString(clockLocale, {
-            timeZone,
-            hour: '2-digit',
-            minute: '2-digit',
-            hour12,
-          }),
-        ),
+      setTime(
+        new Date().toLocaleTimeString(clockLocale, {
+          timeZone: 'Africa/Cairo',
+          hour: '2-digit',
+          minute: '2-digit',
+          hour12,
+        }),
       );
     queueMicrotask(update);
     const timer = setInterval(update, 30000);
     return () => clearInterval(timer);
   }, [locale]);
 
-  return times;
+  return time;
 }
 
 /**
@@ -111,7 +109,7 @@ export default function Navigation({
   const tNav = useTranslations('nav');
   const tHero = useTranslations('hero');
   const tShowcase = useTranslations('showcase');
-  const times = useStudioClocks();
+  const cairoTime = useCairoClock();
 
   const shellRef = useRef<HTMLDivElement>(null);
   const logoWrapRef = useRef<HTMLDivElement>(null);
@@ -126,10 +124,6 @@ export default function Navigation({
   const isContactPage = pathname === '/contact';
   const primaryCtaHref = isContactPage ? '/work' : '/contact';
   const primaryCtaLabel = isContactPage ? tNav('work') : tNav('contact');
-
-  const cityCodes = ['LDN', 'TYO', 'NYC'];
-  const cityNames = [tNav('cities.london'), tNav('cities.tokyo'), tNav('cities.newYork')];
-  const cityHrefs = ['/', 'https://monopo.co.jp/', 'https://monopo.nyc/'];
 
   // Close when clicking outside the Nubo pill (no dark backdrop, matching nubo.framer.website)
   useEffect(() => {
@@ -382,10 +376,10 @@ export default function Navigation({
             >
               <Image
                 ref={logoImgRef}
-                src="/images/monopo-logo.svg"
-                width={158}
-                height={28}
-                alt="monopo london"
+                src="/images/raqam-zero-logo.png"
+                width={150}
+                height={33}
+                alt="RAQAM ZERO"
                 className="nubo-plain-logo"
                 unoptimized
                 preload
@@ -484,24 +478,13 @@ export default function Navigation({
               </p>
 
               <div className="nubo-footer-right">
-                <ul className="nubo-clocks-inline">
-                  {times.map((time, index) => (
-                    <li key={cityCodes[index]}>
-                      <Link
-                        href={cityHrefs[index]}
-                        className={`nubo-clock-chip${index === 0 ? ' is-current' : ''}`}
-                        aria-label={`${cityNames[index]}: ${time}`}
-                        onClick={index === 0 ? close : undefined}
-                        target={index > 0 ? '_blank' : undefined}
-                        rel={index > 0 ? 'noopener noreferrer' : undefined}
-                      >
-                        {index === 0 && <span className="nubo-live-dot" aria-hidden="true" />}
-                        <span className="nubo-clock-code">{cityCodes[index]}</span>
-                        <span className="nubo-clock-val">{time}</span>
-                      </Link>
-                    </li>
-                  ))}
-                </ul>
+                <div className="nubo-clocks-inline">
+                  <span className="nubo-clock-chip is-current" aria-label={`${tNav('cities.cairo')}: ${cairoTime}`}>
+                    <span className="nubo-live-dot" aria-hidden="true" />
+                    <span className="nubo-clock-code">{tNav('cities.cairo')}</span>
+                    <span className="nubo-clock-val">{cairoTime}</span>
+                  </span>
+                </div>
 
                 <div className="nubo-mobile-lang">
                   <LanguageSwitcher onSelect={close} />

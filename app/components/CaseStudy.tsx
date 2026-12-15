@@ -104,7 +104,7 @@ export default function CaseStudy({ project: baseProject, related: baseRelated }
       if (cancelled) return;
       element.classList.add('is-ready');
       setReady(true);
-      setCookies(localStorage.getItem('monopo-cookie-accepted') !== 'yes');
+      setCookies(localStorage.getItem('raqamzero-cookie-accepted') !== 'yes');
       onScroll();
     });
 
@@ -149,7 +149,7 @@ export default function CaseStudy({ project: baseProject, related: baseRelated }
     setMenuOpen(false);
     rootRef.current?.querySelector<HTMLButtonElement>(menuVisible ? '.menu-button' : '.work-header-toggle')?.focus();
   };
-  const acceptCookies = () => { localStorage.setItem('monopo-cookie-accepted', 'yes'); setCookies(false); };
+  const acceptCookies = () => { localStorage.setItem('raqamzero-cookie-accepted', 'yes'); setCookies(false); };
 
   const accent = project.color || '#FFFFFF';
 
@@ -391,12 +391,12 @@ export default function CaseStudy({ project: baseProject, related: baseRelated }
       <Footer onTop={() => scrollTo(0, 1.2)} />
       <div className={`cookie-banner${cookies ? ' is-active' : ''}`} role="region" aria-label={tCookie('ariaLabel')} inert={!cookies}>
         <div className="cookie-inner text">
-          <p>{tCookie('text')}<br /><a href="https://monopolondon.cdn.prismic.io/monopolondon/15c780b4-65bd-44e6-affe-2c90529c046c_Cookie-Policy-monopo.london.pdf" target="_blank" rel="noopener noreferrer">{tCookie('learnMore')}</a></p>
+          <p>{tCookie('text')}<br /><a href="/policy">{tCookie('learnMore')}</a></p>
           <button type="button" className="pill" onClick={acceptCookies}><span>{tCookie('accept')}</span></button>
         </div>
       </div>
       <div className={`preloader${ready ? ' is-finished' : ''}`} aria-hidden="true">
-        <Image src="/images/monopo-logo.svg" alt="" width={158} height={27.81} unoptimized preload />
+        <Image src="/images/raqam-zero-logo.png" alt="" width={160} height={35} unoptimized preload />
       </div>
     </div>
   );

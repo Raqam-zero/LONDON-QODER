@@ -1,10 +1,10 @@
 {
-  "metaTitle": "サービス | monopo london | ブランディング、デジタルデザイン、コミュニケーション",
+  "metaTitle": "サービス | RAQAM ZERO | Web・デスクトップ・モバイル開発",
   "metaDescription": "monopo london は、東京で生まれロンドンを拠点とするデザインドリブンなクリエイティブエージェンシーです。ブランディング、デジタルデザイン、広告の領域で活動しています。",
   "hero": {
-    "lineOne": "豊かな表現力を持つ",
-    "lineTwo": "ブランドを創る",
-    "baseline": "[ ブランディング、コミュニケーション、デジタルを横断して。 ]"
+    "lineOne": "拡張性の高い",
+    "lineTwo": "ソフトウェアを開発",
+    "baseline": "[ Web・デスクトップ・iOS＆Androidアプリ対応 ]"
   },
   "intro": {
     "text": [
@@ -14,40 +14,37 @@
     "pillars": [
       {
         "number": "01",
-        "title": "ブランディング",
+        "title": "Web Applications",
         "items": [
-          "ブランド戦略",
-          "ビジュアルアイデンティティ",
-          "コピーライティング",
-          "クリエイティブディレクション"
+          "Next.js & React Platforms",
+          "SaaS Products & Dashboards",
+          "E-Commerce & Custom Portals",
+          "Backend APIs & Cloud Systems"
         ]
       },
       {
         "number": "02",
-        "title": "コミュニケーション",
+        "title": "Mobile Apps (iOS & Android)",
         "items": [
-          "広告",
-          "グラフィック・印刷物",
-          "ソーシャルメディア",
-          "写真・映像制作",
-          "アートディレクション",
-          "リテール体験",
-          "アセット制作"
+          "Native iOS (Swift) & Android (Kotlin)",
+          "Flutter & React Native Apps",
+          "App Store & Google Play Launch",
+          "Real-Time Sync & Notifications"
         ]
       },
       {
         "number": "03",
-        "title": "デジタル",
+        "title": "Desktop Software",
         "items": [
-          "ウェブデザイン",
-          "AR（拡張現実）",
-          "デジタルエクスペリエンス",
-          "インスタレーション"
+          "Windows, macOS & Linux Apps",
+          "Electron, Tauri & Native Systems",
+          "ERP, POS & Business Automation",
+          "Security, Speed & Maintenance"
         ]
       }
     ]
   },
-  "citiesText": "ニューヨーク ↔ ロンドン ↔ 東京 ↔ ニューヨーク ↔ ロンドン ↔ 東京 ↔ ニューヨーク ↔ ロンドン ↔ 東京 ",
+  "citiesText": "WEB APPS ↔ iOS & ANDROID ↔ DESKTOP ↔ CLOUD ↔ ",
   "callUs": {
     "one": {
       "title": "新しい視点が\n→ 必要なとき",
@@ -56,7 +53,7 @@
         "東京で生まれ、インターネットとともに育った私たちは、10年以上にわたり一緒に仕事をしたいと思える多様な才能のコミュニティを築いてきました。だからこそ、私たちがもたらすのは常に「異なる視点」です。異なる場所、異なる領域、異なる角度からのまなざし。それこそが、真にフレッシュなクリエイティブを生み出す不可欠な要素だと信じています。"
       ],
       "teamLabel": "チームを見る",
-      "credits": "制作：monopo london ©2021"
+      "credits": "RAQAM ZERO © 2026"
     },
     "two": {
       "title": "人々の想像力を\n→ 惹きつけたいとき",

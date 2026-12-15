@@ -1,10 +1,10 @@
 {
-  "metaTitle": "Services | monopo london | Branding, Digital design and Communications",
-  "metaDescription": "monopo london is a tokyo-born design-driven creative agency working accross branding, digital design and advertising.",
+  "metaTitle": "Services | RAQAM ZERO | Web, Desktop & Mobile Software Engineering",
+  "metaDescription": "RAQAM ZERO is an Egypt-based software development company building web applications, desktop software, and iOS & Android mobile apps.",
   "hero": {
-    "lineOne": "We build",
-    "lineTwo": "expressive brands",
-    "baseline": "[ Across branding, communications and digital. ]",
+    "lineOne": "We engineer",
+    "lineTwo": "scalable software",
+    "baseline": "[ Across web, desktop, and iOS & Android apps. ]",
     "gradient": {
       "color1": "#f5e1a4",
       "color2": "#ee7f27",
@@ -30,75 +30,72 @@
   },
   "intro": {
     "text": [
-      "We help brands be their most inspiring selves. Own their quirks - their edge - their culture. Help them be confidently attractive. At home, and abroad."
+      "We design and engineer reliable, high-performance software tailored to your business—from modern web platforms and desktop systems to native iOS & Android mobile apps."
     ],
     "ctaLabel": "Discover all projects",
     "pillars": [
       {
         "number": "01",
-        "title": "Branding",
+        "title": "Web Applications",
         "items": [
-          "Brand strategy",
-          "Visual identity",
-          "Copywriting",
-          "Creative Direction"
+          "Next.js & React Platforms",
+          "SaaS Products & Dashboards",
+          "E-Commerce & Custom Portals",
+          "Backend APIs & Cloud Systems"
         ]
       },
       {
         "number": "02",
-        "title": "Communications",
+        "title": "Mobile Apps (iOS & Android)",
         "items": [
-          "Advertising",
-          "Print",
-          "Social media",
-          "Photography & Film",
-          "Art Direction",
-          "Retail",
-          "Assets production"
+          "Native iOS (Swift) & Android (Kotlin)",
+          "Flutter & React Native Apps",
+          "App Store & Google Play Launch",
+          "Real-Time Sync & Notifications"
         ]
       },
       {
         "number": "03",
-        "title": "Digital",
+        "title": "Desktop Software",
         "items": [
-          "Web design",
-          "Augmented reality",
-          "Digital experiences",
-          "Installations"
+          "Windows, macOS & Linux Apps",
+          "Electron, Tauri & Native Systems",
+          "ERP, POS & Business Automation",
+          "Security, Speed & Maintenance"
         ]
       }
     ]
   },
-  "citiesText": "new york ↔ london ↔ tokyo ↔ new york ↔ london ↔ tokyo ↔ new york ↔ london ↔ tokyo ",
+  "citiesText": "WEB APPS ↔ iOS & ANDROID ↔ DESKTOP SOFTWARE ↔ CLOUD SYSTEMS ↔ ",
   "callUs": {
     "one": {
-      "title": "you need a fresh\n→ perspective",
-      "baseline": "[ Uniting different perspectives, in and around the agency. ]",
+      "title": "you need clean\n→ architecture",
+      "baseline": "[ Engineered in Egypt for local and global scale. ]",
       "paragraphs": [
-        "Born in Tokyo, growing up online, we have worked for over a decade to grow a diverse community of talent that we love to work with. What it means for you is that by definition, we’ll bring a different perspective. A view from a different place, a different discipline, a different angle. A crucial ingredient, we feel, to develop creative work that feels truly fresh."
+        "Based in Egypt, RAQAM ZERO combines strong computer science fundamentals with modern product craftsmanship. Every codebase we ship is maintainable, fast, and built to grow with your users."
       ],
       "teamLabel": "Meet the team",
-      "credits": "Monopo London ©2021",
+      "credits": "RAQAM ZERO ©2026",
       "image": {
         "src": "/services/team.jpg",
         "width": 792,
         "height": 1292,
         "blurDataURL": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQEASABIAAD/4gHwSUNDX1BST0ZJTEUAAQEAAAHgbGNtcwQgAABtbnRyUkdCIFhZWiAH4gADABQACQAOAB1hY3NwTVNGVAAAAABzYXdzY3RybAAAAAAAAAAAAAAAAAAA9tYAAQAAAADTLWhhbmR56b9WWj4BtoMjhVVG90+qAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAApkZXNjAAAA/AAAACRjcHJ0AAABIAAAACJ3dHB0AAABRAAAABRjaGFkAAABWAAAACxyWFlaAAABhAAAABRnWFlaAAABmAAAABRiWFlaAAABrAAAABRyVFJDAAABwAAAACBnVFJDAAABwAAAACBiVFJDAAABwAAAACBtbHVjAAAAAAAAAAEAAAAMZW5VUwAAAAgAAAAcAHMAUgBHAEJtbHVjAAAAAAAAAAEAAAAMZW5VUwAAAAYAAAAcAEMAQwAwAABYWVogAAAAAAAA9tYAAQAAAADTLXNmMzIAAAAAAAEMPwAABd3///MmAAAHkAAA/ZL///uh///9ogAAA9wAAMBxWFlaIAAAAAAAAG+gAAA48gAAA49YWVogAAAAAAAAYpYAALeJAAAY2lhZWiAAAAAAAAAkoAAAD4UAALbEcGFyYQAAAAAAAwAAAAJmaQAA8qcAAA1ZAAAT0AAAClv/2wCEAAUGBgcJBwoLCwoNDg0ODRMSEBASEx0VFhUWFR0rGyAbGyAbKyYuJiMmLiZENjAwNkRPQj9CT19VVV94cnicnNIBBQYGBwkHCgsLCg0ODQ4NExIQEBITHRUWFRYVHSsbIBsbIBsrJi4mIyYuJkQ2MDA2RE9CP0JPX1VVX3hyeJyc0v/CABEIAAcABAMBIgACEQEDEQH/xAAnAAEBAAAAAAAAAAAAAAAAAAAABQEBAAAAAAAAAAAAAAAAAAAABP/aAAwDAQACEAMQAAAAoAzP/8QAHRAAAgEEAwAAAAAAAAAAAAAAAQIEABETIQMiMf/aAAgBAQABPwB50ocUfIkdjgS3TQUCwA15X//EABcRAAMBAAAAAAAAAAAAAAAAAAACElH/2gAIAQIBAT8AptP/xAAYEQACAwAAAAAAAAAAAAAAAAAAAQIRUv/aAAgBAwEBPwCo5R//2Q==",
-        "alt": "monopo london team"
+        "alt": "RAQAM ZERO engineering team"
       }
     },
     "two": {
-      "title": "YOU WANT TO CAPTURE\n→ THE IMAGINATION",
-      "baseline": "[ WE ARE DESIGN - DRIVEN ]",
+      "title": "YOU WANT ONE TEAM\n→ FOR EVERY PLATFORM",
+      "baseline": "[ WEB · DESKTOP · iOS · ANDROID ]",
       "paragraphs": [
-        "We approach problems visually. In a scroll-through world, we aim for instant visceral impact. Our work is designed to speak to the imagination of global audiences.",
-        "Design-driven work allows us to inject personality into every interaction. To bring character to an otherwise templated world. To challenge the codes of a category and establish the brand as a leader within it."
+        "Instead of splitting your product across disconnected vendors, RAQAM ZERO delivers unified engineering across web, desktop, and mobile.",
+        "From shared APIs and design systems to smooth native performance on iOS, Android, Windows, and macOS, every layer works together seamlessly."
       ],
       "quote": [
-        "“We believe in visual ideas that travel globally and work instantly. monopo is able to boil down our innovation stories into striking visuals that resonate in any culture.”"
+        "“RAQAM ZERO turned our concept into a rock-solid web and mobile platform ahead of schedule with exceptional code quality.”"
       ],
       "quoteAuthor": [
-        "Casey Yoneyama,\nbrand director at YONEX"
+        "Product Partner,\nEnterprise Client"
       ],
       "projectSlug": "yonex-astrox-88sd-launch-campaign",
       "image": {
@@ -110,16 +107,16 @@
       }
     },
     "three": {
-      "title": "You are looking for a partner rather than a supplier",
-      "baseline": "[ WORKING COLLABORATIVELY towards a shared goal. ]",
+      "title": "You want a long-term engineering partner",
+      "baseline": "[ Transparent sprints, clean code, measurable results. ]",
       "paragraphs": [
-        "Working together means building a creative relationship that is collaborative rather than hostile. While we do a lot of making, we do even more listening. We don’t pretend to know everything about everything. So let’s work together, combine our strengths and welcome fresh perspectives."
+        "We work closely with founders and teams from architecture and UI/UX through testing, store submission, and ongoing post-launch scaling."
       ],
       "quote": [
-        "“From the start, monopo has been a true partner to CAS. Happily sharing perspectives beyond the core of the project and helping us think more broadly about the brand.”"
+        "“Clear communication, sharp engineering, and zero bloat—working with RAQAM ZERO felt like having an in-house CTO team.”"
       ],
       "quoteAuthor": [
-        "KRISTOPHER GASTERATOS\nCAS Founder & CD"
+        "Founder,\nDigital Platform"
       ],
       "image": {
         "src": "/services/cas-showcase.jpg",
@@ -331,12 +328,12 @@
     ]
   },
   "contact": {
-    "title": "Let’s work\n→ together",
+    "title": "Ready to build your software?",
     "text": [
-      "Feel free to reach out if you want to collaborate with us, or simply have a chat."
+      "Tell us about your web platform, desktop application, or iOS & Android app and let’s plan the architecture together."
     ],
-    "emailLabel": "contact@monopo.london",
-    "emailHref": "mailto:contact@monopo.london",
+    "emailLabel": "contact@raqamzero.com",
+    "emailHref": "mailto:contact@raqamzero.com",
     "ctaLabel": "GO TO THE CONTACT PAGE"
   }
 }

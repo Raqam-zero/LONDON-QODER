@@ -1,27 +1,27 @@
 {
-  "metaTitle": "monopo london | Contact",
-  "metaDescription": "monopo london Unit 16C, Perseverance Works, 38 Kingsland Road E2 8DD, Londres, Royaume-Uni",
+  "metaTitle": "RAQAM ZERO | Contactez-nous",
+  "metaDescription": "Contactez RAQAM ZERO au Caire, Égypte pour vos projets web, desktop et mobiles iOS & Android.",
   "contactText": [
-    "N’hésitez pas à nous écrire si vous souhaitez collaborer avec nous ou simplement échanger."
+    "Un projet logiciel en tête ? Discutons de votre plateforme web, logiciel desktop ou application mobile iOS & Android."
   ],
-  "address": "Unit 16C, Perseverance Works\n38 Kingsland Road\nE2 8DD, Londres\nRoyaume-Uni",
+  "address": "Le Caire, Égypte\nStudio d’ingénierie logicielle",
   "googleMapsLabel": "voir sur google maps",
   "form": {
-    "title": "Donnons vie à votre projet",
+    "title": "Concrétisons votre produit",
     "paragraphs": [
-      "N’hésitez pas à nous écrire si vous souhaitez collaborer avec nous ou simplement échanger."
+      "Parlez-nous de votre projet web, desktop ou mobile et notre équipe en Égypte vous répondra rapidement."
     ]
   },
   "careers": {
     "title": "Candidatures spontanées",
     "blocks": [
-      "Nous n’avons pas de poste ouvert pour le moment, mais cela peut vite évoluer. Si vous souhaitez nous envoyer une candidature spontanée, nous serons ravis de la découvrir. Vous pouvez nous transmettre votre CV, votre portfolio et votre lettre de motivation à jobs@monopo.london."
+      "Nous sommes toujours à l’écoute d’ingénieurs logiciels et développeurs mobiles talentueux. Envoyez votre CV et portfolio à careers@raqamzero.com."
     ]
   },
   "freelance": {
-    "title": "Collaborateurs freelances",
+    "title": "Collaborateurs indépendants",
     "blocks": [
-      "Nous sommes toujours à la recherche de collaborateurs freelances talentueux. N’hésitez pas à nous contacter si vous êtes designer, photographe, développeur, réalisateur, concepteur-rédacteur, jongleur, créateur de mèmes ou influenceur indépendant. Parlez-nous de vos savoir-faire et de vos passions, aussi singuliers soient-ils. Vous pouvez nous écrire à freelance@monopo.london."
+      "Développeur indépendant web, mobile ou desktop ? Contactez RAQAM ZERO via contact@raqamzero.com."
     ]
   }
 }

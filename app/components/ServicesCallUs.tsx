@@ -130,14 +130,14 @@ export default function ServicesCallUs({
                 <div className="col services-callus-right-inner">
                   <Link
                     className="services-callus-team text tertiary-link"
-                    href="/team"
+                    href="/contact"
                   >
                     <span className="tertiary-link-label">{one.teamLabel}</span>
                     <span className="tertiary-link-icon services-tertiary-arrow-right" aria-hidden="true">→</span>
                   </Link>
                   <Link
                     className="services-callus-img-link"
-                    href="/team"
+                    href="/contact"
                     aria-label={one.teamLabel}
                   >
                     <div

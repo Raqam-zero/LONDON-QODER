@@ -1,27 +1,27 @@
 {
-  "metaTitle": "monopo london | お問い合わせ",
-  "metaDescription": "monopo london 所在地：イギリス ロンドン E2 8DD 38 Kingsland Road Perseverance Works Unit 16C",
+  "metaTitle": "RAQAM ZERO | お問い合わせ",
+  "metaDescription": "エジプト・カイロ拠点のソフトウェア会社RAQAM ZEROへのお問い合わせ。Web・デスクトップ・iOS/Androidアプリ開発。",
   "contactText": [
-    "プロジェクトのご相談からちょっとした雑談まで、どうぞお気軽にご連絡ください。"
+    "Web、デスクトップ、iOS・Androidアプリの開発についてお気軽にご相談ください。"
   ],
-  "address": "イギリス ロンドン E2 8DD\n38 Kingsland Road\nPerseverance Works Unit 16C",
+  "address": "カイロ、エジプト\nソフトウェア開発スタジオ",
   "googleMapsLabel": "Googleマップで見る",
   "form": {
-    "title": "あなたのプロジェクトを形にしませんか",
+    "title": "プロダクトを形にしましょう",
     "paragraphs": [
-      "プロジェクトのご相談からちょっとした雑談まで、どうぞお気軽にご連絡ください。"
+      "Webアプリ、デスクトップソフト、モバイルアプリのご要望をお聞かせください。"
     ]
   },
   "careers": {
-    "title": "オープンポジション応募",
+    "title": "採用・キャリア",
     "blocks": [
-      "現在募集中のポジションはありませんが、状況は日々変化しています。オープンポジションでのご応募を歓迎しておりますので、ご興味のある方はぜひ履歴書・ポートフォリオ・カバーレターを jobs@monopo.london までお送りください。"
+      "優秀なソフトウェアエンジニア・モバイル開発者を歓迎しています。履歴書とポートフォリオを careers@raqamzero.com までお送りください。"
     ]
   },
   "freelance": {
-    "title": "フリーランスパートナー募集",
+    "title": "パートナー・フリーランス",
     "blocks": [
-      "私たちは常に才能あふれるフリーランスのパートナーを探しています。デザイナー、フォトグラファー、デベロッパー、ディレクター、コピーライター、ジャグラー、ミームアーティスト、インフルエンサーまで、どんなにニッチな分野でも構いません。あなたのスキルや情熱について、ぜひ freelance@monopo.london までご連絡ください。"
+      "Web・モバイル・デスクトップ開発での協業をご希望の方は contact@raqamzero.com までご連絡ください。"
     ]
   }
 }

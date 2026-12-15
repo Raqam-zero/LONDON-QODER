@@ -1,10 +1,10 @@
 {
   "metadata": {
-    "homeTitle": "monopo london | 東京発、デザイン主導のクリエイティブエージェンシー。",
-    "homeDescription": "ブランディング、デジタルデザイン、コミュニケーションを手がけるデザイン主導のクリエイティブエージェンシー。ロンドン拠点、東京生まれ。",
-    "workTitle": "制作実績 | monopo london",
-    "workDescription": "すべてのプロジェクトは新しい挑戦の機会です。monopo londonのブランディング、キャンペーン、空間体験、デジタル領域の実績をご覧ください。",
-    "notFoundTitle": "ページが見つかりません | monopo london"
+    "homeTitle": "RAQAM ZERO | エジプト拠点のソフトウェア開発会社。",
+    "homeDescription": "RAQAM ZEROはエジプトを拠点に、Webアプリ、デスクトップアプリ、iOS・Androidモバイルアプリを開発するソフトウェア企業です。",
+    "workTitle": "制作実績 | RAQAM ZERO",
+    "workDescription": "RAQAM ZEROのWeb、デスクトップ、iOS・Androidアプリ開発実績をご覧ください。",
+    "notFoundTitle": "ページが見つかりません | RAQAM ZERO"
   },
   "nav": {
     "home": "ホーム",
@@ -16,7 +16,7 @@
     "policy": "プライバシーポリシー",
     "menu": "メニュー",
     "backToWork": "制作実績一覧へ戻る",
-    "homeAria": "monopo london ホーム",
+    "homeAria": "RAQAM ZERO ホーム",
     "mainNavAria": "メインナビゲーション",
     "expandedNavAria": "展開ナビゲーション",
     "footerNavAria": "フッターナビゲーション",
@@ -28,22 +28,23 @@
     "closeNavigation": "ナビゲーションを閉じる",
     "languageSwitcher": "言語切り替え",
     "cities": {
-      "london": "ロンドン",
-      "tokyo": "東京",
-      "newYork": "ニューヨーク"
+      "cairo": "カイロ",
+      "london": "カイロ",
+      "tokyo": "エジプト",
+      "newYork": "EG"
     }
   },
   "hero": {
-    "ariaLabel": "monopo london イントロダクション",
-    "line1": "私たちは",
-    "line2": "創造性を結集した",
-    "line3": "ブランド",
-    "manifesto1Strong": "ロンドン拠点",
-    "manifesto1Span": "東京生まれ",
-    "manifesto2Strong": "デザイン主導の",
-    "manifesto2Span": "クリエイティブエージェンシー",
-    "manifesto3Strong": "ブランディング・デジタル",
-    "manifesto3Span": "コミュニケーション",
+    "ariaLabel": "RAQAM ZERO イントロダクション",
+    "line1": "ゼロから創る",
+    "line2": "ソフトウェア",
+    "line3": "エンジニアリング",
+    "manifesto1Strong": "エジプト拠点",
+    "manifesto1Span": "ソフトウェア開発",
+    "manifesto2Strong": "Web・デスクトップ",
+    "manifesto2Span": "スケーラブルなシステム",
+    "manifesto3Strong": "iOS・Android",
+    "manifesto3Span": "モバイルアプリ開発",
     "scrollArrowAria": "最新の制作実績へスクロール"
   },
   "showcase": {
@@ -56,37 +57,45 @@
     "projects": {
       "yonex-ezone-espresso-brown": {
         "title": "YONEX ‣ EZONE エスプレッソブラウン キャンペーン",
-        "categories": ["キャンペーン", "映像"]
+        "categories": [
+          "キャンペーン",
+          "映像"
+        ]
       },
       "onitsuka-tiger-finish-line-cafe": {
         "title": "ONITSUKA TIGER ‣ フィニッシュライン・カフェ — ポップアップ",
-        "categories": ["空間デザイン"]
+        "categories": [
+          "空間デザイン"
+        ]
       },
       "nkora-coffee": {
         "title": "NKORA COFFEE ‣ ブランドアイデンティティ",
-        "categories": ["ブランドデザイン"]
+        "categories": [
+          "ブランドデザイン"
+        ]
       },
       "barbour-wallace-gromit-christmas": {
         "title": "BARBOUR X WALLACE & GROMIT ‣ クリスマス・アクティベーション",
-        "categories": ["空間デザイン", "キャンペーン"]
+        "categories": [
+          "空間デザイン",
+          "キャンペーン"
+        ]
       }
     }
   },
   "footer": {
-    "heading": "お気軽に\u00a0ご連絡ください。",
-    "description": "コラボレーションのご相談やちょっとした雑談まで、いつでもお気軽にご連絡ください。",
+    "heading": "次のプロダクトを 共に創りましょう。",
+    "description": "Web、デスクトップ、iOS・Androidアプリ開発のご相談はお気軽にお問い合わせください。",
     "ourAddress": "所在地",
     "addressLines": [
-      "Unit 16C, Perseverance Works",
-      "38 Kingsland Road",
-      "E2 8DD, ロンドン",
-      "イギリス"
+      "カイロ、エジプト",
+      "グローバル対応のソフトウェア開発"
     ],
-    "vat": "VAT: 319656475",
-    "companyNo": "法人番号: 11843590",
-    "registered": "イングランド＆ウェールズ登記",
+    "vat": "",
+    "companyNo": "",
+    "registered": "",
     "followUs": "フォローする",
-    "copyright": "© MONOPO LONDON LTD 2024 All rights reserved",
+    "copyright": "© RAQAM ZERO 2026 All rights reserved",
     "top": "トップ ↑"
   },
   "cookie": {
@@ -96,7 +105,11 @@
     "accept": "同意する"
   },
   "work": {
-    "introLines": ["私たちは異なる", "出発点を →", "選びます"],
+    "introLines": [
+      "私たちは異なる",
+      "出発点を →",
+      "選びます"
+    ],
     "scrollArrowAria": "すべてのプロジェクトへスクロール",
     "allProjectsAria": "すべてのプロジェクト",
     "allFilter": "すべて",
@@ -187,8 +200,16 @@
     "error": "申し訳ございません。エラーが発生しました。もう一度お試しください。",
     "success": "お問い合わせありがとうございます。",
     "titlePrefix": "ぜひあなたと\n",
-    "swap1": ["お話し", "お仕事", "お話し"],
-    "swap2": ["したい", "したい", "したい"],
+    "swap1": [
+      "お話し",
+      "お仕事",
+      "お話し"
+    ],
+    "swap2": [
+      "したい",
+      "したい",
+      "したい"
+    ],
     "titleSuffix": "→ です。"
   },
   "policy": {

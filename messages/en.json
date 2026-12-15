@@ -1,10 +1,10 @@
 {
   "metadata": {
-    "homeTitle": "monopo london | Tokyo-born design-driven creative agency.",
-    "homeDescription": "We are a design-driven creative agency working across branding, digital design and communications. Based in London, born in Tokyo.",
-    "workTitle": "Work | monopo london",
-    "workDescription": "Every project is a chance to try something new. Explore monopo london’s branding, campaigns, spatial experiences and digital work.",
-    "notFoundTitle": "Not Found | monopo london"
+    "homeTitle": "RAQAM ZERO | Egypt-based software engineering company.",
+    "homeDescription": "RAQAM ZERO is a software company based in Egypt building web applications, desktop software, and iOS & Android mobile apps.",
+    "workTitle": "Work | RAQAM ZERO",
+    "workDescription": "Explore RAQAM ZERO software engineering projects across web platforms, desktop applications, and iOS & Android mobile apps.",
+    "notFoundTitle": "Not Found | RAQAM ZERO"
   },
   "nav": {
     "home": "Home",
@@ -16,7 +16,7 @@
     "policy": "Privacy policy",
     "menu": "Menu",
     "backToWork": "BACK TO THE WORK LIST",
-    "homeAria": "monopo london home",
+    "homeAria": "RAQAM ZERO home",
     "mainNavAria": "Main navigation",
     "expandedNavAria": "Expanded navigation",
     "footerNavAria": "Footer navigation",
@@ -28,22 +28,23 @@
     "closeNavigation": "Close navigation",
     "languageSwitcher": "Language selector",
     "cities": {
-      "london": "London",
-      "tokyo": "Tokyo",
-      "newYork": "New York"
+      "cairo": "Cairo",
+      "london": "Cairo",
+      "tokyo": "Egypt",
+      "newYork": "EG"
     }
   },
   "hero": {
-    "ariaLabel": "monopo london introduction",
-    "line1": "We are a brand",
-    "line2": "of collective",
-    "line3": "creativity",
-    "manifesto1Strong": "Based in London",
-    "manifesto1Span": "Born in Tokyo",
-    "manifesto2Strong": "Design-driven",
-    "manifesto2Span": "creative agency",
-    "manifesto3Strong": "Branding, digital",
-    "manifesto3Span": "and communications",
+    "ariaLabel": "RAQAM ZERO introduction",
+    "line1": "Engineering",
+    "line2": "digital products",
+    "line3": "from zero",
+    "manifesto1Strong": "Based in Egypt",
+    "manifesto1Span": "Software Engineering",
+    "manifesto2Strong": "Web & Desktop",
+    "manifesto2Span": "Scalable Applications",
+    "manifesto3Strong": "iOS & Android",
+    "manifesto3Span": "Mobile Experiences",
     "scrollArrowAria": "Scroll down to recent work"
   },
   "showcase": {
@@ -56,37 +57,45 @@
     "projects": {
       "yonex-ezone-espresso-brown": {
         "title": "YONEX ‣ EZONE ESPRESSO BROWN CAMPAIGN",
-        "categories": ["Campaign", "Video"]
+        "categories": [
+          "Campaign",
+          "Video"
+        ]
       },
       "onitsuka-tiger-finish-line-cafe": {
         "title": "ONITSUKA TIGER ‣ FINISH LINE CAFE — POP-UP",
-        "categories": ["Spatial"]
+        "categories": [
+          "Spatial"
+        ]
       },
       "nkora-coffee": {
         "title": "NKORA COFFEE ‣ BRAND IDENTITY",
-        "categories": ["Brand design"]
+        "categories": [
+          "Brand design"
+        ]
       },
       "barbour-wallace-gromit-christmas": {
         "title": "BARBOUR X WALLACE & GROMIT ‣ CHRISTMAS ACTIVATION",
-        "categories": ["Spatial", "Campaign"]
+        "categories": [
+          "Spatial",
+          "Campaign"
+        ]
       }
     }
   },
   "footer": {
-    "heading": "We would love to\u00a0hear from you.",
-    "description": "Feel free to reach out if you want to collaborate with us, or simply have a chat.",
-    "ourAddress": "Our Address",
+    "heading": "Let’s build your next product.",
+    "description": "Have a web platform, desktop system, or iOS & Android app in mind? Reach out to our engineering team in Egypt.",
+    "ourAddress": "Location",
     "addressLines": [
-      "Unit 16C, Perseverance Works",
-      "38 Kingsland Road",
-      "E2 8DD, London",
-      "United Kingdom"
+      "Cairo, Egypt",
+      "Remote & On-Site Engineering"
     ],
-    "vat": "VAT: 319656475",
-    "companyNo": "Company no. 11843590",
-    "registered": "Registered in England & Wales",
+    "vat": "",
+    "companyNo": "",
+    "registered": "",
     "followUs": "Follow us",
-    "copyright": "© MONOPO LONDON LTD 2024 All rights reserved",
+    "copyright": "© RAQAM ZERO 2026 All rights reserved",
     "top": "top ↑"
   },
   "cookie": {
@@ -96,7 +105,11 @@
     "accept": "Accept"
   },
   "work": {
-    "introLines": ["We choose a", "different →", "starting point"],
+    "introLines": [
+      "We choose a",
+      "different →",
+      "starting point"
+    ],
     "scrollArrowAria": "Scroll to all projects",
     "allProjectsAria": "All projects",
     "allFilter": "All",
@@ -187,8 +200,16 @@
     "error": "Sorry, an error occured... please try again",
     "success": "Thank you for your message",
     "titlePrefix": "We would love\nto",
-    "swap1": ["hear", "work", "hear"],
-    "swap2": ["from", "with", "from"],
+    "swap1": [
+      "hear",
+      "work",
+      "hear"
+    ],
+    "swap2": [
+      "from",
+      "with",
+      "from"
+    ],
     "titleSuffix": "→ you."
   },
   "policy": {

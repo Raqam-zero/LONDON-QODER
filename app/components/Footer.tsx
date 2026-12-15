@@ -12,9 +12,7 @@ const NAV_KEYS: Record<string, string> = {
   '/': 'home',
   '/work': 'work',
   '/services': 'services',
-  '/team': 'team',
   '/contact': 'contact',
-  '/press': 'press',
   '/policy': 'policy',
 };
 
@@ -29,7 +27,7 @@ export default function Footer({ onTop }: { onTop: () => void }) {
       <div className="footer-inner">
         <div className="footer-head row">
           <div className="col col-9 offset-1 footer-heading">
-            <Image src="/images/footer-circles.svg" width={36} height={18} alt="" unoptimized />
+            <Image src="/images/raqam-zero-mark.png" width={34} height={33} alt="RAQAM ZERO" unoptimized />
             <h2 className="h2">
               <WorkType text={t('heading')} />
             </h2>
@@ -38,8 +36,8 @@ export default function Footer({ onTop }: { onTop: () => void }) {
         <div className="row footer-content">
           <div className="col col-7 offset-1 footer-contact">
             <p className="text muted">{t('description')}</p>
-            <a className="footer-email h5" href="mailto:contact@monopo.london">
-              contact@monopo.london <span>→</span>
+            <a className="footer-email h5" href="mailto:contact@raqamzero.com">
+              contact@raqamzero.com <span>→</span>
             </a>
           </div>
           <div className="col col-11 offset-4 footer-details">
@@ -53,46 +51,19 @@ export default function Footer({ onTop }: { onTop: () => void }) {
                       {line}
                     </Fragment>
                   ))}
-                  <br />
-                  <br />
-                  {t('vat')}
-                  <br />
-                  {t('companyNo')}
-                  <br />
-                  {t('registered')}
                 </address>
               </div>
               <div className="col footer-column">
                 <h3 className="micro">{t('followUs')}</h3>
                 <ul className="footer-socials text">
                   <li>
-                    <a href="https://www.instagram.com/monopo_london" target="_blank" rel="noopener noreferrer">
-                      Instagram
+                    <a href="https://github.com/Raqam-zero" target="_blank" rel="noopener noreferrer">
+                      GitHub
                     </a>
                   </li>
                   <li>
-                    <a href="https://www.linkedin.com/company/monopo/" target="_blank" rel="noopener noreferrer">
-                      Linkedin
-                    </a>
-                  </li>
-                </ul>
-                <ul className="footer-externals">
-                  <li>
-                    <a className="tertiary-link micro" href="https://monopo.co.jp/" target="_blank" rel="noopener noreferrer">
-                      <span className="tertiary-link-icon">↗</span>
-                      <span className="tertiary-link-label">Monopo TKY</span>
-                    </a>
-                  </li>
-                  <li>
-                    <a className="tertiary-link micro" href="https://monopo.nyc/" target="_blank" rel="noopener noreferrer">
-                      <span className="tertiary-link-icon">↗</span>
-                      <span className="tertiary-link-label">Monopo NYC</span>
-                    </a>
-                  </li>
-                  <li>
-                    <a className="tertiary-link micro" href="https://poweredby.tokyo/" target="_blank" rel="noopener noreferrer">
-                      <span className="tertiary-link-icon">↗</span>
-                      <span className="tertiary-link-label">POWERED BY TOKYO</span>
+                    <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer">
+                      LinkedIn
                     </a>
                   </li>
                 </ul>

@@ -1,10 +1,10 @@
 {
-  "metaTitle": "Services | monopo london | Branding, design digital et communication",
+  "metaTitle": "Services | RAQAM ZERO | Développement Web, Desktop & Mobile",
   "metaDescription": "monopo london est une agence créative née à Tokyo et guidée par le design, intervenant en branding, design digital et publicité.",
   "hero": {
-    "lineOne": "Nous façonnons",
-    "lineTwo": "des marques expressives",
-    "baseline": "[ En branding, communication et digital. ]"
+    "lineOne": "Nous créons",
+    "lineTwo": "des logiciels évolutifs",
+    "baseline": "[ Web, desktop et applications iOS & Android. ]"
   },
   "intro": {
     "text": [
@@ -14,40 +14,37 @@
     "pillars": [
       {
         "number": "01",
-        "title": "Identité de marque",
+        "title": "Web Applications",
         "items": [
-          "Stratégie de marque",
-          "Identité visuelle",
-          "Conception-rédaction",
-          "Direction créative"
+          "Next.js & React Platforms",
+          "SaaS Products & Dashboards",
+          "E-Commerce & Custom Portals",
+          "Backend APIs & Cloud Systems"
         ]
       },
       {
         "number": "02",
-        "title": "Communication",
+        "title": "Mobile Apps (iOS & Android)",
         "items": [
-          "Publicité",
-          "Édition & Print",
-          "Réseaux sociaux",
-          "Photographie & Film",
-          "Direction artistique",
-          "Commerce & Retail",
-          "Production de contenus"
+          "Native iOS (Swift) & Android (Kotlin)",
+          "Flutter & React Native Apps",
+          "App Store & Google Play Launch",
+          "Real-Time Sync & Notifications"
         ]
       },
       {
         "number": "03",
-        "title": "Numérique",
+        "title": "Desktop Software",
         "items": [
-          "Design web",
-          "Réalité augmentée",
-          "Expériences digitales",
-          "Installations immersives"
+          "Windows, macOS & Linux Apps",
+          "Electron, Tauri & Native Systems",
+          "ERP, POS & Business Automation",
+          "Security, Speed & Maintenance"
         ]
       }
     ]
   },
-  "citiesText": "new york ↔ londres ↔ tokyo ↔ new york ↔ londres ↔ tokyo ↔ new york ↔ londres ↔ tokyo ",
+  "citiesText": "WEB APPS ↔ iOS & ANDROID ↔ DESKTOP ↔ CLOUD ↔ ",
   "callUs": {
     "one": {
       "title": "vous cherchez un\n→ regard neuf",
@@ -56,7 +53,7 @@
         "Née à Tokyo et façonnée par la culture numérique, notre agence cultive depuis plus de dix ans une communauté internationale de talents avec lesquels nous adorons collaborer. Pour vous, cela signifie par essence un regard différent — venu d’un autre lieu, d’une autre discipline, d’un autre angle. Un ingrédient essentiel, selon nous, pour créer des projets véritablement singuliers."
       ],
       "teamLabel": "Rencontrer l’équipe",
-      "credits": "monopo london ©2021"
+      "credits": "RAQAM ZERO © 2026"
     },
     "two": {
       "title": "VOUS VOULEZ MARQUER\n→ LES IMAGINAIRES",

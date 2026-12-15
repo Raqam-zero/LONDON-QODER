@@ -172,7 +172,7 @@ export default function Press() {
       if (cancelled) return;
       element.classList.add('is-ready');
       setReady(true);
-      setCookies(localStorage.getItem('monopo-cookie-accepted') !== 'yes');
+      setCookies(localStorage.getItem('raqamzero-cookie-accepted') !== 'yes');
       onScroll();
     });
 
@@ -286,7 +286,7 @@ export default function Press() {
   };
 
   const acceptCookies = () => {
-    localStorage.setItem('monopo-cookie-accepted', 'yes');
+    localStorage.setItem('raqamzero-cookie-accepted', 'yes');
     setCookies(false);
   };
 
@@ -563,9 +563,7 @@ export default function Press() {
             {tCookie('text')}
             <br />
             <a
-              href="https://monopolondon.cdn.prismic.io/monopolondon/15c780b4-65bd-44e6-affe-2c90529c046c_Cookie-Policy-monopo.london.pdf"
-              target="_blank"
-              rel="noopener noreferrer"
+              href="/policy"
             >
               {tCookie('learnMore')}
             </a>
@@ -576,7 +574,7 @@ export default function Press() {
         </div>
       </div>
       <div className={`preloader${ready ? ' is-finished' : ''}`} aria-hidden="true">
-        <Image src="/images/monopo-logo.svg" alt="" width={158} height={27.81} unoptimized preload />
+        <Image src="/images/raqam-zero-logo.png" alt="" width={160} height={35} unoptimized preload />
       </div>
     </div>
   );

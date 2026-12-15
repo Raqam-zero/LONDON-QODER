@@ -1,10 +1,10 @@
 {
   "metadata": {
-    "homeTitle": "monopo london | Agence créative née à Tokyo, guidée par le design.",
-    "homeDescription": "Nous sommes une agence créative guidée par le design, spécialisée en branding, design digital et communication. Basée à Londres, née à Tokyo.",
-    "workTitle": "Projets | monopo london",
-    "workDescription": "Chaque projet est une occasion d’explorer de nouvelles voies. Découvrez les réalisations de monopo london en branding, campagnes, expériences spatiales et design digital.",
-    "notFoundTitle": "Page introuvable | monopo london"
+    "homeTitle": "RAQAM ZERO | Entreprise de développement logiciel basée en Égypte.",
+    "homeDescription": "RAQAM ZERO est une société logicielle basée en Égypte spécialisée dans les applications web, desktop et mobiles iOS & Android.",
+    "workTitle": "Projets | RAQAM ZERO",
+    "workDescription": "Découvrez les projets logiciels de RAQAM ZERO : plateformes web, logiciels desktop et applications mobiles iOS & Android.",
+    "notFoundTitle": "Page introuvable | RAQAM ZERO"
   },
   "nav": {
     "home": "Accueil",
@@ -16,7 +16,7 @@
     "policy": "Politique de confidentialité",
     "menu": "Menu",
     "backToWork": "RETOUR À LA LISTE DES PROJETS",
-    "homeAria": "Accueil monopo london",
+    "homeAria": "Accueil RAQAM ZERO",
     "mainNavAria": "Navigation principale",
     "expandedNavAria": "Navigation étendue",
     "footerNavAria": "Navigation du pied de page",
@@ -28,22 +28,23 @@
     "closeNavigation": "Fermer la navigation",
     "languageSwitcher": "Sélecteur de langue",
     "cities": {
-      "london": "Londres",
-      "tokyo": "Tokyo",
-      "newYork": "New York"
+      "cairo": "Le Caire",
+      "london": "Le Caire",
+      "tokyo": "Égypte",
+      "newYork": "EG"
     }
   },
   "hero": {
-    "ariaLabel": "Présentation de monopo london",
-    "line1": "Nous sommes une marque",
-    "line2": "de créativité",
-    "line3": "collective",
-    "manifesto1Strong": "Basés à Londres",
-    "manifesto1Span": "Nés à Tokyo",
-    "manifesto2Strong": "Guidés par le design",
-    "manifesto2Span": "agence créative",
-    "manifesto3Strong": "Branding, digital",
-    "manifesto3Span": "et communication",
+    "ariaLabel": "Présentation de RAQAM ZERO",
+    "line1": "Ingénierie",
+    "line2": "logicielle",
+    "line3": "sur mesure",
+    "manifesto1Strong": "Basée en Égypte",
+    "manifesto1Span": "Ingénierie logicielle",
+    "manifesto2Strong": "Web & Desktop",
+    "manifesto2Span": "Applications évolutives",
+    "manifesto3Strong": "iOS & Android",
+    "manifesto3Span": "Applications mobiles",
     "scrollArrowAria": "Défiler vers les projets récents"
   },
   "showcase": {
@@ -56,37 +57,45 @@
     "projects": {
       "yonex-ezone-espresso-brown": {
         "title": "YONEX ‣ CAMPAGNE EZONE ESPRESSO BROWN",
-        "categories": ["Campagne", "Vidéo"]
+        "categories": [
+          "Campagne",
+          "Vidéo"
+        ]
       },
       "onitsuka-tiger-finish-line-cafe": {
         "title": "ONITSUKA TIGER ‣ FINISH LINE CAFE — POP-UP",
-        "categories": ["Spatial"]
+        "categories": [
+          "Spatial"
+        ]
       },
       "nkora-coffee": {
         "title": "NKORA COFFEE ‣ IDENTITÉ DE MARQUE",
-        "categories": ["Design de marque"]
+        "categories": [
+          "Design de marque"
+        ]
       },
       "barbour-wallace-gromit-christmas": {
         "title": "BARBOUR X WALLACE & GROMIT ‣ ACTIVATION DE NOËL",
-        "categories": ["Spatial", "Campagne"]
+        "categories": [
+          "Spatial",
+          "Campagne"
+        ]
       }
     }
   },
   "footer": {
-    "heading": "Nous serions ravis\u00a0d’échanger avec vous.",
-    "description": "N’hésitez pas à nous contacter si vous souhaitez collaborer avec nous ou simplement discuter.",
-    "ourAddress": "Notre adresse",
+    "heading": "Construisons votre prochain produit.",
+    "description": "Un projet web, desktop ou mobile iOS & Android ? Contactez notre équipe d’ingénieurs en Égypte.",
+    "ourAddress": "Localisation",
     "addressLines": [
-      "Unit 16C, Perseverance Works",
-      "38 Kingsland Road",
-      "E2 8DD, Londres",
-      "Royaume-Uni"
+      "Le Caire, Égypte",
+      "Ingénierie locale et internationale"
     ],
-    "vat": "TVA : 319656475",
-    "companyNo": "N° d’entreprise : 11843590",
-    "registered": "Enregistrée en Angleterre et au Pays de Galles",
+    "vat": "",
+    "companyNo": "",
+    "registered": "",
     "followUs": "Suivez-nous",
-    "copyright": "© MONOPO LONDON LTD 2024 Tous droits réservés",
+    "copyright": "© RAQAM ZERO 2026 Tous droits réservés",
     "top": "haut ↑"
   },
   "cookie": {
@@ -96,7 +105,11 @@
     "accept": "Accepter"
   },
   "work": {
-    "introLines": ["Nous choisissons un", "point de départ →", "différent"],
+    "introLines": [
+      "Nous choisissons un",
+      "point de départ →",
+      "différent"
+    ],
     "scrollArrowAria": "Défiler vers tous les projets",
     "allProjectsAria": "Tous les projets",
     "allFilter": "Tous",
@@ -187,8 +200,16 @@
     "error": "Désolé, une erreur s’est produite... veuillez réessayer",
     "success": "Merci pour votre message",
     "titlePrefix": "Nous serions ravis\nde",
-    "swap1": ["parler", "créer", "parler"],
-    "swap2": ["avec", "avec", "avec"],
+    "swap1": [
+      "parler",
+      "créer",
+      "parler"
+    ],
+    "swap2": [
+      "avec",
+      "avec",
+      "avec"
+    ],
     "titleSuffix": "→ vous."
   },
   "policy": {
