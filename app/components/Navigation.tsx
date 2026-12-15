@@ -6,7 +6,6 @@ import { usePathname } from 'next/navigation';
 import { useLocale, useTranslations } from 'next-intl';
 import { useEffect, useState } from 'react';
 import { navigation, projects } from '../lib/projects';
-import GlowingLogo from './GlowingLogo';
 import LanguageSwitcher from './LanguageSwitcher';
 
 const NAV_KEYS: Record<string, string> = {
@@ -97,41 +96,34 @@ export default function Navigation({
         tabIndex={-1}
       />
 
-      {/* LEFT SIDE: Logical UX Utility Pill (Back / Live Studio Time + Language Switcher + Primary CTA) */}
+      {/* LEFT SIDE: Transparent minimal bar matching Hero Foot (Language Switcher + Site Pill Button) */}
       <div className="nubo-dock-left" aria-label={tNav('mainNavAria')}>
-        {backHref ? (
-          <Link href={backHref} className="nubo-left-back">
-            <span className="nubo-left-back-arrow" aria-hidden="true">
+        {backHref && (
+          <Link href={backHref} className="nubo-left-back tertiary-link small">
+            <span className="tertiary-link-icon header-back-arrow" aria-hidden="true">
               {isRtl ? '→' : '←'}
             </span>
-            <span className="nubo-left-back-label">{tNav('backToWork')}</span>
+            <span className="tertiary-link-label">{tNav('backToWork')}</span>
           </Link>
-        ) : (
-          <div
-            className="nubo-studio-status"
-            title={`${cityNames[0]}: ${times[0]} · ${cityNames[1]}: ${times[1]} · ${cityNames[2]}: ${times[2]}`}
-          >
-            <span className="nubo-live-dot" aria-hidden="true" />
-            <span className="nubo-studio-city">{cityCodes[0]}</span>
-            <span className="nubo-studio-time">{times[0]}</span>
-          </div>
         )}
-
-        <span className="nubo-left-divider" aria-hidden="true" />
 
         <div className="nubo-left-lang">
           <LanguageSwitcher />
         </div>
 
-        <Link href={primaryCtaHref} className="nubo-left-cta" onClick={open ? close : undefined}>
+        <Link
+          href={primaryCtaHref}
+          className="pill nubo-site-cta"
+          onClick={open ? close : undefined}
+        >
           <span>{primaryCtaLabel}</span>
-          <span className="nubo-left-cta-arrow" aria-hidden="true">
-            {isRtl ? '↖' : '↗'}
+          <span className="nubo-site-cta-arrow" aria-hidden="true">
+            {isRtl ? '←' : '→'}
           </span>
         </Link>
       </div>
 
-      {/* RIGHT SIDE: Nubo-style Floating Expandable Pill Header with Continuous Glowing Logo */}
+      {/* RIGHT SIDE: Nubo-style Floating Expandable Pill Header with Clean Plain Logo */}
       <div className={`nubo-dock-right${open ? ' is-open' : ''}`}>
         <div
           className={`nubo-shell${open ? ' is-open' : ''}`}
@@ -148,7 +140,15 @@ export default function Navigation({
               aria-label={tNav('homeAria')}
               onClick={open ? close : undefined}
             >
-              <GlowingLogo width={open ? 168 : 134} height={open ? 30 : 24} />
+              <Image
+                src="/images/monopo-logo.svg"
+                width={open ? 168 : 134}
+                height={open ? 30 : 24}
+                alt="monopo london"
+                className="nubo-plain-logo"
+                unoptimized
+                preload
+              />
             </Link>
 
             <button
