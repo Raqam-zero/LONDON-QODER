@@ -17,15 +17,6 @@ const NAV_KEYS: Record<string, string> = {
   '/press': 'press',
 };
 
-const ROUTE_PREVIEWS: Record<string, string> = {
-  '/': '/work/ghost-messaging-app-brand-identity-reveal.jpg',
-  '/work': '/work/tacos-padre-canned-cocktails-reveal.jpg',
-  '/services': '/services/yonex-showcase.jpg',
-  '/team': '/team/studio-01.jpg',
-  '/contact': '/team/london-founders.jpg',
-  '/press': '/images/barbour-wallace-gromit.jpg',
-};
-
 const CLOCK_LOCALES: Record<string, string> = {
   en: 'en-US',
   ar: 'ar-EG',
@@ -33,14 +24,9 @@ const CLOCK_LOCALES: Record<string, string> = {
   ja: 'ja-JP',
 };
 
-const DRAWER_SOCIALS = [
-  { label: 'Instagram', href: 'https://www.instagram.com/monopo.london/' },
-  { label: 'LinkedIn', href: 'https://www.linkedin.com/company/monopo-london/' },
-  { label: 'X', href: 'https://twitter.com/monopolondon' },
-];
-
-function useStudioTimes() {
+function Clocks() {
   const locale = useLocale();
+  const t = useTranslations('nav');
   const [times, setTimes] = useState(['—', '—', '—']);
   useEffect(() => {
     const clockLocale = CLOCK_LOCALES[locale] ?? 'en-US';
@@ -55,12 +41,6 @@ function useStudioTimes() {
     const timer = setInterval(update, 30000);
     return () => clearInterval(timer);
   }, [locale]);
-  return times;
-}
-
-function Clocks() {
-  const t = useTranslations('nav');
-  const times = useStudioTimes();
   const cityLabels = [t('cities.london'), t('cities.tokyo'), t('cities.newYork')];
   return (
     <ul className="clock-list micro">
@@ -76,190 +56,6 @@ function Clocks() {
         </li>
       ))}
     </ul>
-  );
-}
-
-/**
- * Fuzzpro-style full-viewport dark reveal sidebar drawer placed behind `.site-stage`.
- * Hovering numbered links (01-06) dims siblings and crossfades full-bleed route previews.
- */
-export function FuzzSidebarDrawer({
-  open,
-  close,
-}: {
-  open: boolean;
-  close: () => void;
-}) {
-  const pathname = usePathname();
-  const t = useTranslations('nav');
-  const tFooter = useTranslations('footer');
-  const [hoveredHref, setHoveredHref] = useState<string | null>(null);
-  const activePreviewHref = hoveredHref ?? pathname;
-
-  return (
-    <aside
-      id="fuzz-sidebar"
-      className={`fuzz-drawer${open ? ' is-open' : ''}`}
-      role="dialog"
-      aria-label={t('navMenuAria')}
-      aria-modal={open}
-      inert={!open}
-    >
-      <div className="fuzz-drawer-bg" aria-hidden="true">
-        {navigation.map(item => {
-          const src = ROUTE_PREVIEWS[item.href] ?? ROUTE_PREVIEWS['/'];
-          const isShown = activePreviewHref === item.href || (!ROUTE_PREVIEWS[activePreviewHref] && item.href === '/');
-          return (
-            <div key={item.href} className={`fuzz-drawer-bg-layer${isShown ? ' is-active' : ''}`}>
-              <Image src={src} alt="" fill sizes="100vw" className="fuzz-drawer-bg-img" priority={item.href === '/'} />
-            </div>
-          );
-        })}
-        <div className="fuzz-drawer-scrim-base" />
-        <div className="fuzz-drawer-scrim-bottom" />
-        <div className="fuzz-drawer-scrim-side" />
-      </div>
-
-      <div className="fuzz-drawer-inner container">
-        <div className="fuzz-drawer-top">
-          <button type="button" className="fuzz-close-pill micro" onClick={close} aria-label={t('closeMenu')}>
-            <span className="fuzz-close-x" aria-hidden="true">
-              <i />
-              <i />
-            </span>
-            <span>{t('closeMenu')}</span>
-          </button>
-        </div>
-
-        <div className="fuzz-drawer-body">
-          <div className="fuzz-drawer-eyebrow micro">
-            <span className="fuzz-accent-dot" aria-hidden="true" />
-            <span>monopo london</span>
-          </div>
-
-          <nav
-            className={`fuzz-drawer-nav${hoveredHref ? ' has-hover' : ''}`}
-            aria-label={t('mainNavAria')}
-            onMouseLeave={() => setHoveredHref(null)}
-          >
-            <ul>
-              {navigation.map((item, idx) => {
-                const isCurrent = item.href === pathname;
-                const isHovered = hoveredHref === item.href;
-                const num = String(idx + 1).padStart(2, '0');
-                return (
-                  <li key={item.href}>
-                    <Link
-                      href={item.href}
-                      className={`fuzz-drawer-link${isCurrent ? ' is-current' : ''}${isHovered ? ' is-hovered' : ''}`}
-                      aria-current={isCurrent ? 'page' : undefined}
-                      onMouseEnter={() => setHoveredHref(item.href)}
-                      onFocus={() => setHoveredHref(item.href)}
-                      onBlur={() => setHoveredHref(null)}
-                      onClick={close}
-                    >
-                      <span className="fuzz-drawer-num micro">{num}</span>
-                      <span className="fuzz-drawer-label">{t(NAV_KEYS[item.href] ?? 'home')}</span>
-                    </Link>
-                  </li>
-                );
-              })}
-            </ul>
-          </nav>
-        </div>
-
-        <div className="fuzz-drawer-foot">
-          <div className="fuzz-drawer-meta-col">
-            <span className="fuzz-drawer-meta-label micro">{t('contact')}</span>
-            <a className="fuzz-drawer-meta-link" href="mailto:contact@monopo.london">
-              contact@monopo.london
-            </a>
-          </div>
-          <div className="fuzz-drawer-meta-col">
-            <span className="fuzz-drawer-meta-label micro">{tFooter('followUs')}</span>
-            <ul className="fuzz-drawer-socials">
-              {DRAWER_SOCIALS.map(social => (
-                <li key={social.label}>
-                  <a href={social.href} target="_blank" rel="noopener noreferrer">
-                    {social.label}
-                  </a>
-                </li>
-              ))}
-            </ul>
-          </div>
-          <div className="fuzz-drawer-meta-col fuzz-drawer-lang">
-            <span className="fuzz-drawer-meta-label micro">{t('languageSwitcher')}</span>
-            <LanguageSwitcher onSelect={close} />
-          </div>
-        </div>
-      </div>
-    </aside>
-  );
-}
-
-/**
- * Fuzzpro-style hero top bar (centered logo + right Contact pill & languages).
- */
-export function FuzzHeroHeader() {
-  const t = useTranslations('nav');
-
-  return (
-    <header className="site-header is-fuzz-header">
-      <div className="header-content header-content--fuzz container">
-        <div className="fuzz-header-bar">
-          <div className="fuzz-header-spacer" aria-hidden="true" />
-          <div className="fuzz-header-brand">
-            <Link href="/" aria-label={t('homeAria')}>
-              <Image src="/images/monopo-logo.svg" width={158} height={27.81} alt="monopo london" unoptimized preload />
-            </Link>
-          </div>
-          <div className="fuzz-header-right">
-            <LanguageSwitcher />
-            <Link href="/contact" className="fuzz-talk-pill micro">
-              <span>{t('contact')}</span>
-              <span className="fuzz-talk-arrow" aria-hidden="true">↗</span>
-            </Link>
-          </div>
-        </div>
-      </div>
-    </header>
-  );
-}
-
-/**
- * Fixed top-left `= MENU` trigger that stays pinned across all sections and
- * morphs into Fuzzpro's floating 44x44 circular pill once scrolled past the hero.
- */
-export function FuzzMenuTrigger({
-  open,
-  scrolled,
-  toggle,
-}: {
-  open: boolean;
-  scrolled: boolean;
-  toggle: () => void;
-}) {
-  const t = useTranslations('nav');
-
-  return (
-    <button
-      type="button"
-      className={`fuzz-menu-trigger micro${scrolled ? ' is-scrolled' : ''}${open ? ' is-hidden' : ''}`}
-      onClick={toggle}
-      aria-label={open ? t('closeMenu') : t('openMenu')}
-      aria-expanded={open}
-      aria-controls="fuzz-sidebar"
-      tabIndex={open ? -1 : 0}
-    >
-      <span className="fuzz-menu-icon" aria-hidden="true">
-        <i />
-        <i />
-      </span>
-      <span className="fuzz-menu-text">
-        <span>{t('menu')}</span>
-        <span aria-hidden="true">{t('menu')}</span>
-      </span>
-    </button>
   );
 }
 

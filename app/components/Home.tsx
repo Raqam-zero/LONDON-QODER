@@ -2,19 +2,17 @@
 
 import Image from 'next/image';
 import { useTranslations } from 'next-intl';
-import { useCallback, useEffect, useRef, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import Hero from './Hero';
 import ProjectShowcase from './ProjectShowcase';
-import { FuzzHeroHeader, FuzzMenuTrigger, FuzzSidebarDrawer } from './Navigation';
+import Navigation from './Navigation';
 import Footer from './Footer';
 import type { createScene } from '../lib/scene';
 
 export default function Home() {
   const tCookie = useTranslations('cookie');
   const tShowcase = useTranslations('showcase');
-  const tNav = useTranslations('nav');
   const root = useRef<HTMLDivElement>(null);
-  const stageRef = useRef<HTMLDivElement>(null);
   const gradient = useRef<HTMLCanvasElement>(null);
   const canvas = useRef<HTMLCanvasElement>(null);
   const scene = useRef<Awaited<ReturnType<typeof createScene>> | null>(null);
@@ -22,11 +20,9 @@ export default function Home() {
   const [sceneMode, setSceneMode] = useState<'is-canvas' | 'is-touch' | 'is-fallback' | ''>('');
   const [active, setActive] = useState(0);
   const [menuOpen, setMenuOpen] = useState(false);
-  const [drawerAnimating, setDrawerAnimating] = useState(false);
-  const [scrolled, setScrolled] = useState(false);
+  const [menuVisible, setMenuVisible] = useState(false);
   const [cookies, setCookies] = useState(false);
-  const savedScrollY = useRef(0);
-  const closeTimer = useRef<ReturnType<typeof setTimeout> | null>(null);
+  const openedScroll = useRef(0);
 
   useEffect(() => {
     let cancelled = false;
@@ -58,52 +54,21 @@ export default function Home() {
     void initialize();
     return () => {
       cancelled = true;
-      if (closeTimer.current) clearTimeout(closeTimer.current);
       scene.current?.destroy();
       scene.current = null;
     };
   }, []);
 
-  const openMenu = useCallback(() => {
-    if (closeTimer.current) {
-      clearTimeout(closeTimer.current);
-      closeTimer.current = null;
-    }
-    savedScrollY.current = window.scrollY;
-    scene.current?.stop();
-    setDrawerAnimating(true);
-    requestAnimationFrame(() => {
-      if (stageRef.current) stageRef.current.scrollTop = savedScrollY.current;
-      setMenuOpen(true);
-    });
-  }, []);
-
-  const closeMenu = useCallback(() => {
-    setMenuOpen(false);
-    if (closeTimer.current) clearTimeout(closeTimer.current);
-    closeTimer.current = setTimeout(() => {
-      setDrawerAnimating(false);
-      window.scrollTo(0, savedScrollY.current);
-      setScrolled(savedScrollY.current > window.innerHeight * 0.45);
-      scene.current?.start();
-      closeTimer.current = null;
-    }, 660);
-  }, []);
-
-  const toggleMenu = useCallback(() => {
-    if (menuOpen) closeMenu();
-    else openMenu();
-  }, [menuOpen, closeMenu, openMenu]);
-
   useEffect(() => {
     const onScroll = () => {
-      if (drawerAnimating) return;
-      setScrolled(window.scrollY > window.innerHeight * 0.45);
+      const visible = innerWidth < 768 || scrollY > innerHeight / 2;
+      setMenuVisible(visible);
+      if (innerWidth >= 768 && (!visible || Math.abs(scrollY - openedScroll.current) > innerHeight / 2)) setMenuOpen(false);
     };
     const onKey = (event: KeyboardEvent) => {
-      if (event.key === 'Escape' && menuOpen) {
-        closeMenu();
-        root.current?.querySelector<HTMLButtonElement>('.fuzz-menu-trigger')?.focus();
+      if (event.key === 'Escape') {
+        setMenuOpen(false);
+        root.current?.querySelector<HTMLButtonElement>('.menu-button')?.focus();
       }
     };
     queueMicrotask(onScroll);
@@ -115,58 +80,51 @@ export default function Home() {
       window.removeEventListener('resize', onScroll);
       window.removeEventListener('keydown', onKey);
     };
-  }, [drawerAnimating, menuOpen, closeMenu]);
+  }, []);
 
   useEffect(() => {
     if (!menuOpen) return;
-    const closeBtn = root.current?.querySelector<HTMLButtonElement>('.fuzz-close-pill');
-    closeBtn?.focus();
+    const first = root.current?.querySelector<HTMLAnchorElement>('.menu-panel a');
+    first?.focus();
+    const onTab = (event: KeyboardEvent) => {
+      if (event.key !== 'Tab') return;
+      const links = Array.from(root.current!.querySelectorAll<HTMLElement>('.menu-panel a,.menu-button'));
+      const index = links.indexOf(document.activeElement as HTMLElement);
+      if ((event.shiftKey && index <= 0) || (!event.shiftKey && index === links.length - 1)) {
+        event.preventDefault();
+        links[event.shiftKey ? links.length - 1 : 0].focus();
+      }
+    };
+    window.addEventListener('keydown', onTab);
+    return () => window.removeEventListener('keydown', onTab);
   }, [menuOpen]);
 
+  const toggleMenu = () => {
+    openedScroll.current = scrollY;
+    setMenuOpen(value => !value);
+  };
+  const closeMenu = () => {
+    setMenuOpen(false);
+    root.current?.querySelector<HTMLButtonElement>('.menu-button')?.focus();
+  };
   const acceptCookies = () => {
     localStorage.setItem('monopo-cookie-accepted', 'yes');
     setCookies(false);
   };
 
-  const siteClasses = [
-    'site',
-    ready ? 'is-ready' : '',
-    sceneMode,
-    drawerAnimating ? 'is-drawer-active' : '',
-    menuOpen ? 'is-sidebar-open' : '',
-  ]
-    .filter(Boolean)
-    .join(' ');
+  const siteClasses = ['site', ready ? 'is-ready' : '', sceneMode].filter(Boolean).join(' ');
 
   return (
     <div className={siteClasses} ref={root}>
-      {/* Full-viewport dark Fuzzpro sidebar revealed behind the tilted page stage */}
-      <FuzzSidebarDrawer open={menuOpen} close={closeMenu} />
-
-      {/* Viewport-fixed `= MENU` trigger that morphs into a floating 44x44 circle on scroll */}
-      <FuzzMenuTrigger open={menuOpen} scrolled={scrolled} toggle={toggleMenu} />
-
-      {/* Main page stage that smoothly tilts & shifts right when sidebar opens */}
-      <div className="site-stage" ref={stageRef}>
-        <canvas className="gradient-canvas" ref={gradient} aria-hidden="true" />
-        <canvas className="scene-canvas" ref={canvas} aria-hidden="true" />
-        <FuzzHeroHeader />
-        <main>
-          <Hero onScroll={() => scene.current?.scrollTo(scene.current.height(), 0.6)} />
-          <ProjectShowcase active={active} />
-        </main>
-        <Footer onTop={() => scene.current?.scrollTo(0, 1.2)} />
-        {menuOpen && (
-          <button
-            type="button"
-            className="site-stage-shield"
-            aria-label={tNav('closeNavigation')}
-            onClick={closeMenu}
-          />
-        )}
-      </div>
-
-      <div className={`cookie-banner${cookies && !menuOpen ? ' is-active' : ''}`} role="region" aria-label={tCookie('ariaLabel')} inert={!cookies || menuOpen}>
+      <canvas className="gradient-canvas" ref={gradient} aria-hidden="true" />
+      <canvas className="scene-canvas" ref={canvas} aria-hidden="true" />
+      <Navigation open={menuOpen} visible={menuVisible} toggle={toggleMenu} close={closeMenu} />
+      <main>
+        <Hero onScroll={() => scene.current?.scrollTo(scene.current.height(), 0.6)} />
+        <ProjectShowcase active={active} />
+      </main>
+      <Footer onTop={() => scene.current?.scrollTo(0, 1.2)} />
+      <div className={`cookie-banner${cookies ? ' is-active' : ''}`} role="region" aria-label={tCookie('ariaLabel')} inert={!cookies}>
         <div className="cookie-inner text">
           <p>
             {tCookie('text')}
