@@ -190,7 +190,8 @@ html[dir="rtl"] .project-related .pill span:first-child{display:inline-block;tra
 @media(max-width:767px){html[dir="rtl"] .menu-button{left:3.9vw;right:auto;margin-right:0;margin-left:calc(-1 * min(3.9vw,16px))}html[dir="rtl"] .menu-panel{transform:translateX(-100%)}html[dir="rtl"] .is-open .menu-panel{transform:translateX(0)}html[dir="rtl"] .menu-panel .header-clocks{margin-right:0}html[dir="rtl"] .menu-panel .header-clocks-group{align-items:flex-start}html[dir="rtl"] .menu-panel .header-nav>ul{margin-right:0}html[dir="rtl"] .footer-heading,html[dir="rtl"] .footer-contact,html[dir="rtl"] .footer-details,html[dir="rtl"] .footer-column,html[dir="rtl"] .footer-column+.footer-column,html[dir="rtl"] .footer-bottom-inner,html[dir="rtl"] .project-image-column,html[dir="rtl"] .project-mobile-image{margin-right:0}html[dir="rtl"] .cookie-banner{left:0;right:0}}
 
 /* ==========================================================================
-   Nubo-Inspired Floating Header (Right Expandable Pill + Left UX Utility Pill)
+   Nubo-Inspired Floating Header (Left Expandable Pill + Right Transparent Bar)
+   Exact proportions, shadows, padding, and slot-roll hover extracted from Nubo
    ========================================================================== */
 .site-header.nubo-header {
   position: fixed;
@@ -203,31 +204,12 @@ html[dir="rtl"] .project-related .pill span:first-child{display:inline-block;tra
   color: #fff;
 }
 
-.site-header.nubo-header .nubo-backdrop.menu-backdrop {
-  position: fixed;
-  inset: 0;
-  z-index: 38;
-  background: rgba(0, 0, 0, 0.48);
-  backdrop-filter: blur(5px);
-  -webkit-backdrop-filter: blur(5px);
-  opacity: 0;
-  visibility: hidden;
-  pointer-events: none;
-  transition: opacity 0.45s var(--ease), visibility 0.45s var(--ease);
-}
-
-.site-header.nubo-header.is-open .nubo-backdrop.menu-backdrop {
-  opacity: 1;
-  visibility: visible;
-  pointer-events: auto;
-}
-
-/* --- Left Minimal Bar (No background, matches Hero Foot: Language Switcher + Site Pill Button) --- */
-.nubo-dock-left {
+/* --- RIGHT SIDE: Transparent Minimal Bar (No background, Language Switcher + Site Pill Button) --- */
+.nubo-dock-actions {
   position: fixed;
   top: 28px;
-  left: var(--gutter);
-  right: auto;
+  right: var(--gutter);
+  left: auto;
   z-index: 39;
   height: 52px;
   display: inline-flex;
@@ -241,29 +223,29 @@ html[dir="rtl"] .project-related .pill span:first-child{display:inline-block;tra
   pointer-events: auto;
 }
 
-.contact-page .nubo-dock-left {
+.contact-page .nubo-dock-actions {
   color: #000;
 }
 
-.contact-page .nubo-dock-left .pill {
+.contact-page .nubo-dock-actions .pill {
   color: #000;
   border-color: #000;
 }
 
-.contact-page .nubo-dock-left .pill:before {
+.contact-page .nubo-dock-actions .pill:before {
   background: #000;
 }
 
 @media (hover: hover) and (pointer: fine) {
-  .contact-page .nubo-dock-left .pill:hover {
+  .contact-page .nubo-dock-actions .pill:hover {
     color: #fff;
   }
 }
 
 .nubo-live-dot {
-  width: 5px;
-  height: 5px;
-  border-radius: 50%;
+  width: 4px;
+  height: 4px;
+  border-radius: 6px;
   background: #fffdbd;
   box-shadow: 0 0 8px rgba(255, 253, 189, 0.85);
   flex-shrink: 0;
@@ -272,7 +254,7 @@ html[dir="rtl"] .project-related .pill span:first-child{display:inline-block;tra
 
 @keyframes nuboPulseDot {
   0%, 100% { opacity: 1; transform: scale(1); }
-  50% { opacity: 0.45; transform: scale(0.85); }
+  50% { opacity: 0.4; transform: scale(0.85); }
 }
 
 .nubo-left-back {
@@ -315,71 +297,50 @@ html[dir="rtl"] .nubo-site-cta {
   padding: 11px 20px 10px 16px;
 }
 
-/* --- Right Nubo Floating Expandable Pill (Always Right in LTR & RTL) --- */
-.nubo-dock-right {
+/* --- LEFT SIDE: Nubo Floating Expandable Pill (Always Left in LTR & RTL) --- */
+.nubo-dock-pill {
   position: fixed;
   top: 28px;
-  right: var(--gutter);
-  left: auto;
+  left: var(--gutter);
+  right: auto;
   z-index: 41;
   pointer-events: auto;
 }
 
 .nubo-shell {
+  position: relative;
   width: 224px;
-  max-height: 52px;
+  height: 52px;
   border-radius: 24px;
   background: #000;
   color: #fff;
-  border: 1px solid rgba(255, 255, 255, 0.11);
-  overflow: hidden;
+  overflow: clip;
+  will-change: width, height;
+  border: 1px solid rgba(255, 255, 255, 0.08);
   box-shadow:
-    0 6px 13px rgba(0, 0, 0, 0.28),
-    0 12px 28px rgba(0, 0, 0, 0.34),
-    0 -14px 10px rgba(0, 0, 0, 0.06);
-  transition:
-    width 0.56s cubic-bezier(0.22, 1, 0.36, 1),
-    max-height 0.58s cubic-bezier(0.22, 1, 0.36, 1),
-    border-color 0.35s var(--ease),
-    box-shadow 0.45s var(--ease);
+    rgba(0, 0, 0, 0.25) 0px 6px 13px 0px,
+    rgba(0, 0, 0, 0.21) 0px 8px 24px 0px,
+    rgba(0, 0, 0, 0.04) 0px -14px 10px 0px;
 }
 
-.nubo-shell:hover {
-  border-color: rgba(255, 255, 255, 0.22);
-}
-
-.nubo-shell.is-open {
-  width: min(680px, calc(100vw - 2 * var(--gutter)));
-  max-height: calc(100svh - 56px);
-  overflow-y: auto;
-  border-color: rgba(255, 255, 255, 0.16);
-  box-shadow:
-    0 18px 44px rgba(0, 0, 0, 0.52),
-    0 8px 20px rgba(0, 0, 0, 0.38);
-}
-
-.nubo-topbar {
-  height: 50px;
-  padding: 0 22px;
+/* Absolute-positioned Logo (interpolated synchronously with GSAP shell spring) */
+.nubo-logo-wrap {
+  position: absolute;
+  top: 14px;
+  left: 24px;
+  z-index: 6;
   display: flex;
   align-items: center;
-  justify-content: space-between;
-  gap: 16px;
-  transition: height 0.45s cubic-bezier(0.22, 1, 0.36, 1), padding 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+  width: min-content;
+  height: min-content;
 }
 
-.nubo-shell.is-open .nubo-topbar {
-  height: 76px;
-  padding: 0 28px;
-}
-
-/* --- Clean Plain Logo (No Glow / Shader / Shadow Effects) --- */
 .nubo-logo-link {
   display: inline-flex;
   align-items: center;
   flex-shrink: 0;
   opacity: 1;
-  transition: opacity 0.25s var(--ease);
+  transition: opacity 0.2s ease-in-out;
 }
 
 .nubo-logo-link:hover {
@@ -394,14 +355,21 @@ html[dir="rtl"] .nubo-site-cta {
   filter: none !important;
   background: transparent;
   user-select: none;
-  transition: height 0.45s cubic-bezier(0.22, 1, 0.36, 1);
 }
 
-.nubo-shell.is-open .nubo-plain-logo {
-  height: 30px;
+/* Absolute-positioned 3-line Toggle (interpolated synchronously with GSAP shell spring) */
+.nubo-toggle-wrap {
+  position: absolute;
+  top: 14px;
+  right: 24px;
+  width: 24px;
+  height: 24px;
+  z-index: 6;
+  display: flex;
+  align-items: center;
+  justify-content: center;
 }
 
-/* --- Nubo 3-Line Asymmetric Menu Toggle (Overrides Legacy .menu-button & .work-header-toggle) --- */
 .site-header.nubo-header .nubo-toggle.menu-button.work-header-toggle {
   position: relative;
   top: auto;
@@ -440,13 +408,14 @@ html[dir="rtl"] .nubo-site-cta {
   height: 2px;
   border-radius: 2px;
   background: #fff;
+  will-change: transform, width;
   transition:
-    width 0.32s cubic-bezier(0.22, 1, 0.36, 1),
-    left 0.32s cubic-bezier(0.22, 1, 0.36, 1),
-    top 0.38s cubic-bezier(0.22, 1, 0.36, 1),
-    bottom 0.38s cubic-bezier(0.22, 1, 0.36, 1),
-    transform 0.38s cubic-bezier(0.22, 1, 0.36, 1),
-    opacity 0.22s ease;
+    width 0.34s cubic-bezier(0.22, 1, 0.36, 1),
+    left 0.34s cubic-bezier(0.22, 1, 0.36, 1),
+    top 0.44s cubic-bezier(0.22, 1, 0.36, 1),
+    bottom 0.44s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 0.48s cubic-bezier(0.22, 1.08, 0.36, 1),
+    opacity 0.24s ease;
 }
 
 .nubo-line-1 {
@@ -455,7 +424,7 @@ html[dir="rtl"] .nubo-site-cta {
 }
 
 .nubo-line-2 {
-  top: 11px;
+  top: calc(50% - 1px);
   width: 9px;
 }
 
@@ -464,78 +433,94 @@ html[dir="rtl"] .nubo-site-cta {
   width: 24px;
 }
 
+/* Exact Nubo hover & pressed micro-interactions */
 .nubo-toggle:hover .nubo-line-2 {
   width: 24px;
 }
 
+.nubo-toggle:not(.is-open):active .nubo-line-1,
+.nubo-toggle:not(.is-open):active .nubo-line-3 {
+  left: calc(50% - 5px);
+  width: 10px;
+}
+
+.nubo-toggle:not(.is-open):active .nubo-line-2 {
+  width: 24px;
+}
+
+/* Exact Nubo open X morph */
 .nubo-toggle.is-open .nubo-line-1 {
-  top: 11px;
+  top: calc(50% - 1px);
   left: 2px;
   width: 20px;
   transform: rotate(45deg);
 }
 
 .nubo-toggle.is-open .nubo-line-2 {
+  top: calc(50% - 1px);
+  left: calc(50% - 1px);
+  width: 2px;
   opacity: 0;
-  width: 0;
 }
 
 .nubo-toggle.is-open .nubo-line-3 {
-  bottom: 11px;
+  bottom: auto;
+  top: calc(50% - 1px);
   left: 2px;
   width: 20px;
   transform: rotate(-45deg);
 }
 
-/* --- Expanded Nubo Menu Content (Overrides Legacy .menu-panel & .header-inner) --- */
+/* --- Nubo Open Menu Content (Exact 90px 32px 32px padding & absolute-proportioned layout) --- */
 .site-header.nubo-header .nubo-expanded.menu-panel.header-inner {
-  position: relative;
-  top: auto;
-  left: auto;
+  position: absolute;
+  inset: 0;
   width: 100%;
-  height: auto;
-  display: block;
-  padding: 6px 28px 26px;
-  opacity: 0;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 90px 32px 32px;
+  z-index: 5;
+  transform: none;
   visibility: hidden;
-  transform: translateY(-6px);
-  transition: opacity 0.32s var(--ease), transform 0.42s cubic-bezier(0.22, 1, 0.36, 1), visibility 0.32s var(--ease);
+  opacity: 0;
+  will-change: transform, opacity;
 }
 
-.site-header.nubo-header.is-open .nubo-expanded.menu-panel.header-inner {
-  opacity: 1;
-  visibility: visible;
-  transform: translateY(0);
-  transition-delay: 0.08s;
-}
-
-.nubo-expanded-grid {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) 290px;
+.nubo-expanded-body {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
   gap: 28px;
-  align-items: start;
-  padding: 12px 0 24px;
+  width: 100%;
+}
+
+.nubo-nav-col {
+  padding-top: 24px;
+  flex: 1 1 auto;
+  min-width: 0;
 }
 
 .nubo-nav-list {
   display: flex;
   flex-direction: column;
-  gap: 12px;
+  gap: 14px;
 }
 
-/* Nubo Slot-Roll Link Animation */
+/* Exact Nubo `.fp-rollbtn` per-character vertical slot-roll hover */
 .nubo-roll-link {
   display: inline-flex;
   align-items: center;
   gap: 10px;
-  font-size: 18px;
+  font-size: 16px;
   font-weight: 400;
-  line-height: 1.25;
-  letter-spacing: 0.04em;
+  line-height: 1.2;
+  letter-spacing: -0.01em;
   text-transform: uppercase;
-  color: rgba(255, 255, 255, 0.72);
-  padding: 2px 0;
-  transition: color 0.3s var(--ease);
+  color: rgba(255, 255, 255, 0.86);
+  padding: 1px 0;
+  transition: color 0.25s var(--ease);
 }
 
 .nubo-roll-link.is-current,
@@ -546,7 +531,37 @@ html[dir="rtl"] .nubo-site-cta {
 html[dir="rtl"] .nubo-roll-link {
   letter-spacing: 0;
   text-transform: none;
-  font-size: 19px;
+  font-size: 18px;
+}
+
+.nubo-roll-chars {
+  display: inline-flex;
+  align-items: baseline;
+}
+
+.nubo-roll-char-mask {
+  display: inline-block;
+  overflow: hidden;
+  height: 1.2em;
+  line-height: 1.2em;
+}
+
+.nubo-roll-char-track {
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.36s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.nubo-roll-char {
+  display: block;
+  height: 1.2em;
+  line-height: 1.2em;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .nubo-roll-link:hover .nubo-roll-char-track {
+    transform: translateY(-50%);
+  }
 }
 
 .nubo-roll-mask {
@@ -558,17 +573,13 @@ html[dir="rtl"] .nubo-roll-link {
 .nubo-roll-track {
   display: flex;
   flex-direction: column;
-  transition: transform 0.42s cubic-bezier(0.22, 1, 0.36, 1);
+  transition: transform 0.38s cubic-bezier(0.22, 1, 0.36, 1);
 }
 
 .nubo-roll-text {
   display: block;
   height: 1.28em;
   line-height: 1.28em;
-}
-
-.nubo-roll-text:last-child {
-  color: #fff;
 }
 
 @media (hover: hover) and (pointer: fine) {
@@ -578,24 +589,27 @@ html[dir="rtl"] .nubo-roll-link {
 }
 
 .nubo-current-dot {
-  width: 5px;
-  height: 5px;
-  border-radius: 50%;
+  width: 4px;
+  height: 4px;
+  border-radius: 6px;
   background: #fffdbd;
   box-shadow: 0 0 8px rgba(255, 253, 189, 0.75);
   flex-shrink: 0;
 }
 
-/* Featured Work Preview Card (Right Column in Expanded Nubo Card) */
+/* Exact Nubo 320x190 Featured Media Card */
 .nubo-featured-card {
   position: relative;
   display: block;
+  width: 320px;
+  height: 190px;
+  margin-top: 24px;
+  flex-shrink: 0;
   border-radius: 16px;
   overflow: hidden;
   background: #111318;
-  border: 1px solid rgba(255, 255, 255, 0.09);
-  aspect-ratio: 16 / 10.5;
-  transition: border-color 0.35s var(--ease), transform 0.4s var(--ease);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  transition: border-color 0.35s var(--ease);
 }
 
 .nubo-featured-card:hover {
@@ -619,7 +633,7 @@ html[dir="rtl"] .nubo-roll-link {
 .nubo-featured-scrim {
   position: absolute;
   inset: 0;
-  background: linear-gradient(180deg, rgba(0, 0, 0, 0.12) 0%, rgba(0, 0, 0, 0.84) 100%);
+  background: linear-gradient(180deg, rgba(0, 0, 0, 0.1) 0%, rgba(0, 0, 0, 0.82) 100%);
 }
 
 .nubo-featured-meta {
@@ -667,10 +681,11 @@ html[dir="rtl"] .nubo-roll-link {
   color: #fff;
 }
 
-/* Expanded Card Footer Row */
+/* Exact Nubo Expanded Card Footer Row (#222 top divider, #c6c6c6 tagline, #fffdbd dot) */
 .nubo-expanded-footer {
-  padding-top: 18px;
-  border-top: 1px solid rgba(255, 255, 255, 0.12);
+  width: 100%;
+  padding-top: 23px;
+  border-top: 1px solid #222;
   display: flex;
   flex-wrap: wrap;
   align-items: center;
@@ -683,12 +698,19 @@ html[dir="rtl"] .nubo-roll-link {
   align-items: center;
   gap: 6px;
   font-size: 12px;
-  color: rgba(255, 255, 255, 0.62);
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  color: #c6c6c6;
 }
 
 .nubo-tagline strong {
   font-weight: 600;
-  color: rgba(255, 255, 255, 0.9);
+  color: #f7f6f3;
+}
+
+html[dir="rtl"] .nubo-tagline {
+  text-transform: none;
+  letter-spacing: 0;
 }
 
 .nubo-tagline-sep {
@@ -705,27 +727,27 @@ html[dir="rtl"] .nubo-roll-link {
 .nubo-clocks-inline {
   display: inline-flex;
   align-items: center;
-  gap: 12px;
+  gap: 14px;
 }
 
 .nubo-clock-chip {
   display: inline-flex;
   align-items: center;
-  gap: 5px;
-  font-size: 11px;
-  color: rgba(255, 255, 255, 0.58);
+  gap: 6px;
+  font-size: 12px;
+  color: #c6c6c6;
   transition: color 0.25s var(--ease);
   font-variant-numeric: tabular-nums;
 }
 
 .nubo-clock-chip:hover,
 .nubo-clock-chip.is-current {
-  color: #fff;
+  color: #f7f6f3;
 }
 
 .nubo-clock-code {
   font-weight: 700;
-  letter-spacing: 0.05em;
+  letter-spacing: 0.04em;
 }
 
 .nubo-mobile-lang {
@@ -740,18 +762,18 @@ html[dir="rtl"] .nubo-roll-link {
 
 /* --- Responsive Adjustments --- */
 @media (max-width: 1024px) {
-  .nubo-dock-left {
+  .nubo-dock-actions {
     gap: 16px;
   }
 }
 
 @media (max-width: 767px) {
-  .nubo-dock-left,
-  .nubo-dock-right {
-    top: 18px;
+  .nubo-dock-pill,
+  .nubo-dock-actions {
+    top: 20px;
   }
 
-  .nubo-dock-left {
+  .nubo-dock-actions {
     height: 48px;
     gap: 10px;
   }
@@ -773,50 +795,36 @@ html[dir="rtl"] .nubo-roll-link {
     padding: 9px 15px 8px 13px;
   }
 
-  .nubo-shell {
-    width: 186px;
-    max-height: 48px;
-  }
-
-  .nubo-plain-logo {
-    height: 20px;
-  }
-
-  .nubo-topbar {
-    height: 46px;
-    padding: 0 16px;
-    gap: 10px;
-  }
-
-  .nubo-shell.is-open {
-    width: calc(100vw - 2 * var(--gutter));
-    max-height: calc(100svh - 36px);
-  }
-
-  .nubo-shell.is-open .nubo-topbar {
-    height: 64px;
-    padding: 0 20px;
-  }
-
   .site-header.nubo-header .nubo-expanded.menu-panel.header-inner {
-    padding: 4px 20px 22px;
+    padding: 74px 24px 24px;
+    overflow-y: auto;
   }
 
-  .nubo-expanded-grid {
-    grid-template-columns: 1fr;
+  .nubo-expanded-body {
+    flex-direction: column;
     gap: 20px;
-    padding: 8px 0 18px;
+  }
+
+  .nubo-nav-col {
+    padding-top: 8px;
+    width: 100%;
   }
 
   .nubo-featured-card {
-    aspect-ratio: 16 / 9;
+    width: 100%;
+    height: 168px;
+    margin-top: 0;
+  }
+
+  .nubo-expanded-footer {
+    padding-top: 16px;
   }
 
   .nubo-mobile-lang {
     display: block;
     width: 100%;
-    padding-top: 8px;
-    border-top: 1px solid rgba(255, 255, 255, 0.08);
+    padding-top: 10px;
+    border-top: 1px solid #222;
   }
 
   .nubo-clocks-inline {
