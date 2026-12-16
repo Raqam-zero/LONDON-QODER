@@ -190,12 +190,12 @@ html[dir="rtl"] .project-related .pill span:first-child{display:inline-block;tra
 @media(max-width:767px){html[dir="rtl"] .menu-button{left:3.9vw;right:auto;margin-right:0;margin-left:calc(-1 * min(3.9vw,16px))}html[dir="rtl"] .menu-panel{transform:translateX(-100%)}html[dir="rtl"] .is-open .menu-panel{transform:translateX(0)}html[dir="rtl"] .menu-panel .header-clocks{margin-right:0}html[dir="rtl"] .menu-panel .header-clocks-group{align-items:flex-start}html[dir="rtl"] .menu-panel .header-nav>ul{margin-right:0}html[dir="rtl"] .footer-heading,html[dir="rtl"] .footer-contact,html[dir="rtl"] .footer-details,html[dir="rtl"] .footer-column,html[dir="rtl"] .footer-column+.footer-column,html[dir="rtl"] .footer-bottom-inner,html[dir="rtl"] .project-image-column,html[dir="rtl"] .project-mobile-image{margin-right:0}html[dir="rtl"] .cookie-banner{left:0;right:0}}
 
 /* ==========================================================================
-   Structa Floating Capsule Header (Exact HTML/CSS/Motion from structaaa.framer.website)
-   Purely floating over content — zero full-width bar or background behind it
+   Structa Dynamic Nav Floating Capsule Header
+   Exact layout, proportions, tokens, and 4-phase states from structaaa.framer.website
    ========================================================================== */
 .site-header.structa-header {
   position: fixed;
-  top: 28px;
+  top: 30px;
   left: 50%;
   right: auto;
   width: auto;
@@ -219,7 +219,7 @@ html[dir="rtl"] .project-related .pill span:first-child{display:inline-block;tra
 
 .site-header.structa-header.is-hidden-footer {
   opacity: 0;
-  transform: translateX(-50%) translateY(-96px);
+  transform: translateX(-50%) translateY(-100px);
   pointer-events: none;
 }
 
@@ -227,78 +227,124 @@ html[dir="rtl"] .project-related .pill span:first-child{display:inline-block;tra
   pointer-events: none;
 }
 
+/* Exact Structa Pill Container (.framer-7ewod0) */
 .structa-pill {
   position: relative;
-  width: 138px;
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  align-items: center;
+  justify-content: center;
+  width: min-content;
   height: 45px;
   padding: 0 8px 0 10px;
+  gap: 60px;
   border-radius: 29px;
   background-color: #000;
   color: #fff;
-  display: flex;
-  flex-direction: row;
-  align-items: center;
-  justify-content: space-between;
-  overflow: hidden;
   cursor: pointer;
   pointer-events: auto;
-  will-change: width, height, transform;
+  overflow: visible;
+  direction: ltr;
+  will-change: transform;
   border: 1px solid rgba(255, 255, 255, 0.08);
-  box-shadow:
-    rgba(0, 0, 0, 0.38) 0px 0.301094px 1.50547px -1.33333px,
-    rgba(0, 0, 0, 0.33) 0px 1.14427px 5.72133px -2.66667px,
-    rgba(0, 0, 0, 0.1) 0px 5px 25px -4px;
 }
 
-.structa-pill.is-open {
+/* Exact Structa Transition-Open & Transition-Close 95px Pinch State (.framer-v-bk0aom / .framer-v-7crho0) */
+.structa-pill.structa-phase-transition-open,
+.structa-pill.structa-phase-transition-close {
+  width: 95px;
+  height: 45px;
+  gap: 20px;
+  padding: 0;
   cursor: default;
 }
 
-/* Closed State Slots (Full-Size 30x30 Logo Left, 6-Dot Icon Right) */
+/* Exact Structa Desktop Open State (.framer-v-njmmhj) */
+.structa-pill.structa-phase-open {
+  width: min-content;
+  height: 45px;
+  gap: 0;
+  padding: 0;
+  cursor: default;
+}
+
+/* Exact Structa Mobile Open Drawer State (.framer-v-19p688z) */
+.structa-pill.is-mobile.structa-phase-open {
+  width: min-content;
+  height: min-content;
+  gap: 0;
+  padding: 12px 0 16px;
+  cursor: default;
+}
+
+/* Exact Structa 30x30 Logo & Icon Slots (.framer-1jiz3qy & .framer-klx1fq) */
 .structa-slot {
-  position: absolute;
-  top: 50%;
+  position: relative;
+  flex: none;
   width: 30px;
   height: 30px;
-  transform: translateY(-50%);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  z-index: 2;
-  will-change: transform, opacity, filter;
+  overflow: visible;
+  will-change: transform;
 }
 
 .structa-logo-slot {
-  left: 10px;
+  order: 0;
 }
 
 .structa-icon-slot {
-  right: 8px;
+  order: 2;
+}
+
+.structa-logo-inner {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 28px;
+  height: 28px;
+  transform: translate(-50%, -50%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: visible;
 }
 
 .structa-logo-link {
-  display: inline-flex;
+  display: flex;
   align-items: center;
   justify-content: center;
-  width: 30px;
-  height: 30px;
+  width: 100%;
+  height: 100%;
   transition: opacity 0.2s var(--ease);
 }
 
 .structa-logo-link:hover {
-  opacity: 0.82;
+  opacity: 0.85;
 }
 
 .structa-mark-img {
   display: block;
-  width: 30px;
-  height: 30px;
+  width: 100%;
+  height: 100%;
   object-fit: contain;
   filter: none !important;
   user-select: none;
 }
 
-/* Override Legacy .menu-button & .work-header-toggle on the 6-dot toggle */
+/* Exact Structa 30x30 Icon Holder (.framer-v5v3ae) & Dots Six SVG (.framer-sqrd7k) */
+.structa-icon-inner {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 30px;
+  height: 30px;
+  transform: translate(-50%, -50%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: visible;
+}
+
 .site-header.structa-header .structa-toggle.menu-button.work-header-toggle {
   position: relative;
   top: auto;
@@ -326,44 +372,55 @@ html[dir="rtl"] .project-related .pill span:first-child{display:inline-block;tra
 
 .structa-dots-svg {
   display: block;
-  width: 24px;
-  height: 24px;
-  transition: transform 0.3s var(--ease);
+  width: 30px;
+  height: 30px;
 }
 
-.structa-pill:not(.is-open):hover .structa-dots-svg {
-  transform: scale(1.08);
-}
-
-/* Open State Menu Items (Overrides Legacy .menu-panel & .header-inner) */
+/* Exact Structa Menu Items Container (.framer-1ujj7v5) — overrides legacy .menu-panel & .header-inner */
 .site-header.structa-header .structa-items.menu-panel.header-inner {
   position: absolute;
-  inset: 0;
-  width: 100%;
-  height: 100%;
+  top: 50%;
+  left: 50%;
+  width: 0;
+  height: 0;
+  padding: 0;
+  margin: 0;
   display: flex;
   flex-direction: row;
   align-items: center;
   justify-content: center;
-  padding: 0 36px;
-  transform: none;
-  z-index: 3;
+  transform: translate(-50%, -50%);
+  z-index: 1;
   visibility: hidden;
-  opacity: 0;
   pointer-events: none;
-  will-change: opacity, filter;
+  overflow: hidden;
 }
 
-.site-header.structa-header.is-open .structa-items.menu-panel.header-inner {
+.site-header.structa-header .structa-items.menu-panel.header-inner.is-active {
+  position: relative;
+  top: unset;
+  left: unset;
+  order: 1;
+  width: min-content;
+  height: min-content;
+  transform: none;
+  visibility: visible;
   pointer-events: auto;
+  overflow: visible;
+  gap: 24px;
+}
+
+.structa-pill.is-mobile .structa-items.menu-panel.header-inner.is-active {
+  flex-direction: column;
+  gap: 24px;
 }
 
 .structa-mobile-close {
-  display: none;
+  display: inline-flex;
   align-items: center;
   justify-content: center;
-  width: 28px;
-  height: 28px;
+  width: 24px;
+  height: 24px;
   color: #fff;
   cursor: pointer;
   flex-shrink: 0;
@@ -371,7 +428,7 @@ html[dir="rtl"] .project-related .pill span:first-child{display:inline-block;tra
 }
 
 .structa-mobile-close:hover {
-  opacity: 0.72;
+  opacity: 0.65;
 }
 
 .structa-nav {
@@ -382,6 +439,21 @@ html[dir="rtl"] .project-related .pill span:first-child{display:inline-block;tra
   gap: 30px;
 }
 
+html[dir="rtl"] .structa-nav {
+  direction: rtl;
+}
+
+.structa-pill.is-mobile .structa-nav {
+  flex-direction: column;
+  gap: 24px;
+}
+
+.structa-link-wrap {
+  flex: none;
+  white-space: pre;
+  will-change: transform, opacity, filter;
+}
+
 .structa-link {
   display: inline-block;
   font-size: 16px;
@@ -390,7 +462,7 @@ html[dir="rtl"] .project-related .pill span:first-child{display:inline-block;tra
   letter-spacing: 0;
   white-space: nowrap;
   color: #fff7ec;
-  transition: color 0.25s var(--ease), opacity 0.25s var(--ease);
+  transition: color 0.25s var(--ease);
 }
 
 .structa-link:hover,
@@ -398,26 +470,17 @@ html[dir="rtl"] .project-related .pill span:first-child{display:inline-block;tra
   color: #f45f02;
 }
 
-/* Mobile Vertical Pill Drawer (Exact Structa <= 809px behavior) */
-@media (max-width: 809px) {
+@media (max-width: 809.98px) {
   .site-header.structa-header {
-    top: 22px;
+    top: 24px;
   }
 
-  .site-header.structa-header .structa-items.menu-panel.header-inner {
-    flex-direction: column;
-    justify-content: flex-start;
-    gap: 24px;
-    padding: 14px 20px 22px;
+  .structa-pill.structa-phase-closed {
+    cursor: default;
   }
 
-  .structa-mobile-close {
-    display: inline-flex;
-  }
-
-  .structa-nav {
-    flex-direction: column;
-    gap: 22px;
+  .structa-pill.structa-phase-closed .structa-icon-slot {
+    cursor: pointer;
   }
 }
 

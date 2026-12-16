@@ -1,11 +1,11 @@
 'use client';
 
-import gsap from 'gsap';
+import { motion, useReducedMotion } from 'motion/react';
 import Image from 'next/image';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { useLocale, useTranslations } from 'next-intl';
-import { useEffect, useLayoutEffect, useRef, useState } from 'react';
+import { useCallback, useEffect, useRef, useState } from 'react';
 import { navigation } from '../lib/projects';
 
 const NAV_KEYS: Record<string, string> = {
@@ -17,52 +17,109 @@ const NAV_KEYS: Record<string, string> = {
   '/press': 'press',
 };
 
-/** Exact Structa 6-dot (3x2) grid icon */
-function SixDotsIcon() {
+type NavPhase = 'closed' | 'transition-open' | 'open' | 'transition-close';
+
+/** Exact Framer Motion springs extracted from structaaa.framer.website Dynamic Nav (`Qy`) */
+const SPRING_CLOSED = { type: 'spring' as const, stiffness: 200, damping: 20, mass: 1, delay: 0 }; // Ay
+const SPRING_MORPH = { type: 'spring' as const, stiffness: 300, damping: 25, mass: 1, delay: 0 }; // jy
+const SPRING_APPEAR = { type: 'spring' as const, stiffness: 150, damping: 15, mass: 1, delay: 0.2 }; // Ny
+const SPRING_SLOT_IN = { type: 'spring' as const, stiffness: 200, damping: 20, mass: 1, delay: 0.1 }; // Iy
+const SPRING_SLOT_OUT = { type: 'spring' as const, stiffness: 150, damping: 20, mass: 1, delay: 0 }; // Ly
+const SPRING_LINK = { type: 'spring' as const, stiffness: 200, damping: 20, mass: 1 }; // Hy
+const SPRING_HOVER = { type: 'spring' as const, duration: 0.4, bounce: 0.2 }; // By
+
+const SHADOW_REST =
+  '0px 0.301094px 1.50547px -1.33333px rgba(0, 0, 0, 0.38), 0px 1.14427px 5.72133px -2.66667px rgba(0, 0, 0, 0.33), 0px 5px 25px -4px rgba(0, 0, 0, 0.1)';
+const SHADOW_HOVER =
+  '0px 0.301094px 1.50547px -0.583333px rgba(0, 0, 0, 0.18), 0px 1.14427px 5.72133px -1.16667px rgba(0, 0, 0, 0.21), 0px 5px 25px -1.75px rgba(0, 0, 0, 0.33)';
+
+/** Exact verbatim SVG from structaaa.framer.website (`id="958976839"` — Dots Six) */
+function StructaDotsSixIcon() {
   return (
     <svg
       className="structa-dots-svg"
+      display="block"
+      role="presentation"
       viewBox="0 0 24 24"
-      width="24"
-      height="24"
-      fill="currentColor"
+      width="30"
+      height="30"
+      xmlns="http://www.w3.org/2000/svg"
       aria-hidden="true"
     >
-      <circle cx="6.5" cy="9" r="1.65" />
-      <circle cx="12" cy="9" r="1.65" />
-      <circle cx="17.5" cy="9" r="1.65" />
-      <circle cx="6.5" cy="15" r="1.65" />
-      <circle cx="12" cy="15" r="1.65" />
-      <circle cx="17.5" cy="15" r="1.65" />
+      <path
+        d="M 0 1.125 C 0 0.504 0.504 0 1.125 0 C 1.746 0 2.25 0.504 2.25 1.125 C 2.25 1.746 1.746 2.25 1.125 2.25 C 0.504 2.25 0 1.746 0 1.125 Z"
+        fill="currentColor"
+        transform="translate(4.5 7.5)"
+      />
+      <path
+        d="M 0 1.125 C 0 0.504 0.504 0 1.125 0 C 1.746 0 2.25 0.504 2.25 1.125 C 2.25 1.746 1.746 2.25 1.125 2.25 C 0.504 2.25 0 1.746 0 1.125 Z"
+        fill="currentColor"
+        transform="translate(10.875 7.5)"
+      />
+      <path
+        d="M 0 1.125 C 0 0.504 0.504 0 1.125 0 C 1.746 0 2.25 0.504 2.25 1.125 C 2.25 1.746 1.746 2.25 1.125 2.25 C 0.504 2.25 0 1.746 0 1.125 Z"
+        fill="currentColor"
+        transform="translate(17.25 7.5)"
+      />
+      <path
+        d="M 0 1.125 C 0 0.504 0.504 0 1.125 0 C 1.746 0 2.25 0.504 2.25 1.125 C 2.25 1.746 1.746 2.25 1.125 2.25 C 0.504 2.25 0 1.746 0 1.125 Z"
+        fill="currentColor"
+        transform="translate(4.5 14.25)"
+      />
+      <path
+        d="M 0 1.125 C 0 0.504 0.504 0 1.125 0 C 1.746 0 2.25 0.504 2.25 1.125 C 2.25 1.746 1.746 2.25 1.125 2.25 C 0.504 2.25 0 1.746 0 1.125 Z"
+        fill="currentColor"
+        transform="translate(10.875 14.25)"
+      />
+      <path
+        d="M 0 1.125 C 0 0.504 0.504 0 1.125 0 C 1.746 0 2.25 0.504 2.25 1.125 C 2.25 1.746 1.746 2.25 1.125 2.25 C 0.504 2.25 0 1.746 0 1.125 Z"
+        fill="currentColor"
+        transform="translate(17.25 14.25)"
+      />
     </svg>
   );
 }
 
-/** Exact Structa mobile close X icon */
-function CloseXIcon() {
+/** Exact verbatim SVG from structaaa.framer.website (`id="3527454627"` — Close) */
+function StructaCloseIcon() {
   return (
     <svg
       className="structa-close-svg"
+      display="block"
+      role="presentation"
       viewBox="0 0 24 24"
       width="24"
       height="24"
-      fill="none"
-      stroke="currentColor"
-      strokeWidth="1.75"
-      strokeLinecap="round"
+      xmlns="http://www.w3.org/2000/svg"
       aria-hidden="true"
     >
-      <line x1="6" y1="6" x2="18" y2="18" />
-      <line x1="18" y1="6" x2="6" y2="18" />
+      <path
+        d="M 10.5 0 L 0 10.5"
+        fill="transparent"
+        stroke="currentColor"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+        strokeWidth="1.5"
+        transform="translate(6.75 6.75)"
+      />
+      <path
+        d="M 0 0 L 10.5 10.5"
+        fill="transparent"
+        stroke="currentColor"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+        strokeWidth="1.5"
+        transform="translate(6.75 6.75)"
+      />
     </svg>
   );
 }
 
 export default function Navigation({
-  open,
+  open: _open,
   visible: _visible,
-  toggle,
-  close,
+  toggle: _toggle,
+  close: _close,
   compact: _compact = false,
   backHref,
 }: {
@@ -73,21 +130,102 @@ export default function Navigation({
   compact?: boolean;
   backHref?: string;
 }) {
+  void _open;
   void _visible;
+  void _toggle;
+  void _close;
   void _compact;
+
   const pathname = usePathname();
   const locale = useLocale();
   const isRtl = locale === 'ar';
   const tNav = useTranslations('nav');
+  const prefersReducedMotion = useReducedMotion();
 
+  const headerRef = useRef<HTMLElement>(null);
   const pillRef = useRef<HTMLDivElement>(null);
-  const logoSlotRef = useRef<HTMLDivElement>(null);
-  const iconSlotRef = useRef<HTMLDivElement>(null);
-  const itemsRef = useRef<HTMLDivElement>(null);
-  const prevOpenRef = useRef(open);
+  const timerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
+
+  const [phase, setPhase] = useState<NavPhase>('closed');
+  const [isMobile, setIsMobile] = useState(false);
+  const [hasRevealed, setHasRevealed] = useState(false);
   const [hiddenAtFooter, setHiddenAtFooter] = useState(false);
 
-  // Hide header only when user has scrolled down into the page Footer
+  const clearTimer = useCallback(() => {
+    if (timerRef.current) {
+      clearTimeout(timerRef.current);
+      timerRef.current = null;
+    }
+  }, []);
+
+  // Track mobile breakpoint matching Structa (`max-width: 809.98px`)
+  useEffect(() => {
+    const mq = window.matchMedia('(max-width: 809.98px)');
+    const update = () => setIsMobile(mq.matches);
+    update();
+    mq.addEventListener('change', update);
+    return () => mq.removeEventListener('change', update);
+  }, []);
+
+  // Trigger Structa's initial first-load entrance animation right as the page preloader clears
+  useEffect(() => {
+    const siteEl = headerRef.current?.closest('.site');
+    if (!siteEl || siteEl.classList.contains('is-ready')) {
+      const t = setTimeout(() => setHasRevealed(true), 60);
+      return () => clearTimeout(t);
+    }
+
+    const observer = new MutationObserver(() => {
+      if (siteEl.classList.contains('is-ready')) {
+        setHasRevealed(true);
+        observer.disconnect();
+      }
+    });
+    observer.observe(siteEl, { attributes: true, attributeFilter: ['class'] });
+
+    // Safety fallback so header is always revealed even if preloader class differs
+    const fallback = setTimeout(() => {
+      setHasRevealed(true);
+      observer.disconnect();
+    }, 900);
+
+    return () => {
+      observer.disconnect();
+      clearTimeout(fallback);
+    };
+  }, []);
+
+  // Exact Structa 2-stage open sequence: closed (138px) -> transition-open (95px pinch) -> open (expanded)
+  const triggerOpen = useCallback(() => {
+    clearTimer();
+    if (isMobile || prefersReducedMotion) {
+      setPhase('open');
+      return;
+    }
+    setPhase('transition-open');
+    timerRef.current = setTimeout(() => {
+      setPhase('open');
+      timerRef.current = null;
+    }, 420);
+  }, [clearTimer, isMobile, prefersReducedMotion]);
+
+  // Exact Structa 2-stage close sequence: open -> transition-close (95px pinch) -> closed (138px)
+  const triggerClose = useCallback(() => {
+    clearTimer();
+    if (isMobile || prefersReducedMotion) {
+      setPhase('closed');
+      return;
+    }
+    setPhase('transition-close');
+    timerRef.current = setTimeout(() => {
+      setPhase('closed');
+      timerRef.current = null;
+    }, 420);
+  }, [clearTimer, isMobile, prefersReducedMotion]);
+
+  useEffect(() => () => clearTimer(), [clearTimer]);
+
+  // Hide header when scrolled into page Footer (never hides at top of page)
   useEffect(() => {
     const checkFooter = () => {
       if (window.scrollY <= 120) {
@@ -112,294 +250,290 @@ export default function Navigation({
     };
   }, [pathname]);
 
-  // Automatically close menu if header hides at footer
+  // Close menu if hidden at footer
   useEffect(() => {
-    if (hiddenAtFooter && open) {
-      close();
+    if (hiddenAtFooter && phase !== 'closed') {
+      clearTimer();
+      const t = setTimeout(() => setPhase('closed'), 0);
+      return () => clearTimeout(t);
     }
-  }, [hiddenAtFooter, open, close]);
+  }, [hiddenAtFooter, phase, clearTimer]);
 
-  // Hold open until user clicks outside the Structa pill
+  // Hold open until user clicks outside the pill or presses Escape
   useEffect(() => {
-    if (!open) return;
+    if (phase === 'closed') return;
     const onPointerDown = (event: PointerEvent) => {
       if (pillRef.current && !pillRef.current.contains(event.target as Node)) {
-        close();
+        triggerClose();
+      }
+    };
+    const onKeyDown = (event: KeyboardEvent) => {
+      if (event.key === 'Escape') {
+        triggerClose();
       }
     };
     document.addEventListener('pointerdown', onPointerDown);
-    return () => document.removeEventListener('pointerdown', onPointerDown);
-  }, [open, close]);
-
-  // Initial Structa spring-appear animation (StrictMode-safe via gsap.context)
-  useLayoutEffect(() => {
-    const pill = pillRef.current;
-    const logoSlot = logoSlotRef.current;
-    const iconSlot = iconSlotRef.current;
-    const items = itemsRef.current;
-    if (!pill || !logoSlot || !iconSlot || !items) return;
-
-    const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    const ctx = gsap.context(() => {
-      gsap.set(pill, { width: 138, height: 45 });
-      gsap.set([logoSlot, iconSlot], { autoAlpha: 1, scale: 1, filter: 'blur(0px)' });
-      gsap.set(items, { autoAlpha: 0, filter: 'blur(5px)' });
-
-      if (!reducedMotion) {
-        gsap.fromTo(
-          pill,
-          { opacity: 0, y: -22, scale: 0.9 },
-          {
-            opacity: 1,
-            y: 0,
-            scale: 1,
-            duration: 0.72,
-            delay: 0.15,
-            ease: 'back.out(1.7)',
-            clearProps: 'transform,opacity',
-          },
-        );
-      }
-    });
-
-    return () => ctx.revert();
-  }, []);
-
-  // Exact Structa open/close morphing (runs only when `open` actually changes)
-  useLayoutEffect(() => {
-    if (prevOpenRef.current === open) return;
-    prevOpenRef.current = open;
-
-    const pill = pillRef.current;
-    const logoSlot = logoSlotRef.current;
-    const iconSlot = iconSlotRef.current;
-    const items = itemsRef.current;
-    if (!pill || !logoSlot || !iconSlot || !items) return;
-
-    const isMobile = window.innerWidth <= 809;
-    const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-
-    const measureOpenSize = () => {
-      if (isMobile) {
-        return {
-          width: Math.min(200, window.innerWidth - 40),
-          height: 268,
-        };
-      }
-      const links = Array.from(items.querySelectorAll<HTMLElement>('.structa-link'));
-      const totalLinksWidth = links.reduce((sum, el) => sum + el.offsetWidth, 0);
-      const gapsWidth = Math.max(0, links.length - 1) * 30;
-      const measured = Math.ceil(totalLinksWidth + gapsWidth + 72);
-      return {
-        width: Math.min(Math.max(360, measured), window.innerWidth - 40),
-        height: 45,
-      };
+    window.addEventListener('keydown', onKeyDown);
+    return () => {
+      document.removeEventListener('pointerdown', onPointerDown);
+      window.removeEventListener('keydown', onKeyDown);
     };
+  }, [phase, triggerClose]);
 
-    const linkEls = Array.from(items.querySelectorAll<HTMLElement>('.structa-link'));
-    gsap.killTweensOf([pill, logoSlot, iconSlot, items, ...linkEls]);
-    gsap.set(pill, { opacity: 1, y: 0, scale: 1 });
+  const isClosed = phase === 'closed';
+  const isTransitionOpen = phase === 'transition-open';
+  const isTransitionClose = phase === 'transition-close';
+  const isOpen = phase === 'open';
+  const isMorphing = isTransitionOpen || isTransitionClose;
 
-    if (open) {
-      const target = measureOpenSize();
-      gsap.to([logoSlot, iconSlot], {
-        autoAlpha: 0,
-        scale: 0.85,
-        filter: 'blur(4px)',
-        duration: reducedMotion ? 0 : 0.2,
-        ease: 'power2.out',
-        overwrite: true,
-      });
-      gsap.to(pill, {
-        width: target.width,
-        height: target.height,
-        duration: reducedMotion ? 0 : 0.54,
-        ease: 'back.out(1.24)',
-        overwrite: true,
-      });
-      gsap.fromTo(
-        items,
-        { autoAlpha: 0, filter: 'blur(6px)' },
-        {
-          autoAlpha: 1,
-          filter: 'blur(0px)',
-          duration: reducedMotion ? 0 : 0.36,
-          delay: reducedMotion ? 0 : 0.08,
-          ease: 'power2.out',
-          overwrite: true,
-        },
-      );
-      if (linkEls.length && !reducedMotion) {
-        gsap.fromTo(
-          linkEls,
-          { opacity: 0, y: 4, filter: 'blur(4px)' },
-          {
-            opacity: 1,
-            y: 0,
-            filter: 'blur(0px)',
-            duration: 0.34,
-            stagger: 0.03,
-            delay: 0.1,
-            ease: 'power3.out',
-            clearProps: 'transform,filter',
-            overwrite: true,
-          },
-        );
-      }
-    } else {
-      gsap.to(items, {
-        autoAlpha: 0,
-        filter: 'blur(5px)',
-        duration: reducedMotion ? 0 : 0.16,
-        ease: 'power2.in',
-        overwrite: true,
-      });
-      gsap.to(pill, {
-        width: 138,
-        height: 45,
-        duration: reducedMotion ? 0 : 0.46,
-        delay: reducedMotion ? 0 : 0.04,
-        ease: 'back.out(1.12)',
-        overwrite: true,
-      });
-      gsap.to([logoSlot, iconSlot], {
-        autoAlpha: 1,
-        scale: 1,
-        filter: 'blur(0px)',
-        duration: reducedMotion ? 0 : 0.28,
-        delay: reducedMotion ? 0 : 0.14,
-        ease: 'power2.out',
-        overwrite: true,
-      });
-    }
-  }, [open, locale]);
+  // Structa: Logo & Icon unmount during `Transition - Close` (`W = P !== 'sQ6mFBOML'`)
+  const showSlots = !isTransitionClose;
+  // Structa: Menu items mount only when `open` (`G = ['it4c_5B2d','WBcAS55v0'].includes(P)`)
+  const showMenuItems = isOpen;
 
-  // Keep dimensions responsive on window resize
-  useEffect(() => {
-    const onResize = () => {
-      const pill = pillRef.current;
-      const items = itemsRef.current;
-      if (!pill || !items) return;
-      if (!open) {
-        gsap.set(pill, { width: 138, height: 45 });
-        return;
-      }
-      const isMobile = window.innerWidth <= 809;
-      if (isMobile) {
-        gsap.set(pill, { width: Math.min(200, window.innerWidth - 40), height: 268 });
-      } else {
-        const links = Array.from(items.querySelectorAll<HTMLElement>('.structa-link'));
-        const totalLinksWidth = links.reduce((sum, el) => sum + el.offsetWidth, 0);
-        const gapsWidth = Math.max(0, links.length - 1) * 30;
-        const measured = Math.ceil(totalLinksWidth + gapsWidth + 72);
-        gsap.set(pill, {
-          width: Math.min(Math.max(360, measured), window.innerWidth - 40),
-          height: 45,
-        });
-      }
-    };
-    window.addEventListener('resize', onResize);
-    return () => window.removeEventListener('resize', onResize);
-  }, [open]);
+  const pillTransition = prefersReducedMotion
+    ? { duration: 0 }
+    : isClosed
+      ? SPRING_CLOSED
+      : SPRING_MORPH;
+
+  const slotBlurTransition = prefersReducedMotion
+    ? { duration: 0 }
+    : isTransitionOpen
+      ? SPRING_SLOT_OUT
+      : SPRING_SLOT_IN;
+
+  const slotInnerBlur = isOpen ? 'blur(10px)' : isTransitionOpen ? 'blur(5px)' : 'blur(0px)';
+  const slotInnerOpacity = isClosed ? 1 : 0;
+
+  // Per-link converging X offset matching Structa (`Uy: +10`, `Wy: +5`, `Gy: -5`, `Ky: -10`)
+  const linkOffsets = [10, 5, -5, -10];
 
   return (
     <>
-      {/* TOP CENTER: Exact Structa Floating Black Capsule Header (hides when scrolling into Footer) */}
+      {/* TOP CENTER: Exact Structa Dynamic Nav Floating Capsule */}
       <header
-        className={`site-header structa-header${open ? ' is-open' : ''}${hiddenAtFooter ? ' is-hidden-footer' : ''}`}
+        ref={headerRef}
+        className={`site-header structa-header${isOpen ? ' is-open' : ''}${hiddenAtFooter ? ' is-hidden-footer' : ''}`}
       >
-        <div
+        <motion.div
           ref={pillRef}
-          className={`structa-pill${open ? ' is-open' : ''}`}
+          layout
           id="site-navigation"
-          role={open ? 'dialog' : undefined}
-          aria-label={open ? tNav('navMenuAria') : tNav('mainNavAria')}
-          onClick={!open ? toggle : undefined}
-        >
-          {/* Closed State Left: Full-Size RAQAM ZERO Brand Mark (matches 30x30 container) */}
-          <div ref={logoSlotRef} className="structa-slot structa-logo-slot" aria-hidden={open}>
-            <Link
-              href="/"
-              className="structa-logo-link"
-              aria-label={tNav('homeAria')}
-              tabIndex={open ? -1 : 0}
-              onClick={e => {
-                if (!open) {
-                  e.stopPropagation();
+          className={`structa-pill structa-phase-${phase}${isMobile ? ' is-mobile' : ''}`}
+          role={isOpen ? 'dialog' : undefined}
+          aria-label={isOpen ? tNav('navMenuAria') : tNav('mainNavAria')}
+          initial={
+            prefersReducedMotion
+              ? { opacity: 1, scale: 1 }
+              : { opacity: 0, scale: 0.9, y: -14 }
+          }
+          animate={
+            hasRevealed
+              ? {
+                  opacity: 1,
+                  scale: 1,
+                  y: 0,
+                  boxShadow: SHADOW_REST,
                 }
-              }}
+              : { opacity: 0, scale: 0.9, y: -14 }
+          }
+          whileHover={
+            isClosed && !isMobile
+              ? { scale: 1.03, boxShadow: SHADOW_HOVER }
+              : undefined
+          }
+          whileTap={isClosed && !isMobile ? { scale: 0.98 } : undefined}
+          transition={pillTransition}
+          onClick={isClosed && !isMobile ? triggerOpen : undefined}
+        >
+          {/* LEFT SLOT: RAQAM ZERO Brand Mark (exact Structa 30x30 slot, initial x:+10 -> 0 spring) */}
+          {showSlots && (
+            <motion.div
+              layout="position"
+              className="structa-slot structa-logo-slot"
+              initial={
+                prefersReducedMotion
+                  ? { opacity: 1, scale: 1, x: 0 }
+                  : { opacity: 0, scale: 0.9, x: 10 }
+              }
+              animate={
+                hasRevealed
+                  ? {
+                      opacity: 1,
+                      scale: isClosed ? 1 : 0.9,
+                      x: 0,
+                    }
+                  : { opacity: 0, scale: 0.9, x: 10 }
+              }
+              transition={
+                isClosed && hasRevealed
+                  ? prefersReducedMotion
+                    ? { duration: 0 }
+                    : SPRING_APPEAR
+                  : pillTransition
+              }
+              aria-hidden={!isClosed}
             >
-              <Image
-                src="/images/raqam-zero-mark.png"
-                width={30}
-                height={30}
-                alt="RAQAM ZERO"
-                className="structa-mark-img"
-                unoptimized
-                preload
-              />
-            </Link>
-          </div>
-
-          {/* Closed State Right: Exact Structa 6-Dot Grid Toggle */}
-          <div ref={iconSlotRef} className="structa-slot structa-icon-slot">
-            <button
-              type="button"
-              className="structa-toggle menu-button work-header-toggle"
-              aria-label={open ? tNav('closeMenu') : tNav('openMenu')}
-              aria-expanded={open}
-              aria-controls="site-navigation-items"
-              tabIndex={open ? -1 : 0}
-              onClick={e => {
-                e.stopPropagation();
-                toggle();
-              }}
-            >
-              <SixDotsIcon />
-            </button>
-          </div>
-
-          {/* Open State: Horizontal (Desktop) / Vertical (Mobile) Nav Links — holds open until clicking outside */}
-          <div
-            ref={itemsRef}
-            id="site-navigation-items"
-            className="structa-items menu-panel header-inner"
-            inert={!open}
-          >
-            <button
-              type="button"
-              className="structa-mobile-close"
-              aria-label={tNav('closeMenu')}
-              onClick={e => {
-                e.stopPropagation();
-                close();
-              }}
-            >
-              <CloseXIcon />
-            </button>
-
-            <nav className="structa-nav" aria-label={tNav('expandedNavAria')}>
-              {navigation.map(item => {
-                const isCurrent = item.href === pathname;
-                const label = tNav(NAV_KEYS[item.href] ?? 'home');
-                return (
-                  <Link
-                    key={item.href}
-                    href={item.href}
-                    className={`structa-link${isCurrent ? ' is-current' : ''}`}
-                    aria-current={isCurrent ? 'page' : undefined}
-                    onClick={e => {
+              <motion.div
+                className="structa-logo-inner"
+                animate={{
+                  opacity: slotInnerOpacity,
+                  filter: slotInnerBlur,
+                }}
+                transition={slotBlurTransition}
+              >
+                <Link
+                  href="/"
+                  className="structa-logo-link"
+                  aria-label={tNav('homeAria')}
+                  tabIndex={isClosed ? 0 : -1}
+                  onClick={e => {
+                    if (isClosed) {
                       e.stopPropagation();
-                      close();
-                    }}
-                  >
-                    <span>{label}</span>
-                  </Link>
-                );
-              })}
-            </nav>
-          </div>
-        </div>
+                    }
+                  }}
+                >
+                  <Image
+                    src="/images/raqam-zero-mark.png"
+                    width={28}
+                    height={28}
+                    alt="RAQAM ZERO"
+                    className="structa-mark-img"
+                    unoptimized
+                    preload
+                  />
+                </Link>
+              </motion.div>
+            </motion.div>
+          )}
+
+          {/* CENTER: Menu Items (mounted when Open, blooming outward from center with blur->sharp spring) */}
+          {!isMorphing && (
+            <motion.div
+              layout="position"
+              id="site-navigation-items"
+              className={`structa-items menu-panel header-inner${showMenuItems ? ' is-active' : ''}`}
+              animate={{
+                filter: showMenuItems ? 'blur(0px)' : 'blur(5px)',
+              }}
+              transition={pillTransition}
+              inert={!showMenuItems}
+            >
+              {showMenuItems && isMobile && (
+                <button
+                  type="button"
+                  className="structa-mobile-close"
+                  aria-label={tNav('closeMenu')}
+                  onClick={e => {
+                    e.stopPropagation();
+                    triggerClose();
+                  }}
+                >
+                  <StructaCloseIcon />
+                </button>
+              )}
+
+              {showMenuItems && (
+                <nav className="structa-nav" aria-label={tNav('expandedNavAria')}>
+                  {navigation.map((item, idx) => {
+                    const isCurrent = item.href === pathname;
+                    const label = tNav(NAV_KEYS[item.href] ?? 'home');
+                    const startX = isMobile ? 0 : (linkOffsets[idx] ?? 0);
+                    return (
+                      <motion.div
+                        key={item.href}
+                        className="structa-link-wrap"
+                        initial={
+                          prefersReducedMotion
+                            ? { opacity: 1, x: 0, filter: 'blur(0px)' }
+                            : { opacity: 0.001, x: startX, filter: 'blur(10px)' }
+                        }
+                        animate={{ opacity: 1, x: 0, filter: 'blur(0px)' }}
+                        whileHover={{ opacity: 0.5, transition: SPRING_HOVER }}
+                        transition={
+                          prefersReducedMotion
+                            ? { duration: 0 }
+                            : { ...SPRING_LINK, delay: 0.14 + idx * 0.035 }
+                        }
+                      >
+                        <Link
+                          href={item.href}
+                          className={`structa-link${isCurrent ? ' is-current' : ''}`}
+                          aria-current={isCurrent ? 'page' : undefined}
+                          onClick={e => {
+                            e.stopPropagation();
+                            triggerClose();
+                          }}
+                        >
+                          {label}
+                        </Link>
+                      </motion.div>
+                    );
+                  })}
+                </nav>
+              )}
+            </motion.div>
+          )}
+
+          {/* RIGHT SLOT: Exact Structa Dots Six Icon (30x30 slot, initial x:-10 -> 0 spring) */}
+          {showSlots && (
+            <motion.div
+              layout="position"
+              className="structa-slot structa-icon-slot"
+              initial={
+                prefersReducedMotion
+                  ? { opacity: 1, scale: 1, x: 0 }
+                  : { opacity: 0, scale: 0.9, x: -10 }
+              }
+              animate={
+                hasRevealed
+                  ? {
+                      opacity: 1,
+                      scale: isClosed ? 1 : 0.9,
+                      x: 0,
+                    }
+                  : { opacity: 0, scale: 0.9, x: -10 }
+              }
+              transition={
+                isClosed && hasRevealed
+                  ? prefersReducedMotion
+                    ? { duration: 0 }
+                    : SPRING_APPEAR
+                  : pillTransition
+              }
+              aria-hidden={!isClosed}
+            >
+              <motion.div
+                className="structa-icon-inner"
+                animate={{
+                  opacity: slotInnerOpacity,
+                  filter: slotInnerBlur,
+                }}
+                transition={slotBlurTransition}
+              >
+                <button
+                  type="button"
+                  className="structa-toggle menu-button work-header-toggle"
+                  aria-label={isOpen ? tNav('closeMenu') : tNav('openMenu')}
+                  aria-expanded={isOpen}
+                  aria-controls="site-navigation-items"
+                  tabIndex={isClosed ? 0 : -1}
+                  onClick={e => {
+                    e.stopPropagation();
+                    if (isClosed) {
+                      triggerOpen();
+                    } else if (isOpen) {
+                      triggerClose();
+                    }
+                  }}
+                >
+                  <StructaDotsSixIcon />
+                </button>
+              </motion.div>
+            </motion.div>
+          )}
+        </motion.div>
       </header>
 
       {/* Case Study Back Link Only (when viewing a single project page) */}
