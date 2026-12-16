@@ -110,10 +110,11 @@ export default function Navigation({
   const tHero = useTranslations('hero');
   const tShowcase = useTranslations('showcase');
   const cairoTime = useCairoClock();
+  const [scrolled, setScrolled] = useState(false);
 
   const shellRef = useRef<HTMLDivElement>(null);
   const logoWrapRef = useRef<HTMLDivElement>(null);
-  const logoImgRef = useRef<HTMLImageElement>(null);
+  const logoTextRef = useRef<HTMLSpanElement>(null);
   const toggleWrapRef = useRef<HTMLDivElement>(null);
   const contentRef = useRef<HTMLDivElement>(null);
   const linksColRef = useRef<HTMLElement>(null);
@@ -124,6 +125,16 @@ export default function Navigation({
   const isContactPage = pathname === '/contact';
   const primaryCtaHref = isContactPage ? '/work' : '/contact';
   const primaryCtaLabel = isContactPage ? tNav('work') : tNav('contact');
+
+  // Switch sidebar pill theme from black (at top) to white (on scroll)
+  useEffect(() => {
+    const onScroll = () => {
+      setScrolled(window.scrollY > 40);
+    };
+    onScroll();
+    window.addEventListener('scroll', onScroll, { passive: true });
+    return () => window.removeEventListener('scroll', onScroll);
+  }, []);
 
   // Close when clicking outside the Nubo pill (no dark backdrop, matching nubo.framer.website)
   useEffect(() => {
@@ -137,34 +148,34 @@ export default function Navigation({
     return () => document.removeEventListener('pointerdown', onPointerDown);
   }, [open, close]);
 
-  // Nubo Framer-Motion-matched spring morphing (width/height overshoot + absolute logo/toggle interpolation + inner FLIP reveal)
+  // Nubo Framer-Motion-matched spring morphing (width/height overshoot + absolute wordmark/toggle interpolation + inner FLIP reveal)
   useLayoutEffect(() => {
     const shell = shellRef.current;
     const logoWrap = logoWrapRef.current;
-    const logoImg = logoImgRef.current;
+    const logoText = logoTextRef.current;
     const toggleWrap = toggleWrapRef.current;
     const content = contentRef.current;
-    if (!shell || !logoWrap || !logoImg || !toggleWrap || !content) return;
+    if (!shell || !logoWrap || !logoText || !toggleWrap || !content) return;
 
     const isMobile = window.innerWidth <= 767;
     const gutter = Math.max(16, window.innerWidth * 0.039);
-    const closedWidth = isMobile ? 192 : 224;
+    const closedWidth = isMobile ? 186 : 216;
     const closedHeight = isMobile ? 48 : 52;
     const openWidth = isMobile
       ? Math.min(374, window.innerWidth - gutter * 2)
       : Math.min(720, window.innerWidth - gutter * 2);
     const openHeight = isMobile ? Math.min(620, window.innerHeight - 40) : 468;
 
-    const closedLogoTop = isMobile ? 14 : 14;
-    const closedLogoLeft = isMobile ? 18 : 24;
-    const closedLogoH = isMobile ? 20 : 24;
-    const openLogoTop = isMobile ? 22 : 26;
+    const closedLogoTop = isMobile ? 17 : 18;
+    const closedLogoLeft = isMobile ? 20 : 24;
+    const closedLogoSize = isMobile ? 13 : 15;
+    const openLogoTop = isMobile ? 26 : 30;
     const openLogoLeft = isMobile ? 24 : 32;
-    const openLogoH = isMobile ? 26 : 34;
+    const openLogoSize = isMobile ? 19 : 22;
 
     const closedToggleTop = isMobile ? 12 : 14;
     const closedToggleRight = isMobile ? 18 : 24;
-    const openToggleTop = isMobile ? 24 : 34;
+    const openToggleTop = isMobile ? 24 : 32;
     const openToggleRight = isMobile ? 24 : 32;
 
     const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -173,7 +184,7 @@ export default function Navigation({
       mountedRef.current = true;
       gsap.set(shell, { width: closedWidth, height: closedHeight });
       gsap.set(logoWrap, { top: closedLogoTop, left: closedLogoLeft });
-      gsap.set(logoImg, { height: closedLogoH });
+      gsap.set(logoText, { fontSize: closedLogoSize });
       gsap.set(toggleWrap, { top: closedToggleTop, right: closedToggleRight });
       gsap.set(content, { autoAlpha: 0, scale: 0.94 });
       return;
@@ -182,7 +193,7 @@ export default function Navigation({
     gsap.killTweensOf([
       shell,
       logoWrap,
-      logoImg,
+      logoText,
       toggleWrap,
       content,
       linksColRef.current,
@@ -191,7 +202,6 @@ export default function Navigation({
     ]);
 
     const dur = reducedMotion ? 0 : open ? 0.82 : 0.62;
-    // Matches Nubo's observed underdamped spring overshoot (~1px overshoot settling cleanly)
     const springEase = open ? 'back.out(1.08)' : 'power3.inOut';
 
     if (open) {
@@ -209,8 +219,8 @@ export default function Navigation({
         ease: springEase,
         overwrite: true,
       });
-      gsap.to(logoImg, {
-        height: openLogoH,
+      gsap.to(logoText, {
+        fontSize: openLogoSize,
         duration: dur,
         ease: springEase,
         overwrite: true,
@@ -302,8 +312,8 @@ export default function Navigation({
         ease: springEase,
         overwrite: true,
       });
-      gsap.to(logoImg, {
-        height: closedLogoH,
+      gsap.to(logoText, {
+        fontSize: closedLogoSize,
         duration: dur,
         delay: reducedMotion ? 0 : 0.06,
         ease: springEase,
@@ -325,9 +335,9 @@ export default function Navigation({
     const onResize = () => {
       const shell = shellRef.current;
       const logoWrap = logoWrapRef.current;
-      const logoImg = logoImgRef.current;
+      const logoText = logoTextRef.current;
       const toggleWrap = toggleWrapRef.current;
-      if (!shell || !logoWrap || !logoImg || !toggleWrap) return;
+      if (!shell || !logoWrap || !logoText || !toggleWrap) return;
 
       const isMobile = window.innerWidth <= 767;
       const gutter = Math.max(16, window.innerWidth * 0.039);
@@ -339,13 +349,13 @@ export default function Navigation({
             : Math.min(720, window.innerWidth - gutter * 2),
           height: isMobile ? Math.min(620, window.innerHeight - 40) : 468,
         });
-        gsap.set(logoWrap, { top: isMobile ? 22 : 26, left: isMobile ? 24 : 32 });
-        gsap.set(logoImg, { height: isMobile ? 26 : 34 });
-        gsap.set(toggleWrap, { top: isMobile ? 24 : 34, right: isMobile ? 24 : 32 });
+        gsap.set(logoWrap, { top: isMobile ? 26 : 30, left: isMobile ? 24 : 32 });
+        gsap.set(logoText, { fontSize: isMobile ? 19 : 22 });
+        gsap.set(toggleWrap, { top: isMobile ? 24 : 32, right: isMobile ? 24 : 32 });
       } else {
-        gsap.set(shell, { width: isMobile ? 192 : 224, height: isMobile ? 48 : 52 });
-        gsap.set(logoWrap, { top: 14, left: isMobile ? 18 : 24 });
-        gsap.set(logoImg, { height: isMobile ? 20 : 24 });
+        gsap.set(shell, { width: isMobile ? 186 : 216, height: isMobile ? 48 : 52 });
+        gsap.set(logoWrap, { top: isMobile ? 17 : 18, left: isMobile ? 20 : 24 });
+        gsap.set(logoText, { fontSize: isMobile ? 13 : 15 });
         gsap.set(toggleWrap, { top: isMobile ? 12 : 14, right: isMobile ? 18 : 24 });
       }
     };
@@ -355,18 +365,18 @@ export default function Navigation({
   }, [open]);
 
   return (
-    <header className={`site-header nubo-header${open ? ' is-open' : ''}`}>
-      {/* LEFT SIDE: Nubo-style Floating Expandable Pill (opens downward & rightward just like nubo.framer.website) */}
+    <header className={`site-header nubo-header${open ? ' is-open' : ''}${scrolled ? ' is-scrolled' : ''}`}>
+      {/* LEFT SIDE: Nubo-style Floating Expandable Pill (black at top, turns white on scroll) */}
       <div className={`nubo-dock-pill${open ? ' is-open' : ''}`}>
         <div
           ref={shellRef}
-          className={`nubo-shell${open ? ' is-open' : ''}`}
+          className={`nubo-shell${open ? ' is-open' : ''}${scrolled ? ' is-scrolled' : ''}`}
           id="site-navigation"
           role={open ? 'dialog' : undefined}
           aria-label={open ? tNav('navMenuAria') : undefined}
           aria-modal={open ? true : undefined}
         >
-          {/* Absolute-positioned Logo (interpolates top/left/height synchronously with shell spring) */}
+          {/* Absolute-positioned Text-Only Wordmark (no icon mark) */}
           <div ref={logoWrapRef} className="nubo-logo-wrap">
             <Link
               href="/"
@@ -374,16 +384,9 @@ export default function Navigation({
               aria-label={tNav('homeAria')}
               onClick={open ? close : undefined}
             >
-              <Image
-                ref={logoImgRef}
-                src="/images/raqam-zero-logo.png"
-                width={150}
-                height={33}
-                alt="RAQAM ZERO"
-                className="nubo-plain-logo"
-                unoptimized
-                preload
-              />
+              <span ref={logoTextRef} className="nubo-wordmark">
+                RAQAM ZERO
+              </span>
             </Link>
           </div>
 
@@ -405,7 +408,7 @@ export default function Navigation({
             </button>
           </div>
 
-          {/* Nubo Open Menu Content (padding: 90px 32px 32px, links left, 320x190 media card right, #222 bordered footer) */}
+          {/* Nubo Open Menu Content */}
           <div
             ref={contentRef}
             id="site-navigation-content"
