@@ -53,11 +53,11 @@ main{position:relative;z-index:2}
 .hero{position:relative;height:var(--stage-height);min-height:620px;overflow:hidden}
 .hero-inner{height:100%;display:flex;justify-content:center;align-items:center;position:relative;will-change:opacity}
 .hero-sr-title{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap;border:0}
-.hero-robot-stage{position:absolute;top:52px;right:0;bottom:68px;left:0;z-index:1;display:flex;align-items:center;justify-content:center;will-change:transform;opacity:0;transform:scale(.96) translateY(14px)}
+.hero-robot-stage{position:absolute;top:96px;right:0;bottom:118px;left:0;z-index:1;display:flex;align-items:center;justify-content:center;overflow:hidden;will-change:transform;opacity:0;transform:scale(.96) translateY(14px)}
 .is-ready .hero-robot-stage{opacity:1;transform:scale(1) translateY(0);transition:opacity 1.1s var(--ease) .1s}
-.hero-robot-aura{position:absolute;width:min(760px,76vw);aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,rgba(220,232,248,.22) 0%,rgba(124,140,162,.1) 44%,rgba(12,16,24,0) 72%);filter:blur(26px);pointer-events:none}
-.hero-robot-canvas{position:relative;width:min(1040px,88vw);height:min(100%,820px);margin-top:0;z-index:1}
-.hero-robot-trigger{position:absolute;top:8%;bottom:8%;left:50%;width:min(520px,46vw);transform:translateX(-50%);z-index:2;border-radius:42%;cursor:pointer;background:transparent}
+.hero-robot-aura{position:absolute;width:min(640px,64vw);aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,rgba(220,232,248,.22) 0%,rgba(124,140,162,.1) 44%,rgba(12,16,24,0) 72%);filter:blur(26px);pointer-events:none}
+.hero-robot-canvas{position:relative;width:min(880px,80vw);height:100%;margin-top:0;z-index:1}
+.hero-robot-trigger{position:absolute;top:6%;bottom:6%;left:50%;width:min(460px,42vw);transform:translateX(-50%);z-index:2;border-radius:42%;cursor:pointer;background:transparent}
 .hero-foot{position:absolute;bottom:0;left:0;width:100%;padding:0 var(--gutter) 35px;transform:translateY(100%);z-index:3}
 .is-ready .hero-foot{transform:translateY(0);transition:transform 1.2s var(--ease) .4s}
 .hero-foot>.row{align-items:flex-end}
@@ -69,9 +69,9 @@ main{position:relative;z-index:2}
 .preloader{position:fixed;inset:0;z-index:100;background:#000;display:flex;align-items:center;justify-content:center;transition:opacity .6s var(--panel-ease) .2s,visibility .6s var(--panel-ease) .2s}
 .preloader.is-finished{opacity:0;visibility:hidden;pointer-events:none}
 
-@media(max-width:1024px){.hero-robot-stage{top:64px;bottom:84px}.hero-robot-canvas{width:94vw;height:min(100%,640px)}}
+@media(max-width:1024px){.hero-robot-stage{top:92px;bottom:114px}.hero-robot-canvas{width:90vw;height:100%}}
 @media(max-width:979px){:root{--gutter:24px;--half-gap:6px}}
-@media(max-width:767px){:root{--gutter:3.65vw;--col-gap:6px}.hero-robot-stage{top:64px;bottom:88px}.hero-robot-canvas{width:98vw;height:min(100%,540px)}.hero-robot-trigger{width:78%}.hero-foot{padding-bottom:30px}.hero-circles{display:none}.hero-manifesto{width:83.3333333333%}.hero-arrow{width:16.6666666667%}.manifesto-item{width:100%;font-size:max(4.5333333333vw,17px);line-height:1.294}.manifesto-item:not(:first-child){display:none}.micro{font-size:max(3.4666666667vw,12px)}.small{font-size:max(3.2vw,12px)}.text{font-size:max(3.7333333333vw,14px)}.h2{font-size:max(6.6666666667vw,25px)}.h3{font-size:max(6.4vw,24px)}.h5{font-size:max(4.8vw,18px)}.header-back{display:none}}
+@media(max-width:767px){:root{--gutter:3.65vw;--col-gap:6px}.hero-robot-stage{top:88px;bottom:104px}.hero-robot-canvas{width:94vw;height:100%}.hero-robot-trigger{width:76%}.hero-foot{padding-bottom:30px}.hero-circles{display:none}.hero-manifesto{width:83.3333333333%}.hero-arrow{width:16.6666666667%}.manifesto-item{width:100%;font-size:max(4.5333333333vw,17px);line-height:1.294}.manifesto-item:not(:first-child){display:none}.micro{font-size:max(3.4666666667vw,12px)}.small{font-size:max(3.2vw,12px)}.text{font-size:max(3.7333333333vw,14px)}.h2{font-size:max(6.6666666667vw,25px)}.h3{font-size:max(6.4vw,24px)}.h5{font-size:max(4.8vw,18px)}.header-back{display:none}}
 .site-header.is-compact{transition:background .6s var(--ease),color .6s var(--ease)}
 .site-header.is-compact .header-content{transform:none;transition:padding-bottom .6s var(--ease)}
 .site-header.is-compact .header-inner{opacity:0;visibility:hidden;transition:opacity .8s var(--ease),visibility .8s var(--ease)}
