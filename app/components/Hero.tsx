@@ -48,9 +48,7 @@ export default function Hero({ onScroll }: { onScroll: () => void }) {
 
         <div className="hero-foot">
           <div className="row">
-            <div className="col col-6 hero-circles">
-              <Image src="/images/raqam-zero-mark.png" alt="" width={28} height={27} unoptimized />
-            </div>
+            <div className="col col-6 hero-circles" aria-hidden="true" />
             <div className="col col-16 hero-manifesto">
               <div className="manifesto">
                 <div className="manifesto-item">

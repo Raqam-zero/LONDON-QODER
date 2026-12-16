@@ -190,96 +190,269 @@ html[dir="rtl"] .project-related .pill span:first-child{display:inline-block;tra
 @media(max-width:767px){html[dir="rtl"] .menu-button{left:3.9vw;right:auto;margin-right:0;margin-left:calc(-1 * min(3.9vw,16px))}html[dir="rtl"] .menu-panel{transform:translateX(-100%)}html[dir="rtl"] .is-open .menu-panel{transform:translateX(0)}html[dir="rtl"] .menu-panel .header-clocks{margin-right:0}html[dir="rtl"] .menu-panel .header-clocks-group{align-items:flex-start}html[dir="rtl"] .menu-panel .header-nav>ul{margin-right:0}html[dir="rtl"] .footer-heading,html[dir="rtl"] .footer-contact,html[dir="rtl"] .footer-details,html[dir="rtl"] .footer-column,html[dir="rtl"] .footer-column+.footer-column,html[dir="rtl"] .footer-bottom-inner,html[dir="rtl"] .project-image-column,html[dir="rtl"] .project-mobile-image{margin-right:0}html[dir="rtl"] .cookie-banner{left:0;right:0}}
 
 /* ==========================================================================
-   Nubo-Inspired Floating Header (Left Expandable Pill + Right Transparent Bar)
-   Exact proportions, shadows, padding, and slot-roll hover extracted from Nubo
+   Structa Floating Capsule Header (Exact HTML/CSS/Motion from structaaa.framer.website)
    ========================================================================== */
-.site-header.nubo-header {
+.site-header.structa-header {
   position: fixed;
   top: 0;
-  left: 0;
-  width: 100%;
-  height: 0;
+  left: 50%;
+  right: auto;
+  width: auto;
+  height: auto;
+  padding: 30px 20px;
+  transform: translateX(-50%);
   z-index: 40;
   pointer-events: none;
-  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
 }
 
-/* --- RIGHT SIDE: Transparent Minimal Bar (No background, Language Switcher + Site Pill Button) --- */
-.nubo-dock-actions {
-  position: fixed;
-  top: 28px;
-  right: var(--gutter);
-  left: auto;
-  z-index: 39;
-  height: 52px;
+.structa-pill {
+  position: relative;
+  width: 138px;
+  height: 45px;
+  padding: 0 8px 0 10px;
+  border-radius: 29px;
+  background-color: #000;
+  color: #fff;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  overflow: hidden;
+  cursor: pointer;
+  pointer-events: auto;
+  will-change: width, height, transform;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow:
+    rgba(0, 0, 0, 0.38) 0px 0.301094px 1.50547px -1.33333px,
+    rgba(0, 0, 0, 0.33) 0px 1.14427px 5.72133px -2.66667px,
+    rgba(0, 0, 0, 0.1) 0px 5px 25px -4px;
+}
+
+.structa-pill.is-open {
+  cursor: default;
+}
+
+/* Closed State Slots (Logo Left, 6-Dot Icon Right) */
+.structa-slot {
+  position: absolute;
+  top: 50%;
+  width: 30px;
+  height: 30px;
+  transform: translateY(-50%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 2;
+  will-change: transform, opacity, filter;
+}
+
+.structa-logo-slot {
+  left: 10px;
+}
+
+.structa-icon-slot {
+  right: 8px;
+}
+
+.structa-logo-link {
   display: inline-flex;
   align-items: center;
-  gap: 24px;
-  padding: 0;
-  background: transparent;
-  border: 0;
-  box-shadow: none;
+  justify-content: center;
+  width: 26px;
+  height: 26px;
+  transition: opacity 0.2s var(--ease);
+}
+
+.structa-logo-link:hover {
+  opacity: 0.8;
+}
+
+.structa-mark-img {
+  display: block;
+  width: 24px;
+  height: 24px;
+  object-fit: contain;
+  filter: none !important;
+  user-select: none;
+}
+
+/* Override Legacy .menu-button & .work-header-toggle on the 6-dot toggle */
+.site-header.structa-header .structa-toggle.menu-button.work-header-toggle {
+  position: relative;
+  top: auto;
+  right: auto;
+  left: auto;
+  margin: 0;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  opacity: 1;
+  visibility: visible;
+  transform: none;
+  mix-blend-mode: normal;
+  letter-spacing: normal;
+  z-index: 2;
+}
+
+.site-header.structa-header .structa-toggle.menu-button:before {
+  display: none;
+}
+
+.structa-dots-svg {
+  display: block;
+  width: 24px;
+  height: 24px;
+  transition: transform 0.3s var(--ease);
+}
+
+.structa-pill:not(.is-open):hover .structa-dots-svg {
+  transform: scale(1.08);
+}
+
+/* Open State Menu Items (Overrides Legacy .menu-panel & .header-inner) */
+.site-header.structa-header .structa-items.menu-panel.header-inner {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  padding: 0 32px;
+  transform: none;
+  z-index: 3;
+  visibility: hidden;
+  opacity: 0;
+  pointer-events: none;
+  will-change: opacity, filter;
+}
+
+.site-header.structa-header.is-open .structa-items.menu-panel.header-inner {
+  pointer-events: auto;
+}
+
+.structa-mobile-close {
+  display: none;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  color: #fff;
+  cursor: pointer;
+  flex-shrink: 0;
+  transition: opacity 0.2s var(--ease);
+}
+
+.structa-mobile-close:hover {
+  opacity: 0.72;
+}
+
+.structa-nav {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  gap: 30px;
+}
+
+.structa-link {
+  display: inline-block;
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 1.2;
+  letter-spacing: 0;
+  white-space: nowrap;
+  color: #fff7ec;
+  transition: color 0.25s var(--ease), opacity 0.25s var(--ease);
+}
+
+.structa-link:hover,
+.structa-link.is-current {
+  color: #f45f02;
+}
+
+/* Mobile Vertical Pill Drawer (Exact Structa <= 809px behavior) */
+@media (max-width: 809px) {
+  .site-header.structa-header .structa-items.menu-panel.header-inner {
+    flex-direction: column;
+    justify-content: flex-start;
+    gap: 24px;
+    padding: 14px 20px 22px;
+  }
+
+  .structa-mobile-close {
+    display: inline-flex;
+  }
+
+  .structa-nav {
+    flex-direction: column;
+    gap: 22px;
+  }
+}
+
+/* ==========================================================================
+   Separate Utility Dock (OUTSIDE Header — Repositioned to Bottom-Left)
+   ========================================================================== */
+.site-utility-dock {
+  position: fixed;
+  bottom: 32px;
+  left: var(--gutter);
+  right: auto;
+  z-index: 30;
+  display: inline-flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
   color: #fff;
   pointer-events: auto;
 }
 
-.contact-page .nubo-dock-actions {
+.contact-page .site-utility-dock {
   color: #000;
 }
 
-.contact-page .nubo-dock-actions .pill {
+.contact-page .site-utility-dock .pill {
   color: #000;
   border-color: #000;
 }
 
-.contact-page .nubo-dock-actions .pill:before {
+.contact-page .site-utility-dock .pill:before {
   background: #000;
 }
 
 @media (hover: hover) and (pointer: fine) {
-  .contact-page .nubo-dock-actions .pill:hover {
+  .contact-page .site-utility-dock .pill:hover {
     color: #fff;
   }
 }
 
-.nubo-live-dot {
-  width: 4px;
-  height: 4px;
-  border-radius: 6px;
-  background: #fffdbd;
-  box-shadow: 0 0 8px rgba(255, 253, 189, 0.85);
-  flex-shrink: 0;
-  animation: nuboPulseDot 2.4s ease-in-out infinite;
-}
-
-@keyframes nuboPulseDot {
-  0%, 100% { opacity: 1; transform: scale(1); }
-  50% { opacity: 0.4; transform: scale(0.85); }
-}
-
-.nubo-left-back {
-  white-space: nowrap;
-}
-
-.nubo-left-lang .lang-switcher {
+.site-utility-lang .lang-switcher {
   margin-top: 0;
-  gap: 12px;
+  gap: 10px;
   font-size: var(--micro-size);
   font-weight: 800;
 }
 
-.nubo-left-lang .lang-switcher-btn {
+.site-utility-lang .lang-switcher-btn {
   padding: 2px 0;
-  opacity: 0.5;
-  transition: opacity 0.35s var(--ease);
+  opacity: 0.55;
+  transition: opacity 0.3s var(--ease);
 }
 
-.nubo-left-lang .lang-switcher-btn:hover,
-.nubo-left-lang .lang-switcher-btn.is-active {
+.site-utility-lang .lang-switcher-btn:hover,
+.site-utility-lang .lang-switcher-btn.is-active {
   opacity: 1;
 }
 
-.nubo-left-lang .lang-switcher-btn.is-active:after {
+.site-utility-lang .lang-switcher-btn.is-active:after {
   content: '';
   position: absolute;
   left: 0;
@@ -289,612 +462,21 @@ html[dir="rtl"] .project-related .pill span:first-child{display:inline-block;tra
   background: currentColor;
 }
 
-.nubo-site-cta {
-  padding: 11px 16px 10px 20px;
+.site-utility-cta {
+  padding: 10px 15px 9px 18px;
 }
 
-html[dir="rtl"] .nubo-site-cta {
-  padding: 11px 20px 10px 16px;
+html[dir="rtl"] .site-utility-cta {
+  padding: 10px 18px 9px 15px;
 }
 
-/* --- LEFT SIDE: Nubo Floating Expandable Pill (Always Left in LTR & RTL) --- */
-.nubo-dock-pill {
-  position: fixed;
-  top: 28px;
-  left: var(--gutter);
-  right: auto;
-  z-index: 41;
-  pointer-events: auto;
-}
-
-.nubo-shell {
-  position: relative;
-  width: 224px;
-  height: 52px;
-  border-radius: 24px;
-  background: #000;
-  color: #fff;
-  overflow: clip;
-  will-change: width, height;
-  border: 1px solid rgba(255, 255, 255, 0.08);
-  box-shadow:
-    rgba(0, 0, 0, 0.25) 0px 6px 13px 0px,
-    rgba(0, 0, 0, 0.21) 0px 8px 24px 0px,
-    rgba(0, 0, 0, 0.04) 0px -14px 10px 0px;
-  transition:
-    background-color 0.4s var(--ease),
-    color 0.4s var(--ease),
-    border-color 0.4s var(--ease),
-    box-shadow 0.4s var(--ease);
-}
-
-/* Scrolled State: White Pill & Card with Crisp Black Ink */
-.nubo-shell.is-scrolled {
-  background: #fff;
-  color: #000;
-  border-color: rgba(0, 0, 0, 0.1);
-  box-shadow:
-    rgba(0, 0, 0, 0.14) 0px 6px 16px 0px,
-    rgba(0, 0, 0, 0.1) 0px 10px 28px 0px;
-}
-
-.nubo-shell.is-scrolled .nubo-line {
-  background: #000;
-}
-
-.nubo-shell.is-scrolled .nubo-roll-link {
-  color: rgba(0, 0, 0, 0.72);
-}
-
-.nubo-shell.is-scrolled .nubo-roll-link.is-current,
-.nubo-shell.is-scrolled .nubo-roll-link:hover {
-  color: #000;
-}
-
-.nubo-shell.is-scrolled .nubo-current-dot,
-.nubo-shell.is-scrolled .nubo-live-dot {
-  background: #000;
-  box-shadow: 0 0 6px rgba(0, 0, 0, 0.25);
-}
-
-.nubo-shell.is-scrolled .nubo-expanded-footer {
-  border-top-color: rgba(0, 0, 0, 0.12);
-}
-
-.nubo-shell.is-scrolled .nubo-tagline,
-.nubo-shell.is-scrolled .nubo-clock-chip {
-  color: #555;
-}
-
-.nubo-shell.is-scrolled .nubo-tagline strong,
-.nubo-shell.is-scrolled .nubo-clock-chip.is-current,
-.nubo-shell.is-scrolled .nubo-clock-chip:hover {
-  color: #000;
-}
-
-.nubo-shell.is-scrolled .nubo-featured-card {
-  border-color: rgba(0, 0, 0, 0.12);
-}
-
-.nubo-shell.is-scrolled .nubo-mobile-lang {
-  border-top-color: rgba(0, 0, 0, 0.12);
-}
-
-/* Absolute-positioned Text-Only Wordmark (interpolated synchronously with GSAP shell spring) */
-.nubo-logo-wrap {
-  position: absolute;
-  top: 18px;
-  left: 24px;
-  z-index: 6;
-  display: flex;
-  align-items: center;
-  width: min-content;
-  height: min-content;
-}
-
-.nubo-logo-link {
-  display: inline-flex;
-  align-items: center;
-  flex-shrink: 0;
-  opacity: 1;
-  transition: opacity 0.2s ease-in-out;
-}
-
-.nubo-logo-link:hover {
-  opacity: 0.78;
-}
-
-.nubo-wordmark {
-  display: block;
-  font-family: var(--font-roobert), Arial, sans-serif;
-  font-size: 15px;
-  font-weight: 800;
-  line-height: 1;
-  letter-spacing: 0.04em;
-  text-transform: uppercase;
+.site-utility-back {
   white-space: nowrap;
-  color: currentColor;
-  user-select: none;
-}
-
-/* Absolute-positioned 3-line Toggle (interpolated synchronously with GSAP shell spring) */
-.nubo-toggle-wrap {
-  position: absolute;
-  top: 14px;
-  right: 24px;
-  width: 24px;
-  height: 24px;
-  z-index: 6;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-}
-
-.site-header.nubo-header .nubo-toggle.menu-button.work-header-toggle {
-  position: relative;
-  top: auto;
-  right: auto;
-  left: auto;
-  margin: 0;
-  width: 24px;
-  height: 24px;
-  border-radius: 0;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  flex-shrink: 0;
-  opacity: 1;
-  visibility: visible;
-  transform: none;
-  mix-blend-mode: normal;
-  letter-spacing: normal;
-  z-index: 2;
-}
-
-.site-header.nubo-header .nubo-toggle.menu-button:before {
-  display: none;
-}
-
-.nubo-toggle-lines {
-  position: relative;
-  display: block;
-  width: 24px;
-  height: 24px;
-}
-
-.nubo-line {
-  position: absolute;
-  left: 0;
-  height: 2px;
-  border-radius: 2px;
-  background: #fff;
-  will-change: transform, width;
-  transition:
-    width 0.34s cubic-bezier(0.22, 1, 0.36, 1),
-    left 0.34s cubic-bezier(0.22, 1, 0.36, 1),
-    top 0.44s cubic-bezier(0.22, 1, 0.36, 1),
-    bottom 0.44s cubic-bezier(0.22, 1, 0.36, 1),
-    transform 0.48s cubic-bezier(0.22, 1.08, 0.36, 1),
-    opacity 0.24s ease;
-}
-
-.nubo-line-1 {
-  top: 5px;
-  width: 24px;
-}
-
-.nubo-line-2 {
-  top: calc(50% - 1px);
-  width: 9px;
-}
-
-.nubo-line-3 {
-  bottom: 5px;
-  width: 24px;
-}
-
-/* Exact Nubo hover & pressed micro-interactions */
-.nubo-toggle:hover .nubo-line-2 {
-  width: 24px;
-}
-
-.nubo-toggle:not(.is-open):active .nubo-line-1,
-.nubo-toggle:not(.is-open):active .nubo-line-3 {
-  left: calc(50% - 5px);
-  width: 10px;
-}
-
-.nubo-toggle:not(.is-open):active .nubo-line-2 {
-  width: 24px;
-}
-
-/* Exact Nubo open X morph */
-.nubo-toggle.is-open .nubo-line-1 {
-  top: calc(50% - 1px);
-  left: 2px;
-  width: 20px;
-  transform: rotate(45deg);
-}
-
-.nubo-toggle.is-open .nubo-line-2 {
-  top: calc(50% - 1px);
-  left: calc(50% - 1px);
-  width: 2px;
-  opacity: 0;
-}
-
-.nubo-toggle.is-open .nubo-line-3 {
-  bottom: auto;
-  top: calc(50% - 1px);
-  left: 2px;
-  width: 20px;
-  transform: rotate(-45deg);
-}
-
-/* --- Nubo Open Menu Content (Exact 90px 32px 32px padding & absolute-proportioned layout) --- */
-.site-header.nubo-header .nubo-expanded.menu-panel.header-inner {
-  position: absolute;
-  inset: 0;
-  width: 100%;
-  height: 100%;
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
-  padding: 90px 32px 32px;
-  z-index: 5;
-  transform: none;
-  visibility: hidden;
-  opacity: 0;
-  will-change: transform, opacity;
-}
-
-.nubo-expanded-body {
-  display: flex;
-  align-items: flex-start;
-  justify-content: space-between;
-  gap: 28px;
-  width: 100%;
-}
-
-.nubo-nav-col {
-  padding-top: 24px;
-  flex: 1 1 auto;
-  min-width: 0;
-}
-
-.nubo-nav-list {
-  display: flex;
-  flex-direction: column;
-  gap: 14px;
-}
-
-/* Exact Nubo `.fp-rollbtn` per-character vertical slot-roll hover */
-.nubo-roll-link {
-  display: inline-flex;
-  align-items: center;
-  gap: 10px;
-  font-size: 16px;
-  font-weight: 400;
-  line-height: 1.2;
-  letter-spacing: -0.01em;
-  text-transform: uppercase;
-  color: rgba(255, 255, 255, 0.86);
-  padding: 1px 0;
-  transition: color 0.25s var(--ease);
-}
-
-.nubo-roll-link.is-current,
-.nubo-roll-link:hover {
-  color: #fff;
-}
-
-html[dir="rtl"] .nubo-roll-link {
-  letter-spacing: 0;
-  text-transform: none;
-  font-size: 18px;
-}
-
-.nubo-roll-chars {
-  display: inline-flex;
-  align-items: baseline;
-}
-
-.nubo-roll-char-mask {
-  display: inline-block;
-  overflow: hidden;
-  height: 1.2em;
-  line-height: 1.2em;
-}
-
-.nubo-roll-char-track {
-  display: flex;
-  flex-direction: column;
-  transition: transform 0.36s cubic-bezier(0.22, 1, 0.36, 1);
-}
-
-.nubo-roll-char {
-  display: block;
-  height: 1.2em;
-  line-height: 1.2em;
-}
-
-@media (hover: hover) and (pointer: fine) {
-  .nubo-roll-link:hover .nubo-roll-char-track {
-    transform: translateY(-50%);
-  }
-}
-
-.nubo-roll-mask {
-  display: inline-block;
-  overflow: hidden;
-  height: 1.28em;
-}
-
-.nubo-roll-track {
-  display: flex;
-  flex-direction: column;
-  transition: transform 0.38s cubic-bezier(0.22, 1, 0.36, 1);
-}
-
-.nubo-roll-text {
-  display: block;
-  height: 1.28em;
-  line-height: 1.28em;
-}
-
-@media (hover: hover) and (pointer: fine) {
-  .nubo-roll-link:hover .nubo-roll-track {
-    transform: translateY(-50%);
-  }
-}
-
-.nubo-current-dot {
-  width: 4px;
-  height: 4px;
-  border-radius: 6px;
-  background: #fffdbd;
-  box-shadow: 0 0 8px rgba(255, 253, 189, 0.75);
-  flex-shrink: 0;
-}
-
-/* Exact Nubo 320x190 Featured Media Card */
-.nubo-featured-card {
-  position: relative;
-  display: block;
-  width: 320px;
-  height: 190px;
-  margin-top: 24px;
-  flex-shrink: 0;
-  border-radius: 16px;
-  overflow: hidden;
-  background: #111318;
-  border: 1px solid rgba(255, 255, 255, 0.08);
-  transition: border-color 0.35s var(--ease);
-}
-
-.nubo-featured-card:hover {
-  border-color: rgba(255, 255, 255, 0.24);
-}
-
-.nubo-featured-media {
-  position: absolute;
-  inset: 0;
-}
-
-.nubo-featured-img {
-  object-fit: cover;
-  transition: transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
-}
-
-.nubo-featured-card:hover .nubo-featured-img {
-  transform: scale(1.06);
-}
-
-.nubo-featured-scrim {
-  position: absolute;
-  inset: 0;
-  background: linear-gradient(180deg, rgba(0, 0, 0, 0.1) 0%, rgba(0, 0, 0, 0.82) 100%);
-}
-
-.nubo-featured-meta {
-  position: relative;
-  z-index: 1;
-  height: 100%;
-  padding: 16px;
-  display: flex;
-  flex-direction: column;
-  justify-content: flex-end;
-  gap: 5px;
-}
-
-.nubo-featured-eyebrow {
-  font-size: 10px;
-  font-weight: 800;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
-  color: #fffdbd;
-}
-
-.nubo-featured-title {
-  font-size: 13px;
-  font-weight: 600;
-  line-height: 1.3;
-  color: #fff;
-  display: -webkit-box;
-  -webkit-line-clamp: 2;
-  -webkit-box-orient: vertical;
-  overflow: hidden;
-}
-
-.nubo-featured-link {
-  margin-top: 4px;
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-  font-size: 11px;
-  font-weight: 600;
-  color: rgba(255, 255, 255, 0.72);
-  transition: color 0.3s var(--ease);
-}
-
-.nubo-featured-card:hover .nubo-featured-link {
-  color: #fff;
-}
-
-/* Exact Nubo Expanded Card Footer Row (#222 top divider, #c6c6c6 tagline, #fffdbd dot) */
-.nubo-expanded-footer {
-  width: 100%;
-  padding-top: 23px;
-  border-top: 1px solid #222;
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: space-between;
-  gap: 12px 20px;
-}
-
-.nubo-tagline {
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-  font-size: 12px;
-  text-transform: uppercase;
-  letter-spacing: 0.03em;
-  color: #c6c6c6;
-}
-
-.nubo-tagline strong {
-  font-weight: 600;
-  color: #f7f6f3;
-}
-
-html[dir="rtl"] .nubo-tagline {
-  text-transform: none;
-  letter-spacing: 0;
-}
-
-.nubo-tagline-sep {
-  opacity: 0.45;
-}
-
-.nubo-footer-right {
-  display: flex;
-  align-items: center;
-  gap: 14px;
-  flex-wrap: wrap;
-}
-
-.nubo-clocks-inline {
-  display: inline-flex;
-  align-items: center;
-  gap: 14px;
-}
-
-.nubo-clock-chip {
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-  font-size: 12px;
-  color: #c6c6c6;
-  transition: color 0.25s var(--ease);
-  font-variant-numeric: tabular-nums;
-}
-
-.nubo-clock-chip:hover,
-.nubo-clock-chip.is-current {
-  color: #f7f6f3;
-}
-
-.nubo-clock-code {
-  font-weight: 700;
-  letter-spacing: 0.04em;
-}
-
-.nubo-mobile-lang {
-  display: none;
-}
-
-.nubo-mobile-lang .lang-switcher {
-  margin-top: 0;
-  gap: 10px;
-  font-size: 12px;
-}
-
-/* --- Responsive Adjustments --- */
-@media (max-width: 1024px) {
-  .nubo-dock-actions {
-    gap: 16px;
-  }
 }
 
 @media (max-width: 767px) {
-  .nubo-dock-pill,
-  .nubo-dock-actions {
-    top: 20px;
-  }
-
-  .nubo-dock-actions {
-    height: 48px;
-    gap: 10px;
-  }
-
-  .nubo-left-lang {
+  .site-utility-dock {
+    position: static;
     display: none;
-  }
-
-  .nubo-left-back + .nubo-left-lang + .nubo-site-cta {
-    display: none;
-  }
-
-  .nubo-site-cta {
-    padding: 9px 13px 8px 15px;
-    font-size: 11px;
-  }
-
-  html[dir="rtl"] .nubo-site-cta {
-    padding: 9px 15px 8px 13px;
-  }
-
-  .site-header.nubo-header .nubo-expanded.menu-panel.header-inner {
-    padding: 74px 24px 24px;
-    overflow-y: auto;
-  }
-
-  .nubo-expanded-body {
-    flex-direction: column;
-    gap: 20px;
-  }
-
-  .nubo-nav-col {
-    padding-top: 8px;
-    width: 100%;
-  }
-
-  .nubo-featured-card {
-    width: 100%;
-    height: 168px;
-    margin-top: 0;
-  }
-
-  .nubo-expanded-footer {
-    padding-top: 16px;
-  }
-
-  .nubo-mobile-lang {
-    display: block;
-    width: 100%;
-    padding-top: 10px;
-    border-top: 1px solid #222;
-  }
-
-  .nubo-clocks-inline {
-    flex-wrap: wrap;
-    gap: 8px 12px;
-  }
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .nubo-live-dot {
-    animation: none;
   }
 }

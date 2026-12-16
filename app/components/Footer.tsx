@@ -6,6 +6,7 @@ import { usePathname } from 'next/navigation';
 import { useTranslations } from 'next-intl';
 import { Fragment } from 'react';
 import { navigation } from '../lib/projects';
+import LanguageSwitcher from './LanguageSwitcher';
 import WorkType from './WorkType';
 
 const NAV_KEYS: Record<string, string> = {
@@ -67,6 +68,7 @@ export default function Footer({ onTop }: { onTop: () => void }) {
                     </a>
                   </li>
                 </ul>
+                <LanguageSwitcher />
               </div>
               <div className="col footer-column">
                 <nav aria-label={tNav('footerNavAria')}>
