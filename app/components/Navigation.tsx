@@ -7,6 +7,7 @@ import { usePathname } from 'next/navigation';
 import { useLocale, useTranslations } from 'next-intl';
 import { useCallback, useEffect, useRef, useState } from 'react';
 import { navigation } from '../lib/projects';
+import LanguageSwitcher from './LanguageSwitcher';
 
 const NAV_KEYS: Record<string, string> = {
   '/': 'home',
@@ -347,7 +348,7 @@ export default function Navigation({
           transition={pillTransition}
           onClick={isClosed && !isMobile ? triggerOpen : undefined}
         >
-          {/* LEFT SLOT: RAQAM ZERO Brand Mark (exact Structa 30x30 slot, initial x:+10 -> 0 spring) */}
+          {/* LOGO SLOT: Left in LTR, Right in RTL */}
           {showSlots && (
             <motion.div
               layout="position"
@@ -355,7 +356,7 @@ export default function Navigation({
               initial={
                 prefersReducedMotion
                   ? { opacity: 1, scale: 1, x: 0 }
-                  : { opacity: 0, scale: 0.9, x: 10 }
+                  : { opacity: 0, scale: 0.9, x: isRtl ? -10 : 10 }
               }
               animate={
                 hasRevealed
@@ -364,7 +365,7 @@ export default function Navigation({
                       scale: isClosed ? 1 : 0.9,
                       x: 0,
                     }
-                  : { opacity: 0, scale: 0.9, x: 10 }
+                  : { opacity: 0, scale: 0.9, x: isRtl ? -10 : 10 }
               }
               transition={
                 isClosed && hasRevealed
@@ -476,7 +477,7 @@ export default function Navigation({
             </motion.div>
           )}
 
-          {/* RIGHT SLOT: Exact Structa Dots Six Icon (30x30 slot, initial x:-10 -> 0 spring) */}
+          {/* ICON SLOT: Right in LTR, Left in RTL */}
           {showSlots && (
             <motion.div
               layout="position"
@@ -484,7 +485,7 @@ export default function Navigation({
               initial={
                 prefersReducedMotion
                   ? { opacity: 1, scale: 1, x: 0 }
-                  : { opacity: 0, scale: 0.9, x: -10 }
+                  : { opacity: 0, scale: 0.9, x: isRtl ? 10 : -10 }
               }
               animate={
                 hasRevealed
@@ -493,7 +494,7 @@ export default function Navigation({
                       scale: isClosed ? 1 : 0.9,
                       x: 0,
                     }
-                  : { opacity: 0, scale: 0.9, x: -10 }
+                  : { opacity: 0, scale: 0.9, x: isRtl ? 10 : -10 }
               }
               transition={
                 isClosed && hasRevealed
@@ -535,6 +536,11 @@ export default function Navigation({
           )}
         </motion.div>
       </header>
+
+      {/* LANGUAGES BAR: Right in LTR, Left in RTL (separate from header pill) */}
+      <div className={`structa-lang-bar${hiddenAtFooter ? ' is-hidden-footer' : ''}`}>
+        <LanguageSwitcher />
+      </div>
 
       {/* Case Study Back Link Only (when viewing a single project page) */}
       {backHref && !hiddenAtFooter && (

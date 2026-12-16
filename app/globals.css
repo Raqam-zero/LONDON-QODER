@@ -196,7 +196,7 @@ html[dir="rtl"] .project-related .pill span:first-child{display:inline-block;tra
 .site-header.structa-header {
   position: fixed;
   top: 30px;
-  left: 50%;
+  left: var(--gutter);
   right: auto;
   width: auto;
   height: auto;
@@ -205,21 +205,26 @@ html[dir="rtl"] .project-related .pill span:first-child{display:inline-block;tra
   background: transparent !important;
   border: 0;
   box-shadow: none;
-  transform: translateX(-50%) translateY(0);
+  transform: translateY(0);
   opacity: 1;
   z-index: 40;
   pointer-events: none;
   display: inline-flex;
   align-items: center;
-  justify-content: center;
+  justify-content: flex-start;
   transition:
     transform 0.48s cubic-bezier(0.22, 1, 0.36, 1),
     opacity 0.38s var(--ease);
 }
 
+html[dir="rtl"] .site-header.structa-header {
+  left: auto;
+  right: var(--gutter);
+}
+
 .site-header.structa-header.is-hidden-footer {
   opacity: 0;
-  transform: translateX(-50%) translateY(-100px);
+  transform: translateY(-100px);
   pointer-events: none;
 }
 
@@ -227,7 +232,7 @@ html[dir="rtl"] .project-related .pill span:first-child{display:inline-block;tra
   pointer-events: none;
 }
 
-/* Exact Structa Pill Container (.framer-7ewod0) */
+/* Exact Structa Pill Container (.framer-7ewod0) — naturally reverses logo & 6-dot icon in RTL */
 .structa-pill {
   position: relative;
   display: flex;
@@ -245,9 +250,13 @@ html[dir="rtl"] .project-related .pill span:first-child{display:inline-block;tra
   cursor: pointer;
   pointer-events: auto;
   overflow: visible;
-  direction: ltr;
+  direction: inherit;
   will-change: transform;
   border: 1px solid rgba(0, 0, 0, 0.08);
+}
+
+html[dir="rtl"] .structa-pill {
+  padding: 0 10px 0 8px;
 }
 
 .structa-pill a:focus-visible,
@@ -477,7 +486,8 @@ html[dir="rtl"] .structa-nav {
 }
 
 @media (max-width: 809.98px) {
-  .site-header.structa-header {
+  .site-header.structa-header,
+  .structa-lang-bar {
     top: 24px;
   }
 
@@ -490,11 +500,57 @@ html[dir="rtl"] .structa-nav {
   }
 }
 
+/* Separate Languages Bar: Right in LTR, Left in RTL */
+.structa-lang-bar {
+  position: fixed;
+  top: 30px;
+  right: var(--gutter);
+  left: auto;
+  height: 45px;
+  display: inline-flex;
+  align-items: center;
+  z-index: 39;
+  color: #fff;
+  opacity: 1;
+  transform: translateY(0);
+  transition:
+    transform 0.48s cubic-bezier(0.22, 1, 0.36, 1),
+    opacity 0.38s var(--ease);
+}
+
+html[dir="rtl"] .structa-lang-bar {
+  right: auto;
+  left: var(--gutter);
+}
+
+.structa-lang-bar.is-hidden-footer {
+  opacity: 0;
+  transform: translateY(-100px);
+  pointer-events: none;
+}
+
+.contact-page .structa-lang-bar {
+  color: #000;
+}
+
+.structa-lang-bar .lang-switcher {
+  margin-top: 0;
+  gap: 12px;
+}
+
+@media (max-width: 640px) {
+  .structa-lang-bar .lang-switcher {
+    gap: 8px;
+    font-size: 11px;
+  }
+}
+
 /* Case Study Page Back Link Only */
 .structa-case-back {
   position: fixed;
-  top: 40px;
-  left: var(--gutter);
+  top: 42px;
+  left: 50%;
+  transform: translateX(-50%);
   z-index: 35;
   white-space: nowrap;
 }
