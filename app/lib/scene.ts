@@ -179,7 +179,9 @@ export async function createScene(
     }
     lenis.raf(time);
     const scroll = lenis.animatedScroll;
-    const index = Math.max(0, Math.min(4, Math.floor((scroll + height / 2) / height)));
+    const projectCount = Math.max(1, projects.length);
+    const maxProjectIdx = Math.max(0, projectCount - 1);
+    const index = Math.max(0, Math.min(projectCount, Math.floor((scroll + height / 2) / height)));
     if (index !== currentIndex) {
       currentIndex = index;
       gradient?.setPalette(index, reduced ? time - 800 : time);
@@ -195,28 +197,28 @@ export async function createScene(
     const rulerEl = root.querySelector<HTMLElement>('.ruler');
     const rulerMarker = root.querySelector<HTMLElement>('.ruler-marker');
     if (rulerEl && rulerMarker && !reduced) {
-      const progress = Math.max(0, Math.min(projects.length - 1, (scroll - height) / height));
-      const y = Math.round((progress / (projects.length - 1)) * rulerEl.offsetHeight * 100) / 100;
+      const progress = Math.max(0, Math.min(maxProjectIdx, (scroll - height) / height));
+      const y = maxProjectIdx > 0 ? Math.round((progress / maxProjectIdx) * rulerEl.offsetHeight * 100) / 100 : 0;
       rulerMarker.dataset.scrub = 'true';
       rulerMarker.style.transform = `translateY(${y}px) translateZ(0)`;
     }
     if (imageFrame && imageStage) {
-      const progress = Math.max(0, Math.min(3, (scroll - height) / height));
+      const progress = Math.max(0, Math.min(maxProjectIdx, (scroll - height) / height));
       imageFrame.x = imageX;
-      imageFrame.y = (height - imageHeight) / 2 + Math.max(height - scroll, Math.min(0, 4 * height - scroll));
+      imageFrame.y = (height - imageHeight) / 2 + Math.max(height - scroll, Math.min(0, projectCount * height - scroll));
       imageBoxes.forEach((box, idx) => {
         box.y = (idx - progress) * imageHeight;
         const image = images[idx];
-        image.y = imageHeight / 2 + 0.1 * (Math.max(0, Math.min(3 * height, scroll - height)) - height * idx);
+        image.y = imageHeight / 2 + 0.1 * (Math.max(0, Math.min(maxProjectIdx * height, scroll - height)) - height * idx);
         const base = imageWidth / 1900;
         image.scale.set(base + scaleBoost / 2);
       });
       bulgeStrength += (Math.min(0.3, Math.abs(lenis.targetScroll - scroll) / 2000) - bulgeStrength) * 0.1;
       if (bulge) bulge.uniforms.strength = bulgeStrength;
-      imageStage.visible = scroll > 0 && scroll < 5 * height;
+      imageStage.visible = scroll > 0 && scroll < (projectCount + 1) * height;
     }
     if (footerInner && !touch && !reduced) {
-      const footerTop = 5 * height;
+      const footerTop = (projectCount + 1) * height;
       const footerHeight = footerInner.offsetHeight;
       footerInner.style.transform = `translate3d(0,${Math.min(0, 0.5 * (scroll - footerTop + innerHeight - footerHeight))}px,0)`;
     }

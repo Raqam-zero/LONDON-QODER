@@ -1,16 +1,29 @@
-export const projects = [
-  { title: 'YONEX ‣ EZONE ESPRESSO BROWN CAMPAIGN', categories: ['Campaign', 'Video'], image: '/images/yonex-ezone.png', slug: 'yonex-ezone-espresso-brown' },
-  { title: 'ONITSUKA TIGER ‣ FINISH LINE CAFE — POP-UP', categories: ['Spatial'], image: '/images/onitsuka-tiger.jpg', slug: 'onitsuka-tiger-finish-line-cafe' },
-  { title: 'NKORA COFFEE ‣ BRAND IDENTITY', categories: ['Brand design'], image: '/images/nkora-coffee.jpg', slug: 'nkora-coffee' },
-  { title: 'BARBOUR X WALLACE & GROMIT ‣ CHRISTMAS ACTIVATION', categories: ['Spatial', 'Campaign'], image: '/images/barbour-wallace-gromit.jpg', slug: 'barbour-wallace-gromit-christmas' },
+export const archivedProjects = [
+  { title: 'YONEX ‣ EZONE ESPRESSO BROWN CAMPAIGN', categories: ['Campaign', 'Video'], image: '/images/yonex-ezone.png', slug: 'yonex-ezone-espresso-brown', hidden: true },
+  { title: 'ONITSUKA TIGER ‣ FINISH LINE CAFE — POP-UP', categories: ['Spatial'], image: '/images/onitsuka-tiger.jpg', slug: 'onitsuka-tiger-finish-line-cafe', hidden: true },
+  { title: 'NKORA COFFEE ‣ BRAND IDENTITY', categories: ['Brand design'], image: '/images/nkora-coffee.jpg', slug: 'nkora-coffee', hidden: true },
+  { title: 'BARBOUR X WALLACE & GROMIT ‣ CHRISTMAS ACTIVATION', categories: ['Spatial', 'Campaign'], image: '/images/barbour-wallace-gromit.jpg', slug: 'barbour-wallace-gromit-christmas', hidden: true },
 ];
 
-export const palettes = [
-  ['#0c1018', '#252e3c', '#5a6678', '#b8c7d9'],
+export const projects = [
+  {
+    title: 'ATHLETIC STORE EG ‣ E-COMMERCE PLATFORM & DESIGN SYSTEM',
+    categories: ['Digital', 'Brand design'],
+    image: '/images/athletic-store-eg.jpg',
+    slug: 'athletic-store-eg',
+  },
+];
+
+export const archivedPalettes = [
   ['#4C332E', '#FF7B25', '#FF7B25', '#FF7B25'],
   ['#E00022', '#E00022', '#E00022', '#000000'],
   ['#A25028', '#A25028', '#476217', '#FEF5B3'],
   ['#023A15', '#023A15', '#023A15', '#e3dc92'],
+];
+
+export const palettes = [
+  ['#0c1018', '#252e3c', '#5a6678', '#b8c7d9'],
+  ['#060A18', '#0B1B4A', '#142B6E', '#E6DED6'],
 ];
 
 export const navigation = [

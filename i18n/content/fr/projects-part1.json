@@ -1142,5 +1142,70 @@
     "partnerRoles": [
       "Développeur Web"
     ]
+  },
+  "athletic-store-eg": {
+    "title": "ATHLETIC STORE EG ‣ PLATEFORME E-COMMERCE & DESIGN SYSTEM",
+    "metaTitle": "Athletic Store EG — Plateforme E-Commerce & Design System | RAQAM ZERO",
+    "metaDescription": "Boutique e-commerce sportive bilingue, design system et chorégraphie au scroll conçus par RAQAM ZERO.",
+    "roles": [
+      "Stratégie produit",
+      "Design UX/UI",
+      "Design System",
+      "Développement Full-Stack",
+      "Architecture Motion"
+    ],
+    "deliverables": [
+      "Boutique bilingue (EN / AR)",
+      "Catalogue interactif de 43 produits",
+      "Système de motion au scroll",
+      "Panier & paiements locaux",
+      "Backend Supabase SSR"
+    ],
+    "recognitions": [
+      "Next.js 16 + React 19 + Supabase",
+      "Chorégraphie Framer Motion + Lenis"
+    ],
+    "introLeft": [
+      "Les vêtements de sport doivent être conçus pour le mouvement réel, pas pour une seule saison. Athletic Store EG réunit survêtements, polaires, sneakers, maillots, rollers et vélos — en boutique à Kafr El-Sheikh et livrés partout en Égypte."
+    ],
+    "introRight": [
+      "RAQAM ZERO a conçu et développé la plateforme phare : un design system suisse ancré dans le bleu marine athlétique (#0B1B4A), des surfaces sable (#E6DED6), un mode clair/sombre complet et une mise en scène animée pour 43 produits."
+    ],
+    "textSlices": {
+      "1": {
+        "subtitle": "Design System",
+        "title": "Monochrome net et bleu marine athlétique",
+        "paragraphs": [
+          "Chaque surface, jeton et échelle typographique vise une clarté maximale entre fonds studio #FFFFFF/#F8F8F8 et accents bleu marine #0B1B4A, avec bascule fluide en mode sombre.",
+          "Plus Jakarta Sans et Cairo s’associent pour préserver un rythme identique en anglais et en arabe RTL."
+        ]
+      },
+      "4": {
+        "subtitle": "Motion & UX",
+        "title": "Chorégraphie au scroll et conversion fluide",
+        "paragraphs": [
+          "Framer Motion et Lenis animent le parcours : hero 4 slides, double image au survol, cartes interactives One Standard et bannière Just Landed pilotée par le scroll.",
+          "Le tunnel d’achat intègre sélecteurs de variantes instantanés, tiroir panier avec suivi de livraison gratuite, et paiements InstaPay, Vodafone Cash et carte bancaire."
+        ]
+      },
+      "7": {
+        "subtitle": "Ingénierie",
+        "title": "Conçu pour la vitesse et la fiabilité bilingue",
+        "paragraphs": [
+          "Développé avec Next.js 16 App Router, React 19, TypeScript et Tailwind CSS v4, connecté à Supabase SSR, Zustand et next-intl.",
+          "Chaque vue repose sur des médias WebP locaux optimisés sans liens externes."
+        ]
+      }
+    },
+    "teamRoles": [
+      "Ingénierie & Architecture",
+      "Design UX/UI & Design System",
+      "Motion & Interaction"
+    ],
+    "partnerRoles": [
+      "Framework",
+      "Moteur Motion",
+      "Données & État"
+    ]
   }
 }

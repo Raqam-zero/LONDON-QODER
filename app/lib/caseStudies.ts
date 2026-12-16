@@ -49,6 +49,7 @@ export type CaseStudySlice =
 
 export interface CaseStudyProject {
   uid: string;
+  hidden?: boolean;
   title: string;
   metaTitle: string;
   metaDescription: string;
@@ -71,17 +72,18 @@ export interface CaseStudyProject {
 }
 
 const projects = rawData.projects as unknown as CaseStudyProject[];
+const visibleProjects = projects.filter(project => !project.hidden);
 
 export function getAllProjectSlugs(): string[] {
-  return projects.map(project => project.uid);
+  return visibleProjects.map(project => project.uid);
 }
 
 export function getProjectBySlug(slug: string): CaseStudyProject | undefined {
-  return projects.find(project => project.uid === slug);
+  return visibleProjects.find(project => project.uid === slug);
 }
 
 export function getRelatedProjects(currentSlug: string): CaseStudyProject[] {
-  return projects.filter(project => project.uid !== currentSlug).slice(0, 5);
+  return visibleProjects.filter(project => project.uid !== currentSlug).slice(0, 5);
 }
 
 const DATE_LOCALES: Record<string, string> = {

@@ -316,7 +316,19 @@ const catalogOverlays: Record<NonEnLocale, typeof arCatalog> = {
 };
 
 export function getLocalizedCatalogData(locale: Locale) {
-  if (locale === 'en') return baseCatalog;
+  const visibleCatalogProjects = baseCatalog.projects.filter(project => !('hidden' in project && project.hidden));
+  const visibleUids = new Set(visibleCatalogProjects.map(project => project.uid));
+  const visibleCollections = baseCatalog.collections
+    .map(col => ({ ...col, projects: col.projects.filter(uid => visibleUids.has(uid)) }))
+    .filter(col => col.projects.length > 0);
+
+  if (locale === 'en') {
+    return {
+      ...baseCatalog,
+      projects: visibleCatalogProjects,
+      collections: visibleCollections,
+    };
+  }
   const ov = catalogOverlays[locale];
   const catMap = ov.categories as Record<string, string>;
   const projMap = ov.projects as Record<string, string>;
@@ -328,11 +340,11 @@ export function getLocalizedCatalogData(locale: Locale) {
       ...cat,
       name: catMap[cat.uid] ?? cat.name,
     })),
-    projects: baseCatalog.projects.map(project => ({
+    projects: visibleCatalogProjects.map(project => ({
       ...project,
       title: projMap[project.uid] ?? project.title,
     })),
-    collections: baseCatalog.collections.map((col, i) => ({
+    collections: visibleCollections.map((col, i) => ({
       ...col,
       subtitle: ov.collections[i]?.subtitle ?? col.subtitle,
       title: ov.collections[i]?.title ?? col.title,

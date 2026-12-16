@@ -1142,5 +1142,70 @@
     "partnerRoles": [
       "ウェブデベロッパー"
     ]
+  },
+  "athletic-store-eg": {
+    "title": "ATHLETIC STORE EG ‣ Eコマース＆デザインシステム",
+    "metaTitle": "Athletic Store EG — Eコマース＆デザインシステム | RAQAM ZERO",
+    "metaDescription": "RAQAM ZEROが設計・開発したバイリンガル対応スポーツEコマースプラットフォームとデザインシステム。",
+    "roles": [
+      "プロダクト戦略",
+      "UX/UIデザイン",
+      "デザインシステム",
+      "フルスタック開発",
+      "モーション設計"
+    ],
+    "deliverables": [
+      "バイリンガルストア（英語/アラビア語）",
+      "43商品のインタラクティブカタログ",
+      "スクロール連動モーション",
+      "カート＆ローカル決済対応",
+      "Supabase SSRバックエンド"
+    ],
+    "recognitions": [
+      "Next.js 16 + React 19 + Supabase",
+      "Framer Motion + Lenis コレオグラフィ"
+    ],
+    "introLeft": [
+      "スポーツウェアは1シーズン限りではなく、日々の本気の動きのためにあるべきです。Athletic Store EGはトラックスーツ、スニーカー、ジャージ、スケート、バイクまでエジプト全土へ届ける総合ストアです。"
+    ],
+    "introRight": [
+      "RAQAM ZEROはディープネイビー（#0B1B4A）とウォームサンド（#E6DED6）を基調としたスイス調デザインシステム、ライト/ダークモード、全43商品のスクロール連動ストアフロントを一貫構築しました。"
+    ],
+    "textSlices": {
+      "1": {
+        "subtitle": "デザインシステム",
+        "title": "シャープなモノクロームとアスレチックネイビー",
+        "paragraphs": [
+          "スタジオ背景（#FFFFFF / #F8F8F8）と深いネイビー（#0B1B4A）の明確なコントラストで視認性を高め、ダークモードにも滑らかに切り替わります。",
+          "Plus Jakarta SansとCairoを組み合わせ、英語とアラビア語RTLで一貫したタイポグラフィ設計を実現しています。"
+        ]
+      },
+      "4": {
+        "subtitle": "モーション＆UX",
+        "title": "スクロール連動と摩擦ゼロの購買体験",
+        "paragraphs": [
+          "Framer MotionとLenisにより、4スライドのヒーロー、ホバー画像切替、展開式スタンダードカード、スクロール連動のJust Landedレイアウトを実装。",
+          "即座のバリエーション選択、送料無料バー付きカートドロワー、InstaPay・Vodafone Cash・カード決済に対応しています。"
+        ]
+      },
+      "7": {
+        "subtitle": "エンジニアリング",
+        "title": "高速・高信頼のバイリンガル設計",
+        "paragraphs": [
+          "Next.js 16 App Router、React 19、TypeScript、Tailwind CSS v4上に構築し、Supabase SSR、Zustand、next-intlを統合しました。",
+          "すべてのページでローカル最適化されたWebPアセットを使用し、高速表示を実現しています。"
+        ]
+      }
+    },
+    "teamRoles": [
+      "エンジニアリング＆設計",
+      "UX/UI＆デザインシステム",
+      "モーション＆インタラクション"
+    ],
+    "partnerRoles": [
+      "フレームワーク",
+      "モーションエンジン",
+      "データ＆状態管理"
+    ]
   }
 }

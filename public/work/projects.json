@@ -23,6 +23,322 @@
   },
   "projects": [
     {
+      "uid": "athletic-store-eg",
+      "hidden": false,
+      "title": "ATHLETIC STORE EG ‣ E-COMMERCE PLATFORM & DESIGN SYSTEM",
+      "metaTitle": "Athletic Store EG — E-Commerce Platform & Design System | RAQAM ZERO",
+      "metaDescription": "Full-stack bilingual athletic e-commerce platform, design system, and scroll-driven storefront engineered by RAQAM ZERO for Athletic Store EG.",
+      "color": "#5B8CFF",
+      "gradient": {
+        "color1": "#060A18",
+        "color2": "#0B1B4A",
+        "color3": "#142B6E",
+        "color4": "#E6DED6",
+        "colorSize": 0.72,
+        "colorSpacing": 0.56,
+        "colorRotation": -0.42,
+        "colorSpread": 4.4,
+        "colorOffset": [
+          -0.62,
+          -0.18
+        ],
+        "displacement": 2.4,
+        "seed": 0.22,
+        "transformPosition": [
+          -0.25,
+          -0.35
+        ],
+        "zoom": 0.78,
+        "spacing": 4.5
+      },
+      "liveUrl": "https://github.com/Raqam-zero/Athletic-Store",
+      "client": "Athletic Store EG",
+      "roles": [
+        "Product Strategy",
+        "UX/UI Design",
+        "Design System",
+        "Full-Stack Engineering",
+        "Motion Architecture"
+      ],
+      "deliverables": [
+        "Bilingual Storefront (EN / AR)",
+        "43-Product Interactive Catalog",
+        "Scroll-Linked Motion System",
+        "Cart & Local Payment Flows",
+        "Supabase SSR Backend"
+      ],
+      "date": "2026-12-16",
+      "recognitions": [
+        {
+          "label": "Next.js 16 + React 19 + Supabase",
+          "url": "https://github.com/Raqam-zero/Athletic-Store"
+        },
+        {
+          "label": "Framer Motion + Lenis Choreography",
+          "url": null
+        }
+      ],
+      "cover": {
+        "src": "/work/athletic-store/cover.jpg",
+        "width": 1600,
+        "height": 900,
+        "blurDataURL": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABIMDRANCxIQDhAUExIVGywdGxgYGzYnKSAsQDlEQz85Pj1HUGZXR0thTT0+WXlaYWltcnNyRVV9hnxvhWZwcm7/2wBDARMUFBsXGzQdHTRuST5Jbm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm7/wAARCAAJABADASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwDTbXY1RZCF2OwA556+n0qY6rFtkKMjGMLuAJOCTWS3+t/KpLfrJ9RUFn//2Q==",
+        "alt": "Athletic Store EG editorial campaign featuring performance sportswear"
+      },
+      "thumbnail": {
+        "src": "/work/athletic-store-eg-image.jpg",
+        "width": 1200,
+        "height": 1436,
+        "blurDataURL": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABIMDRANCxIQDhAUExIVGywdGxgYGzYnKSAsQDlEQz85Pj1HUGZXR0thTT0+WXlaYWltcnNyRVV9hnxvhWZwcm7/2wBDARMUFBsXGzQdHTRuST5Jbm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm7/wAARCAAQAA0DASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwDmmkO/llC4J59ai355qaZHeWJzsjDcZC4A9TimKWiJQqrYPXaD+tAH/9k="
+      },
+      "introLeft": [
+        {
+          "type": "paragraph",
+          "text": "Sportswear should be built for real movement, not one season. Athletic Store EG brings together tracksuits, winter fleece, sneakers, match jerseys, skates, bikes, and everyday sports gear — in-store in Kafr El-Sheikh and delivered across every Egyptian governorate.",
+          "spans": []
+        }
+      ],
+      "introRight": [
+        {
+          "type": "paragraph",
+          "text": "RAQAM ZERO designed and engineered the complete flagship e-commerce experience: a stark Swiss-inspired design system anchored in deep athletic navy (#0B1B4A), warm sand surfaces (#E6DED6), full light/dark theming, and scroll-choreographed merchandising across 43 products and 9 ranges.",
+          "spans": []
+        }
+      ],
+      "audio": null,
+      "slices": [
+        {
+          "type": "full-width_image",
+          "items": [
+            {
+              "image": {
+                "src": "/work/athletic-store/full-1.jpg",
+                "width": 1600,
+                "height": 763,
+                "blurDataURL": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABIMDRANCxIQDhAUExIVGywdGxgYGzYnKSAsQDlEQz85Pj1HUGZXR0thTT0+WXlaYWltcnNyRVV9hnxvhWZwcm7/2wBDARMUFBsXGzQdHTRuST5Jbm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm7/wAARCAAIABADASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwDnrNQ0yjOOasJcpG7I5OGYncD0PT8qKKwS1OqbtE//2Q==",
+                "alt": "Athletic Store EG hero campaign on terracotta track"
+              },
+              "reveal": {
+                "src": "/work/athletic-store/full-1-reveal.jpg",
+                "width": 1600,
+                "height": 763,
+                "blurDataURL": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABIMDRANCxIQDhAUExIVGywdGxgYGzYnKSAsQDlEQz85Pj1HUGZXR0thTT0+WXlaYWltcnNyRVV9hnxvhWZwcm7/2wBDARMUFBsXGzQdHTRuST5Jbm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm7/wAARCAAIABADASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwDmbRmDDaT+VbdtMkZHz7Zm5PB5AFFFZyZrCKP/2Q==",
+                "alt": "Alternate Athletic Store EG training hero frame"
+              },
+              "video": null,
+              "ratio": 47.6875
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": "01",
+          "subtitle": "Design System",
+          "title": "Stark Monochrome Meets Deep Athletic Navy",
+          "paragraphs": [
+            {
+              "type": "paragraph",
+              "text": "Every surface, token, and type scale was architected around high-contrast clarity. Light mode pairs crisp #FFFFFF studio canvases and #F8F8F8 product stages with deep athletic navy (#0B1B4A) badges, announcement bars, and primary conversion actions — seamlessly inverting into a calibrated dark mode with zero layout shift.",
+              "spans": []
+            },
+            {
+              "type": "paragraph",
+              "text": "Typography pairs Plus Jakarta Sans for geometric Latin headlines (up to 130px Display XL) with Cairo for balanced Arabic RTL legibility, maintaining identical visual rhythm across English and Arabic storefronts.",
+              "spans": []
+            }
+          ]
+        },
+        {
+          "type": "two_columns",
+          "items": [
+            {
+              "leftImage": {
+                "src": "/work/athletic-store/col-tracksuits.jpg",
+                "width": 1161,
+                "height": 1354,
+                "blurDataURL": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABIMDRANCxIQDhAUExIVGywdGxgYGzYnKSAsQDlEQz85Pj1HUGZXR0thTT0+WXlaYWltcnNyRVV9hnxvhWZwcm7/2wBDARMUFBsXGzQdHTRuST5Jbm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm7/wAARCAAQAA4DASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwDpNfvWsrANHkO7gA5xjv8A0q5ZTm6s4Z2QoZFDFT2qtrNoL2yERUn94p46gZ5/TNWLHcLKASAhwgDA+oFAH//Z",
+                "alt": "Athletic Store EG Tracksuits range studio portrait"
+              },
+              "leftVideo": null,
+              "leftRatio": 116.6236,
+              "rightImage": {
+                "src": "/work/athletic-store/col-sneakers.jpg",
+                "width": 1161,
+                "height": 1354,
+                "blurDataURL": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABIMDRANCxIQDhAUExIVGywdGxgYGzYnKSAsQDlEQz85Pj1HUGZXR0thTT0+WXlaYWltcnNyRVV9hnxvhWZwcm7/2wBDARMUFBsXGzQdHTRuST5Jbm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm7/wAARCAAQAA4DASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwDqpriKDAmlSMnpuYDNO5IyKy9a0FNTcypMY5cAcjIOKt6RZyafYJbyzNMy9WJz+A9qVxn/2Q==",
+                "alt": "Athletic Store EG Sneakers collection close-up"
+              },
+              "rightVideo": null,
+              "rightRatio": 116.6236
+            }
+          ]
+        },
+        {
+          "type": "in-margin_image",
+          "items": [
+            {
+              "image": {
+                "src": "/work/athletic-store/inmargin-padel.jpg",
+                "width": 1200,
+                "height": 1200,
+                "blurDataURL": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABIMDRANCxIQDhAUExIVGywdGxgYGzYnKSAsQDlEQz85Pj1HUGZXR0thTT0+WXlaYWltcnNyRVV9hnxvhWZwcm7/2wBDARMUFBsXGzQdHTRuST5Jbm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm7/wAARCAAQABADASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwDIXeu5kUvCSV3ev/16b5z243pLgvlSB1xVoTNHHt3QggYDK4H5+tZlorXlyisrESHaCozg+1bzdt9jmhFNH//Z",
+                "alt": "Just Landed new arrivals padel court editorial"
+              },
+              "reveal": null,
+              "video": null,
+              "ratio": 100.0
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": "02",
+          "subtitle": "Motion & UX",
+          "title": "Scroll-Linked Choreography & Zero-Friction Commerce",
+          "paragraphs": [
+            {
+              "type": "paragraph",
+              "text": "Rather than static grids, the storefront uses Framer Motion and Lenis smooth scroll to turn browsing into tactile choreography: a 4-slide crossfading hero with live progress segments, dual-image hover swaps across every product card, expandable One Standard metric overlays, and a scroll-driven Just Landed banner that contracts from 100% to 44% width as six new arrivals stagger into view.",
+              "spans": []
+            },
+            {
+              "type": "paragraph",
+              "text": "Conversion flows were tailored for Egyptian shoppers with instant variant selectors, a slide-over cart drawer featuring a live free-shipping threshold bar, and clear checkout support for InstaPay, Vodafone Cash, and bank cards.",
+              "spans": []
+            }
+          ]
+        },
+        {
+          "type": "two_columns",
+          "items": [
+            {
+              "leftImage": {
+                "src": "/work/athletic-store/col-training-drop.jpg",
+                "width": 1122,
+                "height": 1402,
+                "blurDataURL": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABIMDRANCxIQDhAUExIVGywdGxgYGzYnKSAsQDlEQz85Pj1HUGZXR0thTT0+WXlaYWltcnNyRVV9hnxvhWZwcm7/2wBDARMUFBsXGzQdHTRuST5Jbm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm7/wAARCAAQAA0DASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwDmmlO/krtwTz61HvzzU0yO0sTsUTdxwuMe+KjUtEShVWAPB2g0Af/Z",
+                "alt": "The Training Drop apparel campaign"
+              },
+              "leftVideo": null,
+              "leftRatio": 124.9554,
+              "rightImage": {
+                "src": "/work/athletic-store/col-skates.jpg",
+                "width": 1161,
+                "height": 1354,
+                "blurDataURL": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABIMDRANCxIQDhAUExIVGywdGxgYGzYnKSAsQDlEQz85Pj1HUGZXR0thTT0+WXlaYWltcnNyRVV9hnxvhWZwcm7/2wBDARMUFBsXGzQdHTRuST5Jbm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm7/wAARCAAQAA4DASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwC9rGt3lrqciRXKRpGwCxtGDu/XOOvpW7o1y13p0csk6TSHO5kGBnPTHasvVvDhvLqWdVicv05KMOPXoasaDor6TLI37oLIgBCE9c+9AH//2Q==",
+                "alt": "Skates and outdoor movement range"
+              },
+              "rightVideo": null,
+              "rightRatio": 116.6236
+            }
+          ]
+        },
+        {
+          "type": "gallery",
+          "items": [
+            {
+              "src": "/work/athletic-store/gallery-1.jpg",
+              "width": 1600,
+              "height": 768,
+              "blurDataURL": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABIMDRANCxIQDhAUExIVGywdGxgYGzYnKSAsQDlEQz85Pj1HUGZXR0thTT0+WXlaYWltcnNyRVV9hnxvhWZwcm7/2wBDARMUFBsXGzQdHTRuST5Jbm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm7/wAARCAAIABADASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwDl06dKv2ryQSRmCNBcJyS7DBB6UUUgP//Z",
+              "alt": "Athletic Store EG lifestyle slide 02"
+            },
+            {
+              "src": "/work/athletic-store/gallery-2.jpg",
+              "width": 1600,
+              "height": 770,
+              "blurDataURL": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABIMDRANCxIQDhAUExIVGywdGxgYGzYnKSAsQDlEQz85Pj1HUGZXR0thTT0+WXlaYWltcnNyRVV9hnxvhWZwcm7/2wBDARMUFBsXGzQdHTRuST5Jbm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm7/wAARCAAIABADASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwDBt0aRgqgkmpR5QYo0RkYclR/Wiiom3expTiuW5//Z",
+              "alt": "Athletic Store EG lifestyle slide 04"
+            },
+            {
+              "src": "/work/athletic-store/gallery-3.jpg",
+              "width": 1600,
+              "height": 737,
+              "blurDataURL": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABIMDRANCxIQDhAUExIVGywdGxgYGzYnKSAsQDlEQz85Pj1HUGZXR0thTT0+WXlaYWltcnNyRVV9hnxvhWZwcm7/2wBDARMUFBsXGzQdHTRuST5Jbm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm7/wAARCAAHABADASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwDm7eJpplRQMk96lIHzoAN3p6UUUm9RpaH/2Q==",
+              "alt": "Made For The Work editorial block"
+            },
+            {
+              "src": "/work/athletic-store/gallery-4.jpg",
+              "width": 1600,
+              "height": 667,
+              "blurDataURL": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABIMDRANCxIQDhAUExIVGywdGxgYGzYnKSAsQDlEQz85Pj1HUGZXR0thTT0+WXlaYWltcnNyRVV9hnxvhWZwcm7/2wBDARMUFBsXGzQdHTRuST5Jbm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm7/wAARCAAHABADASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwDloZTG4ZeCK6CBmmiSUKAjL0zzmiipkVE//9k=",
+              "alt": "Athletic Store EG contact editorial visual"
+            },
+            {
+              "src": "/work/athletic-store/gallery-5.jpg",
+              "width": 1400,
+              "height": 645,
+              "blurDataURL": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABIMDRANCxIQDhAUExIVGywdGxgYGzYnKSAsQDlEQz85Pj1HUGZXR0thTT0+WXlaYWltcnNyRVV9hnxvhWZwcm7/2wBDARMUFBsXGzQdHTRuST5Jbm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm7/wAARCAAHABADASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwDl4pGjdXQ4ZTkGr1y63UZlY/P24ooqZLqOL6H/2Q==",
+              "alt": "Training session editorial frame"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": "03",
+          "subtitle": "Engineering",
+          "title": "Built For Speed, Scale & Bilingual Reliability",
+          "paragraphs": [
+            {
+              "type": "paragraph",
+              "text": "Engineered on Next.js 16 App Router, React 19, TypeScript, and Tailwind CSS v4, the platform connects a typed Supabase SSR backend for products, FAQs, and authentication with Zustand reactive cart persistence and next-intl localization.",
+              "spans": []
+            },
+            {
+              "type": "paragraph",
+              "text": "Every route — from category filtering and multi-facet search to product detail galleries, editorial journal articles, and FAQ accordions — ships with optimized local WebP imagery and zero external runtime hotlinks.",
+              "spans": []
+            }
+          ]
+        },
+        {
+          "type": "full-width_image",
+          "items": [
+            {
+              "image": {
+                "src": "/work/athletic-store/closing.jpg",
+                "width": 1400,
+                "height": 637,
+                "blurDataURL": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABIMDRANCxIQDhAUExIVGywdGxgYGzYnKSAsQDlEQz85Pj1HUGZXR0thTT0+WXlaYWltcnNyRVV9hnxvhWZwcm7/2wBDARMUFBsXGzQdHTRuST5Jbm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm7/wAARCAAHABADASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwDkoxk89BW3YQqdrhdz4O1c44HX8eeKKKye50XtE//Z",
+                "alt": "Athletic Store EG closing editorial showcase"
+              },
+              "reveal": null,
+              "video": null,
+              "ratio": 45.5
+            }
+          ]
+        }
+      ],
+      "team": [
+        {
+          "role": "Engineering & Architecture",
+          "name": "RAQAM ZERO"
+        },
+        {
+          "role": "UX/UI & Design System",
+          "name": "RAQAM ZERO"
+        },
+        {
+          "role": "Motion & Interaction",
+          "name": "RAQAM ZERO"
+        }
+      ],
+      "partners": [
+        {
+          "role": "Framework",
+          "name": "Next.js 16 & React 19"
+        },
+        {
+          "role": "Motion Engine",
+          "name": "Framer Motion & Lenis"
+        },
+        {
+          "role": "Data & State",
+          "name": "Supabase SSR & Zustand"
+        }
+      ]
+    },
+    {
       "uid": "yonex-ezone-espresso-brown",
       "title": "YONEX ‣ EZONE ESPRESSO BROWN CAMPAIGN",
       "metaTitle": "YONEX ‣ EZONE ESPRESSO BROWN CAMPAIGN | monopo london",
@@ -561,7 +877,8 @@
           "role": "Producer",
           "name": "Tom Harwood (Indochina Productions)"
         }
-      ]
+      ],
+      "hidden": true
     },
     {
       "uid": "barbour-wallace-gromit-christmas",
@@ -881,7 +1198,8 @@
           "role": "Photographer",
           "name": "Ben Awin"
         }
-      ]
+      ],
+      "hidden": true
     },
     {
       "uid": "astrox-99-launch-campaign",
@@ -1416,7 +1734,8 @@
           "role": "Sound Designer",
           "name": "Joe Munday"
         }
-      ]
+      ],
+      "hidden": true
     },
     {
       "uid": "nkora-coffee",
@@ -1954,7 +2273,8 @@
           "role": "Website development",
           "name": "Fred Mouniguet"
         }
-      ]
+      ],
+      "hidden": true
     },
     {
       "uid": "yonex-players-lounge-paris",
@@ -2479,7 +2799,8 @@
           "role": "Videographer",
           "name": "Billy White"
         }
-      ]
+      ],
+      "hidden": true
     },
     {
       "uid": "yonex-viktor-axelsen-collection-launch-campaign",
@@ -2925,7 +3246,8 @@
           "role": "The Cast",
           "name": "Viktor Axelsen, Minori, Takeru, Kodai, Skyla, Ivan, Allen, Toya, Ayane, Otaha, Aki"
         }
-      ]
+      ],
+      "hidden": true
     },
     {
       "uid": "onitsuka-tiger-finish-line-cafe",
@@ -3263,7 +3585,8 @@
           "role": "Photography",
           "name": "Diogo Lopes"
         }
-      ]
+      ],
+      "hidden": true
     },
     {
       "uid": "yonex-all-england-athlete-clubhouse",
@@ -3985,7 +4308,8 @@
           "role": "Videography",
           "name": "Rowen De Souza"
         }
-      ]
+      ],
+      "hidden": true
     },
     {
       "uid": "barbour-icons-in-quilting",
@@ -4408,7 +4732,8 @@
           "role": "Video Production - Seoul",
           "name": "Liwon Kim"
         }
-      ]
+      ],
+      "hidden": true
     },
     {
       "uid": "1337-world-building",
@@ -5364,7 +5689,8 @@
           "name": "Stella Grotti, Jorie Einarsen, Jack MacKinnon, Luna Gooriah, Paige Collins, Ferdaws Alizada, Toshika Kosako, Georgi Roberts, Takayuki Yokoyama, Daisuke Shiga, Karin Kuroda, Yosuke Maeda."
         }
       ],
-      "partners": []
+      "partners": [],
+      "hidden": true
     },
     {
       "uid": "outfry-korean-fried-chicken-branding",
@@ -5875,7 +6201,8 @@
           "name": "Mary Wu"
         }
       ],
-      "partners": []
+      "partners": [],
+      "hidden": true
     },
     {
       "uid": "kodama-capital",
@@ -6262,7 +6589,8 @@
           "role": "Web Developer",
           "name": "Fred Mouniguet"
         }
-      ]
+      ],
+      "hidden": true
     },
     {
       "uid": "hotel-onitsuka-tiger",
@@ -7065,7 +7393,8 @@
           "role": "Amenities Production",
           "name": "Bespoke-ly"
         }
-      ]
+      ],
+      "hidden": true
     },
     {
       "uid": "quest-portal-brand-universe",
@@ -8055,7 +8384,8 @@
           "role": "Quest Portal - Content Manager",
           "name": "Tinna Hallsdottir"
         }
-      ]
+      ],
+      "hidden": true
     },
     {
       "uid": "yonex-astrox-88-sd-launch-campaign",
@@ -8595,7 +8925,8 @@
           "role": "3D & Motion Designer",
           "name": "Krystof Jezek"
         }
-      ]
+      ],
+      "hidden": true
     },
     {
       "uid": "yonex-athlete-lounge",
@@ -9428,7 +9759,8 @@
           "role": "Illustrator (2024)",
           "name": "Edward Tuckwell"
         }
-      ]
+      ],
+      "hidden": true
     },
     {
       "uid": "onitsuka-tiger-astro-boy",
@@ -10031,7 +10363,8 @@
           "role": "Event Photography",
           "name": "Charles Berckmoes"
         }
-      ]
+      ],
+      "hidden": true
     },
     {
       "uid": "yonex-all-england-brand-identity",
@@ -10775,7 +11108,8 @@
           "role": "Motion designer (Teasing assets)",
           "name": "Kryštof Ježek"
         }
-      ]
+      ],
+      "hidden": true
     },
     {
       "uid": "ghost-messaging-app-brand-identity",
@@ -11560,7 +11894,8 @@
           "role": "Sound designer",
           "name": "Justin Frieden"
         }
-      ]
+      ],
+      "hidden": true
     },
     {
       "uid": "meridian-book",
@@ -12256,7 +12591,8 @@
           "role": "Publisher",
           "name": "Vetro Editions"
         }
-      ]
+      ],
+      "hidden": true
     },
     {
       "uid": "mission-barns-cultivated-meat",
@@ -12712,7 +13048,8 @@
           "role": "Copywritter",
           "name": "Aya Apton"
         }
-      ]
+      ],
+      "hidden": true
     },
     {
       "uid": "babettesbranding",
@@ -13159,7 +13496,8 @@
           "role": "Photography",
           "name": "Joe Woodhouse"
         }
-      ]
+      ],
+      "hidden": true
     },
     {
       "uid": "arcfest-badminton-digital-festival",
@@ -13600,7 +13938,8 @@
           "role": "Photography",
           "name": "Emerson Utracik"
         }
-      ]
+      ],
+      "hidden": true
     },
     {
       "uid": "yonex-arcsaber-11-launch-campaign",
@@ -13966,7 +14305,8 @@
           "role": "Photography",
           "name": "Wolf & Badger studios"
         }
-      ]
+      ],
+      "hidden": true
     },
     {
       "uid": "tacos-padre-canned-cocktails",
@@ -14500,7 +14840,8 @@
           "name": "Fred Mouniguet"
         }
       ],
-      "partners": []
+      "partners": [],
+      "hidden": true
     },
     {
       "uid": "presight-partners-website-branding",
@@ -14885,7 +15226,8 @@
           "role": "Developer",
           "name": "Cyd Stumpel"
         }
-      ]
+      ],
+      "hidden": true
     },
     {
       "uid": "canada-goose-the-art-of-film-berlin-2021",
@@ -15349,7 +15691,8 @@
           "role": "Video producer",
           "name": "Asako Tomotani"
         }
-      ]
+      ],
+      "hidden": true
     },
     {
       "uid": "we-are-third-website",
@@ -15731,7 +16074,8 @@
           "role": "3D Illustrations",
           "name": "Ross Mason"
         }
-      ]
+      ],
+      "hidden": true
     },
     {
       "uid": "yonex-astrox-88sd-launch-campaign",
@@ -16312,7 +16656,8 @@
           "role": "Photography",
           "name": "Wolf & Badgers Studio"
         }
-      ]
+      ],
+      "hidden": true
     },
     {
       "uid": "super-dan-origin",
@@ -16726,7 +17071,8 @@
           "role": "Story and Copywriting",
           "name": "Rodrigo Linhares"
         }
-      ]
+      ],
+      "hidden": true
     },
     {
       "uid": "lin-dan-x-yonex-the-memories-we-shared",
@@ -17127,7 +17473,8 @@
           "role": "Chinese design support",
           "name": "Matthew Au-Yeung"
         }
-      ]
+      ],
+      "hidden": true
     },
     {
       "uid": "ocha-jetro-japanese-green-tea",
@@ -17695,7 +18042,8 @@
           "role": "Photography",
           "name": "Wolf & Badger Studios"
         }
-      ]
+      ],
+      "hidden": true
     },
     {
       "uid": "musiversal-brand-identity-video",
@@ -18193,7 +18541,8 @@
           "role": "Film copywriting",
           "name": "Rodrigo Linhares"
         }
-      ]
+      ],
+      "hidden": true
     },
     {
       "uid": "cellular-agriculture-society-website",
@@ -18521,7 +18870,8 @@
           "role": "3D artwork",
           "name": "Mihai Lacubovschi"
         }
-      ]
+      ],
+      "hidden": true
     },
     {
       "uid": "canada-goose-city-sense-urban-excursion-guides",
@@ -18970,7 +19320,8 @@
           "role": "Shanghai illustrations and curation",
           "name": "Juju Wang"
         }
-      ]
+      ],
+      "hidden": true
     }
   ]
 }

@@ -13,8 +13,18 @@ export default function ProjectShowcase({ active }: { active: number }) {
     categories: t.raw(`projects.${project.slug}.categories`) as string[],
   }));
 
+  const safeActive = Math.min(Math.max(active, 0), Math.max(0, localizedProjects.length - 1));
+  const activeProject = localizedProjects[safeActive];
+
+  if (!activeProject) return null;
+
   return (
-    <section id="work" className="work" aria-label={t('ariaLabel')}>
+    <section
+      id="work"
+      className="work"
+      style={{ '--work-count': localizedProjects.length } as React.CSSProperties}
+      aria-label={t('ariaLabel')}
+    >
       {localizedProjects.map(project => (
         <div className="work-section container" key={project.slug}>
           <div className="row">
@@ -31,9 +41,9 @@ export default function ProjectShowcase({ active }: { active: number }) {
           <div className="row">
             <div className="col col-13 offset-6 project-image-column">
               <Link
-                href={`/work/${localizedProjects[active].slug}`}
+                href={`/work/${activeProject.slug}`}
                 className="work-image-region"
-                aria-label={t('viewProjectAria', { title: localizedProjects[active].title })}
+                aria-label={t('viewProjectAria', { title: activeProject.title })}
               />
             </div>
           </div>
@@ -42,7 +52,7 @@ export default function ProjectShowcase({ active }: { active: number }) {
           <div className="row">
             <div className="col col-1 offset-2 ruler-column">
               <div className="ruler" aria-hidden="true">
-                <span className="ruler-marker" style={{ transform: `translateY(${active * 153}px)` }} />
+                <span className="ruler-marker" style={{ transform: `translateY(${safeActive * 153}px)` }} />
                 {Array.from({ length: 28 }, (_, index) => (
                   <i className={index % 9 === 0 ? 'major' : ''} key={index} />
                 ))}

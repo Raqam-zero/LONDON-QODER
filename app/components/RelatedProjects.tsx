@@ -14,8 +14,10 @@ export default function RelatedProjects({ projects }: { projects: CaseStudyProje
   const canvasRef = useRef<HTMLCanvasElement>(null);
 
   useEffect(() => {
-    const section = sectionRef.current!;
-    const canvas = canvasRef.current!;
+    if (projects.length === 0) return;
+    const section = sectionRef.current;
+    const canvas = canvasRef.current;
+    if (!section || !canvas) return;
     const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
     const touch = isTouchOnlyDevice();
     if (touch || reduced) return;
@@ -185,19 +187,23 @@ export default function RelatedProjects({ projects }: { projects: CaseStudyProje
   const t = useTranslations('caseStudy');
 
   return (
-    <section ref={sectionRef} className="project-related container" aria-labelledby="discover-more-heading">
-      <canvas ref={canvasRef} className="project-related-canvas" aria-hidden="true" />
+    <section ref={sectionRef} className="project-related container" aria-labelledby={projects.length > 0 ? 'discover-more-heading' : undefined}>
+      {projects.length > 0 && <canvas ref={canvasRef} className="project-related-canvas" aria-hidden="true" />}
       <div className="project-related-inner">
-        <h2 id="discover-more-heading" className="micro project-related-heading">{t('discoverMore')}</h2>
-        <p className="project-related-list h2">
-          {projects.map((item, idx) => (
-            <span key={item.uid} className="project-related-item">
-              <Link href={`/work/${item.uid}`} data-index={idx}>
-                <WorkType text={item.title} />
-              </Link>
-            </span>
-          ))}
-        </p>
+        {projects.length > 0 && (
+          <>
+            <h2 id="discover-more-heading" className="micro project-related-heading">{t('discoverMore')}</h2>
+            <p className="project-related-list h2">
+              {projects.map((item, idx) => (
+                <span key={item.uid} className="project-related-item">
+                  <Link href={`/work/${item.uid}`} data-index={idx}>
+                    <WorkType text={item.title} />
+                  </Link>
+                </span>
+              ))}
+            </p>
+          </>
+        )}
         <Link href="/work" className="pill is-black is-inverse">
           <span>←</span>
           <span>{t('backToWork')}</span>

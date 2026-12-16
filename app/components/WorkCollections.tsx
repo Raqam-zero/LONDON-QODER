@@ -25,6 +25,7 @@ export default function WorkCollections() {
     setChanging(true); setOldTitle(current); setTitle(index);
     timer.current = setTimeout(() => { setCurrent(index); setChanging(false); setOldTitle(-1); slider.current!.scrollLeft = 0; }, matchMedia('(prefers-reduced-motion: reduce)').matches ? 0 : 600);
   };
+  if (catalog.collections.length === 0) return null;
   return (
     <section className="work-collections container" aria-label={t('collectionsAria')}>
       <div className="row work-collections-row">
