@@ -84,23 +84,32 @@ export default function Navigation({
   const logoSlotRef = useRef<HTMLDivElement>(null);
   const iconSlotRef = useRef<HTMLDivElement>(null);
   const itemsRef = useRef<HTMLDivElement>(null);
-  const mountedRef = useRef(false);
+  const prevOpenRef = useRef(open);
   const [hiddenAtFooter, setHiddenAtFooter] = useState(false);
 
-  // Hide header when user scrolls into the page Footer
+  // Hide header only when user has scrolled down into the page Footer
   useEffect(() => {
-    const footerEl = document.querySelector('footer.footer');
-    if (!footerEl) return;
+    const checkFooter = () => {
+      if (window.scrollY <= 120) {
+        setHiddenAtFooter(false);
+        return;
+      }
+      const footerEl = document.querySelector('footer.footer');
+      if (!footerEl) {
+        setHiddenAtFooter(false);
+        return;
+      }
+      const rect = footerEl.getBoundingClientRect();
+      setHiddenAtFooter(rect.top < window.innerHeight - 80);
+    };
 
-    const observer = new IntersectionObserver(
-      entries => {
-        const isIntersecting = entries.some(entry => entry.isIntersecting);
-        setHiddenAtFooter(isIntersecting);
-      },
-      { threshold: 0.08 },
-    );
-    observer.observe(footerEl);
-    return () => observer.disconnect();
+    checkFooter();
+    window.addEventListener('scroll', checkFooter, { passive: true });
+    window.addEventListener('resize', checkFooter);
+    return () => {
+      window.removeEventListener('scroll', checkFooter);
+      window.removeEventListener('resize', checkFooter);
+    };
   }, [pathname]);
 
   // Automatically close menu if header hides at footer
@@ -122,8 +131,45 @@ export default function Navigation({
     return () => document.removeEventListener('pointerdown', onPointerDown);
   }, [open, close]);
 
-  // Initial Structa spring-appear animation + exact Structa open/close morphing
+  // Initial Structa spring-appear animation (StrictMode-safe via gsap.context)
   useLayoutEffect(() => {
+    const pill = pillRef.current;
+    const logoSlot = logoSlotRef.current;
+    const iconSlot = iconSlotRef.current;
+    const items = itemsRef.current;
+    if (!pill || !logoSlot || !iconSlot || !items) return;
+
+    const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const ctx = gsap.context(() => {
+      gsap.set(pill, { width: 138, height: 45 });
+      gsap.set([logoSlot, iconSlot], { autoAlpha: 1, scale: 1, filter: 'blur(0px)' });
+      gsap.set(items, { autoAlpha: 0, filter: 'blur(5px)' });
+
+      if (!reducedMotion) {
+        gsap.fromTo(
+          pill,
+          { opacity: 0, y: -22, scale: 0.9 },
+          {
+            opacity: 1,
+            y: 0,
+            scale: 1,
+            duration: 0.72,
+            delay: 0.15,
+            ease: 'back.out(1.7)',
+            clearProps: 'transform,opacity',
+          },
+        );
+      }
+    });
+
+    return () => ctx.revert();
+  }, []);
+
+  // Exact Structa open/close morphing (runs only when `open` actually changes)
+  useLayoutEffect(() => {
+    if (prevOpenRef.current === open) return;
+    prevOpenRef.current = open;
+
     const pill = pillRef.current;
     const logoSlot = logoSlotRef.current;
     const iconSlot = iconSlotRef.current;
@@ -150,33 +196,9 @@ export default function Navigation({
       };
     };
 
-    // Initial spring-appear animation matching structaaa.framer.website
-    if (!mountedRef.current) {
-      mountedRef.current = true;
-      gsap.set(pill, { width: 138, height: 45 });
-      gsap.set([logoSlot, iconSlot], { autoAlpha: 1, scale: 1, filter: 'blur(0px)' });
-      gsap.set(items, { autoAlpha: 0, filter: 'blur(5px)' });
-
-      if (!reducedMotion) {
-        gsap.fromTo(
-          pill,
-          { opacity: 0, y: -22, scale: 0.9 },
-          {
-            opacity: 1,
-            y: 0,
-            scale: 1,
-            duration: 0.72,
-            delay: 0.15,
-            ease: 'back.out(1.7)',
-            clearProps: 'transform,opacity',
-          },
-        );
-      }
-      return;
-    }
-
     const linkEls = Array.from(items.querySelectorAll<HTMLElement>('.structa-link'));
     gsap.killTweensOf([pill, logoSlot, iconSlot, items, ...linkEls]);
+    gsap.set(pill, { opacity: 1, y: 0, scale: 1 });
 
     if (open) {
       const target = measureOpenSize();
