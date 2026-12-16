@@ -36,7 +36,7 @@ export default function Hero({ onScroll }: { onScroll: () => void }) {
         <div className="hero-robot-stage">
           <div className="hero-robot-aura" aria-hidden="true" />
           <div className="hero-robot-canvas">
-            <RobotHero3D expression={expression} trackMouse scale={1.18} />
+            <RobotHero3D expression={expression} trackMouse scale={1.12} />
           </div>
           <button
             type="button"
@@ -48,7 +48,9 @@ export default function Hero({ onScroll }: { onScroll: () => void }) {
 
         <div className="hero-foot">
           <div className="row">
-            <div className="col col-6 hero-circles" aria-hidden="true" />
+            <div className="col col-6 hero-circles">
+              <Image src="/images/raqam-zero-mark.png" alt="RAQAM ZERO" width={34} height={34} unoptimized />
+            </div>
             <div className="col col-16 hero-manifesto">
               <div className="manifesto">
                 <div className="manifesto-item">

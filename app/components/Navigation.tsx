@@ -5,9 +5,8 @@ import Image from 'next/image';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { useLocale, useTranslations } from 'next-intl';
-import { useEffect, useLayoutEffect, useRef } from 'react';
+import { useEffect, useLayoutEffect, useRef, useState } from 'react';
 import { navigation } from '../lib/projects';
-import LanguageSwitcher from './LanguageSwitcher';
 
 const NAV_KEYS: Record<string, string> = {
   '/': 'home',
@@ -86,12 +85,32 @@ export default function Navigation({
   const iconSlotRef = useRef<HTMLDivElement>(null);
   const itemsRef = useRef<HTMLDivElement>(null);
   const mountedRef = useRef(false);
+  const [hiddenAtFooter, setHiddenAtFooter] = useState(false);
 
-  const isContactPage = pathname === '/contact';
-  const primaryCtaHref = isContactPage ? '/work' : '/contact';
-  const primaryCtaLabel = isContactPage ? tNav('work') : tNav('contact');
+  // Hide header when user scrolls into the page Footer
+  useEffect(() => {
+    const footerEl = document.querySelector('footer.footer');
+    if (!footerEl) return;
 
-  // Close when clicking outside the Structa pill
+    const observer = new IntersectionObserver(
+      entries => {
+        const isIntersecting = entries.some(entry => entry.isIntersecting);
+        setHiddenAtFooter(isIntersecting);
+      },
+      { threshold: 0.08 },
+    );
+    observer.observe(footerEl);
+    return () => observer.disconnect();
+  }, [pathname]);
+
+  // Automatically close menu if header hides at footer
+  useEffect(() => {
+    if (hiddenAtFooter && open) {
+      close();
+    }
+  }, [hiddenAtFooter, open, close]);
+
+  // Hold open until user clicks outside the Structa pill
   useEffect(() => {
     if (!open) return;
     const onPointerDown = (event: PointerEvent) => {
@@ -103,7 +122,7 @@ export default function Navigation({
     return () => document.removeEventListener('pointerdown', onPointerDown);
   }, [open, close]);
 
-  // Exact Structa Framer-Motion-matched horizontal (desktop) & vertical (mobile) capsule morphing
+  // Initial Structa spring-appear animation + exact Structa open/close morphing
   useLayoutEffect(() => {
     const pill = pillRef.current;
     const logoSlot = logoSlotRef.current;
@@ -113,7 +132,6 @@ export default function Navigation({
 
     const isMobile = window.innerWidth <= 809;
     const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    const dur = reducedMotion ? 0 : 0.48;
 
     const measureOpenSize = () => {
       if (isMobile) {
@@ -122,70 +140,104 @@ export default function Navigation({
           height: 268,
         };
       }
-      // Measure natural width of the nav link row + flanking 30px Structa spacers
       const links = Array.from(items.querySelectorAll<HTMLElement>('.structa-link'));
       const totalLinksWidth = links.reduce((sum, el) => sum + el.offsetWidth, 0);
       const gapsWidth = Math.max(0, links.length - 1) * 30;
-      const measured = Math.ceil(totalLinksWidth + gapsWidth + 64);
+      const measured = Math.ceil(totalLinksWidth + gapsWidth + 72);
       return {
-        width: Math.min(Math.max(320, measured), window.innerWidth - 40),
+        width: Math.min(Math.max(360, measured), window.innerWidth - 40),
         height: 45,
       };
     };
 
+    // Initial spring-appear animation matching structaaa.framer.website
     if (!mountedRef.current) {
       mountedRef.current = true;
       gsap.set(pill, { width: 138, height: 45 });
       gsap.set([logoSlot, iconSlot], { autoAlpha: 1, scale: 1, filter: 'blur(0px)' });
       gsap.set(items, { autoAlpha: 0, filter: 'blur(5px)' });
+
+      if (!reducedMotion) {
+        gsap.fromTo(
+          pill,
+          { opacity: 0, y: -22, scale: 0.9 },
+          {
+            opacity: 1,
+            y: 0,
+            scale: 1,
+            duration: 0.72,
+            delay: 0.15,
+            ease: 'back.out(1.7)',
+            clearProps: 'transform,opacity',
+          },
+        );
+      }
       return;
     }
 
-    gsap.killTweensOf([pill, logoSlot, iconSlot, items]);
+    const linkEls = Array.from(items.querySelectorAll<HTMLElement>('.structa-link'));
+    gsap.killTweensOf([pill, logoSlot, iconSlot, items, ...linkEls]);
 
     if (open) {
       const target = measureOpenSize();
       gsap.to([logoSlot, iconSlot], {
         autoAlpha: 0,
-        scale: 0.9,
+        scale: 0.85,
         filter: 'blur(4px)',
-        duration: reducedMotion ? 0 : 0.22,
+        duration: reducedMotion ? 0 : 0.2,
         ease: 'power2.out',
         overwrite: true,
       });
       gsap.to(pill, {
         width: target.width,
         height: target.height,
-        duration: dur,
-        ease: 'back.out(1.06)',
+        duration: reducedMotion ? 0 : 0.54,
+        ease: 'back.out(1.24)',
         overwrite: true,
       });
       gsap.fromTo(
         items,
-        { autoAlpha: 0, filter: 'blur(5px)' },
+        { autoAlpha: 0, filter: 'blur(6px)' },
         {
           autoAlpha: 1,
           filter: 'blur(0px)',
-          duration: reducedMotion ? 0 : 0.34,
-          delay: reducedMotion ? 0 : 0.1,
+          duration: reducedMotion ? 0 : 0.36,
+          delay: reducedMotion ? 0 : 0.08,
           ease: 'power2.out',
           overwrite: true,
         },
       );
+      if (linkEls.length && !reducedMotion) {
+        gsap.fromTo(
+          linkEls,
+          { opacity: 0, y: 4, filter: 'blur(4px)' },
+          {
+            opacity: 1,
+            y: 0,
+            filter: 'blur(0px)',
+            duration: 0.34,
+            stagger: 0.03,
+            delay: 0.1,
+            ease: 'power3.out',
+            clearProps: 'transform,filter',
+            overwrite: true,
+          },
+        );
+      }
     } else {
       gsap.to(items, {
         autoAlpha: 0,
         filter: 'blur(5px)',
-        duration: reducedMotion ? 0 : 0.18,
+        duration: reducedMotion ? 0 : 0.16,
         ease: 'power2.in',
         overwrite: true,
       });
       gsap.to(pill, {
         width: 138,
         height: 45,
-        duration: reducedMotion ? 0 : 0.42,
+        duration: reducedMotion ? 0 : 0.46,
         delay: reducedMotion ? 0 : 0.04,
-        ease: 'power3.inOut',
+        ease: 'back.out(1.12)',
         overwrite: true,
       });
       gsap.to([logoSlot, iconSlot], {
@@ -193,7 +245,7 @@ export default function Navigation({
         scale: 1,
         filter: 'blur(0px)',
         duration: reducedMotion ? 0 : 0.28,
-        delay: reducedMotion ? 0 : 0.16,
+        delay: reducedMotion ? 0 : 0.14,
         ease: 'power2.out',
         overwrite: true,
       });
@@ -217,9 +269,9 @@ export default function Navigation({
         const links = Array.from(items.querySelectorAll<HTMLElement>('.structa-link'));
         const totalLinksWidth = links.reduce((sum, el) => sum + el.offsetWidth, 0);
         const gapsWidth = Math.max(0, links.length - 1) * 30;
-        const measured = Math.ceil(totalLinksWidth + gapsWidth + 64);
+        const measured = Math.ceil(totalLinksWidth + gapsWidth + 72);
         gsap.set(pill, {
-          width: Math.min(Math.max(320, measured), window.innerWidth - 40),
+          width: Math.min(Math.max(360, measured), window.innerWidth - 40),
           height: 45,
         });
       }
@@ -228,26 +280,21 @@ export default function Navigation({
     return () => window.removeEventListener('resize', onResize);
   }, [open]);
 
-  const handleDesktopMouseLeave = () => {
-    if (open && typeof window !== 'undefined' && window.innerWidth > 809) {
-      close();
-    }
-  };
-
   return (
     <>
-      {/* TOP CENTER: Exact Structa Floating Black Capsule Header (ONLY the header) */}
-      <header className={`site-header structa-header${open ? ' is-open' : ''}`}>
+      {/* TOP CENTER: Exact Structa Floating Black Capsule Header (hides when scrolling into Footer) */}
+      <header
+        className={`site-header structa-header${open ? ' is-open' : ''}${hiddenAtFooter ? ' is-hidden-footer' : ''}`}
+      >
         <div
           ref={pillRef}
           className={`structa-pill${open ? ' is-open' : ''}`}
           id="site-navigation"
           role={open ? 'dialog' : undefined}
           aria-label={open ? tNav('navMenuAria') : tNav('mainNavAria')}
-          onMouseLeave={handleDesktopMouseLeave}
           onClick={!open ? toggle : undefined}
         >
-          {/* Closed State Left: RAQAM ZERO Brand Mark */}
+          {/* Closed State Left: Full-Size RAQAM ZERO Brand Mark (matches 30x30 container) */}
           <div ref={logoSlotRef} className="structa-slot structa-logo-slot" aria-hidden={open}>
             <Link
               href="/"
@@ -262,8 +309,8 @@ export default function Navigation({
             >
               <Image
                 src="/images/raqam-zero-mark.png"
-                width={26}
-                height={26}
+                width={30}
+                height={30}
                 alt="RAQAM ZERO"
                 className="structa-mark-img"
                 unoptimized
@@ -290,7 +337,7 @@ export default function Navigation({
             </button>
           </div>
 
-          {/* Open State: Horizontal (Desktop) / Vertical (Mobile) Nav Links */}
+          {/* Open State: Horizontal (Desktop) / Vertical (Mobile) Nav Links — holds open until clicking outside */}
           <div
             ref={itemsRef}
             id="site-navigation-items"
@@ -333,26 +380,15 @@ export default function Navigation({
         </div>
       </header>
 
-      {/* SEPARATE FROM HEADER: Repositioned Language Switcher & Contact CTA Dock (Bottom-Left) */}
-      <aside className="site-utility-dock" aria-label={tNav('languageSwitcher')}>
-        {backHref && (
-          <Link href={backHref} className="site-utility-back tertiary-link small">
-            <span className="tertiary-link-icon header-back-arrow" aria-hidden="true">
-              {isRtl ? '→' : '←'}
-            </span>
-            <span className="tertiary-link-label">{tNav('backToWork')}</span>
-          </Link>
-        )}
-
-        <div className="site-utility-lang">
-          <LanguageSwitcher />
-        </div>
-
-        <Link href={primaryCtaHref} className="pill site-utility-cta">
-          <span>{primaryCtaLabel}</span>
-          <span aria-hidden="true">{isRtl ? '←' : '→'}</span>
+      {/* Case Study Back Link Only (when viewing a single project page) */}
+      {backHref && !hiddenAtFooter && (
+        <Link href={backHref} className="structa-case-back tertiary-link small">
+          <span className="tertiary-link-icon header-back-arrow" aria-hidden="true">
+            {isRtl ? '→' : '←'}
+          </span>
+          <span className="tertiary-link-label">{tNav('backToWork')}</span>
         </Link>
-      </aside>
+      )}
     </>
   );
 }

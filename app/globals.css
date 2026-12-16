@@ -53,7 +53,7 @@ main{position:relative;z-index:2}
 .hero{position:relative;height:var(--stage-height);min-height:620px;overflow:hidden}
 .hero-inner{height:100%;display:flex;justify-content:center;align-items:center;position:relative;will-change:opacity}
 .hero-sr-title{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap;border:0}
-.hero-robot-stage{position:absolute;top:96px;right:0;bottom:118px;left:0;z-index:1;display:flex;align-items:center;justify-content:center;overflow:hidden;will-change:transform;opacity:0;transform:scale(.96) translateY(14px)}
+.hero-robot-stage{position:absolute;top:86px;right:0;bottom:108px;left:0;z-index:1;display:flex;align-items:center;justify-content:center;will-change:transform;opacity:0;transform:scale(.96) translateY(14px)}
 .is-ready .hero-robot-stage{opacity:1;transform:scale(1) translateY(0);transition:opacity 1.1s var(--ease) .1s}
 .hero-robot-aura{position:absolute;width:min(640px,64vw);aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,rgba(220,232,248,.22) 0%,rgba(124,140,162,.1) 44%,rgba(12,16,24,0) 72%);filter:blur(26px);pointer-events:none}
 .hero-robot-canvas{position:relative;width:min(880px,80vw);height:100%;margin-top:0;z-index:1}
@@ -191,21 +191,40 @@ html[dir="rtl"] .project-related .pill span:first-child{display:inline-block;tra
 
 /* ==========================================================================
    Structa Floating Capsule Header (Exact HTML/CSS/Motion from structaaa.framer.website)
+   Purely floating over content — zero full-width bar or background behind it
    ========================================================================== */
 .site-header.structa-header {
   position: fixed;
-  top: 0;
+  top: 28px;
   left: 50%;
   right: auto;
   width: auto;
   height: auto;
-  padding: 30px 20px;
-  transform: translateX(-50%);
+  padding: 0;
+  margin: 0;
+  background: transparent !important;
+  border: 0;
+  box-shadow: none;
+  transform: translateX(-50%) translateY(0);
+  opacity: 1;
   z-index: 40;
   pointer-events: none;
-  display: flex;
+  display: inline-flex;
   align-items: center;
   justify-content: center;
+  transition:
+    transform 0.48s cubic-bezier(0.22, 1, 0.36, 1),
+    opacity 0.38s var(--ease);
+}
+
+.site-header.structa-header.is-hidden-footer {
+  opacity: 0;
+  transform: translateX(-50%) translateY(-96px);
+  pointer-events: none;
+}
+
+.site-header.structa-header.is-hidden-footer .structa-pill {
+  pointer-events: none;
 }
 
 .structa-pill {
@@ -235,7 +254,7 @@ html[dir="rtl"] .project-related .pill span:first-child{display:inline-block;tra
   cursor: default;
 }
 
-/* Closed State Slots (Logo Left, 6-Dot Icon Right) */
+/* Closed State Slots (Full-Size 30x30 Logo Left, 6-Dot Icon Right) */
 .structa-slot {
   position: absolute;
   top: 50%;
@@ -261,19 +280,19 @@ html[dir="rtl"] .project-related .pill span:first-child{display:inline-block;tra
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  width: 26px;
-  height: 26px;
+  width: 30px;
+  height: 30px;
   transition: opacity 0.2s var(--ease);
 }
 
 .structa-logo-link:hover {
-  opacity: 0.8;
+  opacity: 0.82;
 }
 
 .structa-mark-img {
   display: block;
-  width: 24px;
-  height: 24px;
+  width: 30px;
+  height: 30px;
   object-fit: contain;
   filter: none !important;
   user-select: none;
@@ -326,7 +345,7 @@ html[dir="rtl"] .project-related .pill span:first-child{display:inline-block;tra
   flex-direction: row;
   align-items: center;
   justify-content: center;
-  padding: 0 32px;
+  padding: 0 36px;
   transform: none;
   z-index: 3;
   visibility: hidden;
@@ -381,6 +400,10 @@ html[dir="rtl"] .project-related .pill span:first-child{display:inline-block;tra
 
 /* Mobile Vertical Pill Drawer (Exact Structa <= 809px behavior) */
 @media (max-width: 809px) {
+  .site-header.structa-header {
+    top: 22px;
+  }
+
   .site-header.structa-header .structa-items.menu-panel.header-inner {
     flex-direction: column;
     justify-content: flex-start;
@@ -398,85 +421,17 @@ html[dir="rtl"] .project-related .pill span:first-child{display:inline-block;tra
   }
 }
 
-/* ==========================================================================
-   Separate Utility Dock (OUTSIDE Header — Repositioned to Bottom-Left)
-   ========================================================================== */
-.site-utility-dock {
+/* Case Study Page Back Link Only */
+.structa-case-back {
   position: fixed;
-  bottom: 32px;
+  top: 40px;
   left: var(--gutter);
-  right: auto;
-  z-index: 30;
-  display: inline-flex;
-  flex-direction: column;
-  align-items: flex-start;
-  gap: 12px;
-  color: #fff;
-  pointer-events: auto;
-}
-
-.contact-page .site-utility-dock {
-  color: #000;
-}
-
-.contact-page .site-utility-dock .pill {
-  color: #000;
-  border-color: #000;
-}
-
-.contact-page .site-utility-dock .pill:before {
-  background: #000;
-}
-
-@media (hover: hover) and (pointer: fine) {
-  .contact-page .site-utility-dock .pill:hover {
-    color: #fff;
-  }
-}
-
-.site-utility-lang .lang-switcher {
-  margin-top: 0;
-  gap: 10px;
-  font-size: var(--micro-size);
-  font-weight: 800;
-}
-
-.site-utility-lang .lang-switcher-btn {
-  padding: 2px 0;
-  opacity: 0.55;
-  transition: opacity 0.3s var(--ease);
-}
-
-.site-utility-lang .lang-switcher-btn:hover,
-.site-utility-lang .lang-switcher-btn.is-active {
-  opacity: 1;
-}
-
-.site-utility-lang .lang-switcher-btn.is-active:after {
-  content: '';
-  position: absolute;
-  left: 0;
-  right: 0;
-  bottom: -2px;
-  height: 1px;
-  background: currentColor;
-}
-
-.site-utility-cta {
-  padding: 10px 15px 9px 18px;
-}
-
-html[dir="rtl"] .site-utility-cta {
-  padding: 10px 18px 9px 15px;
-}
-
-.site-utility-back {
+  z-index: 35;
   white-space: nowrap;
 }
 
 @media (max-width: 767px) {
-  .site-utility-dock {
-    position: static;
+  .structa-case-back {
     display: none;
   }
 }
