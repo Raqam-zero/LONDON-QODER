@@ -188,16 +188,9 @@ export async function createScene(
     force += (targetForce - force) * 0.1;
     seed += (targetSeed - seed) * 0.1;
     gradient?.render(width, height, force, seed, time);
-    const heroRobot = root.querySelector<HTMLElement>('.hero-robot-stage');
     if (heroDom) {
       const heroFade = Math.max(0, 1 - (scroll * 1.65) / height);
       heroDom.style.opacity = String(heroFade);
-    }
-    if (heroRobot && !reduced) {
-      const heroProgress = Math.max(0, Math.min(1, scroll / height));
-      const scaleVal = 1 - heroProgress * 0.14;
-      const liftY = -heroProgress * 30;
-      heroRobot.style.transform = `translate3d(0, ${liftY.toFixed(2)}px, 0) scale(${scaleVal.toFixed(4)})`;
     }
     const rulerEl = root.querySelector<HTMLElement>('.ruler');
     const rulerMarker = root.querySelector<HTMLElement>('.ruler-marker');
