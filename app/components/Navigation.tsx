@@ -34,7 +34,7 @@ const SHADOW_REST =
 const SHADOW_HOVER =
   '0px 0.301094px 1.50547px -0.583333px rgba(0, 0, 0, 0.18), 0px 1.14427px 5.72133px -1.16667px rgba(0, 0, 0, 0.21), 0px 5px 25px -1.75px rgba(0, 0, 0, 0.33)';
 
-/** Exact verbatim SVG from structaaa.framer.website (`id="958976839"` — Dots Six) */
+/** Bold 6-dot icon for Structa Dynamic Nav */
 function StructaDotsSixIcon() {
   return (
     <svg
@@ -47,41 +47,17 @@ function StructaDotsSixIcon() {
       xmlns="http://www.w3.org/2000/svg"
       aria-hidden="true"
     >
-      <path
-        d="M 0 1.125 C 0 0.504 0.504 0 1.125 0 C 1.746 0 2.25 0.504 2.25 1.125 C 2.25 1.746 1.746 2.25 1.125 2.25 C 0.504 2.25 0 1.746 0 1.125 Z"
-        fill="currentColor"
-        transform="translate(4.5 7.5)"
-      />
-      <path
-        d="M 0 1.125 C 0 0.504 0.504 0 1.125 0 C 1.746 0 2.25 0.504 2.25 1.125 C 2.25 1.746 1.746 2.25 1.125 2.25 C 0.504 2.25 0 1.746 0 1.125 Z"
-        fill="currentColor"
-        transform="translate(10.875 7.5)"
-      />
-      <path
-        d="M 0 1.125 C 0 0.504 0.504 0 1.125 0 C 1.746 0 2.25 0.504 2.25 1.125 C 2.25 1.746 1.746 2.25 1.125 2.25 C 0.504 2.25 0 1.746 0 1.125 Z"
-        fill="currentColor"
-        transform="translate(17.25 7.5)"
-      />
-      <path
-        d="M 0 1.125 C 0 0.504 0.504 0 1.125 0 C 1.746 0 2.25 0.504 2.25 1.125 C 2.25 1.746 1.746 2.25 1.125 2.25 C 0.504 2.25 0 1.746 0 1.125 Z"
-        fill="currentColor"
-        transform="translate(4.5 14.25)"
-      />
-      <path
-        d="M 0 1.125 C 0 0.504 0.504 0 1.125 0 C 1.746 0 2.25 0.504 2.25 1.125 C 2.25 1.746 1.746 2.25 1.125 2.25 C 0.504 2.25 0 1.746 0 1.125 Z"
-        fill="currentColor"
-        transform="translate(10.875 14.25)"
-      />
-      <path
-        d="M 0 1.125 C 0 0.504 0.504 0 1.125 0 C 1.746 0 2.25 0.504 2.25 1.125 C 2.25 1.746 1.746 2.25 1.125 2.25 C 0.504 2.25 0 1.746 0 1.125 Z"
-        fill="currentColor"
-        transform="translate(17.25 14.25)"
-      />
+      <circle cx="5.625" cy="8.625" r="1.7" fill="currentColor" />
+      <circle cx="12" cy="8.625" r="1.7" fill="currentColor" />
+      <circle cx="18.375" cy="8.625" r="1.7" fill="currentColor" />
+      <circle cx="5.625" cy="15.375" r="1.7" fill="currentColor" />
+      <circle cx="12" cy="15.375" r="1.7" fill="currentColor" />
+      <circle cx="18.375" cy="15.375" r="1.7" fill="currentColor" />
     </svg>
   );
 }
 
-/** Exact verbatim SVG from structaaa.framer.website (`id="3527454627"` — Close) */
+/** Bold Close icon for Structa Dynamic Nav */
 function StructaCloseIcon() {
   return (
     <svg
@@ -100,7 +76,7 @@ function StructaCloseIcon() {
         stroke="currentColor"
         strokeLinecap="round"
         strokeLinejoin="round"
-        strokeWidth="1.5"
+        strokeWidth="2.2"
         transform="translate(6.75 6.75)"
       />
       <path
@@ -109,7 +85,7 @@ function StructaCloseIcon() {
         stroke="currentColor"
         strokeLinecap="round"
         strokeLinejoin="round"
-        strokeWidth="1.5"
+        strokeWidth="2.2"
         transform="translate(6.75 6.75)"
       />
     </svg>
