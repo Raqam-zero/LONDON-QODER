@@ -232,7 +232,7 @@ html[dir="rtl"] .site-header.structa-header {
   pointer-events: none;
 }
 
-/* Exact Structa Pill Container (.framer-7ewod0) — naturally reverses logo & 6-dot icon in RTL */
+/* Exact Structa Pill Container (.framer-7ewod0) — robot pearl-titanium shell finish, naturally reverses in RTL */
 .structa-pill {
   position: relative;
   display: flex;
@@ -245,14 +245,14 @@ html[dir="rtl"] .site-header.structa-header {
   padding: 0 8px 0 10px;
   gap: 60px;
   border-radius: 29px;
-  background-color: #fff;
-  color: #000;
+  background: linear-gradient(145deg, #e1e8f0 0%, #c3cdd9 50%, #98a4b4 100%);
+  color: #0c1018;
   cursor: pointer;
   pointer-events: auto;
   overflow: visible;
   direction: inherit;
   will-change: transform;
-  border: 1px solid rgba(0, 0, 0, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.48);
 }
 
 html[dir="rtl"] .structa-pill {
@@ -261,7 +261,7 @@ html[dir="rtl"] .structa-pill {
 
 .structa-pill a:focus-visible,
 .structa-pill button:focus-visible {
-  outline: 2px solid #000;
+  outline: 2px solid #0c1018;
   outline-offset: 4px;
 }
 
@@ -476,13 +476,13 @@ html[dir="rtl"] .structa-nav {
   line-height: 1.2;
   letter-spacing: 0;
   white-space: nowrap;
-  color: #000;
+  color: #0c1018;
   transition: color 0.25s var(--ease);
 }
 
 .structa-link:hover,
 .structa-link.is-current {
-  color: #f45f02;
+  color: #c84400;
 }
 
 @media (max-width: 809.98px) {
