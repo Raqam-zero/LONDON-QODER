@@ -67,12 +67,13 @@ main{position:relative;z-index:2}
 .scroll-arrow{display:block;margin-left:auto;width:17px;height:52.5px}
 .scroll-arrow img{width:17px;height:52.5px}
 .preloader{position:fixed;inset:0;z-index:100;display:flex;align-items:center;justify-content:center;pointer-events:auto}
-.preloader-backdrop{position:absolute;inset:0;background:#000;opacity:1;transition:opacity 1.05s cubic-bezier(.22,1,.36,1)}
-.preloader-logo{position:relative;z-index:1;will-change:transform,opacity;transform:translate3d(0,0,0) scale(1,1);transform-origin:center center;transition:transform 1.3s cubic-bezier(.22,1,.36,1),opacity .65s var(--panel-ease)}
+.preloader-backdrop{position:absolute;inset:0;background:#000;opacity:1;transition:opacity 1.15s cubic-bezier(.22,1,.36,1)}
+.preloader-logo{position:relative;z-index:1;will-change:transform,opacity;transform:translate3d(0,0,0) scale(1,1);transform-origin:center center;transition:transform 1.3s cubic-bezier(.22,1,.36,1),opacity .95s cubic-bezier(.22,1,.36,1)}
 .preloader-logo-img{display:block;width:160px;height:auto;transition:filter 1.1s cubic-bezier(.22,1,.36,1)}
 .preloader.is-flying,.preloader.is-finished{pointer-events:none}
-.preloader.is-flying .preloader-backdrop,.preloader.is-finished .preloader-backdrop{opacity:0}
-.preloader.is-finished .preloader-logo{opacity:0}
+.preloader.is-flying .preloader-backdrop{opacity:0}
+.preloader.is-finished .preloader-backdrop{opacity:0;transition:opacity 1.25s cubic-bezier(.22,1,.36,1) .1s}
+.preloader.is-finished .preloader-logo{opacity:0;transform:translate3d(0,-10px,0) scale(1.03)}
 .contact-page .preloader.is-flying .preloader-logo-img,.press-page .preloader.is-flying .preloader-logo-img{filter:invert(1)}
 
 @media(max-width:1024px){.hero-robot-stage{top:92px;bottom:114px}.hero-robot-canvas{width:90vw;height:100%}}

@@ -5,8 +5,9 @@ import { useEffect, useRef, useState } from 'react';
 
 type PreloaderPhase = 'loading' | 'flying' | 'done';
 
+const INTRO_HOLD_MS = 420;
 const FLY_DURATION_MS = 1300;
-const FALLBACK_FADE_MS = 750;
+const FALLBACK_FADE_MS = 1350;
 
 export default function Preloader({ ready }: { ready: boolean }) {
   const logoRef = useRef<HTMLDivElement>(null);
@@ -34,13 +35,14 @@ export default function Preloader({ ready }: { ready: boolean }) {
 
     const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
     const logoEl = logoRef.current;
-    const targetEl = document.querySelector<HTMLElement>('[data-header-brand-logo]');
 
+    let holdTimer = 0;
     let finishTimer = 0;
     let raf1 = 0;
     let raf2 = 0;
     let raf3 = 0;
     let handedOff = false;
+    let cleanupTransitionListener: (() => void) | null = null;
 
     const completeHandoff = () => {
       if (handedOff) return;
@@ -64,50 +66,58 @@ export default function Preloader({ ready }: { ready: boolean }) {
       });
     };
 
-    if (!reducedMotion && logoEl && targetEl) {
-      const fromRect = logoEl.getBoundingClientRect();
-      const targetRect = targetEl.getBoundingClientRect();
-
-      if (fromRect.width > 0 && fromRect.height > 0 && targetRect.width > 0 && targetRect.height > 0) {
-        const dx = targetRect.left + targetRect.width / 2 - (fromRect.left + fromRect.width / 2);
-        const dy = targetRect.top + targetRect.height / 2 - (fromRect.top + fromRect.height / 2);
-        const scaleX = targetRect.width / fromRect.width;
-        const scaleY = targetRect.height / fromRect.height;
-
-        const onTransitionEnd = (event: TransitionEvent) => {
-          if (event.target === logoEl && event.propertyName === 'transform') {
-            completeHandoff();
-          }
-        };
-        logoEl.addEventListener('transitionend', onTransitionEnd);
-
-        raf1 = requestAnimationFrame(() => {
-          setFlyTransform(
-            `translate3d(${dx.toFixed(2)}px, ${dy.toFixed(2)}px, 0) scale(${scaleX.toFixed(5)}, ${scaleY.toFixed(5)})`,
-          );
-          setPhase('flying');
-        });
-
-        // Safety fallback in case transitionend does not fire (e.g. tab backgrounded)
-        finishTimer = window.setTimeout(completeHandoff, FLY_DURATION_MS + 120);
-
-        return () => {
-          logoEl.removeEventListener('transitionend', onTransitionEnd);
-          if (raf1) cancelAnimationFrame(raf1);
-          if (raf2) cancelAnimationFrame(raf2);
-          if (raf3) cancelAnimationFrame(raf3);
-          if (finishTimer) clearTimeout(finishTimer);
-        };
-      }
+    if (reducedMotion) {
+      completeHandoff();
+      return;
     }
 
-    // Fallback (mobile where corner logo is hidden, or prefers-reduced-motion): smooth fade out
-    raf1 = requestAnimationFrame(() => {
-      setPhase('flying');
-    });
-    finishTimer = window.setTimeout(completeHandoff, reducedMotion ? 0 : FALLBACK_FADE_MS);
+    const startReveal = () => {
+      const targetEl = document.querySelector<HTMLElement>('[data-header-brand-logo]');
+
+      if (logoEl && targetEl) {
+        const fromRect = logoEl.getBoundingClientRect();
+        const targetRect = targetEl.getBoundingClientRect();
+
+        if (fromRect.width > 0 && fromRect.height > 0 && targetRect.width > 0 && targetRect.height > 0) {
+          const dx = targetRect.left + targetRect.width / 2 - (fromRect.left + fromRect.width / 2);
+          const dy = targetRect.top + targetRect.height / 2 - (fromRect.top + fromRect.height / 2);
+          const scaleX = targetRect.width / fromRect.width;
+          const scaleY = targetRect.height / fromRect.height;
+
+          const onTransitionEnd = (event: TransitionEvent) => {
+            if (event.target === logoEl && event.propertyName === 'transform') {
+              completeHandoff();
+            }
+          };
+          logoEl.addEventListener('transitionend', onTransitionEnd);
+          cleanupTransitionListener = () => logoEl.removeEventListener('transitionend', onTransitionEnd);
+
+          raf1 = requestAnimationFrame(() => {
+            setFlyTransform(
+              `translate3d(${dx.toFixed(2)}px, ${dy.toFixed(2)}px, 0) scale(${scaleX.toFixed(5)}, ${scaleY.toFixed(5)})`,
+            );
+            setPhase('flying');
+          });
+
+          // Safety fallback in case transitionend does not fire (e.g. tab backgrounded)
+          finishTimer = window.setTimeout(completeHandoff, FLY_DURATION_MS + 120);
+          return;
+        }
+      }
+
+      // When corner header logo is not visible (e.g. mobile): unhurried, graceful fade out
+      raf1 = requestAnimationFrame(() => {
+        setPhase('flying');
+      });
+      finishTimer = window.setTimeout(completeHandoff, FALLBACK_FADE_MS);
+    };
+
+    // Let the centered RAQAM ZERO intro logo breathe calmly before gliding/revealing
+    holdTimer = window.setTimeout(startReveal, INTRO_HOLD_MS);
 
     return () => {
+      cleanupTransitionListener?.();
+      if (holdTimer) clearTimeout(holdTimer);
       if (raf1) cancelAnimationFrame(raf1);
       if (raf2) cancelAnimationFrame(raf2);
       if (raf3) cancelAnimationFrame(raf3);
