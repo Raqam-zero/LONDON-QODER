@@ -57,13 +57,18 @@ function renderSpans(block: RichTextBlock): ReactNode {
   });
 }
 
-export function RevealImage({ image, reveal, ratio, sizes, className, preload = false }: { image: MediaImage; reveal?: MediaImage | null; ratio?: number; sizes: string; className?: string; preload?: boolean }) {
+export function RevealImage({ image, reveal, ratio: _ratio, sizes, className, preload = false }: { image: MediaImage; reveal?: MediaImage | null; ratio?: number; sizes: string; className?: string; preload?: boolean }) {
+  void _ratio;
   const [loaded, setLoaded] = useState(preload);
   const boxRef = useRef<HTMLDivElement>(null);
 
-  const aspect = ratio ? `${100 / ratio}` : `${image.width} / ${image.height}`;
+  const aspect = `${image.width} / ${image.height}`;
   return (
-    <div ref={boxRef} className={`project-media-box${className ? ` ${className}` : ''}`} style={{ aspectRatio: aspect, backgroundImage: `url(${image.blurDataURL})` }}>
+    <div
+      ref={boxRef}
+      className={`project-media-box${className ? ` ${className}` : ''}`}
+      style={{ aspectRatio: aspect, backgroundImage: loaded ? undefined : `url(${image.blurDataURL})` }}
+    >
       <Image
         className={`project-media-img${loaded ? ' is-loaded' : ''}`}
         onLoad={() => setLoaded(true)}
@@ -183,7 +188,13 @@ export function ProjectGallery({ items }: { items: MediaImage[] }) {
 
   return (
     <div className="project-gallery">
-      <div className="project-gallery-stage" style={{ backgroundImage: `url(${items[index].blurDataURL})` }}>
+      <div
+        className="project-gallery-stage"
+        style={{
+          aspectRatio: `${items[index].width} / ${items[index].height}`,
+          backgroundImage: `url(${items[index].blurDataURL})`,
+        }}
+      >
         {items.map((img, i) => (
           <Image
             key={img.src}

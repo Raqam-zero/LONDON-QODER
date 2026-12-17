@@ -16,7 +16,7 @@
 .project-info-list{margin-top:10px;text-transform:uppercase;line-height:1.53}
 .project-info-list a:hover{text-decoration:underline}
 .project-intro-right{width:68.9%}
-.project-cover-frame{position:relative;width:100%;aspect-ratio:1324/745;overflow:hidden;background-size:cover;background-position:center}
+.project-cover-frame{position:relative;width:100%;overflow:hidden;background-size:contain;background-position:center;background-repeat:no-repeat}
 .project-player{position:absolute;top:calc(var(--stage-height) - 54px);left:3.9vw;z-index:5;mix-blend-mode:difference;will-change:transform}
 .project-player-btn{position:relative;display:flex;align-items:center}
 .project-player-icon{position:relative;display:inline-block;width:8px;height:10px;margin-right:7px}
@@ -46,15 +46,16 @@
 .project-richtext ol li+li{margin-top:16px}
 .project-richtext ol li:before{content:counter(plist) '.';position:absolute;left:-20px;top:0}
 .project-fullwidth-item+.project-fullwidth-item{margin-top:10px}
-.project-media-box{position:relative;width:100%;overflow:hidden;background-size:cover;background-position:center}
-.project-media-box>img,.project-media-box>canvas,.project-media-box>video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.project-media-box{position:relative;width:100%;overflow:hidden;background-size:contain;background-position:center;background-repeat:no-repeat}
+.project-media-box>img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
+.project-media-box>canvas,.project-media-box>video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .project-media-img{opacity:0;transition:opacity .8s var(--ease)}
 .project-media-img.is-loaded{opacity:1}
 .project-reveal-source{opacity:0;pointer-events:none}
 .project-media-box>canvas{pointer-events:none}
 .project-video-poster{position:absolute;inset:0;width:100%;height:100%;transition:opacity .4s var(--ease),visibility .4s var(--ease)}
 .project-video-poster.is-hidden{opacity:0;visibility:hidden;pointer-events:none}
-.project-video-poster>img{width:100%;height:100%;object-fit:cover}
+.project-video-poster>img{width:100%;height:100%;object-fit:contain}
 .project-text-head{width:20.8333333333%;margin-left:16.6666666667%}
 .project-text-label{display:flex;margin-bottom:15px;letter-spacing:.15em}
 .project-text-index{display:inline-block;font-weight:400;margin-right:10px;color:#000}
@@ -70,14 +71,14 @@
 .project-vimeo-iframe,.project-vimeo-cover{position:absolute;inset:0;width:100%;height:100%;border:0}
 .project-vimeo-cover{opacity:1;visibility:visible;transition:opacity .8s var(--ease),visibility .8s var(--ease)}
 .project-vimeo-cover.is-hidden{opacity:0;visibility:hidden;pointer-events:none}
-.project-vimeo-cover>img{width:100%;height:100%;object-fit:cover}
+.project-vimeo-cover>img{width:100%;height:100%;object-fit:contain}
 .project-vimeo-play{position:absolute;top:50%;left:50%;width:10.4vw;height:10.4vw;min-width:64px;min-height:64px;transform:translate(-50%,-50%);display:flex;align-items:center;justify-content:center}
 .project-vimeo-play:before{content:'';position:absolute;inset:0;border-radius:50%;border:1px solid #fff;transition:transform .6s var(--ease)}
 .project-vimeo-play:after{content:'';display:inline-block;width:0;height:0;border-top:.9375vw solid transparent;border-bottom:.9375vw solid transparent;border-left:1.354vw solid #fff;margin-left:2px}
 .project-vimeo-play:hover:before{transform:scale(1.1)}
 .project-gallery{position:relative}
-.project-gallery-stage{position:relative;width:100%;aspect-ratio:16/9;overflow:hidden;background-size:cover;background-position:center}
-.project-gallery-slide{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .6s var(--ease)}
+.project-gallery-stage{position:relative;width:100%;aspect-ratio:16/10;overflow:hidden;background-size:contain;background-position:center;background-repeat:no-repeat}
+.project-gallery-slide{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;opacity:0;transition:opacity .6s var(--ease)}
 .project-gallery-slide.is-active{opacity:1}
 .project-gallery-hit{position:absolute;top:0;width:50%;height:100%;z-index:2}
 .project-gallery-hit.is-prev{left:0}
