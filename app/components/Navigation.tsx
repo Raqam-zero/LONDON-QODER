@@ -13,7 +13,8 @@ import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { useLocale, useTranslations } from 'next-intl';
 import { useCallback, useEffect, useRef, useState } from 'react';
-import { navigation } from '../lib/projects';
+import { applyHeaderGlowPalette } from '../lib/gradient';
+import { navigation, palettes } from '../lib/projects';
 import LanguageSwitcher from './LanguageSwitcher';
 
 const NAV_KEYS: Record<string, string> = {
@@ -194,6 +195,11 @@ export default function Navigation({
 
     wasHoveringRef.current = hovering;
   });
+
+  // Reset header hover glow to default silver on route change (overridden by page IntroGradient / Home scene)
+  useEffect(() => {
+    applyHeaderGlowPalette(palettes[0]);
+  }, [pathname]);
 
   // Hide header when scrolled into page Footer
   useEffect(() => {

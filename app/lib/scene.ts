@@ -2,8 +2,8 @@ import { gsap } from 'gsap';
 import { isTouchOnlyDevice } from './device';
 import Lenis from 'lenis';
 import type * as Pixi from 'pixi.js';
-import { createGradient } from './gradient';
-import { projects } from './projects';
+import { applyHeaderGlowPalette, createGradient } from './gradient';
+import { palettes, projects } from './projects';
 
 export async function createScene(
   root: HTMLElement,
@@ -15,6 +15,7 @@ export async function createScene(
   const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   const touch = isTouchOnlyDevice();
   const gradient = await createGradient(gradientCanvas);
+  applyHeaderGlowPalette(palettes[0]);
   const useCanvas = !touch && !reduced && !!gradient;
   root.classList.add(useCanvas ? 'is-canvas' : touch ? 'is-touch' : 'is-fallback');
   let width = innerWidth;
@@ -185,6 +186,7 @@ export async function createScene(
     if (index !== currentIndex) {
       currentIndex = index;
       gradient?.setPalette(index, reduced ? time - 800 : time);
+      applyHeaderGlowPalette(palettes[index] ?? palettes[0]);
       onIndex(Math.max(index - 1, 0));
     }
     force += (targetForce - force) * 0.1;

@@ -34,6 +34,53 @@ const rgb = (hex: string) => {
   return [0, 2, 4].map(start => parseInt(full.slice(start, start + 2), 16) / 255);
 };
 
+const parseHex255 = (hex: string): [number, number, number] => {
+  const clean = hex.startsWith('#') ? hex.slice(1) : hex;
+  const full = clean.length === 3 ? clean.split('').map(c => c + c).join('') : clean.padEnd(6, '0');
+  return [
+    parseInt(full.slice(0, 2), 16),
+    parseInt(full.slice(2, 4), 16),
+    parseInt(full.slice(4, 6), 16),
+  ];
+};
+
+const toHex = ([r, g, b]: [number, number, number]) =>
+  '#' + [r, g, b].map(v => Math.max(0, Math.min(255, Math.round(v))).toString(16).padStart(2, '0')).join('');
+
+const mixRgb = (a: [number, number, number], b: [number, number, number], t: number): [number, number, number] => [
+  a[0] + (b[0] - a[0]) * t,
+  a[1] + (b[1] - a[1]) * t,
+  a[2] + (b[2] - a[2]) * t,
+];
+
+const luminance = ([r, g, b]: [number, number, number]) => (0.2126 * r + 0.7152 * g + 0.0722 * b) / 255;
+
+const brightenToMinLum = (c: [number, number, number], minLum: number): [number, number, number] => {
+  const lum = luminance(c);
+  if (lum >= minLum || lum <= 0.001) return c;
+  const scale = Math.min(3.2, minLum / lum);
+  return [Math.min(255, c[0] * scale), Math.min(255, c[1] * scale), Math.min(255, c[2] * scale)];
+};
+
+export function applyHeaderGlowPalette(hexColors: readonly string[]) {
+  if (typeof document === 'undefined' || hexColors.length === 0) return;
+  const sorted = hexColors.map(parseHex255).sort((a, b) => luminance(b) - luminance(a));
+  const lightest = sorted[0];
+  const second = sorted[1] ?? lightest;
+  const third = sorted[2] ?? second;
+
+  const core = mixRgb(lightest, [255, 255, 255], 0.42);
+  const mid = brightenToMinLum(lightest, 0.55);
+  const outer = brightenToMinLum(second, 0.30);
+  const border = brightenToMinLum(third, 0.22);
+
+  const rootStyle = document.documentElement.style;
+  rootStyle.setProperty('--fpn-glow-core', toHex(core));
+  rootStyle.setProperty('--fpn-glow-mid', toHex(mid));
+  rootStyle.setProperty('--fpn-glow-outer', toHex(outer));
+  rootStyle.setProperty('--fpn-glow-border', toHex(border));
+}
+
 function setupProgram(canvas: HTMLCanvasElement, vertex: string, fragment: string) {
   const gl = (canvas.getContext('webgl2', { alpha: false, antialias: true, preserveDrawingBuffer: true }) ||
     canvas.getContext('webgl', { alpha: false, antialias: true, preserveDrawingBuffer: true })) as WebGLRenderingContext | null;
@@ -82,14 +129,17 @@ export async function createGradient(canvas: HTMLCanvasElement) {
   gl.uniform2f(uniform('colorOffset'), -.7741174697875977, -.20644775390624992);
   gl.uniform2f(uniform('transformPosition'), -.2816110610961914, -.43914794921875);
   const colors = palettes[0].map(rgb);
+  applyHeaderGlowPalette(palettes[0]);
   let target = colors.map(color => [...color]);
   let source = colors.map(color => [...color]);
   let transitionStart = -800;
   return {
     setPalette(index: number, time: number) {
+      const nextPalette = palettes[index] ?? palettes[0];
       source = colors.map(color => [...color]);
-      target = palettes[index].map(rgb);
+      target = nextPalette.map(rgb);
       transitionStart = time;
+      applyHeaderGlowPalette(nextPalette);
     },
     render(width: number, height: number, displacement: number, seed: number, time: number) {
       if (canvas.width !== width || canvas.height !== height) { canvas.width = width; canvas.height = height; gl.viewport(0, 0, width, height); }

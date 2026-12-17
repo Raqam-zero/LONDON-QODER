@@ -3,7 +3,7 @@
 import { useEffect, useRef } from 'react';
 import type { ReactNode } from 'react';
 import { isTouchOnlyDevice } from '../lib/device';
-import { createStaticGradient } from '../lib/gradient';
+import { applyHeaderGlowPalette, createStaticGradient } from '../lib/gradient';
 import type { GradientOptions } from '../lib/gradient';
 
 export default function IntroGradient({
@@ -36,6 +36,7 @@ export default function IntroGradient({
   const posY = options.transformPosition[1];
 
   useEffect(() => {
+    applyHeaderGlowPalette([color1, color2, color3, color4]);
     const section = sectionRef.current!;
     const canvas = canvasRef.current!;
     const reduced = matchMedia('(prefers-reduced-motion: reduce)');

@@ -299,6 +299,30 @@ html[dir="rtl"] .site-header.fpn-header.is-home.is-hidden-footer {
   z-index: 0;
 }
 
+@property --fpn-glow-core {
+  syntax: '<color>';
+  inherits: true;
+  initial-value: #d6dfe9;
+}
+
+@property --fpn-glow-mid {
+  syntax: '<color>';
+  inherits: true;
+  initial-value: #b8c7d9;
+}
+
+@property --fpn-glow-outer {
+  syntax: '<color>';
+  inherits: true;
+  initial-value: #5a6678;
+}
+
+@property --fpn-glow-border {
+  syntax: '<color>';
+  inherits: true;
+  initial-value: #344155;
+}
+
 .fpn-main-glow {
   position: absolute;
   flex: none;
@@ -307,8 +331,13 @@ html[dir="rtl"] .site-header.fpn-header.is-home.is-hidden-footer {
   left: calc(51.66163% - 88px);
   top: -292px;
   border-radius: 500px;
-  background: radial-gradient(circle, #eef5ff 0%, #b8c7d9 48%, #4d6fa8 100%);
-  border: 45px solid #2b4e96;
+  background: radial-gradient(
+    circle,
+    var(--fpn-glow-core) 0%,
+    var(--fpn-glow-mid) 48%,
+    var(--fpn-glow-outer) 100%
+  );
+  border: 45px solid var(--fpn-glow-border);
   filter: blur(22px);
   -webkit-filter: blur(22px);
   pointer-events: none;
@@ -316,7 +345,12 @@ html[dir="rtl"] .site-header.fpn-header.is-home.is-hidden-footer {
   will-change: transform, top;
   transition:
     top 0.45s cubic-bezier(0.22, 1, 0.36, 1),
-    bottom 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+    bottom 0.45s cubic-bezier(0.22, 1, 0.36, 1),
+    --fpn-glow-core 0.7s var(--ease),
+    --fpn-glow-mid 0.7s var(--ease),
+    --fpn-glow-outer 0.7s var(--ease),
+    --fpn-glow-border 0.7s var(--ease),
+    border-color 0.7s var(--ease);
 }
 
 .fpn-root.fpn-v-base.is-hovered .fpn-main-glow {
@@ -455,14 +489,25 @@ html[dir="rtl"] .site-header.fpn-header.is-home.is-hidden-footer {
   right: -97px;
   height: 333px;
   border-radius: 500px;
-  background: radial-gradient(circle, #eef5ff 0%, #b8c7d9 48%, #4d6fa8 100%);
-  border: 45px solid #2b4e96;
+  background: radial-gradient(
+    circle,
+    var(--fpn-glow-core) 0%,
+    var(--fpn-glow-mid) 48%,
+    var(--fpn-glow-outer) 100%
+  );
+  border: 45px solid var(--fpn-glow-border);
   filter: blur(22px);
   -webkit-filter: blur(22px);
   transform: rotate(-6deg);
   pointer-events: none;
   z-index: 0;
-  transition: bottom 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+  transition:
+    bottom 0.55s cubic-bezier(0.22, 1, 0.36, 1),
+    --fpn-glow-core 0.7s var(--ease),
+    --fpn-glow-mid 0.7s var(--ease),
+    --fpn-glow-outer 0.7s var(--ease),
+    --fpn-glow-border 0.7s var(--ease),
+    border-color 0.7s var(--ease);
 }
 
 .fpn-nav-col {
