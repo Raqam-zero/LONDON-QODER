@@ -257,7 +257,7 @@ export default function Navigation({
     <>
       <header
         ref={headerRef}
-        className={`site-header fpn-header${isExpanded ? ' is-open' : ''}${hiddenAtFooter ? ' is-hidden-footer' : ''}`}
+        className={`site-header fpn-header${pathname === '/' ? ' is-home' : ''}${isExpanded ? ' is-open' : ''}${hiddenAtFooter ? ' is-hidden-footer' : ''}`}
       >
         <MotionConfig transition={fluidTransition}>
           <LayoutGroup id="fluid-pill-nav">

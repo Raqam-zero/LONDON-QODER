@@ -224,6 +224,24 @@ html[dir="rtl"] .project-related .pill span:first-child{display:inline-block;tra
   pointer-events: none;
 }
 
+/* Homepage only: anchor header at the start (left in LTR, right in RTL) */
+.site-header.fpn-header.is-home {
+  left: var(--gutter);
+  right: auto;
+  transform: translateX(0);
+}
+
+html[dir="rtl"] .site-header.fpn-header.is-home {
+  left: auto;
+  right: var(--gutter);
+  transform: translateX(0);
+}
+
+.site-header.fpn-header.is-home.is-hidden-footer,
+html[dir="rtl"] .site-header.fpn-header.is-home.is-hidden-footer {
+  transform: translateY(-110px);
+}
+
 .site-header.fpn-header.is-hidden-footer .fpn-root {
   pointer-events: none;
 }
@@ -784,6 +802,10 @@ html[dir="rtl"] .fpn-case-back {
 @media (max-width: 809.98px) {
   .site-header.fpn-header {
     top: 18px;
+  }
+
+  .site-header.fpn-header.is-home .fpn-root {
+    max-width: calc(100vw - var(--gutter) * 2);
   }
 
   .fpn-lang-bar,
