@@ -47,6 +47,8 @@
 .project-richtext ol li:before{content:counter(plist) '.';position:absolute;left:-20px;top:0}
 .project-fullwidth-item+.project-fullwidth-item{margin-top:10px}
 .project-media-box{position:relative;width:100%;overflow:hidden;background-size:contain;background-position:center;background-repeat:no-repeat}
+.project-cover-frame,.project-twocol-row .project-media-box,.project-inmargin-item .project-media-box,.project-gallery-stage{border:1px solid rgba(0,0,0,.09);border-radius:6px}
+.project-cover-frame{border-color:rgba(255,255,255,.16)}
 .project-media-box>img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
 .project-media-box>canvas,.project-media-box>video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .project-media-img{opacity:0;transition:opacity .8s var(--ease)}

@@ -6,8 +6,6 @@ import { isTouchOnlyDevice } from '../lib/device';
 
 const MEDIA_FRAME_SELECTOR = [
   '.work-card-image',
-  '.project-media-box',
-  '.project-gallery-stage',
   '.services-callus-img',
   '.services-callus-imgbig',
   '.services-works-item-img',
