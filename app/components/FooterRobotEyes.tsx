@@ -7,104 +7,110 @@ import { Environment, Lightformer } from '@react-three/drei';
 import { isTouchOnlyDevice } from '../lib/device';
 
 /**
- * Generates a high-resolution procedural eyeball texture matching the RAQAM ZERO
- * pearl-titanium & cobalt-blue design system (#e8eff7 sclera, #2b4e96 / #5c8df0 iris).
- * Oriented so UV center (0.5, 0.5) sits on the +Z front pole when sphere is rotated -PI/2 on Y.
+ * Single pixel-art LED eye arch matching the Hero robot's iconic `happy` eye
+ * in RobotHero3D.tsx (`.####.`, `######`, `##..##`, `##..##`).
  */
-function createEyeballTexture(): THREE.CanvasTexture {
+const HERO_EYE_GRID = [
+  '.####.',
+  '######',
+  '##..##',
+  '##..##',
+];
+
+/**
+ * Generates paired color + emissive textures for a glossy obsidian-black 3D robot
+ * eye sphere with the Hero robot's glowing white LED pixel-art eye on the +Z front pole.
+ */
+function createRobotEyeTextures(): {
+  colorMap: THREE.CanvasTexture;
+  emissiveMap: THREE.CanvasTexture;
+} {
   const w = 1024;
   const h = 512;
-  const canvas = document.createElement('canvas');
-  canvas.width = w;
-  canvas.height = h;
-  const ctx = canvas.getContext('2d')!;
 
-  // 1. Pearl-titanium sclera base (matches robot shell & site palette)
-  const scleraGrad = ctx.createRadialGradient(w * 0.5, h * 0.5, 10, w * 0.5, h * 0.5, h * 0.62);
-  scleraGrad.addColorStop(0, '#f4f8fd');
-  scleraGrad.addColorStop(0.45, '#e2ebf5');
-  scleraGrad.addColorStop(0.78, '#b8c7d9');
-  scleraGrad.addColorStop(1, '#7e8fa6');
-  ctx.fillStyle = scleraGrad;
-  ctx.fillRect(0, 0, w, h);
+  const colorCanvas = document.createElement('canvas');
+  colorCanvas.width = w;
+  colorCanvas.height = h;
+  const cCtx = colorCanvas.getContext('2d')!;
 
+  const emissiveCanvas = document.createElement('canvas');
+  emissiveCanvas.width = w;
+  emissiveCanvas.height = h;
+  const eCtx = emissiveCanvas.getContext('2d')!;
+
+  // 1. Deep glossy obsidian-black base (matching Hero robot visor)
+  cCtx.fillStyle = '#06080d';
+  cCtx.fillRect(0, 0, w, h);
+
+  // Subtle unlit LED dot-matrix substrate grid across the black sphere
+  const gridStep = 14;
+  cCtx.fillStyle = 'rgba(255, 255, 255, 0.026)';
+  for (let y = 4; y < h; y += gridStep) {
+    for (let x = 4; x < w; x += gridStep) {
+      cCtx.fillRect(x, y, 5, 5);
+    }
+  }
+
+  // Pure black emissive background so only the LED eye glows
+  eCtx.fillStyle = '#000000';
+  eCtx.fillRect(0, 0, w, h);
+
+  // 2. Draw Hero-matched glowing pixel-art LED eye centered on +Z front pole (cx, cy)
   const cx = w * 0.5;
   const cy = h * 0.5;
-  const irisR = 112;
+  const cell = 28;
+  const gap = 4.2;
+  const drawPx = cell - gap;
+  const numRows = HERO_EYE_GRID.length;
+  const numCols = HERO_EYE_GRID[0].length;
+  const startX = cx - (numCols * cell) * 0.5;
+  const startY = cy - (numRows * cell) * 0.5;
 
-  // 2. Soft limbal ambient shadow around iris
-  const limbalShadow = ctx.createRadialGradient(cx, cy, irisR * 0.85, cx, cy, irisR * 1.25);
-  limbalShadow.addColorStop(0, 'rgba(11, 27, 74, 0.34)');
-  limbalShadow.addColorStop(0.6, 'rgba(11, 27, 74, 0.12)');
-  limbalShadow.addColorStop(1, 'rgba(11, 27, 74, 0)');
-  ctx.fillStyle = limbalShadow;
-  ctx.beginPath();
-  ctx.arc(cx, cy, irisR * 1.25, 0, Math.PI * 2);
-  ctx.fill();
+  const drawLedEye = (ctx: CanvasRenderingContext2D, bloomBlur: number) => {
+    ctx.save();
+    // Pass 1: Soft optical LED bloom
+    ctx.shadowColor = 'rgba(220, 240, 255, 0.92)';
+    ctx.shadowBlur = bloomBlur;
+    ctx.fillStyle = '#f4faff';
+    for (let r = 0; r < numRows; r++) {
+      const row = HERO_EYE_GRID[r];
+      for (let c = 0; c < numCols; c++) {
+        if (row[c] !== '#') continue;
+        const px = startX + c * cell + gap * 0.5;
+        const py = startY + r * cell + gap * 0.5;
+        ctx.fillRect(px, py, drawPx, drawPx);
+      }
+    }
 
-  // 3. Cobalt-to-ice-blue iris base
-  const irisGrad = ctx.createRadialGradient(cx, cy, 18, cx, cy, irisR);
-  irisGrad.addColorStop(0, '#070b14');
-  irisGrad.addColorStop(0.38, '#1a3878');
-  irisGrad.addColorStop(0.68, '#3b6fd4');
-  irisGrad.addColorStop(0.88, '#7eaef8');
-  irisGrad.addColorStop(0.95, '#18326b');
-  irisGrad.addColorStop(1, '#091228');
-  ctx.fillStyle = irisGrad;
-  ctx.beginPath();
-  ctx.arc(cx, cy, irisR, 0, Math.PI * 2);
-  ctx.fill();
+    // Pass 2: Crisp bright white core for sharp LED pixel definition
+    ctx.shadowBlur = 0;
+    ctx.fillStyle = '#ffffff';
+    for (let r = 0; r < numRows; r++) {
+      const row = HERO_EYE_GRID[r];
+      for (let c = 0; c < numCols; c++) {
+        if (row[c] !== '#') continue;
+        const px = startX + c * cell + gap * 0.5;
+        const py = startY + r * cell + gap * 0.5;
+        ctx.fillRect(px, py, drawPx, drawPx);
+      }
+    }
+    ctx.restore();
+  };
 
-  // 4. Radial iris fibers (subtle crisp detail like interactive-footer-7)
-  ctx.save();
-  ctx.translate(cx, cy);
-  const fiberCount = 64;
-  for (let i = 0; i < fiberCount; i++) {
-    const angle = (i / fiberCount) * Math.PI * 2;
-    const inner = 44 + (i % 3) * 5;
-    const outer = irisR - 8 - (i % 2) * 6;
-    ctx.strokeStyle = i % 2 === 0 ? 'rgba(219, 234, 255, 0.24)' : 'rgba(11, 27, 74, 0.28)';
-    ctx.lineWidth = i % 3 === 0 ? 2.2 : 1.3;
-    ctx.beginPath();
-    ctx.moveTo(Math.cos(angle) * inner, Math.sin(angle) * inner);
-    ctx.lineTo(Math.cos(angle) * outer, Math.sin(angle) * outer);
-    ctx.stroke();
-  }
-  ctx.restore();
+  drawLedEye(cCtx, 22);
+  drawLedEye(eCtx, 26);
 
-  // 5. Inner luminous collar ring around pupil
-  ctx.strokeStyle = 'rgba(219, 234, 255, 0.35)';
-  ctx.lineWidth = 3;
-  ctx.beginPath();
-  ctx.arc(cx, cy, 50, 0, Math.PI * 2);
-  ctx.stroke();
+  const colorMap = new THREE.CanvasTexture(colorCanvas);
+  colorMap.colorSpace = THREE.SRGBColorSpace;
+  colorMap.anisotropy = 4;
+  colorMap.needsUpdate = true;
 
-  // 6. Deep dark pupil
-  const pupilGrad = ctx.createRadialGradient(cx, cy, 4, cx, cy, 46);
-  pupilGrad.addColorStop(0, '#020408');
-  pupilGrad.addColorStop(0.84, '#050810');
-  pupilGrad.addColorStop(1, 'rgba(5, 8, 16, 0.7)');
-  ctx.fillStyle = pupilGrad;
-  ctx.beginPath();
-  ctx.arc(cx, cy, 46, 0, Math.PI * 2);
-  ctx.fill();
+  const emissiveMap = new THREE.CanvasTexture(emissiveCanvas);
+  emissiveMap.colorSpace = THREE.SRGBColorSpace;
+  emissiveMap.anisotropy = 4;
+  emissiveMap.needsUpdate = true;
 
-  // 7. Crisp dual specular catchlights
-  ctx.fillStyle = 'rgba(255, 255, 255, 0.92)';
-  ctx.beginPath();
-  ctx.ellipse(cx - 26, cy - 26, 15, 11, -Math.PI / 5, 0, Math.PI * 2);
-  ctx.fill();
-
-  ctx.fillStyle = 'rgba(219, 234, 255, 0.65)';
-  ctx.beginPath();
-  ctx.arc(cx + 22, cy + 20, 6.5, 0, Math.PI * 2);
-  ctx.fill();
-
-  const texture = new THREE.CanvasTexture(canvas);
-  texture.colorSpace = THREE.SRGBColorSpace;
-  texture.anisotropy = 4;
-  texture.needsUpdate = true;
-  return texture;
+  return { colorMap, emissiveMap };
 }
 
 interface EyeSpheresSceneProps {
@@ -119,13 +125,14 @@ function EyeSpheresScene({ containerRef, reducedMotion }: EyeSpheresSceneProps) 
   const leftLidRef = useRef<THREE.Mesh>(null);
   const rightLidRef = useRef<THREE.Mesh>(null);
 
-  const eyeTexture = useMemo(() => createEyeballTexture(), []);
+  const { colorMap, emissiveMap } = useMemo(() => createRobotEyeTextures(), []);
 
   useEffect(() => {
     return () => {
-      eyeTexture.dispose();
+      colorMap.dispose();
+      emissiveMap.dispose();
     };
-  }, [eyeTexture]);
+  }, [colorMap, emissiveMap]);
 
   const stateRef = useRef({
     pointerX: 0,
@@ -201,10 +208,10 @@ function EyeSpheresScene({ containerRef, reducedMotion }: EyeSpheresSceneProps) 
     }
 
     const follow = 1 - Math.exp(-dt * 10.5);
-    // Rotate both 3D eyeball spheres directly toward cursor
+    // Rotate both glossy black 3D eye spheres directly toward cursor
     st.rotY = THREE.MathUtils.lerp(st.rotY, targetNx * 0.58, follow);
     st.rotX = THREE.MathUtils.lerp(st.rotX, targetNy * 0.42, follow);
-    // Subtle horizontal & vertical peek matching interactive-footer-7 feel
+    // Subtle horizontal & vertical peek
     st.shiftX = THREE.MathUtils.lerp(st.shiftX, targetNx * 0.08, follow);
     const targetPeek = st.pointerActive ? -targetNy * 0.055 : Math.sin(t * 1.25) * 0.022;
     st.peekY = THREE.MathUtils.lerp(st.peekY, targetPeek, follow);
@@ -214,7 +221,6 @@ function EyeSpheresScene({ containerRef, reducedMotion }: EyeSpheresSceneProps) 
       groupRef.current.position.y = -0.06 + st.peekY;
     }
 
-    // Slight natural convergence when looking near center
     const leftYaw = st.rotY + 0.035;
     const rightYaw = st.rotY - 0.035;
 
@@ -227,7 +233,7 @@ function EyeSpheresScene({ containerRef, reducedMotion }: EyeSpheresSceneProps) 
       rightEyeRef.current.rotation.x = st.rotX;
     }
 
-    // Natural periodic blink with dark eyelids sweeping smoothly over the spheres
+    // Natural periodic blink sweeping smoothly over the black spheres
     let blinkAmount = 0;
     if (st.blinkPhase >= 0) {
       st.blinkPhase += dt * 7.5;
@@ -244,7 +250,6 @@ function EyeSpheresScene({ containerRef, reducedMotion }: EyeSpheresSceneProps) 
       }
     }
 
-    // Rotate upper eyelid hemisphere down over the eye during blink
     const lidRotX = -Math.PI * 0.56 + blinkAmount * (Math.PI * 0.54);
     if (leftLidRef.current) leftLidRef.current.rotation.x = lidRotX;
     if (rightLidRef.current) rightLidRef.current.rotation.x = lidRotX;
@@ -255,47 +260,51 @@ function EyeSpheresScene({ containerRef, reducedMotion }: EyeSpheresSceneProps) 
 
   return (
     <group ref={groupRef} position={[0, -0.06, 0]}>
-      {/* Left Eyeball Sphere */}
+      {/* Left Glossy Black Robot Eye Sphere */}
       <group position={[-eyeGap, 0, 0]}>
         <group ref={leftEyeRef}>
-          {/* Rotate sphere -PI/2 on Y so equirectangular UV center (0.5, 0.5) faces +Z */}
           <mesh rotation={[0, -Math.PI / 2, 0]}>
             <sphereGeometry args={[eyeRadius, 48, 36]} />
             <meshPhysicalMaterial
-              map={eyeTexture}
+              map={colorMap}
+              emissiveMap={emissiveMap}
+              emissive="#eef7ff"
+              emissiveIntensity={1.65}
               roughness={0.08}
-              metalness={0.05}
+              metalness={0.18}
               clearcoat={1}
-              clearcoatRoughness={0.05}
+              clearcoatRoughness={0.04}
               reflectivity={0.95}
             />
           </mesh>
         </group>
-        {/* Subtle dark eyelid shell for natural blinking */}
         <mesh ref={leftLidRef} rotation={[-Math.PI * 0.56, 0, 0]}>
           <sphereGeometry args={[eyeRadius * 1.028, 36, 20, 0, Math.PI * 2, 0, Math.PI * 0.54]} />
-          <meshStandardMaterial color="#0b101c" roughness={0.65} metalness={0.2} side={THREE.DoubleSide} />
+          <meshStandardMaterial color="#05070b" roughness={0.45} metalness={0.2} side={THREE.DoubleSide} />
         </mesh>
       </group>
 
-      {/* Right Eyeball Sphere */}
+      {/* Right Glossy Black Robot Eye Sphere */}
       <group position={[eyeGap, 0, 0]}>
         <group ref={rightEyeRef}>
           <mesh rotation={[0, -Math.PI / 2, 0]}>
             <sphereGeometry args={[eyeRadius, 48, 36]} />
             <meshPhysicalMaterial
-              map={eyeTexture}
+              map={colorMap}
+              emissiveMap={emissiveMap}
+              emissive="#eef7ff"
+              emissiveIntensity={1.65}
               roughness={0.08}
-              metalness={0.05}
+              metalness={0.18}
               clearcoat={1}
-              clearcoatRoughness={0.05}
+              clearcoatRoughness={0.04}
               reflectivity={0.95}
             />
           </mesh>
         </group>
         <mesh ref={rightLidRef} rotation={[-Math.PI * 0.56, 0, 0]}>
           <sphereGeometry args={[eyeRadius * 1.028, 36, 20, 0, Math.PI * 2, 0, Math.PI * 0.54]} />
-          <meshStandardMaterial color="#0b101c" roughness={0.65} metalness={0.2} side={THREE.DoubleSide} />
+          <meshStandardMaterial color="#05070b" roughness={0.45} metalness={0.2} side={THREE.DoubleSide} />
         </mesh>
       </group>
     </group>
@@ -342,23 +351,24 @@ export default function FooterRobotEyes() {
           camera={{ position: [0, 0, 2.65], fov: 32, near: 0.1, far: 20 }}
           gl={{ alpha: true, antialias: true, powerPreference: 'high-performance' }}
         >
-          <ambientLight intensity={0.65} />
-          <directionalLight position={[2.5, 3.5, 4.5]} intensity={1.45} color="#eef5ff" />
-          <directionalLight position={[-3, -1.5, 2.5]} intensity={0.65} color="#5c8df0" />
+          <ambientLight intensity={0.4} color="#dce8f8" />
+          <directionalLight position={[-2.2, 2.8, 3.6]} intensity={1.65} color="#ffffff" />
+          <directionalLight position={[2.6, 1.6, -2.0]} intensity={0.95} color="#8fb8ff" />
           <Environment resolution={128}>
             <Lightformer
               form="ring"
-              intensity={1.5}
-              color="#eef5ff"
-              position={[0, 3, 4]}
-              scale={4}
+              intensity={2.4}
+              color="#ffffff"
+              position={[-0.8, 2.4, 3.0]}
+              rotation={[Math.PI / 3.5, -0.2, 0]}
+              scale={[3.2, 2.0, 1]}
             />
             <Lightformer
               form="rect"
-              intensity={1.0}
-              color="#5c8df0"
-              position={[-4, 1, 2]}
-              scale={[3, 6, 1]}
+              intensity={1.35}
+              color="#dce8f8"
+              position={[0.4, 2.6, -2.8]}
+              scale={[4.5, 2.2, 1]}
             />
           </Environment>
           <EyeSpheresScene containerRef={containerRef} reducedMotion={reducedMotion} />
