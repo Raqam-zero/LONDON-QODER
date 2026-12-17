@@ -1,225 +1,146 @@
 'use client';
 
-import React, { Suspense, useEffect, useMemo, useRef, useState } from 'react';
+import React, { useEffect, useMemo, useRef, useState } from 'react';
 import * as THREE from 'three';
 import { Canvas, useFrame } from '@react-three/fiber';
-import { Environment, Lightformer, useGLTF } from '@react-three/drei';
-import { clone as cloneSkinned } from 'three/examples/jsm/utils/SkeletonUtils.js';
+import { Environment, Lightformer } from '@react-three/drei';
 import { isTouchOnlyDevice } from '../lib/device';
 
-const MODEL_URL = '/robot_companion.glb';
+/**
+ * Generates a high-resolution procedural eyeball texture matching the RAQAM ZERO
+ * pearl-titanium & cobalt-blue design system (#e8eff7 sclera, #2b4e96 / #5c8df0 iris).
+ * Oriented so UV center (0.5, 0.5) sits on the +Z front pole when sphere is rotated -PI/2 on Y.
+ */
+function createEyeballTexture(): THREE.CanvasTexture {
+  const w = 1024;
+  const h = 512;
+  const canvas = document.createElement('canvas');
+  canvas.width = w;
+  canvas.height = h;
+  const ctx = canvas.getContext('2d')!;
 
-// Expressive pixel-art robot eyes matching RobotHero3D's LED matrix aesthetic
-const EYE_GRID_ROWS = [
-  '.####.......####.',
-  '######.....######',
-  '##..##.....##..##',
-  '##..##.....##..##',
-];
+  // 1. Pearl-titanium sclera base (matches robot shell & site palette)
+  const scleraGrad = ctx.createRadialGradient(w * 0.5, h * 0.5, 10, w * 0.5, h * 0.5, h * 0.62);
+  scleraGrad.addColorStop(0, '#f4f8fd');
+  scleraGrad.addColorStop(0.45, '#e2ebf5');
+  scleraGrad.addColorStop(0.78, '#b8c7d9');
+  scleraGrad.addColorStop(1, '#7e8fa6');
+  ctx.fillStyle = scleraGrad;
+  ctx.fillRect(0, 0, w, h);
 
-function createLedSubstrateCanvas(size: number): HTMLCanvasElement {
-  const c = document.createElement('canvas');
-  c.width = size;
-  c.height = size;
-  const ctx = c.getContext('2d')!;
-  ctx.fillStyle = '#06080c';
-  ctx.fillRect(0, 0, size, size);
+  const cx = w * 0.5;
+  const cy = h * 0.5;
+  const irisR = 112;
 
-  const step = 8;
-  ctx.fillStyle = 'rgba(184, 199, 217, 0.04)';
-  for (let y = 2; y < size; y += step) {
-    for (let x = 2; x < size; x += step) {
-      ctx.fillRect(x, y, 4, 4);
-    }
-  }
-  return c;
-}
+  // 2. Soft limbal ambient shadow around iris
+  const limbalShadow = ctx.createRadialGradient(cx, cy, irisR * 0.85, cx, cy, irisR * 1.25);
+  limbalShadow.addColorStop(0, 'rgba(11, 27, 74, 0.34)');
+  limbalShadow.addColorStop(0.6, 'rgba(11, 27, 74, 0.12)');
+  limbalShadow.addColorStop(1, 'rgba(11, 27, 74, 0)');
+  ctx.fillStyle = limbalShadow;
+  ctx.beginPath();
+  ctx.arc(cx, cy, irisR * 1.25, 0, Math.PI * 2);
+  ctx.fill();
 
-function drawFooterLedEyes(
-  ctx: CanvasRenderingContext2D,
-  substrate: HTMLCanvasElement,
-  offsetX: number,
-  offsetY: number,
-  blinkScaleY: number,
-) {
-  const size = ctx.canvas.width;
-  ctx.clearRect(0, 0, size, size);
-  ctx.drawImage(substrate, 0, 0);
+  // 3. Cobalt-to-ice-blue iris base
+  const irisGrad = ctx.createRadialGradient(cx, cy, 18, cx, cy, irisR);
+  irisGrad.addColorStop(0, '#070b14');
+  irisGrad.addColorStop(0.38, '#1a3878');
+  irisGrad.addColorStop(0.68, '#3b6fd4');
+  irisGrad.addColorStop(0.88, '#7eaef8');
+  irisGrad.addColorStop(0.95, '#18326b');
+  irisGrad.addColorStop(1, '#091228');
+  ctx.fillStyle = irisGrad;
+  ctx.beginPath();
+  ctx.arc(cx, cy, irisR, 0, Math.PI * 2);
+  ctx.fill();
 
-  const numRows = EYE_GRID_ROWS.length;
-  const numCols = EYE_GRID_ROWS[0].length;
-  const cell = 16;
-  const gap = 2.2;
-  const drawPx = cell - gap;
-
-  const totalW = numCols * cell;
-  const totalH = numRows * cell;
-
-  // Clamp gaze offset cleanly inside the curved LED_Screen UV opening
-  const maxRx = Math.max(24, 152 - totalW * 0.5);
-  const maxRy = Math.max(20, 168 - totalH * 0.5);
-  const nx = offsetX / maxRx;
-  const ny = offsetY / maxRy;
-  const rad = Math.hypot(nx, ny);
-  const clampScale = rad > 1 ? 1 / rad : 1;
-
-  const cx = size * 0.5 + offsetX * clampScale;
-  const cy = size * 0.48 + offsetY * clampScale;
-
+  // 4. Radial iris fibers (subtle crisp detail like interactive-footer-7)
   ctx.save();
   ctx.translate(cx, cy);
-  ctx.scale(1.0 + (1.0 - blinkScaleY) * 0.14, Math.max(0.06, blinkScaleY));
-
-  // Soft optical LED bloom matching site palette (#eef5ff / #b8c7d9)
-  ctx.shadowColor = 'rgba(184, 214, 255, 0.92)';
-  ctx.shadowBlur = 18;
-  ctx.fillStyle = '#eef5ff';
-
-  const startX = -totalW * 0.5;
-  const startY = -totalH * 0.5;
-
-  for (let r = 0; r < numRows; r++) {
-    const row = EYE_GRID_ROWS[r];
-    for (let c = 0; c < numCols; c++) {
-      if (row[c] !== '#') continue;
-      const px = startX + c * cell + gap * 0.5;
-      const py = startY + r * cell + gap * 0.5;
-      ctx.fillRect(px, py, drawPx, drawPx);
-    }
+  const fiberCount = 64;
+  for (let i = 0; i < fiberCount; i++) {
+    const angle = (i / fiberCount) * Math.PI * 2;
+    const inner = 44 + (i % 3) * 5;
+    const outer = irisR - 8 - (i % 2) * 6;
+    ctx.strokeStyle = i % 2 === 0 ? 'rgba(219, 234, 255, 0.24)' : 'rgba(11, 27, 74, 0.28)';
+    ctx.lineWidth = i % 3 === 0 ? 2.2 : 1.3;
+    ctx.beginPath();
+    ctx.moveTo(Math.cos(angle) * inner, Math.sin(angle) * inner);
+    ctx.lineTo(Math.cos(angle) * outer, Math.sin(angle) * outer);
+    ctx.stroke();
   }
-
-  // Crisp bright inner core pass
-  ctx.shadowBlur = 0;
-  ctx.fillStyle = '#ffffff';
-  for (let r = 0; r < numRows; r++) {
-    const row = EYE_GRID_ROWS[r];
-    for (let c = 0; c < numCols; c++) {
-      if (row[c] !== '#') continue;
-      const px = startX + c * cell + gap * 0.5;
-      const py = startY + r * cell + gap * 0.5;
-      ctx.fillRect(px, py, drawPx, drawPx);
-    }
-  }
-
   ctx.restore();
+
+  // 5. Inner luminous collar ring around pupil
+  ctx.strokeStyle = 'rgba(219, 234, 255, 0.35)';
+  ctx.lineWidth = 3;
+  ctx.beginPath();
+  ctx.arc(cx, cy, 50, 0, Math.PI * 2);
+  ctx.stroke();
+
+  // 6. Deep dark pupil
+  const pupilGrad = ctx.createRadialGradient(cx, cy, 4, cx, cy, 46);
+  pupilGrad.addColorStop(0, '#020408');
+  pupilGrad.addColorStop(0.84, '#050810');
+  pupilGrad.addColorStop(1, 'rgba(5, 8, 16, 0.7)');
+  ctx.fillStyle = pupilGrad;
+  ctx.beginPath();
+  ctx.arc(cx, cy, 46, 0, Math.PI * 2);
+  ctx.fill();
+
+  // 7. Crisp dual specular catchlights
+  ctx.fillStyle = 'rgba(255, 255, 255, 0.92)';
+  ctx.beginPath();
+  ctx.ellipse(cx - 26, cy - 26, 15, 11, -Math.PI / 5, 0, Math.PI * 2);
+  ctx.fill();
+
+  ctx.fillStyle = 'rgba(219, 234, 255, 0.65)';
+  ctx.beginPath();
+  ctx.arc(cx + 22, cy + 20, 6.5, 0, Math.PI * 2);
+  ctx.fill();
+
+  const texture = new THREE.CanvasTexture(canvas);
+  texture.colorSpace = THREE.SRGBColorSpace;
+  texture.anisotropy = 4;
+  texture.needsUpdate = true;
+  return texture;
 }
 
-interface IsolatedEyesModelProps {
+interface EyeSpheresSceneProps {
   containerRef: React.RefObject<HTMLDivElement | null>;
   reducedMotion: boolean;
 }
 
-function IsolatedEyesModel({ containerRef, reducedMotion }: IsolatedEyesModelProps) {
-  const gltf = useGLTF(MODEL_URL);
-  const clonedScene = useMemo(() => cloneSkinned(gltf.scene), [gltf.scene]);
-  const pivotRef = useRef<THREE.Group>(null);
+function EyeSpheresScene({ containerRef, reducedMotion }: EyeSpheresSceneProps) {
+  const groupRef = useRef<THREE.Group>(null);
+  const leftEyeRef = useRef<THREE.Group>(null);
+  const rightEyeRef = useRef<THREE.Group>(null);
+  const leftLidRef = useRef<THREE.Mesh>(null);
+  const rightLidRef = useRef<THREE.Mesh>(null);
 
-  const ledRef = useRef<{
-    canvas: HTMLCanvasElement;
-    ctx: CanvasRenderingContext2D;
-    substrate: HTMLCanvasElement;
-    texture: THREE.CanvasTexture;
-  } | null>(null);
+  const eyeTexture = useMemo(() => createEyeballTexture(), []);
+
+  useEffect(() => {
+    return () => {
+      eyeTexture.dispose();
+    };
+  }, [eyeTexture]);
 
   const stateRef = useRef({
     pointerX: 0,
     pointerY: 0,
     pointerActive: false,
     isTouchOnly: false,
-    eyeX: 0,
-    eyeY: 0,
     rotY: 0,
     rotX: 0,
+    shiftX: 0,
     peekY: 0,
-    blinkTimer: 3.1,
+    blinkTimer: 2.8,
     blinkPhase: -1,
   });
 
-  // Isolate ONLY the LED_Screen and Visor_Glass meshes from robot_companion.glb
-  // and compute exact centering offset so the visor eyes sit dead-center
-  const centerOffset = useMemo(() => {
-    const box = new THREE.Box3();
-    clonedScene.updateMatrixWorld(true);
-    clonedScene.traverse(obj => {
-      if ((obj as THREE.Mesh).isMesh) {
-        const mesh = obj as THREE.Mesh;
-        const keep = mesh.name === 'LED_Screen' || mesh.name === 'Visor_Glass';
-        mesh.visible = keep;
-        if (keep) {
-          box.expandByObject(mesh);
-        }
-      }
-    });
-    const center = new THREE.Vector3();
-    if (!box.isEmpty()) {
-      box.getCenter(center);
-    }
-    return center;
-  }, [clonedScene]);
-
-  // Bind custom CanvasTexture LED screen + physical dark glass visor material
-  useEffect(() => {
-    const canvas = document.createElement('canvas');
-    canvas.width = 512;
-    canvas.height = 512;
-    const ctx = canvas.getContext('2d')!;
-    const substrate = createLedSubstrateCanvas(512);
-    const texture = new THREE.CanvasTexture(canvas);
-    texture.flipY = false;
-    texture.wrapS = THREE.ClampToEdgeWrapping;
-    texture.wrapT = THREE.ClampToEdgeWrapping;
-    texture.colorSpace = THREE.SRGBColorSpace;
-    texture.anisotropy = 4;
-    ledRef.current = { canvas, ctx, substrate, texture };
-
-    const glassMat = new THREE.MeshPhysicalMaterial({
-      color: new THREE.Color('#070b14'),
-      roughness: 0.06,
-      metalness: 0.06,
-      clearcoat: 1.0,
-      clearcoatRoughness: 0.04,
-      ior: 1.5,
-      reflectivity: 0.92,
-      transparent: true,
-      opacity: 0.28,
-      depthWrite: false,
-    });
-
-    const ledMat = new THREE.MeshStandardMaterial({
-      color: new THREE.Color('#0a0e18'),
-      map: texture,
-      emissive: new THREE.Color('#dbeaff'),
-      emissiveMap: texture,
-      emissiveIntensity: 1.55,
-      roughness: 0.48,
-      metalness: 0.0,
-    });
-
-    clonedScene.traverse(obj => {
-      if ((obj as THREE.Mesh).isMesh) {
-        const mesh = obj as THREE.Mesh;
-        if (mesh.name === 'Visor_Glass') {
-          mesh.material = glassMat;
-          mesh.renderOrder = 3;
-        } else if (mesh.name === 'LED_Screen') {
-          mesh.material = ledMat;
-          mesh.renderOrder = 1;
-        }
-      }
-    });
-
-    drawFooterLedEyes(ctx, substrate, 0, 0, 1);
-    texture.needsUpdate = true;
-
-    return () => {
-      ledRef.current = null;
-      glassMat.dispose();
-      ledMat.dispose();
-      texture.dispose();
-    };
-  }, [clonedScene]);
-
-  // Real-time cursor tracking relative to the footer eyes container
+  // Full-viewport passive pointer tracking relative to the eyes stage
   useEffect(() => {
     const st = stateRef.current;
     st.isTouchOnly = isTouchOnlyDevice();
@@ -265,45 +186,56 @@ function IsolatedEyesModel({ containerRef, reducedMotion }: IsolatedEyesModelPro
     const dt = Math.min(rawDelta, 0.05);
     const t = state.clock.getElapsedTime();
     const st = stateRef.current;
-    const led = ledRef.current;
 
     if (reducedMotion) return;
 
-    // Target gaze: live mouse tracking on desktop, gentle figure-8 idle gaze on touch/idle
     let targetNx = 0;
     let targetNy = 0;
     if (st.pointerActive) {
       targetNx = st.pointerX;
       targetNy = st.pointerY;
     } else {
-      targetNx = Math.sin(t * 0.65) * 0.42;
-      targetNy = Math.sin(t * 1.15) * 0.22 - 0.06;
+      // Smooth organic idle gaze for touch devices or before mouse moves
+      targetNx = Math.sin(t * 0.7) * 0.46;
+      targetNy = Math.sin(t * 1.2) * 0.24 - 0.08;
     }
 
-    const follow = 1 - Math.exp(-dt * 9.5);
-    st.eyeX = THREE.MathUtils.lerp(st.eyeX, targetNx * 72, follow);
-    st.eyeY = THREE.MathUtils.lerp(st.eyeY, targetNy * 52, follow);
-    st.rotY = THREE.MathUtils.lerp(st.rotY, targetNx * 0.34, follow);
-    st.rotX = THREE.MathUtils.lerp(st.rotX, targetNy * 0.2, follow);
-    // Subtle vertical peek upward when cursor looks above the footer (matching interactive-footer-7 feel)
-    const targetPeek = st.pointerActive ? -targetNy * 0.018 : Math.sin(t * 1.2) * 0.008;
+    const follow = 1 - Math.exp(-dt * 10.5);
+    // Rotate both 3D eyeball spheres directly toward cursor
+    st.rotY = THREE.MathUtils.lerp(st.rotY, targetNx * 0.58, follow);
+    st.rotX = THREE.MathUtils.lerp(st.rotX, targetNy * 0.42, follow);
+    // Subtle horizontal & vertical peek matching interactive-footer-7 feel
+    st.shiftX = THREE.MathUtils.lerp(st.shiftX, targetNx * 0.08, follow);
+    const targetPeek = st.pointerActive ? -targetNy * 0.055 : Math.sin(t * 1.25) * 0.022;
     st.peekY = THREE.MathUtils.lerp(st.peekY, targetPeek, follow);
 
-    if (pivotRef.current) {
-      pivotRef.current.rotation.y = st.rotY;
-      pivotRef.current.rotation.x = st.rotX;
-      pivotRef.current.position.y = st.peekY;
+    if (groupRef.current) {
+      groupRef.current.position.x = st.shiftX;
+      groupRef.current.position.y = -0.06 + st.peekY;
     }
 
-    // Natural periodic blink
-    let blinkScaleY = 1;
+    // Slight natural convergence when looking near center
+    const leftYaw = st.rotY + 0.035;
+    const rightYaw = st.rotY - 0.035;
+
+    if (leftEyeRef.current) {
+      leftEyeRef.current.rotation.y = leftYaw;
+      leftEyeRef.current.rotation.x = st.rotX;
+    }
+    if (rightEyeRef.current) {
+      rightEyeRef.current.rotation.y = rightYaw;
+      rightEyeRef.current.rotation.x = st.rotX;
+    }
+
+    // Natural periodic blink with dark eyelids sweeping smoothly over the spheres
+    let blinkAmount = 0;
     if (st.blinkPhase >= 0) {
-      st.blinkPhase += dt * 7.2;
+      st.blinkPhase += dt * 7.5;
       if (st.blinkPhase >= 1) {
         st.blinkPhase = -1;
-        st.blinkTimer = 3.2 + Math.random() * 3.4;
+        st.blinkTimer = 3.0 + Math.random() * 3.5;
       } else {
-        blinkScaleY = 1 - Math.sin(st.blinkPhase * Math.PI);
+        blinkAmount = Math.sin(st.blinkPhase * Math.PI);
       }
     } else {
       st.blinkTimer -= dt;
@@ -312,18 +244,60 @@ function IsolatedEyesModel({ containerRef, reducedMotion }: IsolatedEyesModelPro
       }
     }
 
-    if (led) {
-      drawFooterLedEyes(led.ctx, led.substrate, st.eyeX, st.eyeY, blinkScaleY);
-      led.texture.needsUpdate = true;
-    }
+    // Rotate upper eyelid hemisphere down over the eye during blink
+    const lidRotX = -Math.PI * 0.56 + blinkAmount * (Math.PI * 0.54);
+    if (leftLidRef.current) leftLidRef.current.rotation.x = lidRotX;
+    if (rightLidRef.current) rightLidRef.current.rotation.x = lidRotX;
   });
 
+  const eyeRadius = 0.46;
+  const eyeGap = 0.5;
+
   return (
-    <group ref={pivotRef} scale={2.02} position={[0, -0.02, 0]}>
-      <primitive
-        object={clonedScene}
-        position={[-centerOffset.x, -centerOffset.y, -centerOffset.z]}
-      />
+    <group ref={groupRef} position={[0, -0.06, 0]}>
+      {/* Left Eyeball Sphere */}
+      <group position={[-eyeGap, 0, 0]}>
+        <group ref={leftEyeRef}>
+          {/* Rotate sphere -PI/2 on Y so equirectangular UV center (0.5, 0.5) faces +Z */}
+          <mesh rotation={[0, -Math.PI / 2, 0]}>
+            <sphereGeometry args={[eyeRadius, 48, 36]} />
+            <meshPhysicalMaterial
+              map={eyeTexture}
+              roughness={0.08}
+              metalness={0.05}
+              clearcoat={1}
+              clearcoatRoughness={0.05}
+              reflectivity={0.95}
+            />
+          </mesh>
+        </group>
+        {/* Subtle dark eyelid shell for natural blinking */}
+        <mesh ref={leftLidRef} rotation={[-Math.PI * 0.56, 0, 0]}>
+          <sphereGeometry args={[eyeRadius * 1.028, 36, 20, 0, Math.PI * 2, 0, Math.PI * 0.54]} />
+          <meshStandardMaterial color="#0b101c" roughness={0.65} metalness={0.2} side={THREE.DoubleSide} />
+        </mesh>
+      </group>
+
+      {/* Right Eyeball Sphere */}
+      <group position={[eyeGap, 0, 0]}>
+        <group ref={rightEyeRef}>
+          <mesh rotation={[0, -Math.PI / 2, 0]}>
+            <sphereGeometry args={[eyeRadius, 48, 36]} />
+            <meshPhysicalMaterial
+              map={eyeTexture}
+              roughness={0.08}
+              metalness={0.05}
+              clearcoat={1}
+              clearcoatRoughness={0.05}
+              reflectivity={0.95}
+            />
+          </mesh>
+        </group>
+        <mesh ref={rightLidRef} rotation={[-Math.PI * 0.56, 0, 0]}>
+          <sphereGeometry args={[eyeRadius * 1.028, 36, 20, 0, Math.PI * 2, 0, Math.PI * 0.54]} />
+          <meshStandardMaterial color="#0b101c" roughness={0.65} metalness={0.2} side={THREE.DoubleSide} />
+        </mesh>
+      </group>
     </group>
   );
 }
@@ -341,7 +315,6 @@ export default function FooterRobotEyes() {
     return () => mq.removeEventListener('change', update);
   }, []);
 
-  // Only render the WebGL loop while the footer is near or inside the viewport
   useEffect(() => {
     const el = containerRef.current;
     if (!el || typeof IntersectionObserver === 'undefined') {
@@ -361,40 +334,34 @@ export default function FooterRobotEyes() {
   }, []);
 
   return (
-    <div
-      ref={containerRef}
-      className="if-eyes-stage"
-      aria-hidden="true"
-    >
+    <div ref={containerRef} className="if-eyes-stage" aria-hidden="true">
       <div className="if-eyes-canvas-wrap">
         <Canvas
           frameloop={inView ? 'always' : 'never'}
           dpr={[1, 1.5]}
-          camera={{ position: [0, 0.02, 1.28], fov: 30, near: 0.1, far: 20 }}
+          camera={{ position: [0, 0, 2.65], fov: 32, near: 0.1, far: 20 }}
           gl={{ alpha: true, antialias: true, powerPreference: 'high-performance' }}
         >
-          <ambientLight intensity={0.45} />
-          <directionalLight position={[2, 3, 4]} intensity={1.1} color="#dce8f8" />
-          <directionalLight position={[-2, -1, 2]} intensity={0.45} color="#4d6fa8" />
+          <ambientLight intensity={0.65} />
+          <directionalLight position={[2.5, 3.5, 4.5]} intensity={1.45} color="#eef5ff" />
+          <directionalLight position={[-3, -1.5, 2.5]} intensity={0.65} color="#5c8df0" />
           <Environment resolution={128}>
             <Lightformer
               form="ring"
-              intensity={1.6}
-              color="#dce8f8"
+              intensity={1.5}
+              color="#eef5ff"
               position={[0, 3, 4]}
               scale={4}
             />
             <Lightformer
               form="rect"
-              intensity={0.9}
-              color="#5a7fb8"
-              position={[-4, 0, 2]}
+              intensity={1.0}
+              color="#5c8df0"
+              position={[-4, 1, 2]}
               scale={[3, 6, 1]}
             />
           </Environment>
-          <Suspense fallback={null}>
-            <IsolatedEyesModel containerRef={containerRef} reducedMotion={reducedMotion} />
-          </Suspense>
+          <EyeSpheresScene containerRef={containerRef} reducedMotion={reducedMotion} />
         </Canvas>
       </div>
     </div>
