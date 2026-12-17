@@ -350,22 +350,22 @@
         "color2": "#134224",
         "color3": "#30AF5B",
         "color4": "#B5FF6D",
-        "colorSize": 0.52,
-        "colorSpacing": 0.42,
-        "colorRotation": 0.35,
-        "colorSpread": 1.25,
+        "colorSize": 0.72,
+        "colorSpacing": 0.56,
+        "colorRotation": -0.42,
+        "colorSpread": 4.4,
         "colorOffset": [
-          -0.75,
-          -0.22
+          -0.62,
+          -0.18
         ],
-        "displacement": 0.14,
-        "seed": 0.28,
+        "displacement": 2.4,
+        "seed": 0.22,
         "transformPosition": [
-          -0.24,
-          -0.4
+          -0.25,
+          -0.35
         ],
-        "zoom": 1.35,
-        "spacing": 0.35
+        "zoom": 0.78,
+        "spacing": 4.5
       },
       "liveUrl": "https://www.khamis.online/",
       "client": "Mahmoud Khamis",
