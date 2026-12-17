@@ -5,8 +5,8 @@ import { useEffect, useRef, useState } from 'react';
 
 type PreloaderPhase = 'loading' | 'flying' | 'done';
 
-const FLY_DURATION_MS = 860;
-const FALLBACK_FADE_MS = 650;
+const FLY_DURATION_MS = 1300;
+const FALLBACK_FADE_MS = 750;
 
 export default function Preloader({ ready }: { ready: boolean }) {
   const logoRef = useRef<HTMLDivElement>(null);
@@ -24,6 +24,7 @@ export default function Preloader({ ready }: { ready: boolean }) {
     }
     return () => {
       root.classList.remove('is-preloader-active');
+      root.classList.remove('is-preloader-settled');
     };
   }, [phase]);
 
@@ -38,32 +39,63 @@ export default function Preloader({ ready }: { ready: boolean }) {
     let finishTimer = 0;
     let raf1 = 0;
     let raf2 = 0;
+    let raf3 = 0;
+    let handedOff = false;
+
+    const completeHandoff = () => {
+      if (handedOff) return;
+      handedOff = true;
+      if (finishTimer) {
+        clearTimeout(finishTimer);
+        finishTimer = 0;
+      }
+
+      const root = document.documentElement;
+      // Disable transition on .fpn-brand-corner BEFORE removing is-preloader-active
+      // so it snaps to opacity: 1 in 0ms with zero fade-in flicker
+      root.classList.add('is-preloader-settled');
+      root.classList.remove('is-preloader-active');
+
+      raf2 = requestAnimationFrame(() => {
+        setPhase('done');
+        raf3 = requestAnimationFrame(() => {
+          root.classList.remove('is-preloader-settled');
+        });
+      });
+    };
 
     if (!reducedMotion && logoEl && targetEl) {
       const fromRect = logoEl.getBoundingClientRect();
       const targetRect = targetEl.getBoundingClientRect();
 
-      if (fromRect.width > 0 && targetRect.width > 0 && targetRect.height > 0) {
+      if (fromRect.width > 0 && fromRect.height > 0 && targetRect.width > 0 && targetRect.height > 0) {
         const dx = targetRect.left + targetRect.width / 2 - (fromRect.left + fromRect.width / 2);
         const dy = targetRect.top + targetRect.height / 2 - (fromRect.top + fromRect.height / 2);
-        const scale = targetRect.width / fromRect.width;
+        const scaleX = targetRect.width / fromRect.width;
+        const scaleY = targetRect.height / fromRect.height;
+
+        const onTransitionEnd = (event: TransitionEvent) => {
+          if (event.target === logoEl && event.propertyName === 'transform') {
+            completeHandoff();
+          }
+        };
+        logoEl.addEventListener('transitionend', onTransitionEnd);
 
         raf1 = requestAnimationFrame(() => {
-          setFlyTransform(`translate3d(${dx.toFixed(2)}px, ${dy.toFixed(2)}px, 0) scale(${scale.toFixed(4)})`);
+          setFlyTransform(
+            `translate3d(${dx.toFixed(2)}px, ${dy.toFixed(2)}px, 0) scale(${scaleX.toFixed(5)}, ${scaleY.toFixed(5)})`,
+          );
           setPhase('flying');
         });
 
-        finishTimer = window.setTimeout(() => {
-          // Reveal the real header logo first, then hide the preloader on the next frame for a seamless handoff
-          document.documentElement.classList.remove('is-preloader-active');
-          raf2 = requestAnimationFrame(() => {
-            setPhase('done');
-          });
-        }, FLY_DURATION_MS);
+        // Safety fallback in case transitionend does not fire (e.g. tab backgrounded)
+        finishTimer = window.setTimeout(completeHandoff, FLY_DURATION_MS + 120);
 
         return () => {
+          logoEl.removeEventListener('transitionend', onTransitionEnd);
           if (raf1) cancelAnimationFrame(raf1);
           if (raf2) cancelAnimationFrame(raf2);
+          if (raf3) cancelAnimationFrame(raf3);
           if (finishTimer) clearTimeout(finishTimer);
         };
       }
@@ -73,13 +105,12 @@ export default function Preloader({ ready }: { ready: boolean }) {
     raf1 = requestAnimationFrame(() => {
       setPhase('flying');
     });
-    finishTimer = window.setTimeout(() => {
-      document.documentElement.classList.remove('is-preloader-active');
-      setPhase('done');
-    }, reducedMotion ? 0 : FALLBACK_FADE_MS);
+    finishTimer = window.setTimeout(completeHandoff, reducedMotion ? 0 : FALLBACK_FADE_MS);
 
     return () => {
       if (raf1) cancelAnimationFrame(raf1);
+      if (raf2) cancelAnimationFrame(raf2);
+      if (raf3) cancelAnimationFrame(raf3);
       if (finishTimer) clearTimeout(finishTimer);
     };
   }, [ready]);
