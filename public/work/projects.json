@@ -339,6 +339,326 @@
       ]
     },
     {
+      "uid": "khamis-portfolio",
+      "hidden": false,
+      "title": "MAHMOUD KHAMIS ‣ INTERACTIVE PORTFOLIO & ADMIN CMS",
+      "metaTitle": "Mahmoud Khamis Portfolio & Admin CMS | RAQAM ZERO",
+      "metaDescription": "Full-stack developer portfolio and real-time analytics & content management dashboard engineered with Next.js, TypeScript, Tailwind CSS, and adaptive Light & Dark themes.",
+      "color": "#30AF5B",
+      "gradient": {
+        "color1": "#071A0E",
+        "color2": "#134224",
+        "color3": "#30AF5B",
+        "color4": "#B5FF6D",
+        "colorSize": 0.52,
+        "colorSpacing": 0.42,
+        "colorRotation": 0.35,
+        "colorSpread": 1.25,
+        "colorOffset": [
+          -0.75,
+          -0.22
+        ],
+        "displacement": 0.14,
+        "seed": 0.28,
+        "transformPosition": [
+          -0.24,
+          -0.4
+        ],
+        "zoom": 1.35,
+        "spacing": 0.35
+      },
+      "liveUrl": "https://www.khamis.online/",
+      "client": "Mahmoud Khamis",
+      "roles": [
+        "Full-Stack Engineering",
+        "UI/UX Design",
+        "Admin Dashboard & CMS"
+      ],
+      "deliverables": [
+        "Interactive Portfolio Web App",
+        "Adaptive Dark & Light System",
+        "Real-Time Analytics Dashboard",
+        "Headless Content Manager"
+      ],
+      "date": "2026-03-15",
+      "recognitions": [],
+      "cover": {
+        "src": "/images/khamis-portfolio-showcase.jpg",
+        "width": 1152,
+        "height": 864,
+        "blurDataURL": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABALDA4MChAODQ4SERATGCgaGBYWGDEjJR0oOjM9PDkzODdASFxOQERXRTc4UG1RV19iZ2hnPk1xeXBkeFxlZ2P/2wBDARESEhgVGC8aGi9jQjhCY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2P/wAARCAASABgDASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwBNT8SXltfS29raRyrGB87Me4zWZceKtXRNxggjB77Sf61n6ldTDUrgxrkPt5K57VTFpe3J3i3nmz0OxjUoiNmkzoNG8R395qaRXMieUVYkKgHQcUVi6aHt7xZGjKgKwzRUy30MKsmpe6aDE+pq3BPKlqFWV1HPAY+tFFNCpbmS/wB40UUVQH//2Q==",
+        "alt": "Mahmoud Khamis Portfolio displayed on Studio Display with emerald green backdrop"
+      },
+      "thumbnail": {
+        "src": "/work/khamis-portfolio-image.jpg",
+        "width": 1200,
+        "height": 1436,
+        "blurDataURL": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABALDA4MChAODQ4SERATGCgaGBYWGDEjJR0oOjM9PDkzODdASFxOQERXRTc4UG1RV19iZ2hnPk1xeXBkeFxlZ2P/2wBDARESEhgVGC8aGi9jQjhCY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2P/wAARCAAdABgDASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwCR/GOmL937Q/0jx/M1Xk8a2g+5azt9WUVgNaWgHzqqAcEmTv8Anz+FU7prQDbEhDAZDKcjp9TUk2R0b+N/7lif+BS/4CiuRop2QcqJZJp5gFkkkcDkBnyBUYJGcFfzFbflxDpFGP8AgIrXt9QSCCJRaQExgYYoM59elFyI1OboceGb1Bord1G6a5uTKQFLKOBRRcTqWex//9k="
+      },
+      "introLeft": [
+        {
+          "type": "paragraph",
+          "text": "A full-stack personal portfolio and live CMS platform crafted for software engineer Mahmoud Khamis — pairing bold editorial typography and dual Light/Dark themes with a complete analytics and content management dashboard.",
+          "spans": []
+        }
+      ],
+      "introRight": [
+        {
+          "type": "paragraph",
+          "text": "Built with Next.js, React, TypeScript, and Tailwind CSS, khamis.online goes beyond a static portfolio. Visitors experience fluid theme switching between crisp emerald Light Mode (#30AF5B) and high-contrast neon-lime Dark Mode (#B5FF6D), while the integrated /dashboard provides live visitor metrics, device distribution, project view tracking, and instant section visibility controls.",
+          "spans": []
+        }
+      ],
+      "audio": null,
+      "slices": [
+        {
+          "type": "in-margin_image",
+          "items": [
+            {
+              "image": {
+                "src": "/work/khamis-portfolio/inmargin-hero-light-ui.jpg",
+                "width": 1440,
+                "height": 900,
+                "blurDataURL": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABALDA4MChAODQ4SERATGCgaGBYWGDEjJR0oOjM9PDkzODdASFxOQERXRTc4UG1RV19iZ2hnPk1xeXBkeFxlZ2P/2wBDARESEhgVGC8aGi9jQjhCY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2P/wAARCAAPABgDASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwDr5b50uWjXacNgLtOT+tWYXlc5eLaPfg1PikPPBAoFYU8iikC85wKKBn//2Q==",
+                "alt": "Mahmoud Khamis Portfolio Light Mode Hero with emerald green typography"
+              },
+              "reveal": {
+                "src": "/work/khamis-portfolio/cover-ui.jpg",
+                "width": 1440,
+                "height": 900,
+                "blurDataURL": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABALDA4MChAODQ4SERATGCgaGBYWGDEjJR0oOjM9PDkzODdASFxOQERXRTc4UG1RV19iZ2hnPk1xeXBkeFxlZ2P/2wBDARESEhgVGC8aGi9jQjhCY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2P/wAARCAAPABgDASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwDlobCKS1SV2ZcrktkYFVriO3RcRTs7fmDVcEf5FKOBkE4pWAQHBopSxxjJP1opgf/Z",
+                "alt": "Mahmoud Khamis Portfolio Dark Mode Hero with neon lime typography"
+              },
+              "video": null,
+              "ratio": 1.6
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": "01",
+          "subtitle": "DUAL-THEME ARCHITECTURE",
+          "title": "Adaptive Light & Dark Visual Identity",
+          "paragraphs": [
+            {
+              "type": "paragraph",
+              "text": "Designed around a high-contrast dual palette: crisp white surfaces accented with Emerald Green (#30AF5B) in Light Mode, transitioning seamlessly into obsidian black (#0A0A0A) illuminated by Neon Lime (#B5FF6D) in Dark Mode.",
+              "spans": []
+            },
+            {
+              "type": "paragraph",
+              "text": "Every section — from the kinetic services marquee to the curated project showcase cards — adapts instantly with consistent contrast ratios and zero layout shift.",
+              "spans": []
+            }
+          ]
+        },
+        {
+          "type": "two_columns",
+          "items": [
+            {
+              "leftImage": {
+                "src": "/work/khamis-portfolio/col-dark-projects-ui.jpg",
+                "width": 1440,
+                "height": 900,
+                "blurDataURL": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABALDA4MChAODQ4SERATGCgaGBYWGDEjJR0oOjM9PDkzODdASFxOQERXRTc4UG1RV19iZ2hnPk1xeXBkeFxlZ2P/2wBDARESEhgVGC8aGi9jQjhCY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2P/wAARCAAPABgDASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwDikG5QAkfTqTj+tM2sWCjr9a6TTvBt7f6bBeR3VtHHMuQG3Z/Qe1W7XwLcG/a1uL+NGEQkVo0LfxYxzigDk5IHTlj1orrtd8HSWGmXF7JqjTtCm7YYsZ5HfPvRSVwP/9k=",
+                "alt": "Selected Projects showcase grid in Dark Mode"
+              },
+              "leftVideo": null,
+              "leftRatio": 1.6,
+              "rightImage": {
+                "src": "/work/khamis-portfolio/col-light-projects-ui.jpg",
+                "width": 1440,
+                "height": 900,
+                "blurDataURL": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABALDA4MChAODQ4SERATGCgaGBYWGDEjJR0oOjM9PDkzODdASFxOQERXRTc4UG1RV19iZ2hnPk1xeXBkeFxlZ2P/2wBDARESEhgVGC8aGi9jQjhCY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2P/wAARCAAPABgDASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwDdv/FunWV/NayvceZE2GCxgjpnrmoJ/G9glqtzBbzzKZTERgKQcZ7mpdQ8G6bf3893PLciSZskI4A6D29qfbeDdJhtvIZZ5U8zzB5knIbGO2KAIdN8ZQX2owWS2U0ZmOAxZSBxmitG38O6ZbXkV1HbkTR8o3mMcdumfeikvMD/2Q==",
+                "alt": "Selected Projects showcase grid in Light Mode"
+              },
+              "rightVideo": null,
+              "rightRatio": 1.6
+            }
+          ]
+        },
+        {
+          "type": "full-width_image",
+          "items": [
+            {
+              "image": {
+                "src": "/work/khamis-portfolio/full-about-ui.jpg",
+                "width": 1440,
+                "height": 900,
+                "blurDataURL": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABALDA4MChAODQ4SERATGCgaGBYWGDEjJR0oOjM9PDkzODdASFxOQERXRTc4UG1RV19iZ2hnPk1xeXBkeFxlZ2P/2wBDARESEhgVGC8aGi9jQjhCY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2P/wAARCAAPABgDASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwDv6qC9Bl2CP5skd/X6VZfkYBI+lKMelAEfmFpNhhkA/vHGP50VLmigD//Z",
+                "alt": "About page hero and scrolling tech stack marquee"
+              },
+              "reveal": {
+                "src": "/work/khamis-portfolio/full-about-dark-ui.jpg",
+                "width": 1440,
+                "height": 900,
+                "blurDataURL": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABALDA4MChAODQ4SERATGCgaGBYWGDEjJR0oOjM9PDkzODdASFxOQERXRTc4UG1RV19iZ2hnPk1xeXBkeFxlZ2P/2wBDARESEhgVGC8aGi9jQjhCY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2P/wAARCAAPABgDASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwDioo1KglST7MBT/KUr0b6bhUShSAPLJOOoam4Occ5+tAEjxqBnkc9SwNFMaFk6gUUAf//Z",
+                "alt": "About Me narrative section in Dark Mode"
+              },
+              "video": null,
+              "ratio": 1.6
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": "02",
+          "subtitle": "STORYTELLING & CASE STUDIES",
+          "title": "Structured Experience, Process & Deep Project Breakdowns",
+          "paragraphs": [
+            {
+              "type": "paragraph",
+              "text": "The About page presents career milestones, a 5-stage engineering and design process (Strategize, Wireframe, Design, Development, Quality Assurance), and certifications alongside a live tech-stack marquee.",
+              "spans": []
+            },
+            {
+              "type": "paragraph",
+              "text": "Each of the 11 featured projects opens into a dedicated case study detailing the problem, architectural solution, implementation decisions, and live preview links.",
+              "spans": []
+            }
+          ]
+        },
+        {
+          "type": "two_columns",
+          "items": [
+            {
+              "leftImage": {
+                "src": "/work/khamis-portfolio/col-experience-ui.jpg",
+                "width": 1440,
+                "height": 900,
+                "blurDataURL": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABALDA4MChAODQ4SERATGCgaGBYWGDEjJR0oOjM9PDkzODdASFxOQERXRTc4UG1RV19iZ2hnPk1xeXBkeFxlZ2P/2wBDARESEhgVGC8aGi9jQjhCY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2P/wAARCAAPABgDASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwDuDJiQgyw4B6Hr/Onx5b5soR6g05lyeMcdeKaGAJG4e3HSgB+NvQACimowIwWyfpRQB//Z",
+                "alt": "Experience timeline and 5-step design process"
+              },
+              "leftVideo": null,
+              "leftRatio": 1.6,
+              "rightImage": {
+                "src": "/work/khamis-portfolio/col-case-detail-ui.jpg",
+                "width": 1440,
+                "height": 900,
+                "blurDataURL": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABALDA4MChAODQ4SERATGCgaGBYWGDEjJR0oOjM9PDkzODdASFxOQERXRTc4UG1RV19iZ2hnPk1xeXBkeFxlZ2P/2wBDARESEhgVGC8aGi9jQjhCY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2P/wAARCAAPABgDASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwDupHZXULt59aeM9dtMlKhxuYjjtT1IZcgZBoAQByzbtu3+H1op4+mKKBWP/9k=",
+                "alt": "Formatly interactive project case study breakdown"
+              },
+              "rightVideo": null,
+              "rightRatio": 1.6
+            }
+          ]
+        },
+        {
+          "type": "in-margin_image",
+          "items": [
+            {
+              "image": {
+                "src": "/work/khamis-portfolio/inmargin-dashboard-overview-ui.jpg",
+                "width": 1440,
+                "height": 900,
+                "blurDataURL": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABALDA4MChAODQ4SERATGCgaGBYWGDEjJR0oOjM9PDkzODdASFxOQERXRTc4UG1RV19iZ2hnPk1xeXBkeFxlZ2P/2wBDARESEhgVGC8aGi9jQjhCY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2P/wAARCAAPABgDASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwDuggKjqOexxT1G3jk/U5pQAeozS0AJ1BzRRg7vb60UAf/Z",
+                "alt": "Portfolio Admin Dashboard overview with live KPI cards and Quick Actions"
+              },
+              "reveal": null,
+              "video": null,
+              "ratio": 1.6
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": "03",
+          "subtitle": "ADMIN DASHBOARD & CMS",
+          "title": "Real-Time Analytics & Live Content Control",
+          "paragraphs": [
+            {
+              "type": "paragraph",
+              "text": "Beyond the public portfolio, /dashboard powers full site administration: tracking Total Visitors, Today's Views, CV Downloads, Messages, and Active Sessions alongside 7/30-day traffic charts and device distribution.",
+              "spans": []
+            },
+            {
+              "type": "paragraph",
+              "text": "Dedicated management screens for Home, About, Projects, Messages, and Contact allow toggling section visibility, updating availability status, and curating all 11 projects without touching code.",
+              "spans": []
+            }
+          ]
+        },
+        {
+          "type": "gallery",
+          "items": [
+            {
+              "src": "/work/khamis-portfolio/gallery-dash-analytics-ui.jpg",
+              "width": 1440,
+              "height": 900,
+              "blurDataURL": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABALDA4MChAODQ4SERATGCgaGBYWGDEjJR0oOjM9PDkzODdASFxOQERXRTc4UG1RV19iZ2hnPk1xeXBkeFxlZ2P/2wBDARESEhgVGC8aGi9jQjhCY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2P/wAARCAAPABgDASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwDvIwMU7HvTWO0fjS5PBH5UAISfNClWIIzu4wKKcOeSOaKAP//Z",
+              "alt": "Dashboard Visitor Analytics curve, Device Distribution chart, Insights and Recent Activity"
+            },
+            {
+              "src": "/work/khamis-portfolio/gallery-dash-projects-ui.jpg",
+              "width": 1440,
+              "height": 900,
+              "blurDataURL": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABALDA4MChAODQ4SERATGCgaGBYWGDEjJR0oOjM9PDkzODdASFxOQERXRTc4UG1RV19iZ2hnPk1xeXBkeFxlZ2P/2wBDARESEhgVGC8aGi9jQjhCY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2P/wAARCAAPABgDASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwDuThU3ZCgdc1JjnO49OlNlOImJ9PTNO9PpQAvGMdfrRSd6KAP/2Q==",
+              "alt": "Dashboard Projects CMS table managing all 11 portfolio projects with view counts"
+            },
+            {
+              "src": "/work/khamis-portfolio/gallery-dash-home-ui.jpg",
+              "width": 1440,
+              "height": 900,
+              "blurDataURL": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABALDA4MChAODQ4SERATGCgaGBYWGDEjJR0oOjM9PDkzODdASFxOQERXRTc4UG1RV19iZ2hnPk1xeXBkeFxlZ2P/2wBDARESEhgVGC8aGi9jQjhCY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2P/wAARCAAPABgDASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwDugQijI6mlcO5BRwoBB6Zz7UOCQMetPXIHNACH7uGwSaKUjNFAmf/Z",
+              "alt": "Dashboard Home Content Manager for toggling homepage sections"
+            },
+            {
+              "src": "/work/khamis-portfolio/gallery-contact-ui.jpg",
+              "width": 1440,
+              "height": 900,
+              "blurDataURL": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABALDA4MChAODQ4SERATGCgaGBYWGDEjJR0oOjM9PDkzODdASFxOQERXRTc4UG1RV19iZ2hnPk1xeXBkeFxlZ2P/2wBDARESEhgVGC8aGi9jQjhCY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2P/wAARCAAPABgDASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwDuT9o3nYYtueAc5p5YLsDY3NwMetCSI0jopyy9RiglWbHPFADjgiikCgdM0UCZ/9k=",
+              "alt": "Contact page inquiry form, availability card, and interactive FAQ accordion"
+            }
+          ]
+        },
+        {
+          "type": "full-width_image",
+          "items": [
+            {
+              "image": {
+                "src": "/work/khamis-portfolio/closing-ui.jpg",
+                "width": 1440,
+                "height": 900,
+                "blurDataURL": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABALDA4MChAODQ4SERATGCgaGBYWGDEjJR0oOjM9PDkzODdASFxOQERXRTc4UG1RV19iZ2hnPk1xeXBkeFxlZ2P/2wBDARESEhgVGC8aGi9jQjhCY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2P/wAARCAAPABgDASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwDuWDl2Adse2OP0qvdXq2TRiTkMrtuPXjBxxVx2CqSeABkmqUs9hLIjyhXZAShZScZ69qAINK1uLUgpgX5C23kY7Zoq/FDBGgMMSIOo2riihiP/2Q==",
+                "alt": "Areas of expertise and full-stack technology showcase"
+              },
+              "reveal": null,
+              "video": null,
+              "ratio": 1.6
+            }
+          ]
+        }
+      ],
+      "team": [
+        {
+          "role": "Full-Stack Engineering",
+          "name": "Mahmoud Khamis / RAQAM ZERO"
+        },
+        {
+          "role": "UI/UX & Design System",
+          "name": "Mahmoud Khamis / RAQAM ZERO"
+        },
+        {
+          "role": "Dashboard & Analytics",
+          "name": "RAQAM ZERO"
+        }
+      ],
+      "partners": [
+        {
+          "role": "Framework",
+          "name": "Next.js, React & TypeScript"
+        },
+        {
+          "role": "Styling & Motion",
+          "name": "Tailwind CSS & Custom Theming"
+        },
+        {
+          "role": "Backend & Data",
+          "name": "Node.js, Express, MongoDB & MySQL"
+        }
+      ]
+    },
+    {
       "uid": "yonex-ezone-espresso-brown",
       "title": "YONEX ‣ EZONE ESPRESSO BROWN CAMPAIGN",
       "metaTitle": "YONEX ‣ EZONE ESPRESSO BROWN CAMPAIGN | monopo london",

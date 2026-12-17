@@ -12,6 +12,12 @@ export const projects = [
     image: '/images/athletic-store-eg-showcase.jpg',
     slug: 'athletic-store-eg',
   },
+  {
+    title: 'MAHMOUD KHAMIS ‣ INTERACTIVE PORTFOLIO & ADMIN CMS',
+    categories: ['Digital', 'Brand design'],
+    image: '/images/khamis-portfolio-showcase.jpg',
+    slug: 'khamis-portfolio',
+  },
 ];
 
 export const archivedPalettes = [
@@ -24,6 +30,7 @@ export const archivedPalettes = [
 export const palettes = [
   ['#0c1018', '#252e3c', '#5a6678', '#b8c7d9'],
   ['#060A18', '#0B1B4A', '#142B6E', '#E6DED6'],
+  ['#071A0E', '#134224', '#30AF5B', '#B5FF6D'],
 ];
 
 export const navigation = [
