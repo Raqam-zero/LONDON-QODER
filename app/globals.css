@@ -1253,8 +1253,8 @@ html[dir="rtl"] .if-link.is-current .if-link-label {
 /* Interactive 3D Robot Eyes positioned inline in the footer Top slot */
 .if-eyes-stage {
   position: relative;
-  width: 96px;
-  height: 48px;
+  width: 48px;
+  height: 24px;
   margin: 0;
   display: inline-flex;
   align-items: center;
@@ -1273,7 +1273,7 @@ html[dir="rtl"] .if-link.is-current .if-link-label {
 
 .if-eyes-trigger {
   position: absolute;
-  inset: 4% 2%;
+  inset: -6px -4px;
   z-index: 3;
   border-radius: 999px;
   background: transparent;
@@ -1323,7 +1323,7 @@ html[dir="rtl"] .if-link.is-current .if-link-label {
 .gf-legal-actions {
   display: inline-flex;
   align-items: center;
-  gap: 24px;
+  gap: 10px;
 }
 
 .if-legal-link {
@@ -1558,8 +1558,8 @@ html[dir="rtl"] .floating-top-btn {
   }
 
   .if-eyes-stage {
-    width: 84px;
-    height: 42px;
+    width: 44px;
+    height: 22px;
   }
 
   .gf-card.if-bottom-card {
@@ -1595,8 +1595,8 @@ html[dir="rtl"] .floating-top-btn {
   }
 
   .if-eyes-stage {
-    width: 72px;
-    height: 36px;
+    width: 42px;
+    height: 21px;
   }
 
   .gf-card.if-bottom-card {

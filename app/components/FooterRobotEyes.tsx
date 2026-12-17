@@ -237,7 +237,7 @@ function EyeSpheresScene({
   // Trigger snappy micro-bounce & quick blink when user clicks to change expression
   useEffect(() => {
     if (pulseCount === 0) return;
-    stateRef.current.popScale = 1.1;
+    stateRef.current.popScale = 1.08;
     stateRef.current.blinkPhase = 0;
   }, [pulseCount]);
 
@@ -303,14 +303,14 @@ function EyeSpheresScene({
     const follow = 1 - Math.exp(-dt * 10.5);
     st.rotY = THREE.MathUtils.lerp(st.rotY, targetNx * 0.58, follow);
     st.rotX = THREE.MathUtils.lerp(st.rotX, targetNy * 0.42, follow);
-    st.shiftX = THREE.MathUtils.lerp(st.shiftX, targetNx * 0.08, follow);
-    const targetPeek = st.pointerActive ? -targetNy * 0.055 : Math.sin(t * 1.25) * 0.022;
+    st.shiftX = THREE.MathUtils.lerp(st.shiftX, targetNx * 0.05, follow);
+    const targetPeek = st.pointerActive ? -targetNy * 0.04 : Math.sin(t * 1.25) * 0.018;
     st.peekY = THREE.MathUtils.lerp(st.peekY, targetPeek, follow);
     st.popScale = THREE.MathUtils.lerp(st.popScale, 1, 1 - Math.exp(-dt * 12));
 
     if (groupRef.current) {
       groupRef.current.position.x = st.shiftX;
-      groupRef.current.position.y = -0.06 + st.peekY;
+      groupRef.current.position.y = st.peekY;
       groupRef.current.scale.setScalar(st.popScale);
     }
 
@@ -352,7 +352,7 @@ function EyeSpheresScene({
   const eyeGap = 0.5;
 
   return (
-    <group ref={groupRef} position={[0, -0.06, 0]}>
+    <group ref={groupRef} position={[0, 0, 0]}>
       {/* Left Glossy Black Robot Eye Sphere */}
       <group position={[-eyeGap, 0, 0]}>
         <group ref={leftEyeRef}>
@@ -450,7 +450,7 @@ export default function FooterRobotEyes() {
         <Canvas
           frameloop={inView ? 'always' : 'never'}
           dpr={[1, 2]}
-          camera={{ position: [0, 0, 2.65], fov: 32, near: 0.1, far: 20 }}
+          camera={{ position: [0, 0, 2.02], fov: 32, near: 0.1, far: 20 }}
           gl={{ alpha: true, antialias: true, powerPreference: 'high-performance' }}
         >
           <ambientLight intensity={0.4} color="#dce8f8" />
