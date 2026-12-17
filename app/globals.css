@@ -736,6 +736,11 @@ html[dir="rtl"] .site-header.fpn-header .fpn-root.fpn-v-expand .fpn-expand-trigg
     opacity 0.38s var(--ease);
 }
 
+/* On inner pages, language switcher stays at the top and does not follow scroll */
+.fpn-lang-bar.is-inner-page {
+  position: absolute;
+}
+
 html[dir="rtl"] .fpn-lang-bar {
   right: auto;
   left: var(--gutter);
@@ -760,9 +765,9 @@ html[dir="rtl"] .fpn-lang-bar {
   font-weight: 700;
 }
 
-/* Case Study Page Back Link: Top-Left in LTR, Top-Right in RTL (never collides with centered pill) */
+/* Case Study Page Back Link: Top-Left in LTR, Top-Right in RTL — stays at top of page without following scroll */
 .fpn-case-back {
-  position: fixed;
+  position: absolute;
   top: 40px;
   left: var(--gutter);
   right: auto;

@@ -421,13 +421,15 @@ export default function Navigation({
         </MotionConfig>
       </header>
 
-      {/* LANGUAGES BAR: Top-Right in LTR, Top-Left in RTL (hidden on mobile where pill fills width) */}
-      <div className={`fpn-lang-bar${hiddenAtFooter ? ' is-hidden-footer' : ''}`}>
+      {/* LANGUAGES BAR: Top-Right in LTR, Top-Left in RTL — stays at top of inner pages without following scroll */}
+      <div
+        className={`fpn-lang-bar${pathname !== '/' ? ' is-inner-page' : ''}${pathname === '/' && hiddenAtFooter ? ' is-hidden-footer' : ''}`}
+      >
         <LanguageSwitcher />
       </div>
 
-      {/* Case Study Back Link: Top-Left in LTR, Top-Right in RTL (never collides with centered pill) */}
-      {backHref && !hiddenAtFooter && (
+      {/* Case Study Back Link: Top-Left in LTR, Top-Right in RTL — stays at top of page without following scroll */}
+      {backHref && (
         <Link href={backHref} className="fpn-case-back tertiary-link small">
           <span className="tertiary-link-icon header-back-arrow" aria-hidden="true">
             {isRtl ? '→' : '←'}
