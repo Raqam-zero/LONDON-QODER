@@ -1207,5 +1207,63 @@
       "Moteur Motion",
       "Données & État"
     ]
+  },
+  "khamis-portfolio": {
+    "title": "MAHMOUD KHAMIS ‣ PORTFOLIO INTERACTIF & CMS ADMIN",
+    "metaTitle": "Portfolio Mahmoud Khamis & CMS Admin | RAQAM ZERO",
+    "metaDescription": "Portfolio de développeur Full-Stack et tableau de bord analytique et CMS conçu avec Next.js, TypeScript, Tailwind CSS et thèmes Clair/Sombre adaptatifs.",
+    "roles": [
+      "Ingénierie Full-Stack",
+      "Design UI/UX",
+      "Tableau de bord & CMS"
+    ],
+    "deliverables": [
+      "Application Portfolio Interactive",
+      "Système Clair & Sombre Adaptatif",
+      "Tableau Analytique Temps Réel",
+      "Gestionnaire de Contenu Dynamique"
+    ],
+    "recognitions": [],
+    "introLeft": [
+      "Un portfolio personnel full-stack et une plateforme CMS en direct conçus pour l’ingénieur logiciel Mahmoud Khamis — alliant typographie éditoriale audacieuse, thèmes Clair/Sombre et tableau de bord analytique complet."
+    ],
+    "introRight": [
+      "Développé avec Next.js, React, TypeScript et Tailwind CSS, khamis.online dépasse le cadre d’un portfolio statique. Les visiteurs basculent instantanément entre le mode clair vert émeraude (#30AF5B) et le mode sombre vert lime néon (#B5FF6D), tandis que /dashboard fournit des métriques en temps réel, la répartition des appareils, le suivi des vues et le contrôle instantané des sections."
+    ],
+    "textSlices": {
+      "1": {
+        "subtitle": "PORTFOLIO PUBLIC & DOUBLE THÈME",
+        "title": "Système Visuel Adaptatif Clair & Sombre",
+        "paragraphs": [
+          "Conçu autour d’une double palette à fort contraste : des surfaces blanches nettes rehaussées de vert émeraude (#30AF5B) en mode clair, évoluant avec fluidité vers un noir obsidienne (#0A0A0A) illuminé de vert lime néon (#B5FF6D) en mode sombre.",
+          "Découvrez l’expérience publique ci-dessous — des grilles de projets sélectionnés dans les deux thèmes jusqu’à la page À propos, le processus en 5 étapes et les études de cas détaillées."
+        ]
+      },
+      "3": {
+        "subtitle": "",
+        "title": "",
+        "paragraphs": [
+          "Au-delà de la vitrine publique, khamis.online s’appuie sur un tableau de bord administrateur sur mesure (/dashboard) — transformant un portfolio personnel en plateforme de contenu pilotée par la donnée avec analytique en direct et contrôle instantané de visibilité."
+        ]
+      },
+      "5": {
+        "subtitle": "CMS ADMIN & INTERACTION",
+        "title": "Gestion des Projets, Contrôle des Sections & Contact",
+        "paragraphs": [
+          "Des vues dédiées administrent l’ensemble des 11 projets avec compteurs de vues en direct, typologie client et statut de publication, ainsi que des gestionnaires de visibilité par section pour Accueil, À propos et Contact.",
+          "Les visiteurs peuvent prendre contact directement via le formulaire dédié, l’indicateur de disponibilité et l’accordéon FAQ interactif."
+        ]
+      }
+    },
+    "teamRoles": [
+      "Ingénierie Full-Stack",
+      "Design UI/UX & Système",
+      "Tableau de bord & Analytique"
+    ],
+    "partnerRoles": [
+      "Framework",
+      "Style & Animation",
+      "Backend & Données"
+    ]
   }
 }
