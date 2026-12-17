@@ -66,8 +66,14 @@ main{position:relative;z-index:2}
 .manifesto-item strong{font-weight:800}.manifesto-item span{display:block;opacity:.5}
 .scroll-arrow{display:block;margin-left:auto;width:17px;height:52.5px}
 .scroll-arrow img{width:17px;height:52.5px}
-.preloader{position:fixed;inset:0;z-index:100;background:#000;display:flex;align-items:center;justify-content:center;transition:opacity .6s var(--panel-ease) .2s,visibility .6s var(--panel-ease) .2s}
-.preloader.is-finished{opacity:0;visibility:hidden;pointer-events:none}
+.preloader{position:fixed;inset:0;z-index:100;display:flex;align-items:center;justify-content:center;pointer-events:auto}
+.preloader-backdrop{position:absolute;inset:0;background:#000;opacity:1;transition:opacity .72s cubic-bezier(.22,1,.36,1)}
+.preloader-logo{position:relative;z-index:1;will-change:transform,opacity;transform-origin:center center;transition:transform .85s cubic-bezier(.22,1,.36,1),opacity .55s var(--panel-ease)}
+.preloader-logo-img{display:block;width:160px;height:auto;transition:filter .75s cubic-bezier(.22,1,.36,1)}
+.preloader.is-flying,.preloader.is-finished{pointer-events:none}
+.preloader.is-flying .preloader-backdrop,.preloader.is-finished .preloader-backdrop{opacity:0}
+.preloader.is-finished .preloader-logo{opacity:0}
+.contact-page .preloader.is-flying .preloader-logo-img,.press-page .preloader.is-flying .preloader-logo-img{filter:invert(1)}
 
 @media(max-width:1024px){.hero-robot-stage{top:92px;bottom:114px}.hero-robot-canvas{width:90vw;height:100%}}
 @media(max-width:979px){:root{--gutter:24px;--half-gap:6px}}
@@ -764,6 +770,60 @@ html[dir="rtl"] .site-header.fpn-header .fpn-root.fpn-v-expand .fpn-expand-trigg
   right: 12px;
 }
 
+/* Separate Corner Brand Logo: Top-Left in LTR, Top-Right in RTL */
+.fpn-brand-corner {
+  position: fixed;
+  top: 24px;
+  left: var(--gutter);
+  right: auto;
+  height: 56px;
+  display: inline-flex;
+  align-items: center;
+  z-index: 39;
+  opacity: 1;
+  transform: translateY(0);
+  transition:
+    transform 0.48s cubic-bezier(0.22, 1, 0.36, 1),
+    opacity 0.32s var(--ease);
+}
+
+.fpn-brand-corner:hover {
+  opacity: 0.78;
+}
+
+.fpn-brand-corner.is-inner-page {
+  position: absolute;
+}
+
+html[dir="rtl"] .fpn-brand-corner {
+  left: auto;
+  right: var(--gutter);
+}
+
+.fpn-brand-corner.is-hidden-footer {
+  opacity: 0;
+  transform: translateY(-110px);
+  pointer-events: none;
+}
+
+html.is-preloader-active .fpn-brand-corner {
+  opacity: 0;
+  pointer-events: none;
+  transition: none;
+}
+
+.fpn-brand-corner-img {
+  display: block;
+  height: 24px;
+  width: auto;
+  object-fit: contain;
+}
+
+.contact-page .fpn-brand-corner-img,
+.press-page .fpn-brand-corner-img {
+  filter: invert(1);
+}
+
 /* Separate Languages Bar: Top-Right in LTR, Top-Left in RTL */
 .fpn-lang-bar {
   position: fixed;
@@ -811,10 +871,10 @@ html[dir="rtl"] .fpn-lang-bar {
   font-weight: 700;
 }
 
-/* Case Study Page Back Link: Top-Left in LTR, Top-Right in RTL — stays at top of page without following scroll */
+/* Case Study Page Back Link: Top-Left in LTR, Top-Right in RTL — sits cleanly below corner brand logo */
 .fpn-case-back {
   position: absolute;
-  top: 40px;
+  top: 88px;
   left: var(--gutter);
   right: auto;
   z-index: 39;
@@ -832,6 +892,7 @@ html[dir="rtl"] .fpn-case-back {
     top: 18px;
   }
 
+  .fpn-brand-corner,
   .fpn-lang-bar,
   .fpn-case-back {
     display: none;

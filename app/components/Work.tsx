@@ -1,6 +1,6 @@
 'use client';
 
-import Image from 'next/image';
+import Preloader from './Preloader';
 import { useTranslations } from 'next-intl';
 import { isTouchOnlyDevice } from '../lib/device';
 import Lenis from 'lenis';
@@ -127,9 +127,7 @@ export default function Work() {
           <button className="pill" onClick={acceptCookies}><span>{tCookie('accept')}</span></button>
         </div>
       </div>
-      <div className={`preloader${ready ? ' is-finished' : ''}`} aria-hidden="true">
-        <Image src="/images/raqam-zero-logo.png" alt="" width={160} height={35} unoptimized preload />
-      </div>
+      <Preloader ready={ready} />
     </div>
   );
 }

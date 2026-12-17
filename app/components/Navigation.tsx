@@ -9,6 +9,7 @@ import {
   useMotionValue,
   useReducedMotion,
 } from 'motion/react';
+import Image from 'next/image';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { useLocale, useTranslations } from 'next-intl';
@@ -309,7 +310,7 @@ export default function Navigation({
                   />
                 </div>
 
-                {/* LEFT TRIGGER: 2-line icon + Project Name ("RAQAM ZERO") */}
+                {/* LEFT TRIGGER: 2-line icon + Menu label */}
                 <motion.button
                   layout
                   type="button"
@@ -331,7 +332,7 @@ export default function Navigation({
                     <span className="fpn-bar fpn-bar-top" />
                     <span className="fpn-bar fpn-bar-bottom" />
                   </span>
-                  <span className="fpn-brand-label">RAQAM ZERO</span>
+                  <span className="fpn-brand-label">{tNav('menu')}</span>
                 </motion.button>
 
                 {/* RIGHT CTA BUTTON: White pill in base, transparent white text in expand */}
@@ -426,6 +427,24 @@ export default function Navigation({
           </LayoutGroup>
         </MotionConfig>
       </header>
+
+      {/* BRAND LOGO: Top-Left in LTR, Top-Right in RTL — target for preloader logo glide */}
+      <Link
+        href="/"
+        className={`fpn-brand-corner${pathname !== '/' ? ' is-inner-page' : ''}${pathname === '/' && hiddenAtFooter ? ' is-hidden-footer' : ''}`}
+        aria-label={tNav('homeAria')}
+      >
+        <Image
+          src="/images/raqam-zero-logo.png"
+          width={1839}
+          height={405}
+          alt="RAQAM ZERO"
+          className="fpn-brand-corner-img"
+          data-header-brand-logo="true"
+          unoptimized
+          preload
+        />
+      </Link>
 
       {/* LANGUAGES BAR: Top-Right in LTR, Top-Left in RTL — stays at top of inner pages without following scroll */}
       <div

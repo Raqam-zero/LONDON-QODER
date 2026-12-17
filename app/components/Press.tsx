@@ -1,6 +1,6 @@
 'use client';
 
-import Image from 'next/image';
+import Preloader from './Preloader';
 import Lenis from 'lenis';
 import { useTranslations } from 'next-intl';
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
@@ -573,9 +573,7 @@ export default function Press() {
           </button>
         </div>
       </div>
-      <div className={`preloader${ready ? ' is-finished' : ''}`} aria-hidden="true">
-        <Image src="/images/raqam-zero-logo.png" alt="" width={160} height={35} unoptimized preload />
-      </div>
+      <Preloader ready={ready} />
     </div>
   );
 }
