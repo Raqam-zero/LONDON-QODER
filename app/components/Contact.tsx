@@ -1,5 +1,6 @@
 'use client';
 
+import dynamic from 'next/dynamic';
 import Image from 'next/image';
 import Preloader from './Preloader';
 import { useTranslations } from 'next-intl';
@@ -8,10 +9,15 @@ import Lenis from 'lenis';
 import { Fragment, useEffect, useMemo, useRef, useState } from 'react';
 import type { FormEvent, ReactNode } from 'react';
 import { getLocalizedContactData } from '../lib/localizedData';
-// Preserved temporarily in case we want to restore the original CirclesLottie graphics:
+// Preserved temporarily in case we want to restore earlier graphics:
 // import CirclesLottie from './CirclesLottie';
-import ContactVisual from './ContactVisuals';
+// import ContactVisual from './ContactVisuals';
 import Footer from './Footer';
+
+const ContactRobotPart = dynamic(() => import('./ContactRobotPart'), {
+  ssr: false,
+  loading: () => <div className="contact-robot-stage contact-circles" aria-hidden="true" />,
+});
 import { useAppLocale } from './LocaleProvider';
 import Navigation from './Navigation';
 import WordSwap from './WordSwap';
@@ -318,7 +324,7 @@ export default function Contact() {
               <div className="row">
                 <div className="col contact-main-col">
                   {/* Preserved original graphic: <CirclesLottie className="contact-circles" white /> */}
-                  <ContactVisual variant="signal" className="contact-circles" />
+                  <ContactRobotPart variant="head" className="contact-circles" />
 
                   <div className="contact-item">
                     <div className="row is-between">
@@ -400,7 +406,7 @@ export default function Contact() {
                       </div>
                       <div className="col contact-form-circles">
                         {/* Preserved original graphic: <CirclesLottie className="contact-circles contact-circles--2" white={false} /> */}
-                        <ContactVisual variant="blueprint" className="contact-circles contact-circles--2" dark />
+                        <ContactRobotPart variant="visor" className="contact-circles contact-circles--2" dark />
                       </div>
                     </div>
 
@@ -511,7 +517,7 @@ export default function Contact() {
                     </div>
                   </div>
                   {/* Preserved original graphic: <CirclesLottie className="contact-circles contact-circles--3" white /> */}
-                  <ContactVisual variant="network" className="contact-circles contact-circles--3" />
+                  <ContactRobotPart variant="full" className="contact-circles contact-circles--3" />
                 </div>
               </div>
             </div>
