@@ -340,17 +340,13 @@ export default function Footer({ onTop }: { onTop: () => void }) {
         {/* SECTION 2: Interactive 3D Robot Eyes (.glb LED_Screen + Visor_Glass peeking over card) */}
         <FooterRobotEyes />
 
-        {/* SECTION 3: Glow Footer Bottom Card & Hover-Glow Wordmark */}
+        {/* SECTION 3: Seamless Glow Footer Bottom Section & Hover-Glow Wordmark */}
         <div
           ref={cardRef}
           className="gf-card if-bottom-card"
           onPointerMove={onCardPointerMove}
           onPointerLeave={onCardPointerLeave}
         >
-          <div className="gf-card-light" aria-hidden="true" />
-          <div className="gf-edge" aria-hidden="true" />
-          <div className="gf-topline" aria-hidden="true" />
-
           <div className="gf-bottom">
             <p className="gf-copy">{t('copyright')}</p>
             <div className="gf-legal-actions">

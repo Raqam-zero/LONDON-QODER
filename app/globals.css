@@ -1094,18 +1094,20 @@ html[dir="rtl"] .if-link.is-current .if-link-label {
   gap: 10px;
 }
 
-/* SECTION 2: Interactive 3D Robot Eyes (.glb peeking over the bottom card) */
+/* SECTION 2: Interactive 3D Robot Eyes (.glb resting cleanly above the bottom hairline) */
 .if-eyes-stage {
   position: relative;
   width: 100%;
-  height: 168px;
-  margin-top: 24px;
-  margin-bottom: -34px;
+  height: 162px;
+  margin-top: 20px;
+  margin-bottom: -18px;
   display: flex;
   align-items: flex-end;
   justify-content: center;
   z-index: 1;
   pointer-events: none;
+  -webkit-mask-image: linear-gradient(180deg, #000 0%, #000 78%, transparent 100%);
+  mask-image: linear-gradient(180deg, #000 0%, #000 78%, transparent 100%);
 }
 
 .if-eyes-canvas-wrap {
@@ -1116,76 +1118,20 @@ html[dir="rtl"] .if-link.is-current .if-link-label {
   pointer-events: none;
 }
 
-/* SECTION 3: Glow Footer Bottom Card & Hover-Glow Wordmark */
+/* SECTION 3: Seamless Glow Footer Bottom Section & Hover-Glow Wordmark (no outer box border) */
 .gf-card.if-bottom-card {
   position: relative;
   z-index: 2;
   isolation: isolate;
   overflow: hidden;
   width: 100%;
-  background-color: var(--gf-fill);
-  border: 1px solid var(--gf-border);
-  border-radius: 28px;
-  padding: 36px 48px 0;
-  box-shadow:
-    inset 0 1px 0 0 rgba(255, 255, 255, 0.06),
-    0 40px 120px -40px rgba(43, 78, 150, 0.5),
-    0 30px 60px -30px rgba(0, 0, 0, 0.72);
+  background: transparent;
+  border: 0;
+  border-radius: 0;
+  padding: 0 48px;
+  box-shadow: none;
 }
 
-.gf-card-light {
-  position: absolute;
-  inset: 0;
-  z-index: 0;
-  pointer-events: none;
-  background: radial-gradient(
-    620px circle at var(--gf-cx, 50%) var(--gf-cy, 0px),
-    rgba(184, 199, 217, 0.07),
-    transparent 70%
-  );
-  opacity: 0;
-  transition: opacity 0.7s var(--gf-ease);
-}
-
-.gf-edge {
-  position: absolute;
-  inset: -1px;
-  z-index: 2;
-  pointer-events: none;
-  border-radius: inherit;
-  padding: 1px;
-  background: radial-gradient(
-    360px circle at var(--gf-cx, 50%) var(--gf-cy, 0px),
-    rgba(238, 245, 255, 0.85),
-    rgba(43, 78, 150, 0.45) 38%,
-    transparent 72%
-  );
-  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
-  -webkit-mask-composite: xor;
-  mask: linear-gradient(#000 0 0) content-box exclude, linear-gradient(#000 0 0);
-  opacity: 0;
-  transition: opacity 0.7s var(--gf-ease);
-}
-
-.gf-topline {
-  position: absolute;
-  top: 0;
-  left: 0;
-  right: 0;
-  height: 1px;
-  z-index: 2;
-  pointer-events: none;
-  background: linear-gradient(
-    90deg,
-    transparent 8%,
-    rgba(184, 199, 217, 0.45) 50%,
-    transparent 92%
-  );
-  opacity: 0.75;
-}
-
-.gf-card[data-hover="true"] .gf-card-light,
-.gf-card[data-hover="true"] .gf-edge,
 .gf-card[data-hover="true"] .gf-wm-hi {
   opacity: 1;
 }
@@ -1199,8 +1145,8 @@ html[dir="rtl"] .if-link.is-current .if-link-label {
   align-items: center;
   justify-content: space-between;
   gap: 16px;
-  padding-top: 20px;
-  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  padding-top: 22px;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
 }
 
 .gf-copy {
@@ -1288,12 +1234,12 @@ html[dir="rtl"] .if-link.is-current .if-link-label {
   transform: translateY(0);
 }
 
-/* Monumental Auto-Fitted Wordmark with Cursor-Tracked Dual-Layer Glow */
+/* Monumental Auto-Fitted Wordmark with Cursor-Tracked Dual-Layer Glow (matching Aster reference) */
 .gf-wm-wrap {
   position: relative;
   z-index: 1;
   width: 100%;
-  margin-top: 32px;
+  margin-top: 36px;
   pointer-events: none;
   -webkit-user-select: none;
   user-select: none;
@@ -1322,34 +1268,32 @@ html[dir="rtl"] .if-link.is-current .if-link-label {
   display: block;
   color: transparent;
   -webkit-text-fill-color: transparent;
+  -webkit-background-clip: text;
+  background-clip: text;
 }
 
 .gf-wm-base {
-  background: none;
-  -webkit-text-stroke: 1.5px rgba(255, 255, 255, 0.22);
+  background-image: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 0.14) 0%,
+    rgba(255, 255, 255, 0.025) 92%
+  );
+  -webkit-text-stroke: 1px rgba(255, 255, 255, 0.09);
 }
 
 .gf-wm-hi {
   position: absolute;
   inset: 0;
   opacity: 0;
-  background: none;
-  -webkit-text-stroke: 2px #eef5ff;
-  -webkit-mask-image: radial-gradient(
+  background-image: radial-gradient(
     circle 1.05em at var(--gf-mx, -100em) var(--gf-my, -100em),
-    #000 0%,
-    rgba(0, 0, 0, 0.88) 42%,
-    transparent 76%
+    #ffffff 0%,
+    #dbeaff 22%,
+    rgba(184, 199, 217, 0.88) 44%,
+    rgba(43, 78, 150, 0.78) 64%,
+    transparent 80%
   );
-  mask-image: radial-gradient(
-    circle 1.05em at var(--gf-mx, -100em) var(--gf-my, -100em),
-    #000 0%,
-    rgba(0, 0, 0, 0.88) 42%,
-    transparent 76%
-  );
-  filter:
-    drop-shadow(0 0 14px rgba(219, 234, 255, 0.85))
-    drop-shadow(0 0 32px rgba(43, 78, 150, 0.9));
+  filter: drop-shadow(0 0 24px rgba(184, 199, 217, 0.28));
   transition: opacity 0.55s var(--gf-ease);
 }
 
@@ -1384,8 +1328,8 @@ html[dir="rtl"] .if-link.is-current .if-link-label {
   }
 
   .if-eyes-stage {
-    height: 142px;
-    margin-bottom: -26px;
+    height: 138px;
+    margin-bottom: -14px;
   }
 
   .if-eyes-canvas-wrap {
@@ -1394,8 +1338,7 @@ html[dir="rtl"] .if-link.is-current .if-link-label {
   }
 
   .gf-card.if-bottom-card {
-    padding: 28px 36px 0;
-    border-radius: 24px;
+    padding: 0 32px;
   }
 }
 
@@ -1426,9 +1369,9 @@ html[dir="rtl"] .if-link.is-current .if-link-label {
   }
 
   .if-eyes-stage {
-    height: 116px;
+    height: 114px;
     margin-top: 18px;
-    margin-bottom: -20px;
+    margin-bottom: -12px;
   }
 
   .if-eyes-canvas-wrap {
@@ -1437,27 +1380,22 @@ html[dir="rtl"] .if-link.is-current .if-link-label {
   }
 
   .gf-card.if-bottom-card {
-    padding: 24px 20px 0;
-    border-radius: 20px;
+    padding: 0 20px;
   }
 
   .gf-bottom {
     flex-direction: column;
     align-items: flex-start;
     gap: 12px;
-    padding-top: 16px;
+    padding-top: 18px;
   }
 
   .gf-wm-wrap {
-    margin-top: 22px;
+    margin-top: 24px;
   }
 
   .if-brand-logo-img {
     height: 24px;
-  }
-
-  .gf-wm-base {
-    -webkit-text-stroke-width: 1px;
   }
 }
 
