@@ -32,7 +32,8 @@
       "london": "Cairo",
       "tokyo": "Egypt",
       "newYork": "EG"
-    }
+    },
+    "contactUs": "Contact us"
   },
   "hero": {
     "ariaLabel": "RAQAM ZERO introduction",

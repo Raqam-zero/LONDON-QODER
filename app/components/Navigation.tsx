@@ -1,7 +1,14 @@
 'use client';
 
-import { motion, useReducedMotion } from 'motion/react';
-import Image from 'next/image';
+import {
+  animate,
+  LayoutGroup,
+  motion,
+  MotionConfig,
+  useAnimationFrame,
+  useMotionValue,
+  useReducedMotion,
+} from 'motion/react';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { useLocale, useTranslations } from 'next-intl';
@@ -18,50 +25,37 @@ const NAV_KEYS: Record<string, string> = {
   '/press': 'press',
 };
 
-type NavPhase = 'closed' | 'transition-open' | 'open' | 'transition-close';
+const SOCIAL_LINKS = [
+  { label: 'GitHub ↗', href: 'https://github.com/Raqam-zero', external: true },
+  { label: 'LinkedIn ↗', href: 'https://www.linkedin.com/', external: true },
+  { label: 'contact@raqamzero.com', href: 'mailto:contact@raqamzero.com', external: false },
+];
 
-/** Exact Framer Motion springs extracted from structaaa.framer.website Dynamic Nav (`Qy`) */
-const SPRING_CLOSED = { type: 'spring' as const, stiffness: 200, damping: 20, mass: 1, delay: 0 }; // Ay
-const SPRING_MORPH = { type: 'spring' as const, stiffness: 300, damping: 25, mass: 1, delay: 0 }; // jy
-const SPRING_APPEAR = { type: 'spring' as const, stiffness: 150, damping: 15, mass: 1, delay: 0.2 }; // Ny
-const SPRING_SLOT_IN = { type: 'spring' as const, stiffness: 200, damping: 20, mass: 1, delay: 0.1 }; // Iy
-const SPRING_SLOT_OUT = { type: 'spring' as const, stiffness: 150, damping: 20, mass: 1, delay: 0 }; // Ly
-const SPRING_LINK = { type: 'spring' as const, stiffness: 200, damping: 20, mass: 1 }; // Hy
-const SPRING_HOVER = { type: 'spring' as const, duration: 0.4, bounce: 0.2 }; // By
+type NavVariant = 'base' | 'bridge' | 'expand';
 
-const SHADOW_REST =
-  '0px 0.301094px 1.50547px -1.33333px rgba(0, 0, 0, 0.38), 0px 1.14427px 5.72133px -2.66667px rgba(0, 0, 0, 0.33), 0px 5px 25px -4px rgba(0, 0, 0, 0.1)';
-const SHADOW_HOVER =
-  '0px 0.301094px 1.50547px -0.583333px rgba(0, 0, 0, 0.18), 0px 1.14427px 5.72133px -1.16667px rgba(0, 0, 0, 0.21), 0px 5px 25px -1.75px rgba(0, 0, 0, 0.33)';
+/** Exact Framer Motion spring extracted from Fluid-Pill-Nav-Complete (`nHB6nX5SD.js`) */
+const SPRING_FLUID = {
+  type: 'spring' as const,
+  stiffness: 350,
+  damping: 55,
+  mass: 0.5,
+  delay: 0,
+};
 
-/** Bold 6-dot icon for Structa Dynamic Nav */
-function StructaDotsSixIcon() {
+const SPRING_GLOW_RESET = {
+  type: 'spring' as const,
+  stiffness: 300,
+  damping: 30,
+};
+
+const FOLLOW_LAG = 0.05;
+const FOLLOW_SMOOTHING = 0.5;
+
+/** Exact 24x24 Close X icon from Fluid Pill Nav (`UNkcg0f_v.js`) */
+function FluidCloseIcon() {
   return (
     <svg
-      className="structa-dots-svg"
-      display="block"
-      role="presentation"
-      viewBox="0 0 24 24"
-      width="30"
-      height="30"
-      xmlns="http://www.w3.org/2000/svg"
-      aria-hidden="true"
-    >
-      <circle cx="5.625" cy="8.625" r="1.7" fill="currentColor" />
-      <circle cx="12" cy="8.625" r="1.7" fill="currentColor" />
-      <circle cx="18.375" cy="8.625" r="1.7" fill="currentColor" />
-      <circle cx="5.625" cy="15.375" r="1.7" fill="currentColor" />
-      <circle cx="12" cy="15.375" r="1.7" fill="currentColor" />
-      <circle cx="18.375" cy="15.375" r="1.7" fill="currentColor" />
-    </svg>
-  );
-}
-
-/** Bold Close icon for Structa Dynamic Nav */
-function StructaCloseIcon() {
-  return (
-    <svg
-      className="structa-close-svg"
+      className="fpn-close-svg"
       display="block"
       role="presentation"
       viewBox="0 0 24 24"
@@ -71,22 +65,9 @@ function StructaCloseIcon() {
       aria-hidden="true"
     >
       <path
-        d="M 10.5 0 L 0 10.5"
-        fill="transparent"
-        stroke="currentColor"
-        strokeLinecap="round"
-        strokeLinejoin="round"
-        strokeWidth="2.2"
-        transform="translate(6.75 6.75)"
-      />
-      <path
-        d="M 0 0 L 10.5 10.5"
-        fill="transparent"
-        stroke="currentColor"
-        strokeLinecap="round"
-        strokeLinejoin="round"
-        strokeWidth="2.2"
-        transform="translate(6.75 6.75)"
+        d="M 14 1.41 L 12.59 0 L 7 5.59 L 1.41 0 L 0 1.41 L 5.59 7 L 0 12.59 L 1.41 14 L 7 8.41 L 12.59 14 L 14 12.59 L 8.41 7 Z"
+        fill="currentColor"
+        transform="translate(5 5)"
       />
     </svg>
   );
@@ -120,31 +101,26 @@ export default function Navigation({
   const prefersReducedMotion = useReducedMotion();
 
   const headerRef = useRef<HTMLElement>(null);
-  const pillRef = useRef<HTMLDivElement>(null);
-  const timerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
+  const rootRef = useRef<HTMLDivElement>(null);
+  const glowRef = useRef<HTMLDivElement>(null);
 
-  const [phase, setPhase] = useState<NavPhase>('closed');
-  const [isMobile, setIsMobile] = useState(false);
+  // Pointer-tracking refs matching Fluid Pill Nav `Follower_Cursor.js`
+  const isHoveringRef = useRef(false);
+  const wasHoveringRef = useRef(false);
+  const mouseXRef = useRef(0);
+  const mouseYRef = useRef(0);
+  const laggedXRef = useRef(0);
+  const laggedYRef = useRef(0);
+
+  const glowX = useMotionValue(0);
+  const glowY = useMotionValue(0);
+
+  const [variant, setVariant] = useState<NavVariant>('base');
+  const [isHovered, setIsHovered] = useState(false);
   const [hasRevealed, setHasRevealed] = useState(false);
   const [hiddenAtFooter, setHiddenAtFooter] = useState(false);
 
-  const clearTimer = useCallback(() => {
-    if (timerRef.current) {
-      clearTimeout(timerRef.current);
-      timerRef.current = null;
-    }
-  }, []);
-
-  // Track mobile breakpoint matching Structa (`max-width: 809.98px`)
-  useEffect(() => {
-    const mq = window.matchMedia('(max-width: 809.98px)');
-    const update = () => setIsMobile(mq.matches);
-    update();
-    mq.addEventListener('change', update);
-    return () => mq.removeEventListener('change', update);
-  }, []);
-
-  // Trigger Structa's initial first-load entrance animation right as the page preloader clears
+  // Reveal pill as soon as the page preloader finishes
   useEffect(() => {
     const siteEl = headerRef.current?.closest('.site');
     if (!siteEl || siteEl.classList.contains('is-ready')) {
@@ -160,7 +136,6 @@ export default function Navigation({
     });
     observer.observe(siteEl, { attributes: true, attributeFilter: ['class'] });
 
-    // Safety fallback so header is always revealed even if preloader class differs
     const fallback = setTimeout(() => {
       setHasRevealed(true);
       observer.disconnect();
@@ -172,37 +147,55 @@ export default function Navigation({
     };
   }, []);
 
-  // Exact Structa 2-stage open sequence: closed (138px) -> transition-open (95px pinch) -> open (expanded)
-  const triggerOpen = useCallback(() => {
-    clearTimer();
-    if (isMobile || prefersReducedMotion) {
-      setPhase('open');
-      return;
+  // Exact Fluid Pill Nav 3-step sequence: base -> bridge -> (300ms) -> expand
+  const triggerExpand = useCallback(() => {
+    setVariant(prefersReducedMotion ? 'expand' : 'bridge');
+  }, [prefersReducedMotion]);
+
+  const triggerCollapse = useCallback(() => {
+    setVariant('base');
+  }, []);
+
+  useEffect(() => {
+    if (variant !== 'bridge') return;
+    const t = setTimeout(() => setVariant('expand'), 300);
+    return () => clearTimeout(t);
+  }, [variant]);
+
+  // Exact two-stage cursor-following glow loop from `Follower_Cursor.js`
+  useAnimationFrame(() => {
+    if (prefersReducedMotion || !glowRef.current) return;
+
+    const hovering = isHoveringRef.current && variant === 'base';
+    const rect = glowRef.current.getBoundingClientRect();
+    const originalLeft = rect.left - glowX.get();
+    const originalTop = rect.top - glowY.get();
+    const centerX = originalLeft + rect.width / 2;
+    const centerY = originalTop + rect.height / 2;
+
+    if (hovering && !wasHoveringRef.current) {
+      glowX.stop();
+      glowY.stop();
+      laggedXRef.current = centerX;
+      laggedYRef.current = centerY;
     }
-    setPhase('transition-open');
-    timerRef.current = setTimeout(() => {
-      setPhase('open');
-      timerRef.current = null;
-    }, 420);
-  }, [clearTimer, isMobile, prefersReducedMotion]);
 
-  // Exact Structa 2-stage close sequence: open -> transition-close (95px pinch) -> closed (138px)
-  const triggerClose = useCallback(() => {
-    clearTimer();
-    if (isMobile || prefersReducedMotion) {
-      setPhase('closed');
-      return;
+    if (hovering) {
+      laggedXRef.current += (mouseXRef.current - laggedXRef.current) * FOLLOW_LAG;
+      laggedYRef.current += (mouseYRef.current - laggedYRef.current) * FOLLOW_LAG;
+      const targetX = laggedXRef.current - centerX;
+      const targetY = laggedYRef.current - centerY;
+      glowX.set(glowX.get() + (targetX - glowX.get()) * FOLLOW_SMOOTHING);
+      glowY.set(glowY.get() + (targetY - glowY.get()) * FOLLOW_SMOOTHING);
+    } else if (wasHoveringRef.current) {
+      animate(glowX, 0, SPRING_GLOW_RESET);
+      animate(glowY, 0, SPRING_GLOW_RESET);
     }
-    setPhase('transition-close');
-    timerRef.current = setTimeout(() => {
-      setPhase('closed');
-      timerRef.current = null;
-    }, 420);
-  }, [clearTimer, isMobile, prefersReducedMotion]);
 
-  useEffect(() => () => clearTimer(), [clearTimer]);
+    wasHoveringRef.current = hovering;
+  });
 
-  // Hide header when scrolled into page Footer (never hides at top of page)
+  // Hide header when scrolled into page Footer
   useEffect(() => {
     const checkFooter = () => {
       if (window.scrollY <= 120) {
@@ -227,26 +220,25 @@ export default function Navigation({
     };
   }, [pathname]);
 
-  // Close menu if hidden at footer
+  // Collapse when hidden at footer
   useEffect(() => {
-    if (hiddenAtFooter && phase !== 'closed') {
-      clearTimer();
-      const t = setTimeout(() => setPhase('closed'), 0);
+    if (hiddenAtFooter && variant !== 'base') {
+      const t = setTimeout(() => setVariant('base'), 0);
       return () => clearTimeout(t);
     }
-  }, [hiddenAtFooter, phase, clearTimer]);
+  }, [hiddenAtFooter, variant]);
 
-  // Hold open until user clicks outside the pill or presses Escape
+  // Close on outside click or Escape key
   useEffect(() => {
-    if (phase === 'closed') return;
+    if (variant === 'base') return;
     const onPointerDown = (event: PointerEvent) => {
-      if (pillRef.current && !pillRef.current.contains(event.target as Node)) {
-        triggerClose();
+      if (rootRef.current && !rootRef.current.contains(event.target as Node)) {
+        triggerCollapse();
       }
     };
     const onKeyDown = (event: KeyboardEvent) => {
       if (event.key === 'Escape') {
-        triggerClose();
+        triggerCollapse();
       }
     };
     document.addEventListener('pointerdown', onPointerDown);
@@ -255,272 +247,186 @@ export default function Navigation({
       document.removeEventListener('pointerdown', onPointerDown);
       window.removeEventListener('keydown', onKeyDown);
     };
-  }, [phase, triggerClose]);
+  }, [variant, triggerCollapse]);
 
-  const isClosed = phase === 'closed';
-  const isTransitionOpen = phase === 'transition-open';
-  const isTransitionClose = phase === 'transition-close';
-  const isOpen = phase === 'open';
-  const isMorphing = isTransitionOpen || isTransitionClose;
-
-  // Structa: Logo & Icon unmount during `Transition - Close` (`W = P !== 'sQ6mFBOML'`)
-  const showSlots = !isTransitionClose;
-  // Structa: Menu items mount only when `open` (`G = ['it4c_5B2d','WBcAS55v0'].includes(P)`)
-  const showMenuItems = isOpen;
-
-  const pillTransition = prefersReducedMotion
-    ? { duration: 0 }
-    : isClosed
-      ? SPRING_CLOSED
-      : SPRING_MORPH;
-
-  const slotBlurTransition = prefersReducedMotion
-    ? { duration: 0 }
-    : isTransitionOpen
-      ? SPRING_SLOT_OUT
-      : SPRING_SLOT_IN;
-
-  const slotInnerBlur = isOpen ? 'blur(10px)' : isTransitionOpen ? 'blur(5px)' : 'blur(0px)';
-  const slotInnerOpacity = isClosed ? 1 : 0;
-
-  // Per-link converging X offset matching Structa (`Uy: +10`, `Wy: +5`, `Gy: -5`, `Ky: -10`)
-  const linkOffsets = [10, 5, -5, -10];
+  const isExpanded = variant === 'expand';
+  const isBase = variant === 'base';
+  const fluidTransition = prefersReducedMotion ? { duration: 0 } : SPRING_FLUID;
 
   return (
     <>
-      {/* TOP CENTER: Exact Structa Dynamic Nav Floating Capsule */}
       <header
         ref={headerRef}
-        className={`site-header structa-header${isOpen ? ' is-open' : ''}${hiddenAtFooter ? ' is-hidden-footer' : ''}`}
+        className={`site-header fpn-header${isExpanded ? ' is-open' : ''}${hiddenAtFooter ? ' is-hidden-footer' : ''}`}
       >
-        <motion.div
-          ref={pillRef}
-          layout
-          id="site-navigation"
-          className={`structa-pill structa-phase-${phase}${isMobile ? ' is-mobile' : ''}`}
-          role={isOpen ? 'dialog' : undefined}
-          aria-label={isOpen ? tNav('navMenuAria') : tNav('mainNavAria')}
-          initial={
-            prefersReducedMotion
-              ? { opacity: 1, scale: 1 }
-              : { opacity: 0, scale: 0.9, y: -14 }
-          }
-          animate={
-            hasRevealed
-              ? {
-                  opacity: 1,
-                  scale: 1,
-                  y: 0,
-                  boxShadow: SHADOW_REST,
-                }
-              : { opacity: 0, scale: 0.9, y: -14 }
-          }
-          whileHover={
-            isClosed && !isMobile
-              ? { scale: 1.03, boxShadow: SHADOW_HOVER }
-              : undefined
-          }
-          whileTap={isClosed && !isMobile ? { scale: 0.98 } : undefined}
-          transition={pillTransition}
-          onClick={isClosed && !isMobile ? triggerOpen : undefined}
-        >
-          {/* LOGO SLOT: Left in LTR, Right in RTL */}
-          {showSlots && (
+        <MotionConfig transition={fluidTransition}>
+          <LayoutGroup id="fluid-pill-nav">
             <motion.div
-              layout="position"
-              className="structa-slot structa-logo-slot"
-              initial={
-                prefersReducedMotion
-                  ? { opacity: 1, scale: 1, x: 0 }
-                  : { opacity: 0, scale: 0.9, x: isRtl ? -10 : 10 }
-              }
-              animate={
-                hasRevealed
-                  ? {
-                      opacity: 1,
-                      scale: isClosed ? 1 : 0.9,
-                      x: 0,
-                    }
-                  : { opacity: 0, scale: 0.9, x: isRtl ? -10 : 10 }
-              }
-              transition={
-                isClosed && hasRevealed
-                  ? prefersReducedMotion
-                    ? { duration: 0 }
-                    : SPRING_APPEAR
-                  : pillTransition
-              }
-              aria-hidden={!isClosed}
+              ref={rootRef}
+              layout
+              id="site-navigation"
+              className={`fpn-root fpn-v-${variant}${isHovered && isBase ? ' is-hovered' : ''}`}
+              role={isExpanded ? 'dialog' : undefined}
+              aria-label={isExpanded ? tNav('navMenuAria') : tNav('mainNavAria')}
+              initial={prefersReducedMotion ? { opacity: 1, y: 0 } : { opacity: 0, y: -16 }}
+              animate={hasRevealed ? { opacity: 1, y: 0 } : { opacity: 0, y: -16 }}
+              onMouseEnter={() => setIsHovered(true)}
+              onMouseLeave={() => setIsHovered(false)}
             >
+              {/* MAIN PILL BAR (order: 0 in base, order: 2 in bridge & expand) */}
               <motion.div
-                className="structa-logo-inner"
-                animate={{
-                  opacity: slotInnerOpacity,
-                  filter: slotInnerBlur,
+                layout
+                className="fpn-main"
+                onPointerEnter={e => {
+                  isHoveringRef.current = true;
+                  mouseXRef.current = e.clientX;
+                  mouseYRef.current = e.clientY;
                 }}
-                transition={slotBlurTransition}
+                onPointerMove={e => {
+                  mouseXRef.current = e.clientX;
+                  mouseYRef.current = e.clientY;
+                }}
+                onPointerLeave={() => {
+                  isHoveringRef.current = false;
+                }}
               >
-                <Link
-                  href="/"
-                  className="structa-logo-link"
-                  aria-label={tNav('homeAria')}
-                  tabIndex={isClosed ? 0 : -1}
-                  onClick={e => {
-                    if (isClosed) {
-                      e.stopPropagation();
+                {/* Cursor-following bg-gradient glow inside Main pill */}
+                <div className="fpn-main-overlay" aria-hidden="true">
+                  <motion.div
+                    ref={glowRef}
+                    className="fpn-main-glow"
+                    style={{
+                      x: prefersReducedMotion ? 0 : glowX,
+                      y: prefersReducedMotion ? 0 : glowY,
+                      rotate: -193,
+                    }}
+                  />
+                </div>
+
+                {/* LEFT TRIGGER: 2-line icon + Project Name ("RAQAM ZERO") */}
+                <motion.button
+                  layout
+                  type="button"
+                  className="fpn-expand-trigger"
+                  aria-label={isExpanded ? tNav('closeMenu') : tNav('openMenu')}
+                  aria-expanded={isExpanded}
+                  aria-controls="site-navigation-items"
+                  tabIndex={isBase ? 0 : -1}
+                  animate={{ opacity: isExpanded ? 0 : 1 }}
+                  onClick={() => {
+                    if (isBase) {
+                      triggerExpand();
+                    } else {
+                      triggerCollapse();
                     }
                   }}
                 >
-                  <Image
-                    src="/images/raqam-zero-mark.png"
-                    width={28}
-                    height={28}
-                    alt="RAQAM ZERO"
-                    className="structa-mark-img"
-                    unoptimized
-                    preload
-                  />
-                </Link>
-              </motion.div>
-            </motion.div>
-          )}
+                  <span className="fpn-bars" aria-hidden="true">
+                    <span className="fpn-bar fpn-bar-top" />
+                    <span className="fpn-bar fpn-bar-bottom" />
+                  </span>
+                  <span className="fpn-brand-label">RAQAM ZERO</span>
+                </motion.button>
 
-          {/* CENTER: Menu Items (mounted when Open, blooming outward from center with blur->sharp spring) */}
-          {!isMorphing && (
-            <motion.div
-              layout="position"
-              id="site-navigation-items"
-              className={`structa-items menu-panel header-inner${showMenuItems ? ' is-active' : ''}`}
-              animate={{
-                filter: showMenuItems ? 'blur(0px)' : 'blur(5px)',
-              }}
-              transition={pillTransition}
-              inert={!showMenuItems}
-            >
-              {showMenuItems && isMobile && (
-                <button
-                  type="button"
-                  className="structa-mobile-close"
-                  aria-label={tNav('closeMenu')}
-                  onClick={e => {
-                    e.stopPropagation();
-                    triggerClose();
+                {/* RIGHT CTA BUTTON: White pill in base, transparent white text in expand */}
+                <motion.div
+                  layout
+                  className="fpn-cta-wrap"
+                  animate={{
+                    backgroundColor: isExpanded ? 'rgba(0, 0, 0, 0)' : 'rgb(255, 255, 255)',
                   }}
                 >
-                  <StructaCloseIcon />
-                </button>
-              )}
+                  <Link
+                    href="/contact"
+                    className={`fpn-cta-link${isExpanded ? ' is-expanded' : ''}`}
+                    onClick={() => {
+                      if (!isBase) triggerCollapse();
+                    }}
+                  >
+                    {tNav('contactUs')}
+                  </Link>
+                </motion.div>
+              </motion.div>
 
-              {showMenuItems && (
-                <nav className="structa-nav" aria-label={tNav('expandedNavAria')}>
-                  {navigation.map((item, idx) => {
-                    const isCurrent = item.href === pathname;
-                    const label = tNav(NAV_KEYS[item.href] ?? 'home');
-                    const startX = isMobile ? 0 : (linkOffsets[idx] ?? 0);
-                    return (
-                      <motion.div
-                        key={item.href}
-                        className="structa-link-wrap"
-                        initial={
-                          prefersReducedMotion
-                            ? { opacity: 1, x: 0, filter: 'blur(0px)' }
-                            : { opacity: 0.001, x: startX, filter: 'blur(10px)' }
-                        }
-                        animate={{ opacity: 1, x: 0, filter: 'blur(0px)' }}
-                        whileHover={{ opacity: 0.5, transition: SPRING_HOVER }}
-                        transition={
-                          prefersReducedMotion
-                            ? { duration: 0 }
-                            : { ...SPRING_LINK, delay: 0.14 + idx * 0.035 }
-                        }
-                      >
+              {/* EXPANDED SUPERELLIPSE NAVIGATION CARD (24x24 hidden in base, full card in expand) */}
+              <motion.div
+                layout
+                id="site-navigation-items"
+                className={`fpn-nav-card menu-panel header-inner${isExpanded ? ' is-active' : ''}`}
+                animate={{ opacity: isExpanded ? 1 : 0 }}
+                inert={!isExpanded}
+              >
+                {/* Bottom ambient bg-gradient glow inside expanded card */}
+                <div className="fpn-card-glow" aria-hidden="true" />
+
+                {/* Left Column: Primary Navigation Links (40px Inter/display) */}
+                <div className="fpn-nav-col">
+                  <nav className="fpn-nav-list" aria-label={tNav('expandedNavAria')}>
+                    {navigation.map(item => {
+                      const isCurrent = item.href === pathname;
+                      const label = tNav(NAV_KEYS[item.href] ?? 'home');
+                      return (
                         <Link
+                          key={item.href}
                           href={item.href}
-                          className={`structa-link${isCurrent ? ' is-current' : ''}`}
+                          className={`fpn-nav-link${isCurrent ? ' is-current' : ''}`}
                           aria-current={isCurrent ? 'page' : undefined}
-                          onClick={e => {
-                            e.stopPropagation();
-                            triggerClose();
-                          }}
+                          onClick={triggerCollapse}
                         >
                           {label}
                         </Link>
-                      </motion.div>
-                    );
-                  })}
-                </nav>
-              )}
-            </motion.div>
-          )}
+                      );
+                    })}
+                  </nav>
+                </div>
 
-          {/* ICON SLOT: Right in LTR, Left in RTL */}
-          {showSlots && (
-            <motion.div
-              layout="position"
-              className="structa-slot structa-icon-slot"
-              initial={
-                prefersReducedMotion
-                  ? { opacity: 1, scale: 1, x: 0 }
-                  : { opacity: 0, scale: 0.9, x: isRtl ? 10 : -10 }
-              }
-              animate={
-                hasRevealed
-                  ? {
-                      opacity: 1,
-                      scale: isClosed ? 1 : 0.9,
-                      x: 0,
-                    }
-                  : { opacity: 0, scale: 0.9, x: isRtl ? 10 : -10 }
-              }
-              transition={
-                isClosed && hasRevealed
-                  ? prefersReducedMotion
-                    ? { duration: 0 }
-                    : SPRING_APPEAR
-                  : pillTransition
-              }
-              aria-hidden={!isClosed}
-            >
-              <motion.div
-                className="structa-icon-inner"
-                animate={{
-                  opacity: slotInnerOpacity,
-                  filter: slotInnerBlur,
-                }}
-                transition={slotBlurTransition}
-              >
-                <button
-                  type="button"
-                  className="structa-toggle menu-button work-header-toggle"
-                  aria-label={isOpen ? tNav('closeMenu') : tNav('openMenu')}
-                  aria-expanded={isOpen}
-                  aria-controls="site-navigation-items"
-                  tabIndex={isClosed ? 0 : -1}
-                  onClick={e => {
-                    e.stopPropagation();
-                    if (isClosed) {
-                      triggerOpen();
-                    } else if (isOpen) {
-                      triggerClose();
-                    }
-                  }}
-                >
-                  <StructaDotsSixIcon />
-                </button>
+                {/* Right Column: Social & Contact Links (14px right-aligned) */}
+                <div className="fpn-social-col">
+                  <div className="fpn-social-list">
+                    {SOCIAL_LINKS.map(item => (
+                      <a
+                        key={item.href}
+                        href={item.href}
+                        target={item.external ? '_blank' : undefined}
+                        rel={item.external ? 'noopener noreferrer' : undefined}
+                        className="fpn-social-link"
+                        onClick={triggerCollapse}
+                      >
+                        {item.label}
+                      </a>
+                    ))}
+                  </div>
+                  <div className="fpn-mobile-lang">
+                    <LanguageSwitcher />
+                  </div>
+                </div>
               </motion.div>
+
+              {/* TOP CIRCULAR COLLAPSE BUTTON (order: 0 in bridge & expand) */}
+              <motion.button
+                layout
+                type="button"
+                className="fpn-collapse-btn"
+                aria-label={tNav('closeMenu')}
+                tabIndex={isExpanded ? 0 : -1}
+                animate={{ opacity: isExpanded ? 1 : 0 }}
+                onClick={triggerCollapse}
+              >
+                <FluidCloseIcon />
+              </motion.button>
             </motion.div>
-          )}
-        </motion.div>
+          </LayoutGroup>
+        </MotionConfig>
       </header>
 
-      {/* LANGUAGES BAR: Right in LTR, Left in RTL (separate from header pill) */}
-      <div className={`structa-lang-bar${hiddenAtFooter ? ' is-hidden-footer' : ''}`}>
+      {/* LANGUAGES BAR: Top-Right in LTR, Top-Left in RTL (hidden on mobile where pill fills width) */}
+      <div className={`fpn-lang-bar${hiddenAtFooter ? ' is-hidden-footer' : ''}`}>
         <LanguageSwitcher />
       </div>
 
-      {/* Case Study Back Link Only (when viewing a single project page) */}
+      {/* Case Study Back Link: Top-Left in LTR, Top-Right in RTL (never collides with centered pill) */}
       {backHref && !hiddenAtFooter && (
-        <Link href={backHref} className="structa-case-back tertiary-link small">
+        <Link href={backHref} className="fpn-case-back tertiary-link small">
           <span className="tertiary-link-icon header-back-arrow" aria-hidden="true">
             {isRtl ? '→' : '←'}
           </span>

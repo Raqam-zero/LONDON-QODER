@@ -190,14 +190,16 @@ html[dir="rtl"] .project-related .pill span:first-child{display:inline-block;tra
 @media(max-width:767px){html[dir="rtl"] .menu-button{left:3.9vw;right:auto;margin-right:0;margin-left:calc(-1 * min(3.9vw,16px))}html[dir="rtl"] .menu-panel{transform:translateX(-100%)}html[dir="rtl"] .is-open .menu-panel{transform:translateX(0)}html[dir="rtl"] .menu-panel .header-clocks{margin-right:0}html[dir="rtl"] .menu-panel .header-clocks-group{align-items:flex-start}html[dir="rtl"] .menu-panel .header-nav>ul{margin-right:0}html[dir="rtl"] .footer-heading,html[dir="rtl"] .footer-contact,html[dir="rtl"] .footer-details,html[dir="rtl"] .footer-column,html[dir="rtl"] .footer-column+.footer-column,html[dir="rtl"] .footer-bottom-inner,html[dir="rtl"] .project-image-column,html[dir="rtl"] .project-mobile-image{margin-right:0}html[dir="rtl"] .cookie-banner{left:0;right:0}}
 
 /* ==========================================================================
-   Structa Dynamic Nav Floating Capsule Header
-   Exact layout, proportions, tokens, and 4-phase states from structaaa.framer.website
+   Fluid Pill Nav Header (fluid-pill-nav.framer.website)
+   Exact 3-step Base -> Bridge -> Expand morph, cursor-following bg-gradient glow,
+   superellipse expanded card, and RAQAM ZERO brand trigger
    ========================================================================== */
-.site-header.structa-header {
+.site-header.fpn-header {
   position: fixed;
-  top: 30px;
-  left: var(--gutter);
+  top: 24px;
+  left: 50%;
   right: auto;
+  transform: translateX(-50%);
   width: auto;
   height: auto;
   padding: 0;
@@ -205,308 +207,441 @@ html[dir="rtl"] .project-related .pill span:first-child{display:inline-block;tra
   background: transparent !important;
   border: 0;
   box-shadow: none;
-  transform: translateY(0);
   opacity: 1;
   z-index: 40;
   pointer-events: none;
   display: inline-flex;
-  align-items: center;
-  justify-content: flex-start;
+  align-items: flex-start;
+  justify-content: center;
   transition:
     transform 0.48s cubic-bezier(0.22, 1, 0.36, 1),
     opacity 0.38s var(--ease);
 }
 
-html[dir="rtl"] .site-header.structa-header {
-  left: auto;
-  right: var(--gutter);
-}
-
-.site-header.structa-header.is-hidden-footer {
+.site-header.fpn-header.is-hidden-footer {
   opacity: 0;
-  transform: translateY(-100px);
+  transform: translate(-50%, -110px);
   pointer-events: none;
 }
 
-.site-header.structa-header.is-hidden-footer .structa-pill {
+.site-header.fpn-header.is-hidden-footer .fpn-root {
   pointer-events: none;
 }
 
-/* Exact Structa Pill Container (.framer-7ewod0) — robot pearl-titanium shell finish, naturally reverses in RTL */
-.structa-pill {
+.fpn-root {
   position: relative;
   display: flex;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  width: 332px;
+  max-width: calc(100vw - 24px);
+  height: min-content;
+  padding: 0;
+  overflow: visible;
+  pointer-events: auto;
+  will-change: transform;
+}
+
+.fpn-root a:focus-visible,
+.fpn-root button:focus-visible {
+  outline: 2px solid #b8c7d9;
+  outline-offset: 3px;
+}
+
+/* Main Pill Bar */
+.fpn-main {
+  position: relative;
+  display: flex;
+  flex: none;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  height: min-content;
+  padding: 12px;
+  border-radius: 500px;
+  background-color: #000000;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  box-shadow: 0 12px 36px rgba(0, 0, 0, 0.45);
+  overflow: clip;
+  z-index: 2;
+  will-change: transform;
+}
+
+/* Cursor-Following Bg-Gradient Glow inside Main Pill */
+.fpn-main-overlay {
+  position: absolute;
+  inset: 0;
+  overflow: visible;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.fpn-main-glow {
+  position: absolute;
+  flex: none;
+  width: 176px;
+  height: 202px;
+  left: calc(51.66163% - 88px);
+  top: -292px;
+  border-radius: 500px;
+  background: radial-gradient(circle, #eef5ff 0%, #b8c7d9 48%, #4d6fa8 100%);
+  border: 45px solid #2b4e96;
+  filter: blur(22px);
+  -webkit-filter: blur(22px);
+  pointer-events: none;
+  z-index: 0;
+  will-change: transform, top;
+  transition:
+    top 0.45s cubic-bezier(0.22, 1, 0.36, 1),
+    bottom 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.fpn-root.fpn-v-base.is-hovered .fpn-main-glow {
+  top: -82px;
+  bottom: -63px;
+  height: auto;
+  left: calc(49.36709% - 88px);
+}
+
+/* Left Trigger: 2-Line Asymmetric Icon + Project Name (RAQAM ZERO) */
+.site-header.fpn-header .fpn-expand-trigger {
+  position: relative;
+  margin: 0;
+  padding: 0;
+  width: auto;
+  height: auto;
+  display: inline-flex;
+  flex: none;
   flex-direction: row;
   flex-wrap: nowrap;
   align-items: center;
   justify-content: center;
-  width: min-content;
-  height: 45px;
-  padding: 0 8px 0 10px;
-  gap: 60px;
-  border-radius: 29px;
-  background: linear-gradient(145deg, #e1e8f0 0%, #c3cdd9 50%, #98a4b4 100%);
-  color: #0c1018;
+  gap: 8px;
+  background: transparent;
+  border: 0;
+  color: #ffffff;
   cursor: pointer;
-  pointer-events: auto;
-  overflow: visible;
-  direction: inherit;
-  will-change: transform;
-  border: 1px solid rgba(255, 255, 255, 0.48);
+  z-index: 1;
 }
 
-html[dir="rtl"] .structa-pill {
-  padding: 0 10px 0 8px;
+.fpn-bars {
+  display: flex;
+  flex: none;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 4px;
 }
 
-.structa-pill a:focus-visible,
-.structa-pill button:focus-visible {
-  outline: 2px solid #0c1018;
-  outline-offset: 4px;
+.fpn-bar {
+  display: block;
+  height: 2px;
+  background-color: #ffffff;
+  border-radius: 1px;
 }
 
-/* Exact Structa Transition-Open & Transition-Close 95px Pinch State (.framer-v-bk0aom / .framer-v-7crho0) */
-.structa-pill.structa-phase-transition-open,
-.structa-pill.structa-phase-transition-close {
-  width: 95px;
-  height: 45px;
-  gap: 20px;
-  padding: 0;
-  cursor: default;
+.fpn-bar-top {
+  width: 45px;
 }
 
-/* Exact Structa Desktop Open State (.framer-v-njmmhj) */
-.structa-pill.structa-phase-open {
-  width: min-content;
-  height: 45px;
-  gap: 0;
-  padding: 0;
-  cursor: default;
+.fpn-bar-bottom {
+  width: 35px;
 }
 
-/* Exact Structa Mobile Open Drawer State (.framer-v-19p688z) */
-.structa-pill.is-mobile.structa-phase-open {
-  width: min-content;
-  height: min-content;
-  gap: 0;
-  padding: 12px 0 16px;
-  cursor: default;
+.fpn-brand-label {
+  display: inline-block;
+  font-size: 14px;
+  font-weight: 500;
+  letter-spacing: -0.02em;
+  line-height: 1.2;
+  color: #ffffff;
+  white-space: nowrap;
 }
 
-/* Exact Structa 30x30 Logo & Icon Slots (.framer-1jiz3qy & .framer-klx1fq) */
-.structa-slot {
+/* Right CTA Pill Button */
+.fpn-cta-wrap {
   position: relative;
   flex: none;
-  width: 30px;
-  height: 30px;
-  overflow: visible;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 500px;
+  overflow: clip;
+  z-index: 1;
+}
+
+.fpn-cta-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 8px 12px;
+  font-size: 14px;
+  font-weight: 500;
+  letter-spacing: -0.02em;
+  line-height: 1.2;
+  color: #000000;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: color 0.25s var(--ease), opacity 0.2s var(--ease);
+}
+
+.fpn-cta-link:hover {
+  opacity: 0.78;
+}
+
+.fpn-cta-link.is-expanded {
+  color: #ffffff;
+}
+
+/* Expanded Superellipse Navigation Card (overrides legacy .menu-panel & .header-inner completely) */
+.site-header.fpn-header .fpn-nav-card.menu-panel.header-inner {
+  position: absolute;
+  top: 0;
+  left: calc(49.84026% - 12px);
+  right: auto;
+  bottom: auto;
+  width: 24px;
+  height: 24px;
+  padding: 0;
+  margin: 0;
+  display: flex !important;
+  flex: none;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  align-items: flex-end;
+  justify-content: center;
+  gap: 48px;
+  background-color: #000000;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 77px;
+  corner-shape: superellipse(1.5);
+  overflow: clip;
+  transform: none;
+  visibility: hidden;
+  pointer-events: none;
+  transition: none !important;
+  z-index: 1;
   will-change: transform;
 }
 
-.structa-logo-slot {
-  order: 0;
-}
-
-.structa-icon-slot {
-  order: 2;
-}
-
-.structa-logo-inner {
+/* Bottom Ambient Bg-Gradient Glow inside Expanded Card */
+.fpn-card-glow {
   position: absolute;
-  top: 50%;
-  left: 50%;
-  width: 28px;
-  height: 28px;
-  transform: translate(-50%, -50%);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  overflow: visible;
-}
-
-.structa-logo-link {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  width: 100%;
-  height: 100%;
-  transition: opacity 0.2s var(--ease);
-}
-
-.structa-logo-link:hover {
-  opacity: 0.72;
-}
-
-.structa-mark-img {
-  display: block;
-  width: 100%;
-  height: 100%;
-  object-fit: contain;
-  filter: invert(1) !important;
-  user-select: none;
-}
-
-/* Exact Structa 30x30 Icon Holder (.framer-v5v3ae) & Dots Six SVG (.framer-sqrd7k) */
-.structa-icon-inner {
-  position: absolute;
-  top: 50%;
-  left: 50%;
-  width: 30px;
-  height: 30px;
-  transform: translate(-50%, -50%);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  overflow: visible;
-}
-
-.site-header.structa-header .structa-toggle.menu-button.work-header-toggle {
-  position: relative;
-  top: auto;
-  right: auto;
-  left: auto;
-  margin: 0;
-  width: 30px;
-  height: 30px;
-  border-radius: 50%;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  color: #000;
-  opacity: 1;
-  visibility: visible;
-  transform: none;
-  mix-blend-mode: normal;
-  letter-spacing: normal;
-  z-index: 2;
-}
-
-.site-header.structa-header .structa-toggle.menu-button:before {
-  display: none;
-}
-
-.structa-dots-svg {
-  display: block;
-  width: 30px;
-  height: 30px;
-}
-
-/* Exact Structa Menu Items Container (.framer-1ujj7v5) — overrides legacy .menu-panel & .header-inner */
-.site-header.structa-header .structa-items.menu-panel.header-inner {
-  position: absolute;
-  top: 50%;
-  left: 50%;
-  width: 0;
-  height: 0;
-  padding: 0;
-  margin: 0;
-  display: flex;
-  flex-direction: row;
-  align-items: center;
-  justify-content: center;
-  transform: translate(-50%, -50%);
-  z-index: 1;
-  visibility: hidden;
+  bottom: -500px;
+  left: -45px;
+  right: -97px;
+  height: 333px;
+  border-radius: 500px;
+  background: radial-gradient(circle, #eef5ff 0%, #b8c7d9 48%, #4d6fa8 100%);
+  border: 45px solid #2b4e96;
+  filter: blur(22px);
+  -webkit-filter: blur(22px);
+  transform: rotate(-6deg);
   pointer-events: none;
-  overflow: hidden;
+  z-index: 0;
+  transition: bottom 0.55s cubic-bezier(0.22, 1, 0.36, 1);
 }
 
-.site-header.structa-header .structa-items.menu-panel.header-inner.is-active {
+.fpn-nav-col {
   position: relative;
-  top: unset;
-  left: unset;
-  order: 1;
-  width: min-content;
-  height: min-content;
-  transform: none;
-  visibility: visible;
-  pointer-events: auto;
-  overflow: visible;
-  gap: 24px;
-}
-
-.structa-pill.is-mobile .structa-items.menu-panel.header-inner.is-active {
+  display: flex;
+  flex: none;
   flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  z-index: 1;
+}
+
+.fpn-nav-list {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
   gap: 24px;
 }
 
-.structa-mobile-close {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  width: 24px;
-  height: 24px;
-  color: #000;
-  cursor: pointer;
-  flex-shrink: 0;
-  transition: opacity 0.2s var(--ease);
+.fpn-nav-link {
+  position: relative;
+  display: inline-block;
+  font-size: 40px;
+  font-weight: 500;
+  letter-spacing: -0.04em;
+  line-height: 1.1;
+  color: #ffffff;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: color 0.2s ease, opacity 0.2s ease;
 }
 
-.structa-mobile-close:hover {
+.fpn-nav-link:hover {
   opacity: 0.65;
 }
 
-.structa-nav {
+.fpn-nav-link.is-current {
+  color: #b8c7d9;
+}
+
+.fpn-social-col {
+  position: relative;
   display: flex;
-  flex-direction: row;
+  flex: none;
+  flex-direction: column;
+  align-items: flex-end;
+  justify-content: flex-start;
+  gap: 18px;
+  padding-bottom: 6px;
+  z-index: 1;
+}
+
+.fpn-social-list {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 12px;
+}
+
+.fpn-social-link {
+  display: inline-block;
+  font-size: 14px;
+  font-weight: 500;
+  letter-spacing: -0.02em;
+  line-height: 1;
+  color: #ffffff;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: opacity 0.2s ease;
+}
+
+.fpn-social-link:hover {
+  opacity: 0.65;
+}
+
+.fpn-mobile-lang {
+  display: none;
+}
+
+/* Top Circular Close (Collapse) Button */
+.fpn-collapse-btn {
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 40px;
+  height: 40px;
+  padding: 8px;
+  border-radius: 500px;
+  background-color: #000000;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  color: #ffffff;
+  display: inline-flex;
+  flex: none;
   align-items: center;
   justify-content: center;
-  gap: 30px;
+  overflow: clip;
+  pointer-events: none;
+  z-index: 1;
+  will-change: transform;
+  transition: opacity 0.2s ease;
 }
 
-html[dir="rtl"] .structa-nav {
-  direction: rtl;
+.fpn-close-svg {
+  display: block;
+  width: 24px;
+  height: 24px;
 }
 
-.structa-pill.is-mobile .structa-nav {
-  flex-direction: column;
-  gap: 24px;
+/* Bridge Variant (Step 2 of 3-step morph) */
+.site-header.fpn-header .fpn-root.fpn-v-bridge .fpn-main {
+  order: 2;
 }
 
-.structa-link-wrap {
-  flex: none;
-  white-space: pre;
-  will-change: transform, opacity, filter;
+.site-header.fpn-header .fpn-root.fpn-v-bridge .fpn-nav-card.menu-panel.header-inner {
+  order: 1;
+  position: relative;
+  left: unset;
+  top: unset;
 }
 
-.structa-link {
-  display: inline-block;
-  font-size: 16px;
-  font-weight: 800;
-  line-height: 1.2;
-  letter-spacing: 0;
-  white-space: nowrap;
-  color: #0c1018;
-  transition: color 0.25s var(--ease);
+.site-header.fpn-header .fpn-root.fpn-v-bridge .fpn-collapse-btn {
+  order: 0;
+  position: relative;
+  bottom: unset;
+  left: unset;
+  transform: none;
 }
 
-.structa-link:hover,
-.structa-link.is-current {
-  color: #c84400;
+/* Expand Variant (Step 3 of 3-step morph) */
+.site-header.fpn-header .fpn-root.fpn-v-expand .fpn-main {
+  order: 2;
+  width: min-content;
+  padding: 0;
+  gap: 0;
+  justify-content: center;
 }
 
-@media (max-width: 809.98px) {
-  .site-header.structa-header,
-  .structa-lang-bar {
-    top: 24px;
-  }
-
-  .structa-pill.structa-phase-closed {
-    cursor: default;
-  }
-
-  .structa-pill.structa-phase-closed .structa-icon-slot {
-    cursor: pointer;
-  }
+.site-header.fpn-header .fpn-root.fpn-v-expand .fpn-expand-trigger {
+  position: absolute;
+  top: 49%;
+  left: 12px;
+  transform: translateY(-50%);
+  z-index: -1;
+  pointer-events: none;
 }
 
-/* Separate Languages Bar: Right in LTR, Left in RTL */
-.structa-lang-bar {
+.site-header.fpn-header .fpn-root.fpn-v-expand .fpn-nav-card.menu-panel.header-inner {
+  order: 1;
+  position: relative;
+  left: unset;
+  top: unset;
+  width: max-content;
+  min-width: 332px;
+  max-width: calc(100vw - 24px);
+  height: min-content;
+  padding: 44px 36px;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 28px;
+  visibility: visible;
+  pointer-events: auto;
+  box-shadow: 0 24px 64px rgba(0, 0, 0, 0.65);
+}
+
+.site-header.fpn-header .fpn-root.fpn-v-expand .fpn-card-glow {
+  bottom: -240px;
+}
+
+.site-header.fpn-header .fpn-root.fpn-v-expand .fpn-collapse-btn {
+  order: 0;
+  position: relative;
+  bottom: unset;
+  left: unset;
+  transform: none;
+  cursor: pointer;
+  pointer-events: auto;
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.5);
+}
+
+.site-header.fpn-header .fpn-root.fpn-v-expand .fpn-collapse-btn:hover {
+  opacity: 0.8;
+}
+
+/* RTL adjustments */
+html[dir="rtl"] .site-header.fpn-header .fpn-root.fpn-v-expand .fpn-expand-trigger {
+  left: auto;
+  right: 12px;
+}
+
+/* Separate Languages Bar: Top-Right in LTR, Top-Left in RTL */
+.fpn-lang-bar {
   position: fixed;
-  top: 30px;
+  top: 24px;
   right: var(--gutter);
   left: auto;
-  height: 45px;
+  height: 56px;
   display: inline-flex;
   align-items: center;
   z-index: 39;
@@ -518,50 +653,76 @@ html[dir="rtl"] .structa-nav {
     opacity 0.38s var(--ease);
 }
 
-html[dir="rtl"] .structa-lang-bar {
+html[dir="rtl"] .fpn-lang-bar {
   right: auto;
   left: var(--gutter);
 }
 
-.structa-lang-bar.is-hidden-footer {
+.fpn-lang-bar.is-hidden-footer {
   opacity: 0;
-  transform: translateY(-100px);
+  transform: translateY(-110px);
   pointer-events: none;
 }
 
-.contact-page .structa-lang-bar {
+.contact-page .fpn-lang-bar {
   color: #000;
 }
 
-.structa-lang-bar .lang-switcher {
+.fpn-lang-bar .lang-switcher {
   margin-top: 0;
   gap: 12px;
 }
 
-.structa-lang-bar .lang-switcher-btn {
-  font-weight: 800;
+.fpn-lang-bar .lang-switcher-btn {
+  font-weight: 700;
 }
 
-@media (max-width: 640px) {
-  .structa-lang-bar .lang-switcher {
-    gap: 8px;
-    font-size: 11px;
-  }
-}
-
-/* Case Study Page Back Link Only */
-.structa-case-back {
+/* Case Study Page Back Link: Top-Left in LTR, Top-Right in RTL (never collides with centered pill) */
+.fpn-case-back {
   position: fixed;
-  top: 42px;
-  left: 50%;
-  transform: translateX(-50%);
-  z-index: 35;
+  top: 40px;
+  left: var(--gutter);
+  right: auto;
+  z-index: 39;
   white-space: nowrap;
-  font-weight: 800;
+  font-weight: 700;
 }
 
-@media (max-width: 767px) {
-  .structa-case-back {
+html[dir="rtl"] .fpn-case-back {
+  left: auto;
+  right: var(--gutter);
+}
+
+@media (max-width: 809.98px) {
+  .site-header.fpn-header {
+    top: 18px;
+  }
+
+  .fpn-lang-bar,
+  .fpn-case-back {
     display: none;
   }
+
+  .fpn-mobile-lang {
+    display: block;
+    margin-top: 8px;
+  }
+
+  .fpn-mobile-lang .lang-switcher {
+    margin-top: 0;
+    gap: 8px;
+    font-size: 11px;
+    color: rgba(255, 255, 255, 0.85);
+  }
+
+  .site-header.fpn-header .fpn-root.fpn-v-expand .fpn-nav-card.menu-panel.header-inner {
+    padding: 36px 28px;
+    gap: 18px;
+    border-radius: 56px;
+  }
+
+  .fpn-nav-link {
+    font-size: 32px;
+  }
 }
+
