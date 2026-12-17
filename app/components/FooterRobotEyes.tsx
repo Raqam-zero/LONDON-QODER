@@ -449,7 +449,7 @@ export default function FooterRobotEyes() {
       <div className="if-eyes-canvas-wrap">
         <Canvas
           frameloop={inView ? 'always' : 'never'}
-          dpr={[1, 1.5]}
+          dpr={[1, 2]}
           camera={{ position: [0, 0, 2.65], fov: 32, near: 0.1, far: 20 }}
           gl={{ alpha: true, antialias: true, powerPreference: 'high-performance' }}
         >
