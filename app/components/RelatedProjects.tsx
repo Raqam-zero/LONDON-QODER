@@ -9,7 +9,13 @@ import type { CaseStudyProject } from '../lib/caseStudies';
 import { isTouchOnlyDevice } from '../lib/device';
 import WorkType from './WorkType';
 
-export default function RelatedProjects({ projects }: { projects: CaseStudyProject[] }) {
+export default function RelatedProjects({
+  projects,
+  darkTheme = false,
+}: {
+  projects: CaseStudyProject[];
+  darkTheme?: boolean;
+}) {
   const sectionRef = useRef<HTMLElement>(null);
   const canvasRef = useRef<HTMLCanvasElement>(null);
 
@@ -204,7 +210,7 @@ export default function RelatedProjects({ projects }: { projects: CaseStudyProje
             </p>
           </>
         )}
-        <Link href="/work" className="pill is-black is-inverse">
+        <Link href="/work" className={`pill${darkTheme ? '' : ' is-black'} is-inverse`}>
           <span>←</span>
           <span>{t('backToWork')}</span>
         </Link>

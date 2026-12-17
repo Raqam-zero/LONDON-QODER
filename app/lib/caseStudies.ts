@@ -50,6 +50,7 @@ export type CaseStudySlice =
 export interface CaseStudyProject {
   uid: string;
   hidden?: boolean;
+  layoutVariant?: 'default' | 'editorial-dark';
   title: string;
   metaTitle: string;
   metaDescription: string;

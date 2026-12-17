@@ -153,8 +153,10 @@ export default function CaseStudy({ project: baseProject, related: baseRelated }
 
   const accent = project.color || '#FFFFFF';
 
+  const isEditorialDark = project.layoutVariant === 'editorial-dark';
+
   return (
-    <div ref={rootRef} className="site project-page">
+    <div ref={rootRef} className={`site project-page${isEditorialDark ? ' project-page--editorial-dark' : ''}`}>
       <Navigation compact backHref="/work" open={menuOpen} visible={menuVisible} toggle={toggleMenu} close={closeMenu} />
       <main>
         <div ref={stickyWrapRef} className="project-sticky-wrap">
@@ -386,7 +388,7 @@ export default function CaseStudy({ project: baseProject, related: baseRelated }
           </div>
         </IntroGradient>
 
-        <RelatedProjects projects={related} />
+        <RelatedProjects projects={related} darkTheme={isEditorialDark} />
       </main>
       <Footer onTop={() => scrollTo(0, 1.2)} />
       <div className={`cookie-banner${cookies ? ' is-active' : ''}`} role="region" aria-label={tCookie('ariaLabel')} inert={!cookies}>

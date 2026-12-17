@@ -632,7 +632,8 @@
           "role": "Backend & Data",
           "name": "Node.js, Express, MongoDB & MySQL"
         }
-      ]
+      ],
+      "layoutVariant": "editorial-dark"
     },
     {
       "uid": "yonex-ezone-espresso-brown",
