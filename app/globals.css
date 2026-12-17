@@ -1206,6 +1206,16 @@ html[dir="rtl"] .if-link.is-current .if-link-label {
   pointer-events: none;
 }
 
+.if-eyes-trigger {
+  position: absolute;
+  inset: 14% 8% 10%;
+  z-index: 3;
+  border-radius: 999px;
+  background: transparent;
+  cursor: pointer;
+  pointer-events: auto;
+}
+
 /* SECTION 3: Seamless Glow Footer Bottom Section & Hover-Glow Wordmark (no outer box border) */
 .gf-card.if-bottom-card {
   position: relative;

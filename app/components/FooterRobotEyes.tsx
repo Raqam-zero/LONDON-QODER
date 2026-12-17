@@ -6,37 +6,118 @@ import { Canvas, useFrame } from '@react-three/fiber';
 import { Environment, Lightformer } from '@react-three/drei';
 import { isTouchOnlyDevice } from '../lib/device';
 
-/**
- * Single pixel-art LED eye arch matching the Hero robot's iconic `happy` eye
- * in RobotHero3D.tsx (`.####.`, `######`, `##..##`, `##..##`).
- */
-const HERO_EYE_GRID = [
-  '.####.',
-  '######',
-  '##..##',
-  '##..##',
+type FooterEyeExpression =
+  | 'happy'
+  | 'excited'
+  | 'proud'
+  | 'surprised'
+  | 'confused'
+  | 'angry'
+  | 'sleepy';
+
+const EYE_EXPRESSIONS: FooterEyeExpression[] = [
+  'happy',
+  'excited',
+  'proud',
+  'surprised',
+  'confused',
+  'angry',
+  'sleepy',
 ];
 
 /**
- * Generates paired color + emissive textures for a glossy obsidian-black 3D robot
- * eye sphere with the Hero robot's glowing white LED pixel-art eye on the +Z front pole.
+ * Paired left/right single-eye pixel-art LED matrices matching the Hero robot's
+ * expressions in RobotHero3D.tsx.
  */
-function createRobotEyeTextures(): {
+const EXPRESSION_EYES: Record<
+  FooterEyeExpression,
+  { left: string[]; right: string[]; cell: number; yOffset?: number }
+> = {
+  // Happy (^ ^ sleek glowing arches)
+  happy: {
+    cell: 28,
+    left: ['.####.', '######', '##..##', '##..##'],
+    right: ['.####.', '######', '##..##', '##..##'],
+  },
+  // Excited (^ ^ with twinkling sparkle)
+  excited: {
+    cell: 24,
+    left: ['..##..', '.####.', '##..##', '......', '.#....'],
+    right: ['....#.', '...###', '....#.', '.####.', '##..##'],
+  },
+  // Proud / Confident (slanted brows + ^ ^ arches)
+  proud: {
+    cell: 26,
+    left: ['###...', '..##..', '.####.', '##..##'],
+    right: ['...###', '..##..', '.####.', '##..##'],
+  },
+  // Surprised (wide open glowing O O eyes with pupils)
+  surprised: {
+    cell: 24,
+    left: ['.###.', '#####', '##.##', '##.##', '#####', '.###.'],
+    right: ['.###.', '#####', '##.##', '##.##', '#####', '.###.'],
+  },
+  // Confused / Curious (asymmetric wide eye + squinting eye)
+  confused: {
+    cell: 24,
+    left: ['.###.', '#####', '#####', '#####', '.###.'],
+    right: ['......', '######', '......', '.####.', '.####.'],
+  },
+  // Angry / Fierce (inward-slanted sharp eyes)
+  angry: {
+    cell: 26,
+    left: ['##....', '.#####', '..####', '...##.'],
+    right: ['....##', '#####.', '####..', '.##...'],
+  },
+  // Sleepy (gentle droopy u u half-closed eyes)
+  sleepy: {
+    cell: 28,
+    yOffset: 10,
+    left: ['##..##', '######', '.####.'],
+    right: ['##..##', '######', '.####.'],
+  },
+};
+
+interface EyeTexturePair {
+  colorCanvas: HTMLCanvasElement;
+  emissiveCanvas: HTMLCanvasElement;
   colorMap: THREE.CanvasTexture;
   emissiveMap: THREE.CanvasTexture;
-} {
+}
+
+function createEmptyEyeTexturePair(): EyeTexturePair {
   const w = 1024;
   const h = 512;
 
   const colorCanvas = document.createElement('canvas');
   colorCanvas.width = w;
   colorCanvas.height = h;
-  const cCtx = colorCanvas.getContext('2d')!;
 
   const emissiveCanvas = document.createElement('canvas');
   emissiveCanvas.width = w;
   emissiveCanvas.height = h;
-  const eCtx = emissiveCanvas.getContext('2d')!;
+
+  const colorMap = new THREE.CanvasTexture(colorCanvas);
+  colorMap.colorSpace = THREE.SRGBColorSpace;
+  colorMap.anisotropy = 4;
+
+  const emissiveMap = new THREE.CanvasTexture(emissiveCanvas);
+  emissiveMap.colorSpace = THREE.SRGBColorSpace;
+  emissiveMap.anisotropy = 4;
+
+  return { colorCanvas, emissiveCanvas, colorMap, emissiveMap };
+}
+
+function paintEyeTexturePair(
+  pair: EyeTexturePair,
+  grid: string[],
+  cell: number,
+  yOffset = 0,
+) {
+  const w = pair.colorCanvas.width;
+  const h = pair.colorCanvas.height;
+  const cCtx = pair.colorCanvas.getContext('2d')!;
+  const eCtx = pair.emissiveCanvas.getContext('2d')!;
 
   // 1. Deep glossy obsidian-black base (matching Hero robot visor)
   cCtx.fillStyle = '#06080d';
@@ -55,25 +136,23 @@ function createRobotEyeTextures(): {
   eCtx.fillStyle = '#000000';
   eCtx.fillRect(0, 0, w, h);
 
-  // 2. Draw Hero-matched glowing pixel-art LED eye centered on +Z front pole (cx, cy)
+  // 2. Draw Hero-matched glowing pixel-art LED eye centered on +Z front pole
   const cx = w * 0.5;
-  const cy = h * 0.5;
-  const cell = 28;
-  const gap = 4.2;
+  const cy = h * 0.5 + yOffset;
+  const gap = Math.max(3, cell * 0.15);
   const drawPx = cell - gap;
-  const numRows = HERO_EYE_GRID.length;
-  const numCols = HERO_EYE_GRID[0].length;
-  const startX = cx - (numCols * cell) * 0.5;
-  const startY = cy - (numRows * cell) * 0.5;
+  const numRows = grid.length;
+  const numCols = grid[0].length;
+  const startX = cx - numCols * cell * 0.5;
+  const startY = cy - numRows * cell * 0.5;
 
   const drawLedEye = (ctx: CanvasRenderingContext2D, bloomBlur: number) => {
     ctx.save();
-    // Pass 1: Soft optical LED bloom
     ctx.shadowColor = 'rgba(220, 240, 255, 0.92)';
     ctx.shadowBlur = bloomBlur;
     ctx.fillStyle = '#f4faff';
     for (let r = 0; r < numRows; r++) {
-      const row = HERO_EYE_GRID[r];
+      const row = grid[r];
       for (let c = 0; c < numCols; c++) {
         if (row[c] !== '#') continue;
         const px = startX + c * cell + gap * 0.5;
@@ -82,11 +161,10 @@ function createRobotEyeTextures(): {
       }
     }
 
-    // Pass 2: Crisp bright white core for sharp LED pixel definition
     ctx.shadowBlur = 0;
     ctx.fillStyle = '#ffffff';
     for (let r = 0; r < numRows; r++) {
-      const row = HERO_EYE_GRID[r];
+      const row = grid[r];
       for (let c = 0; c < numCols; c++) {
         if (row[c] !== '#') continue;
         const px = startX + c * cell + gap * 0.5;
@@ -100,39 +178,47 @@ function createRobotEyeTextures(): {
   drawLedEye(cCtx, 22);
   drawLedEye(eCtx, 26);
 
-  const colorMap = new THREE.CanvasTexture(colorCanvas);
-  colorMap.colorSpace = THREE.SRGBColorSpace;
-  colorMap.anisotropy = 4;
-  colorMap.needsUpdate = true;
-
-  const emissiveMap = new THREE.CanvasTexture(emissiveCanvas);
-  emissiveMap.colorSpace = THREE.SRGBColorSpace;
-  emissiveMap.anisotropy = 4;
-  emissiveMap.needsUpdate = true;
-
-  return { colorMap, emissiveMap };
+  pair.colorMap.needsUpdate = true;
+  pair.emissiveMap.needsUpdate = true;
 }
 
 interface EyeSpheresSceneProps {
   containerRef: React.RefObject<HTMLDivElement | null>;
   reducedMotion: boolean;
+  expression: FooterEyeExpression;
+  pulseCount: number;
 }
 
-function EyeSpheresScene({ containerRef, reducedMotion }: EyeSpheresSceneProps) {
+function EyeSpheresScene({
+  containerRef,
+  reducedMotion,
+  expression,
+  pulseCount,
+}: EyeSpheresSceneProps) {
   const groupRef = useRef<THREE.Group>(null);
   const leftEyeRef = useRef<THREE.Group>(null);
   const rightEyeRef = useRef<THREE.Group>(null);
   const leftLidRef = useRef<THREE.Mesh>(null);
   const rightLidRef = useRef<THREE.Mesh>(null);
 
-  const { colorMap, emissiveMap } = useMemo(() => createRobotEyeTextures(), []);
+  const leftPair = useMemo(() => createEmptyEyeTexturePair(), []);
+  const rightPair = useMemo(() => createEmptyEyeTexturePair(), []);
+
+  // Repaint left & right textures whenever expression changes
+  useEffect(() => {
+    const spec = EXPRESSION_EYES[expression] ?? EXPRESSION_EYES.happy;
+    paintEyeTexturePair(leftPair, spec.left, spec.cell, spec.yOffset ?? 0);
+    paintEyeTexturePair(rightPair, spec.right, spec.cell, spec.yOffset ?? 0);
+  }, [expression, leftPair, rightPair]);
 
   useEffect(() => {
     return () => {
-      colorMap.dispose();
-      emissiveMap.dispose();
+      leftPair.colorMap.dispose();
+      leftPair.emissiveMap.dispose();
+      rightPair.colorMap.dispose();
+      rightPair.emissiveMap.dispose();
     };
-  }, [colorMap, emissiveMap]);
+  }, [leftPair, rightPair]);
 
   const stateRef = useRef({
     pointerX: 0,
@@ -143,9 +229,17 @@ function EyeSpheresScene({ containerRef, reducedMotion }: EyeSpheresSceneProps) 
     rotX: 0,
     shiftX: 0,
     peekY: 0,
+    popScale: 1,
     blinkTimer: 2.8,
     blinkPhase: -1,
   });
+
+  // Trigger snappy micro-bounce & quick blink when user clicks to change expression
+  useEffect(() => {
+    if (pulseCount === 0) return;
+    stateRef.current.popScale = 1.1;
+    stateRef.current.blinkPhase = 0;
+  }, [pulseCount]);
 
   // Full-viewport passive pointer tracking relative to the eyes stage
   useEffect(() => {
@@ -202,23 +296,22 @@ function EyeSpheresScene({ containerRef, reducedMotion }: EyeSpheresSceneProps) 
       targetNx = st.pointerX;
       targetNy = st.pointerY;
     } else {
-      // Smooth organic idle gaze for touch devices or before mouse moves
       targetNx = Math.sin(t * 0.7) * 0.46;
       targetNy = Math.sin(t * 1.2) * 0.24 - 0.08;
     }
 
     const follow = 1 - Math.exp(-dt * 10.5);
-    // Rotate both glossy black 3D eye spheres directly toward cursor
     st.rotY = THREE.MathUtils.lerp(st.rotY, targetNx * 0.58, follow);
     st.rotX = THREE.MathUtils.lerp(st.rotX, targetNy * 0.42, follow);
-    // Subtle horizontal & vertical peek
     st.shiftX = THREE.MathUtils.lerp(st.shiftX, targetNx * 0.08, follow);
     const targetPeek = st.pointerActive ? -targetNy * 0.055 : Math.sin(t * 1.25) * 0.022;
     st.peekY = THREE.MathUtils.lerp(st.peekY, targetPeek, follow);
+    st.popScale = THREE.MathUtils.lerp(st.popScale, 1, 1 - Math.exp(-dt * 12));
 
     if (groupRef.current) {
       groupRef.current.position.x = st.shiftX;
       groupRef.current.position.y = -0.06 + st.peekY;
+      groupRef.current.scale.setScalar(st.popScale);
     }
 
     const leftYaw = st.rotY + 0.035;
@@ -266,8 +359,8 @@ function EyeSpheresScene({ containerRef, reducedMotion }: EyeSpheresSceneProps) 
           <mesh rotation={[0, -Math.PI / 2, 0]}>
             <sphereGeometry args={[eyeRadius, 48, 36]} />
             <meshPhysicalMaterial
-              map={colorMap}
-              emissiveMap={emissiveMap}
+              map={leftPair.colorMap}
+              emissiveMap={leftPair.emissiveMap}
               emissive="#eef7ff"
               emissiveIntensity={1.65}
               roughness={0.08}
@@ -290,8 +383,8 @@ function EyeSpheresScene({ containerRef, reducedMotion }: EyeSpheresSceneProps) 
           <mesh rotation={[0, -Math.PI / 2, 0]}>
             <sphereGeometry args={[eyeRadius, 48, 36]} />
             <meshPhysicalMaterial
-              map={colorMap}
-              emissiveMap={emissiveMap}
+              map={rightPair.colorMap}
+              emissiveMap={rightPair.emissiveMap}
               emissive="#eef7ff"
               emissiveIntensity={1.65}
               roughness={0.08}
@@ -315,6 +408,15 @@ export default function FooterRobotEyes() {
   const containerRef = useRef<HTMLDivElement>(null);
   const [inView, setInView] = useState(false);
   const [reducedMotion, setReducedMotion] = useState(false);
+  const [expressionIndex, setExpressionIndex] = useState(0);
+  const [pulseCount, setPulseCount] = useState(0);
+
+  const expression = EYE_EXPRESSIONS[expressionIndex];
+
+  const cycleExpression = () => {
+    setExpressionIndex(current => (current + 1) % EYE_EXPRESSIONS.length);
+    setPulseCount(count => count + 1);
+  };
 
   useEffect(() => {
     const mq = window.matchMedia('(prefers-reduced-motion: reduce)');
@@ -343,7 +445,7 @@ export default function FooterRobotEyes() {
   }, []);
 
   return (
-    <div ref={containerRef} className="if-eyes-stage" aria-hidden="true">
+    <div ref={containerRef} className="if-eyes-stage">
       <div className="if-eyes-canvas-wrap">
         <Canvas
           frameloop={inView ? 'always' : 'never'}
@@ -371,8 +473,19 @@ export default function FooterRobotEyes() {
               scale={[4.5, 2.2, 1]}
             />
           </Environment>
-          <EyeSpheresScene containerRef={containerRef} reducedMotion={reducedMotion} />
+          <EyeSpheresScene
+            containerRef={containerRef}
+            reducedMotion={reducedMotion}
+            expression={expression}
+            pulseCount={pulseCount}
+          />
         </Canvas>
+        <button
+          type="button"
+          className="if-eyes-trigger"
+          onClick={cycleExpression}
+          aria-label={`Robot eyes expression: ${expression}. Click to change expression`}
+        />
       </div>
     </div>
   );
