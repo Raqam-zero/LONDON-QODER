@@ -1,6 +1,7 @@
 'use client';
 
 import dynamic from 'next/dynamic';
+import Image from 'next/image';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { useTranslations } from 'next-intl';
@@ -251,6 +252,16 @@ export default function Footer({ onTop }: { onTop: () => void }) {
         {/* SECTION 1: Top Row (interactive-footer-7 layout adapted to RAQAM ZERO) */}
         <div className="if-top-row">
           <div className="if-cta-block">
+            <Link href="/" className="if-brand-logo" aria-label={tNav('homeAria')}>
+              <Image
+                src="/images/raqam-zero-logo.png"
+                width={1839}
+                height={405}
+                alt="RAQAM ZERO"
+                className="if-brand-logo-img"
+                unoptimized
+              />
+            </Link>
             <p className="if-eyebrow">{t('heading')}</p>
             <a className="if-email-cta" href="mailto:contact@raqamzero.com">
               <span className="if-email-row">
