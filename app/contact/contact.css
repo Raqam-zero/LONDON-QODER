@@ -282,6 +282,68 @@
   margin-top: 80px;
 }
 
+/* Custom architectural section visuals (replaces repeated CirclesLottie while keeping it preserved) */
+.contact-visual {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.contact-visual.is-light {
+  color: #000;
+}
+.contact-visual.is-dark {
+  color: #fff;
+}
+.contact-visual-svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+  overflow: visible;
+}
+.contact-visual .cv-spin-slow {
+  transform-origin: 448px 224.5px;
+  animation: cv-spin 36s linear infinite;
+}
+.contact-visual .cv-spin-med {
+  transform-origin: 448px 224.5px;
+  animation: cv-spin 16s linear infinite;
+}
+.contact-visual .cv-pulse {
+  transform-origin: 448px 224.5px;
+  animation: cv-pulse 3.6s ease-in-out infinite;
+}
+.contact-visual .cv-float-a {
+  animation: cv-float-a 7s ease-in-out infinite alternate;
+}
+.contact-visual .cv-float-b {
+  animation: cv-float-b 8.5s ease-in-out infinite alternate;
+}
+@keyframes cv-spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+@keyframes cv-pulse {
+  0%, 100% { transform: scale(1); opacity: 0.9; }
+  50% { transform: scale(1.38); opacity: 0.25; }
+}
+@keyframes cv-float-a {
+  0% { transform: translateY(-4px); }
+  100% { transform: translateY(5px); }
+}
+@keyframes cv-float-b {
+  0% { transform: translateY(5px); }
+  100% { transform: translateY(-4px); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .contact-visual .cv-spin-slow,
+  .contact-visual .cv-spin-med,
+  .contact-visual .cv-pulse,
+  .contact-visual .cv-float-a,
+  .contact-visual .cv-float-b {
+    animation: none;
+  }
+}
+
 /* Section 1 items */
 .contact-item {
   margin-top: 60px;

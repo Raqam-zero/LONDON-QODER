@@ -8,7 +8,9 @@ import Lenis from 'lenis';
 import { Fragment, useEffect, useMemo, useRef, useState } from 'react';
 import type { FormEvent, ReactNode } from 'react';
 import { getLocalizedContactData } from '../lib/localizedData';
-import CirclesLottie from './CirclesLottie';
+// Preserved temporarily in case we want to restore the original CirclesLottie graphics:
+// import CirclesLottie from './CirclesLottie';
+import ContactVisual from './ContactVisuals';
 import Footer from './Footer';
 import { useAppLocale } from './LocaleProvider';
 import Navigation from './Navigation';
@@ -315,7 +317,8 @@ export default function Contact() {
             <div className="contact-section-inner">
               <div className="row">
                 <div className="col contact-main-col">
-                  <CirclesLottie className="contact-circles" white />
+                  {/* Preserved original graphic: <CirclesLottie className="contact-circles" white /> */}
+                  <ContactVisual variant="signal" className="contact-circles" />
 
                   <div className="contact-item">
                     <div className="row is-between">
@@ -396,7 +399,8 @@ export default function Contact() {
                         </div>
                       </div>
                       <div className="col contact-form-circles">
-                        <CirclesLottie className="contact-circles contact-circles--2" white={false} />
+                        {/* Preserved original graphic: <CirclesLottie className="contact-circles contact-circles--2" white={false} /> */}
+                        <ContactVisual variant="blueprint" className="contact-circles contact-circles--2" dark />
                       </div>
                     </div>
 
@@ -506,7 +510,8 @@ export default function Contact() {
                       </div>
                     </div>
                   </div>
-                  <CirclesLottie className="contact-circles contact-circles--3" white />
+                  {/* Preserved original graphic: <CirclesLottie className="contact-circles contact-circles--3" white /> */}
+                  <ContactVisual variant="network" className="contact-circles contact-circles--3" />
                 </div>
               </div>
             </div>
