@@ -9,7 +9,7 @@ export const projects = [
   {
     title: 'ATHLETIC STORE EG ‣ E-COMMERCE PLATFORM & DESIGN SYSTEM',
     categories: ['Digital', 'Brand design'],
-    image: '/images/athletic-store-eg.jpg',
+    image: '/images/athletic-store-eg-showcase.jpg',
     slug: 'athletic-store-eg',
   },
 ];
