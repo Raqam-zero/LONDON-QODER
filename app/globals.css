@@ -876,10 +876,10 @@ html[dir="rtl"] .fpn-lang-bar {
   font-weight: 700;
 }
 
-/* Case Study Page Back Link: Top-Left in LTR, Top-Right in RTL — sits cleanly below corner brand logo */
+/* Case Study Page Back Link: Top-Left in LTR, Top-Right in RTL — takes the corner slot on Case Study pages */
 .fpn-case-back {
   position: absolute;
-  top: 88px;
+  top: 40px;
   left: var(--gutter);
   right: auto;
   z-index: 39;

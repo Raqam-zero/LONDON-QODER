@@ -428,23 +428,25 @@ export default function Navigation({
         </MotionConfig>
       </header>
 
-      {/* BRAND LOGO: Top-Left in LTR, Top-Right in RTL — target for preloader logo glide */}
-      <Link
-        href="/"
-        className={`fpn-brand-corner${pathname !== '/' ? ' is-inner-page' : ''}${pathname === '/' && hiddenAtFooter ? ' is-hidden-footer' : ''}`}
-        aria-label={tNav('homeAria')}
-      >
-        <Image
-          src="/images/raqam-zero-logo.png"
-          width={1839}
-          height={405}
-          alt="RAQAM ZERO"
-          className="fpn-brand-corner-img"
-          data-header-brand-logo="true"
-          unoptimized
-          preload
-        />
-      </Link>
+      {/* BRAND LOGO: Top-Left in LTR, Top-Right in RTL — hidden on Case Study pages where Back link takes this slot */}
+      {!backHref && (
+        <Link
+          href="/"
+          className={`fpn-brand-corner${pathname !== '/' ? ' is-inner-page' : ''}${pathname === '/' && hiddenAtFooter ? ' is-hidden-footer' : ''}`}
+          aria-label={tNav('homeAria')}
+        >
+          <Image
+            src="/images/raqam-zero-logo.png"
+            width={1839}
+            height={405}
+            alt="RAQAM ZERO"
+            className="fpn-brand-corner-img"
+            data-header-brand-logo="true"
+            unoptimized
+            preload
+          />
+        </Link>
+      )}
 
       {/* LANGUAGES BAR: Top-Right in LTR, Top-Left in RTL — stays at top of inner pages without following scroll */}
       <div

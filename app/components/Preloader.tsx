@@ -77,8 +77,19 @@ export default function Preloader({ ready }: { ready: boolean }) {
       if (logoEl && targetEl) {
         const fromRect = logoEl.getBoundingClientRect();
         const targetRect = targetEl.getBoundingClientRect();
+        const cornerEl = targetEl.closest<HTMLElement>('.fpn-brand-corner');
+        const isTargetVisibleInViewport =
+          fromRect.width > 0 &&
+          fromRect.height > 0 &&
+          targetRect.width > 0 &&
+          targetRect.height > 0 &&
+          targetRect.top >= 0 &&
+          targetRect.bottom <= window.innerHeight &&
+          targetRect.left >= 0 &&
+          targetRect.right <= window.innerWidth &&
+          !cornerEl?.classList.contains('is-hidden-footer');
 
-        if (fromRect.width > 0 && fromRect.height > 0 && targetRect.width > 0 && targetRect.height > 0) {
+        if (isTargetVisibleInViewport) {
           const dx = targetRect.left + targetRect.width / 2 - (fromRect.left + fromRect.width / 2);
           const dy = targetRect.top + targetRect.height / 2 - (fromRect.top + fromRect.height / 2);
           const scaleX = targetRect.width / fromRect.width;
