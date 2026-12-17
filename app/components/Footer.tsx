@@ -85,9 +85,24 @@ export default function Footer({ onTop }: { onTop: () => void }) {
   const measureRef = useRef<HTMLSpanElement>(null);
   const pointerRef = useRef({ cx: 0, cy: 0, mx: 0, my: 0, frame: 0 });
 
+  const isInnerPage = pathname !== '/';
   const [glowIn, setGlowIn] = useState(false);
   const [wmIn, setWmIn] = useState(false);
+  const [showFloatingTop, setShowFloatingTop] = useState(false);
   const [fontSize, setFontSize] = useState<number | null>(null);
+
+  useEffect(() => {
+    if (!isInnerPage) return;
+    const onScroll = () => {
+      setShowFloatingTop(window.scrollY > 320);
+    };
+    const rafId = requestAnimationFrame(onScroll);
+    window.addEventListener('scroll', onScroll, { passive: true });
+    return () => {
+      cancelAnimationFrame(rafId);
+      window.removeEventListener('scroll', onScroll);
+    };
+  }, [isInnerPage]);
 
   // Reveal glow and monumental wordmark smoothly on scroll into view (exact Glow_Footer.js logic)
   useEffect(() => {
@@ -231,163 +246,172 @@ export default function Footer({ onTop }: { onTop: () => void }) {
   );
 
   return (
-    <footer
-      ref={rootRef}
-      className="footer if-footer"
-      id="contact"
-      data-glow-in={glowIn ? 'true' : 'false'}
-      data-wm-in={wmIn ? 'true' : 'false'}
-    >
-      {/* Ambient Background Glow Layer (site cobalt-pearl palette) */}
-      <div className="if-ambient-glow" aria-hidden="true">
-        <div className="if-glow-motion">
-          <div className="if-glow-base" />
-          <div className="if-glow-blob if-glow-blob-a" />
-          <div className="if-glow-blob if-glow-blob-b" />
-          <div className="if-glow-grain" />
+    <>
+      <footer
+        ref={rootRef}
+        className="footer if-footer"
+        id="contact"
+        data-glow-in={glowIn ? 'true' : 'false'}
+        data-wm-in={wmIn ? 'true' : 'false'}
+      >
+        {/* Ambient Background Glow Layer (site cobalt-pearl palette) */}
+        <div className="if-ambient-glow" aria-hidden="true">
+          <div className="if-glow-motion">
+            <div className="if-glow-base" />
+            <div className="if-glow-blob if-glow-blob-a" />
+            <div className="if-glow-blob if-glow-blob-b" />
+            <div className="if-glow-grain" />
+          </div>
         </div>
-      </div>
 
-      <div className="footer-inner if-footer-inner">
-        {/* SECTION 1: Top Row (interactive-footer-7 layout adapted to RAQAM ZERO) */}
-        <div className="if-top-row">
-          <div className="if-cta-block">
-            <Link href="/" className="if-brand-logo" aria-label={tNav('homeAria')}>
-              <Image
-                src="/images/raqam-zero-logo.png"
-                width={1839}
-                height={405}
-                alt="RAQAM ZERO"
-                className="if-brand-logo-img"
-                unoptimized
-              />
-            </Link>
-            <p className="if-eyebrow">{t('heading')}</p>
-            <a className="if-email-cta" href="mailto:contact@raqamzero.com">
-              <span className="if-email-row">
-                <span className="if-email-text">contact@raqamzero.com</span>
-                <span className="if-email-circle" aria-hidden="true">
-                  <span className="if-arrow-slot if-arrow-primary">
-                    <DiagonalArrowIcon />
-                  </span>
-                  <span className="if-arrow-slot if-arrow-secondary">
-                    <DiagonalArrowIcon />
+        <div className="footer-inner if-footer-inner">
+          {/* SECTION 1: Top Row (interactive-footer-7 layout adapted to RAQAM ZERO) */}
+          <div className="if-top-row">
+            <div className="if-cta-block">
+              <Link href="/" className="if-brand-logo" aria-label={tNav('homeAria')}>
+                <Image
+                  src="/images/raqam-zero-logo.png"
+                  width={1839}
+                  height={405}
+                  alt="RAQAM ZERO"
+                  className="if-brand-logo-img"
+                  unoptimized
+                />
+              </Link>
+              <p className="if-eyebrow">{t('heading')}</p>
+              <a className="if-email-cta" href="mailto:contact@raqamzero.com">
+                <span className="if-email-row">
+                  <span className="if-email-text">contact@raqamzero.com</span>
+                  <span className="if-email-circle" aria-hidden="true">
+                    <span className="if-arrow-slot if-arrow-primary">
+                      <DiagonalArrowIcon />
+                    </span>
+                    <span className="if-arrow-slot if-arrow-secondary">
+                      <DiagonalArrowIcon />
+                    </span>
                   </span>
                 </span>
-              </span>
-              <span className="if-email-rule" aria-hidden="true" />
-            </a>
-            <p className="if-location-note">
-              {addressLines.join(' · ')}
-            </p>
-          </div>
+                <span className="if-email-rule" aria-hidden="true" />
+              </a>
+              <p className="if-location-note">
+                {addressLines.join(' · ')}
+              </p>
+            </div>
 
-          <div className="if-link-columns">
-            <nav className="if-link-col" aria-label={tNav('footerNavAria')}>
-              <h3 className="if-col-heading">{tNav('mainNavAria')}</h3>
-              <ul className="if-link-list">
-                {navigation.map(item => {
-                  const isCurrent = item.href === pathname;
-                  return (
-                    <li key={item.href}>
-                      <Link
-                        href={item.href}
-                        aria-current={isCurrent ? 'page' : undefined}
-                        className={`if-link${isCurrent ? ' is-current' : ''}`}
-                      >
-                        <span className="if-link-dot" aria-hidden="true" />
-                        <span className="if-link-label">{tNav(NAV_KEYS[item.href] ?? 'home')}</span>
-                      </Link>
-                    </li>
-                  );
-                })}
-              </ul>
-            </nav>
+            <div className="if-link-columns">
+              <nav className="if-link-col" aria-label={tNav('footerNavAria')}>
+                <h3 className="if-col-heading">{tNav('mainNavAria')}</h3>
+                <ul className="if-link-list">
+                  {navigation.map(item => {
+                    const isCurrent = item.href === pathname;
+                    return (
+                      <li key={item.href}>
+                        <Link
+                          href={item.href}
+                          aria-current={isCurrent ? 'page' : undefined}
+                          className={`if-link${isCurrent ? ' is-current' : ''}`}
+                        >
+                          <span className="if-link-dot" aria-hidden="true" />
+                          <span className="if-link-label">{tNav(NAV_KEYS[item.href] ?? 'home')}</span>
+                        </Link>
+                      </li>
+                    );
+                  })}
+                </ul>
+              </nav>
 
-            <div className="if-link-col">
-              <h3 className="if-col-heading">{t('followUs')}</h3>
-              <ul className="if-link-list">
-                <li>
-                  <a
-                    href="https://github.com/Raqam-zero"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="if-link"
-                  >
-                    <span className="if-link-dot" aria-hidden="true" />
-                    <span className="if-link-label">GitHub ↗</span>
-                  </a>
-                </li>
-                <li>
-                  <a
-                    href="https://www.linkedin.com/"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="if-link"
-                  >
-                    <span className="if-link-dot" aria-hidden="true" />
-                    <span className="if-link-label">LinkedIn ↗</span>
-                  </a>
-                </li>
-              </ul>
-              <div className="if-footer-lang">
-                <LanguageSwitcher />
+              <div className="if-link-col">
+                <h3 className="if-col-heading">{t('followUs')}</h3>
+                <ul className="if-link-list">
+                  <li>
+                    <a
+                      href="https://github.com/Raqam-zero"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="if-link"
+                    >
+                      <span className="if-link-dot" aria-hidden="true" />
+                      <span className="if-link-label">GitHub ↗</span>
+                    </a>
+                  </li>
+                  <li>
+                    <a
+                      href="https://www.linkedin.com/"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="if-link"
+                    >
+                      <span className="if-link-dot" aria-hidden="true" />
+                      <span className="if-link-label">LinkedIn ↗</span>
+                    </a>
+                  </li>
+                </ul>
+                <div className="if-footer-lang">
+                  <LanguageSwitcher />
+                </div>
               </div>
             </div>
           </div>
+
+          {/* SECTION 2: Seamless Glow Footer Bottom Section & Hover-Glow Wordmark */}
+          <div
+            ref={cardRef}
+            className="gf-card if-bottom-card"
+            onPointerMove={onCardPointerMove}
+            onPointerLeave={onCardPointerLeave}
+          >
+            <div className="gf-bottom">
+              <p className="gf-copy">{t('copyright')}</p>
+              <div className="gf-legal-actions">
+                <Link href="/policy" className="if-legal-link">
+                  {tNav('policy')}
+                </Link>
+                <FooterRobotEyes />
+              </div>
+            </div>
+
+            <div ref={wmWrapRef} className="gf-wm-wrap" aria-hidden="true">
+              <div
+                ref={wmRef}
+                className="gf-wm"
+                style={{
+                  fontSize: fontSize !== null ? `${fontSize}px` : 'clamp(44px, 12.5vw, 188px)',
+                }}
+              >
+                <span className="gf-wm-base">{wordmarkContent}</span>
+                <span className="gf-wm-hi">{wordmarkContent}</span>
+              </div>
+              <span
+                ref={measureRef}
+                className="gf-wm-measure"
+                style={{ fontSize: `${MEASURE_SIZE}px` }}
+              >
+                {wordmarkContent}
+              </span>
+            </div>
+          </div>
         </div>
+      </footer>
 
-        {/* SECTION 2: Interactive 3D Robot Eyes (.glb LED_Screen + Visor_Glass peeking over card) */}
-        <FooterRobotEyes />
-
-        {/* SECTION 3: Seamless Glow Footer Bottom Section & Hover-Glow Wordmark */}
-        <div
-          ref={cardRef}
-          className="gf-card if-bottom-card"
-          onPointerMove={onCardPointerMove}
-          onPointerLeave={onCardPointerLeave}
+      {isInnerPage && (
+        <button
+          type="button"
+          className={`floating-top-btn${showFloatingTop ? ' is-visible' : ''}`}
+          onClick={onTop}
+          aria-label={t('top').replace(/\s*↑\s*$/, '')}
+          tabIndex={showFloatingTop ? 0 : -1}
         >
-          <div className="gf-bottom">
-            <p className="gf-copy">{t('copyright')}</p>
-            <div className="gf-legal-actions">
-              <Link href="/policy" className="if-legal-link">
-                {tNav('policy')}
-              </Link>
-              <button type="button" className="gf-top" onClick={onTop}>
-                <span>{t('top').replace(/\s*↑\s*$/, '')}</span>
-                <span className="gf-top-icon" aria-hidden="true">
-                  <span className="gf-arrow gf-arrow-1">
-                    <ArrowUpIcon />
-                  </span>
-                  <span className="gf-arrow gf-arrow-2">
-                    <ArrowUpIcon />
-                  </span>
-                </span>
-              </button>
-            </div>
-          </div>
-
-          <div ref={wmWrapRef} className="gf-wm-wrap" aria-hidden="true">
-            <div
-              ref={wmRef}
-              className="gf-wm"
-              style={{
-                fontSize: fontSize !== null ? `${fontSize}px` : 'clamp(44px, 12.5vw, 188px)',
-              }}
-            >
-              <span className="gf-wm-base">{wordmarkContent}</span>
-              <span className="gf-wm-hi">{wordmarkContent}</span>
-            </div>
-            <span
-              ref={measureRef}
-              className="gf-wm-measure"
-              style={{ fontSize: `${MEASURE_SIZE}px` }}
-            >
-              {wordmarkContent}
+          <span>{t('top').replace(/\s*↑\s*$/, '')}</span>
+          <span className="gf-top-icon" aria-hidden="true">
+            <span className="gf-arrow gf-arrow-1">
+              <ArrowUpIcon />
             </span>
-          </div>
-        </div>
-      </div>
-    </footer>
+            <span className="gf-arrow gf-arrow-2">
+              <ArrowUpIcon />
+            </span>
+          </span>
+        </button>
+      )}
+    </>
   );
 }
