@@ -5,12 +5,14 @@ import { useEffect, useRef, useState } from 'react';
 import { createStaticGradient } from '../lib/gradient';
 import type { GradientOptions } from '../lib/gradient';
 
+const MIN_COLOR_SIZE = 0.001;
+
 const TRANSITION_OPTIONS: GradientOptions = {
   color1: '#9A4D33',
   color2: '#FEA900',
   color3: '#FEA900',
   color4: '#9BC99B',
-  colorSize: 0,
+  colorSize: MIN_COLOR_SIZE,
   colorSpacing: 0.52,
   colorRotation: -0.381592653589793,
   colorSpread: 4.52,
@@ -33,9 +35,9 @@ function randomBetween(min: number, max: number) {
 /**
  * Full-screen WebGL route transition matching monopo.london's c-AppTransition:
  * - Intercepts internal link clicks and sweeps the warm terracotta/amber/sage WebGL gradient
- *   in over 800ms (colorSize 0 -> 1, randomized displacement 1..5 & seed -0.3..-0.1)
- * - Pauses rendering while Next.js commits the destination route, scrolls to top, then sweeps
- *   out over 800ms (colorSize 1 -> 0) once the destination pathname renders.
+ *   in over 800ms (colorSize 0.001 -> 1, randomized displacement 1..5 & seed -0.3..-0.1)
+ * - Automatically recovers if the browser evicts the WebGL context across navigations,
+ *   while falling back seamlessly to a matching CSS gradient so a blank/white screen never appears.
  */
 export default function RouteTransition() {
   const router = useRouter();
@@ -43,6 +45,8 @@ export default function RouteTransition() {
   const routerRef = useRef(router);
   const canvasRef = useRef<HTMLCanvasElement>(null);
   const [active, setActive] = useState(false);
+  const [canvasReady, setCanvasReady] = useState(false);
+  const [canvasKey, setCanvasKey] = useState(0);
 
   useEffect(() => {
     routerRef.current = router;
@@ -51,9 +55,9 @@ export default function RouteTransition() {
   const stateRef = useRef({
     phase: 'idle' as 'idle' | 'entering' | 'waiting' | 'leaving',
     startTime: 0,
-    fromColorSize: 0,
-    toColorSize: 0,
-    colorSize: 0,
+    fromColorSize: MIN_COLOR_SIZE,
+    toColorSize: MIN_COLOR_SIZE,
+    colorSize: MIN_COLOR_SIZE,
     fromDisplacement: 4.66,
     toDisplacement: 4.66,
     displacement: 4.66,
@@ -61,15 +65,17 @@ export default function RouteTransition() {
     toSeed: -0.06,
     seed: -0.06,
     navTimer: null as ReturnType<typeof setTimeout> | null,
+    leaveTimer: null as ReturnType<typeof setTimeout> | null,
     safetyTimer: null as ReturnType<typeof setTimeout> | null,
     rafId: 0,
     startLoop: null as (() => void) | null,
+    ensureGradient: null as (() => Promise<Awaited<ReturnType<typeof createStaticGradient>>>) | null,
     gradient: null as Awaited<ReturnType<typeof createStaticGradient>> | null,
     gradientPromise: null as Promise<Awaited<ReturnType<typeof createStaticGradient>>> | null,
     pathname,
   });
 
-  // Trigger sweep-out when Next.js finishes committing the new pathname
+  // Trigger sweep-out once Next.js commits the new pathname and gives its intro canvas a moment to paint
   useEffect(() => {
     const st = stateRef.current;
     const prevPath = st.pathname;
@@ -80,14 +86,19 @@ export default function RouteTransition() {
         clearTimeout(st.safetyTimer);
         st.safetyTimer = null;
       }
-      requestAnimationFrame(() => {
+      if (st.leaveTimer) {
+        clearTimeout(st.leaveTimer);
+        st.leaveTimer = null;
+      }
+      st.leaveTimer = setTimeout(() => {
+        st.leaveTimer = null;
         requestAnimationFrame(() => {
           const cur = stateRef.current;
           if (cur.phase !== 'waiting' && cur.phase !== 'entering') return;
           cur.phase = 'leaving';
           cur.startTime = performance.now();
-          cur.fromColorSize = cur.colorSize;
-          cur.toColorSize = 0;
+          cur.fromColorSize = Math.max(MIN_COLOR_SIZE, cur.colorSize);
+          cur.toColorSize = MIN_COLOR_SIZE;
           cur.fromDisplacement = cur.displacement;
           cur.toDisplacement = cur.displacement;
           cur.fromSeed = cur.seed;
@@ -96,35 +107,86 @@ export default function RouteTransition() {
           window.dispatchEvent(new CustomEvent('monopo:transition', { detail: { active: false } }));
           cur.startLoop?.();
         });
-      });
+      }, 140);
     }
   }, [pathname]);
+
+  // Listen for WebGL context loss on the current canvas element so we recover cleanly
+  useEffect(() => {
+    const canvas = canvasRef.current;
+    if (!canvas) return;
+    const onLost = (event: Event) => {
+      event.preventDefault();
+      const st = stateRef.current;
+      st.gradient?.destroy();
+      st.gradient = null;
+      st.gradientPromise = null;
+      setCanvasReady(false);
+      setCanvasKey(k => k + 1);
+    };
+    canvas.addEventListener('webglcontextlost', onLost, false);
+    return () => {
+      canvas.removeEventListener('webglcontextlost', onLost, false);
+    };
+  }, [canvasKey]);
+
+  // Re-initialize gradient after a canvas remount if a transition is currently active
+  useEffect(() => {
+    if (canvasKey === 0) return;
+    const st = stateRef.current;
+    if (st.phase !== 'idle') {
+      void st.ensureGradient?.();
+    }
+  }, [canvasKey]);
 
   useEffect(() => {
     const st = stateRef.current;
     let cancelled = false;
 
     const ensureGradient = () => {
-      if (st.gradient) return Promise.resolve(st.gradient);
+      if (st.gradient) {
+        if (!st.gradient.isLost()) return Promise.resolve(st.gradient);
+        st.gradient.destroy();
+        st.gradient = null;
+        st.gradientPromise = null;
+        setCanvasReady(false);
+        setCanvasKey(k => k + 1);
+        return Promise.resolve(null);
+      }
       if (!st.gradientPromise && canvasRef.current) {
-        st.gradientPromise = createStaticGradient(canvasRef.current, TRANSITION_OPTIONS).then(instance => {
-          if (cancelled) {
+        const targetCanvas = canvasRef.current;
+        st.gradientPromise = createStaticGradient(targetCanvas, TRANSITION_OPTIONS).then(instance => {
+          if (cancelled || canvasRef.current !== targetCanvas) {
             instance?.destroy();
             return null;
           }
           st.gradient = instance;
+          if (!instance) {
+            st.gradientPromise = null;
+          }
           return instance;
         });
       }
       return st.gradientPromise ?? Promise.resolve(null);
     };
+    st.ensureGradient = ensureGradient;
 
     const drawFrame = () => {
-      if (!st.gradient) return;
+      if (!st.gradient || st.gradient.isLost()) {
+        if (st.gradient?.isLost()) {
+          st.gradient.destroy();
+          st.gradient = null;
+          st.gradientPromise = null;
+          setCanvasReady(false);
+          setCanvasKey(k => k + 1);
+        }
+        return;
+      }
       // Half-resolution WebGL buffer upscaled smoothly via CSS keeps full-screen sweeps silky at 60fps
       const w = Math.max(1, Math.round(window.innerWidth * 0.5));
       const h = Math.max(1, Math.round(window.innerHeight * 0.5));
-      st.gradient.render(w, h, st.displacement, st.seed, st.colorSize);
+      st.gradient.render(w, h, st.displacement, st.seed, Math.max(MIN_COLOR_SIZE, st.colorSize));
+      setCanvasReady(true);
     };
 
     const tick = (now: number) => {
@@ -135,7 +197,7 @@ export default function RouteTransition() {
       const progress = Math.min(1, Math.max(0, elapsed / 800));
       const eased = easeInOutQuad(progress);
 
-      st.colorSize = st.fromColorSize + (st.toColorSize - st.fromColorSize) * eased;
+      st.colorSize = Math.max(MIN_COLOR_SIZE, st.fromColorSize + (st.toColorSize - st.fromColorSize) * eased);
       st.displacement = st.fromDisplacement + (st.toDisplacement - st.fromDisplacement) * eased;
       st.seed = st.fromSeed + (st.toSeed - st.fromSeed) * eased;
       drawFrame();
@@ -160,11 +222,12 @@ export default function RouteTransition() {
 
     const beginTransition = (targetHref: string) => {
       if (st.navTimer) clearTimeout(st.navTimer);
+      if (st.leaveTimer) clearTimeout(st.leaveTimer);
       if (st.safetyTimer) clearTimeout(st.safetyTimer);
 
       st.phase = 'entering';
       st.startTime = performance.now();
-      st.fromColorSize = st.colorSize;
+      st.fromColorSize = Math.max(MIN_COLOR_SIZE, st.colorSize);
       st.toColorSize = 1;
       st.fromDisplacement = st.displacement;
       st.toDisplacement = randomBetween(1, 5);
@@ -202,8 +265,8 @@ export default function RouteTransition() {
           if (st.phase === 'waiting') {
             st.phase = 'leaving';
             st.startTime = performance.now();
-            st.fromColorSize = st.colorSize;
-            st.toColorSize = 0;
+            st.fromColorSize = Math.max(MIN_COLOR_SIZE, st.colorSize);
+            st.toColorSize = MIN_COLOR_SIZE;
             setActive(false);
             window.dispatchEvent(new CustomEvent('monopo:transition', { detail: { active: false } }));
             startLoop();
@@ -254,8 +317,10 @@ export default function RouteTransition() {
     return () => {
       cancelled = true;
       st.startLoop = null;
+      st.ensureGradient = null;
       clearTimeout(warmTimer);
       if (st.navTimer) clearTimeout(st.navTimer);
+      if (st.leaveTimer) clearTimeout(st.leaveTimer);
       if (st.safetyTimer) clearTimeout(st.safetyTimer);
       if (st.rafId) cancelAnimationFrame(st.rafId);
       document.removeEventListener('click', onClickCapture, true);
@@ -271,7 +336,11 @@ export default function RouteTransition() {
       data-transition-active={active ? 'true' : 'false'}
       aria-hidden="true"
     >
-      <canvas ref={canvasRef} className="app-transition-canvas" />
+      <canvas
+        key={canvasKey}
+        ref={canvasRef}
+        className={`app-transition-canvas${canvasReady ? ' is-ready' : ''}`}
+      />
     </div>
   );
 }

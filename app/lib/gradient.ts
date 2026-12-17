@@ -177,8 +177,11 @@ export async function createStaticGradient(canvas: HTMLCanvasElement, options: G
   });
   const colorSizeLocation = uniform('colorSize');
   return {
+    isLost() {
+      return gl.isContextLost();
+    },
     render(width: number, height: number, displacement: number, seed: number, colorSize?: number) {
-      if (width <= 0 || height <= 0) return;
+      if (width <= 0 || height <= 0 || gl.isContextLost()) return;
       if (canvas.width !== width || canvas.height !== height) { canvas.width = width; canvas.height = height; gl.viewport(0, 0, width, height); }
       gl.uniform2f(locations.viewportSize, width, height);
       gl.uniform1f(locations.displacement, displacement);

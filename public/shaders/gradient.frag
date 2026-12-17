@@ -142,7 +142,8 @@
     offsetedPosition -= colorOffset;
     offsetedPosition = mod(offsetedPosition - spacing, vec2(spacing * 2.)) - spacing;
     offsetedPosition = rotate(offsetedPosition, -colorRotation);
-    offsetedPosition /= vec2(colorSize, colorSize);
+    float safeColorSize = max(colorSize, 0.0001);
+    offsetedPosition /= vec2(safeColorSize, safeColorSize);
     offsetedPosition *= vec2(1. / colorSpread, 1.);
     vec3 color = vec3(0.);
     color = mix(color1, color, smoothstep(0., 1., distance(offsetedPosition, vec2(0., colorSpacing * 1.5))));
