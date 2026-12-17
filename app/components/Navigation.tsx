@@ -373,7 +373,8 @@ export default function Navigation({
                           aria-current={isCurrent ? 'page' : undefined}
                           onClick={triggerCollapse}
                         >
-                          {label}
+                          <span className="fpn-link-dot" aria-hidden="true" />
+                          <span className="fpn-link-label">{label}</span>
                         </Link>
                       );
                     })}
@@ -392,7 +393,8 @@ export default function Navigation({
                         className="fpn-social-link"
                         onClick={triggerCollapse}
                       >
-                        {item.label}
+                        <span className="fpn-social-dot" aria-hidden="true" />
+                        <span className="fpn-social-label">{item.label}</span>
                       </a>
                     ))}
                   </div>
