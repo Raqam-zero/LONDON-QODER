@@ -36,7 +36,7 @@ export default function Hero({ onScroll }: { onScroll: () => void }) {
         <div className="hero-robot-stage">
           <div className="hero-robot-aura" aria-hidden="true" />
           <div className="hero-robot-canvas">
-            <RobotHero3D expression={expression} trackMouse scale={1.12} />
+            <RobotHero3D expression={expression} trackMouse scale={1} />
           </div>
           <button
             type="button"

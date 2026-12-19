@@ -2,7 +2,7 @@
 
 import React, { Suspense, useEffect, useMemo, useRef, useState } from 'react';
 import * as THREE from 'three';
-import { Canvas, useFrame } from '@react-three/fiber';
+import { Canvas, useFrame, useThree } from '@react-three/fiber';
 import { ContactShadows, Environment, Lightformer, useGLTF } from '@react-three/drei';
 import { clone as cloneSkinned } from 'three/examples/jsm/utils/SkeletonUtils.js';
 import { isTouchOnlyDevice } from '../lib/device';
@@ -617,6 +617,34 @@ const RobotModel: React.FC<RobotModelProps> = ({
   );
 };
 
+// Automatically adjusts camera distance so the robot never clips vertically or horizontally across any viewport aspect ratio
+const ResponsiveCameraRig: React.FC<{ scale: number }> = ({ scale }) => {
+  const { camera, size } = useThree();
+
+  useEffect(() => {
+    if (!(camera instanceof THREE.PerspectiveCamera)) return;
+    const width = Math.max(1, size.width);
+    const height = Math.max(1, size.height);
+    const aspect = width / height;
+    const halfVtan = Math.tan(THREE.MathUtils.degToRad(camera.fov * 0.5));
+
+    // Bounding envelope including head rotation & breathing headroom + front depth offset
+    const halfH = 0.58 * scale;
+    const halfW = 0.62 * scale;
+    const frontOffset = 0.55 * scale;
+
+    const distY = halfH / halfVtan + frontOffset;
+    const distX = halfW / (halfVtan * aspect) + frontOffset;
+    const targetZ = Math.max(2.55 * scale, distY, distX);
+
+    camera.position.set(0, 0.02 * scale, targetZ);
+    camera.lookAt(0, 0.02 * scale, 0);
+    camera.updateProjectionMatrix();
+  }, [camera, size.width, size.height, scale]);
+
+  return null;
+};
+
 // ============================================================
 // PUBLIC PLUG-AND-PLAY HERO COMPONENT
 // ============================================================
@@ -660,7 +688,7 @@ export const RobotHero3D: React.FC<RobotHero3DProps> = ({
         frameloop={inView ? 'always' : 'demand'}
         shadows
         dpr={[1, 2]}
-        camera={{ position: [0, 0.05, 2.28], fov: 33, near: 0.1, far: 25 }}
+        camera={{ position: [0, 0.02 * scale, 2.55 * scale], fov: 33, near: 0.1, far: 25 }}
         gl={{
           alpha: true,
           antialias: true,
@@ -670,6 +698,7 @@ export const RobotHero3D: React.FC<RobotHero3DProps> = ({
         }}
         style={{ width: '100%', height: '100%', background: 'transparent' }}
       >
+        <ResponsiveCameraRig scale={scale} />
         {/* High-Key Softbox Studio Lighting matching cool obsidian/titanium palette */}
         <ambientLight intensity={0.3} color="#eef3f8" />
         <directionalLight

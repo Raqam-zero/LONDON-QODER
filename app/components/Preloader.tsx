@@ -1,162 +1,99 @@
 'use client';
 
-import Image from 'next/image';
 import { useEffect, useRef, useState } from 'react';
 
-type PreloaderPhase = 'loading' | 'flying' | 'done';
+type PreloaderPhase = 'playing' | 'exiting' | 'done';
 
-const INTRO_HOLD_MS = 420;
-const FLY_DURATION_MS = 1300;
-const FALLBACK_FADE_MS = 1350;
+const HOLD_AFTER_END_MS = 180;
+const EXIT_DURATION_MS = 900;
+const SAFETY_TIMEOUT_MS = 4500;
 
 export default function Preloader({ ready }: { ready: boolean }) {
-  const logoRef = useRef<HTMLDivElement>(null);
-  const [phase, setPhase] = useState<PreloaderPhase>('loading');
-  const [flyTransform, setFlyTransform] = useState<string | null>(null);
-  const startedRef = useRef(false);
+  const videoRef = useRef<HTMLVideoElement>(null);
+  const [phase, setPhase] = useState<PreloaderPhase>('playing');
+  const [videoDone, setVideoDone] = useState(false);
+  const exitedRef = useRef(false);
 
-  // Keep the static header corner logo hidden while the preloader logo is on screen or flying
+  // Respect prefers-reduced-motion: finish immediately
+  useEffect(() => {
+    const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (!reduced) return;
+    const t = setTimeout(() => {
+      setVideoDone(true);
+      setPhase('done');
+    }, 0);
+    return () => clearTimeout(t);
+  }, []);
+
+  // Keep corner header logo unobscured/clean during preloader exit
   useEffect(() => {
     const root = document.documentElement;
-    if (phase !== 'done') {
+    if (phase === 'playing') {
       root.classList.add('is-preloader-active');
     } else {
       root.classList.remove('is-preloader-active');
     }
     return () => {
       root.classList.remove('is-preloader-active');
-      root.classList.remove('is-preloader-settled');
     };
   }, [phase]);
 
+  // Attempt autoplay and fall back gracefully if blocked or stalled
   useEffect(() => {
-    if (!ready || startedRef.current) return;
-    startedRef.current = true;
+    const video = videoRef.current;
+    if (!video || phase !== 'playing') return;
 
-    const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    const logoEl = logoRef.current;
-
-    let holdTimer = 0;
-    let finishTimer = 0;
-    let raf1 = 0;
-    let raf2 = 0;
-    let raf3 = 0;
-    let handedOff = false;
-    let cleanupTransitionListener: (() => void) | null = null;
-
-    const completeHandoff = () => {
-      if (handedOff) return;
-      handedOff = true;
-      if (finishTimer) {
-        clearTimeout(finishTimer);
-        finishTimer = 0;
-      }
-
-      const root = document.documentElement;
-      // Disable transition on .fpn-brand-corner BEFORE removing is-preloader-active
-      // so it snaps to opacity: 1 in 0ms with zero fade-in flicker
-      root.classList.add('is-preloader-settled');
-      root.classList.remove('is-preloader-active');
-
-      raf2 = requestAnimationFrame(() => {
-        setPhase('done');
-        raf3 = requestAnimationFrame(() => {
-          root.classList.remove('is-preloader-settled');
-        });
+    const markDone = () => setVideoDone(true);
+    const playPromise = video.play();
+    if (playPromise && typeof playPromise.catch === 'function') {
+      playPromise.catch(() => {
+        // Autoplay blocked by browser policy: exit cleanly after brief hold
+        window.setTimeout(markDone, 1200);
       });
-    };
-
-    if (reducedMotion) {
-      completeHandoff();
-      return;
     }
 
-    const startReveal = () => {
-      const targetEl = document.querySelector<HTMLElement>('[data-header-brand-logo]');
+    const safetyTimer = window.setTimeout(markDone, SAFETY_TIMEOUT_MS);
+    return () => clearTimeout(safetyTimer);
+  }, [phase]);
 
-      if (logoEl && targetEl) {
-        const fromRect = logoEl.getBoundingClientRect();
-        const targetRect = targetEl.getBoundingClientRect();
-        const cornerEl = targetEl.closest<HTMLElement>('.fpn-brand-corner');
-        const isTargetVisibleInViewport =
-          fromRect.width > 0 &&
-          fromRect.height > 0 &&
-          targetRect.width > 0 &&
-          targetRect.height > 0 &&
-          targetRect.top >= 0 &&
-          targetRect.bottom <= window.innerHeight &&
-          targetRect.left >= 0 &&
-          targetRect.right <= window.innerWidth &&
-          !cornerEl?.classList.contains('is-hidden-footer');
+  // Transition out smoothly only once both the page is ready and the intro video completes
+  useEffect(() => {
+    if (!ready || !videoDone || exitedRef.current) return;
+    exitedRef.current = true;
 
-        if (isTargetVisibleInViewport) {
-          const dx = targetRect.left + targetRect.width / 2 - (fromRect.left + fromRect.width / 2);
-          const dy = targetRect.top + targetRect.height / 2 - (fromRect.top + fromRect.height / 2);
-          const scaleX = targetRect.width / fromRect.width;
-          const scaleY = targetRect.height / fromRect.height;
+    const holdTimer = window.setTimeout(() => {
+      setPhase('exiting');
+    }, HOLD_AFTER_END_MS);
 
-          const onTransitionEnd = (event: TransitionEvent) => {
-            if (event.target === logoEl && event.propertyName === 'transform') {
-              completeHandoff();
-            }
-          };
-          logoEl.addEventListener('transitionend', onTransitionEnd);
-          cleanupTransitionListener = () => logoEl.removeEventListener('transitionend', onTransitionEnd);
-
-          raf1 = requestAnimationFrame(() => {
-            setFlyTransform(
-              `translate3d(${dx.toFixed(2)}px, ${dy.toFixed(2)}px, 0) scale(${scaleX.toFixed(5)}, ${scaleY.toFixed(5)})`,
-            );
-            setPhase('flying');
-          });
-
-          // Safety fallback in case transitionend does not fire (e.g. tab backgrounded)
-          finishTimer = window.setTimeout(completeHandoff, FLY_DURATION_MS + 120);
-          return;
-        }
-      }
-
-      // When corner header logo is not visible (e.g. mobile): unhurried, graceful fade out
-      raf1 = requestAnimationFrame(() => {
-        setPhase('flying');
-      });
-      finishTimer = window.setTimeout(completeHandoff, FALLBACK_FADE_MS);
-    };
-
-    // Let the centered RAQAM ZERO intro logo breathe calmly before gliding/revealing
-    holdTimer = window.setTimeout(startReveal, INTRO_HOLD_MS);
+    const doneTimer = window.setTimeout(() => {
+      setPhase('done');
+    }, HOLD_AFTER_END_MS + EXIT_DURATION_MS);
 
     return () => {
-      cleanupTransitionListener?.();
-      if (holdTimer) clearTimeout(holdTimer);
-      if (raf1) cancelAnimationFrame(raf1);
-      if (raf2) cancelAnimationFrame(raf2);
-      if (raf3) cancelAnimationFrame(raf3);
-      if (finishTimer) clearTimeout(finishTimer);
+      clearTimeout(holdTimer);
+      clearTimeout(doneTimer);
     };
-  }, [ready]);
+  }, [ready, videoDone]);
 
   if (phase === 'done') return null;
 
   return (
     <div
-      className={`preloader${phase === 'flying' ? (flyTransform ? ' is-flying' : ' is-finished') : ''}`}
+      className={`preloader${phase === 'exiting' ? ' is-exiting' : ''}`}
       aria-hidden="true"
     >
       <div className="preloader-backdrop" />
-      <div
-        ref={logoRef}
-        className="preloader-logo"
-        style={flyTransform ? { transform: flyTransform } : undefined}
-      >
-        <Image
-          src="/images/raqam-zero-logo.png"
-          alt=""
-          width={160}
-          height={35}
-          className="preloader-logo-img"
-          unoptimized
-          preload
+      <div className="preloader-video-wrap">
+        <video
+          ref={videoRef}
+          className="preloader-video"
+          src="/media/preloader.mp4"
+          autoPlay
+          muted
+          playsInline
+          preload="auto"
+          onEnded={() => setVideoDone(true)}
+          onError={() => setVideoDone(true)}
         />
       </div>
     </div>
