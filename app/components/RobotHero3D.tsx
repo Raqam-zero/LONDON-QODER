@@ -604,8 +604,8 @@ const RobotModel: React.FC<RobotModelProps> = ({
   });
 
   const isBust = framing === 'bust';
-  const groupY = isBust ? -0.76 * scale : -0.45 * scale;
-  const effectiveScale = isBust ? scale * 1.18 : scale;
+  const groupY = isBust ? -0.58 * scale : -0.45 * scale;
+  const effectiveScale = isBust ? scale : scale;
 
   // Grounded heroic framing (or oversized bust portrait rising from below)
   return (
@@ -638,12 +638,16 @@ const ResponsiveCameraRig: React.FC<{ scale: number; framing: 'full' | 'bust' }>
     const halfVtan = Math.tan(THREE.MathUtils.degToRad(camera.fov * 0.5));
 
     if (framing === 'bust') {
-      // Oversized bust: show head, neck & upper chest edge while keeping sides unclipped on narrow viewports
-      const halfW = 0.56 * scale;
-      const frontOffset = 0.5 * scale;
+      // Exact GLB bounds shifted by -0.58: head X=-0.50..+0.50, head Y=-0.216..+0.42, neck Y=-0.264..-0.21
+      const isPortrait = aspect < 1.05;
+      const halfH = (isPortrait ? 0.48 : 0.44) * scale;
+      const halfW = (isPortrait ? 0.505 : 0.55) * scale;
+      const frontOffset = (isPortrait ? 0.34 : 0.38) * scale;
+      const distY = halfH / halfVtan + frontOffset;
       const distX = halfW / (halfVtan * aspect) + frontOffset;
-      const targetZ = Math.max(1.88 * scale, distX);
-      const lookY = aspect < 0.85 ? -0.02 * scale : 0.04 * scale;
+      const targetZ = Math.max(distY, distX);
+      // On portrait screens keep the head framed high and prominent near the headline
+      const lookY = isPortrait ? 0.04 * scale : -0.02 * scale;
 
       camera.position.set(0, lookY, targetZ);
       camera.lookAt(0, lookY, 0);
