@@ -1,5 +1,5 @@
 import type { Metadata } from 'next';
-import { Noto_Sans_Arabic } from 'next/font/google';
+import { IBM_Plex_Sans_Arabic } from 'next/font/google';
 import localFont from 'next/font/local';
 import { getLocale, getTranslations } from 'next-intl/server';
 import { isRtlLocale, isValidLocale, defaultLocale, type Locale } from '../i18n/config';
@@ -21,9 +21,9 @@ const roobert = localFont({
   display: 'swap',
 });
 const japanese = localFont({ src: '../public/fonts/NotoSansCJKjp-Regular.woff2', variable: '--font-japanese', display: 'swap' });
-const arabic = Noto_Sans_Arabic({
-  subsets: ['arabic'],
-  weight: ['400', '600', '700'],
+const arabic = IBM_Plex_Sans_Arabic({
+  subsets: ['arabic', 'latin'],
+  weight: ['400', '500', '600', '700'],
   variable: '--font-arabic',
   display: 'swap',
 });
