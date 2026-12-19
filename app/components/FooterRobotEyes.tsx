@@ -17,7 +17,6 @@ type FooterEyeExpression =
 
 const EYE_EXPRESSIONS: FooterEyeExpression[] = [
   'happy',
-  'excited',
   'proud',
   'surprised',
   'confused',

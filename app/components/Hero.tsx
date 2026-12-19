@@ -10,7 +10,6 @@ const RobotHero3D = dynamic(() => import('./RobotHero3D'), { ssr: false });
 
 const HERO_EXPRESSIONS: RobotExpression[] = [
   'happy',
-  'excited',
   'proud',
   'laughing',
   'surprised',
@@ -29,14 +28,18 @@ export default function Hero({ onScroll }: { onScroll: () => void }) {
   return (
     <section className="hero" aria-label={t('ariaLabel')}>
       <div className="hero-inner container">
-        <h1 className="hero-sr-title">
-          {t('line1')} {t('line2')} {t('line3')}
-        </h1>
+        <div className="hero-headline">
+          <h1 className="hero-tagline">
+            <span>{t('line1')}</span>{' '}
+            <span>{t('line2')}</span>{' '}
+            <span className="hero-tagline-accent">{t('line3')}</span>
+          </h1>
+        </div>
 
         <div className="hero-robot-stage">
           <div className="hero-robot-aura" aria-hidden="true" />
           <div className="hero-robot-canvas">
-            <RobotHero3D expression={expression} trackMouse scale={1} />
+            <RobotHero3D expression={expression} trackMouse scale={1} framing="bust" />
           </div>
           <button
             type="button"

@@ -22,6 +22,7 @@ export interface RobotHero3DProps {
   expression?: RobotExpression;
   trackMouse?: boolean;
   scale?: number;
+  framing?: 'full' | 'bust';
   className?: string;
   modelUrl?: string;
 }
@@ -287,6 +288,7 @@ interface RobotModelProps {
   expression: RobotExpression;
   trackMouse: boolean;
   scale: number;
+  framing: 'full' | 'bust';
   modelUrl: string;
   containerRef: React.RefObject<HTMLDivElement | null>;
 }
@@ -295,6 +297,7 @@ const RobotModel: React.FC<RobotModelProps> = ({
   expression,
   trackMouse,
   scale,
+  framing,
   modelUrl,
   containerRef,
 }) => {
@@ -600,25 +603,31 @@ const RobotModel: React.FC<RobotModelProps> = ({
     }
   });
 
-  // Grounded heroic framing matching Fuzzpro's large centered presence
+  const isBust = framing === 'bust';
+  const groupY = isBust ? -0.76 * scale : -0.45 * scale;
+  const effectiveScale = isBust ? scale * 1.18 : scale;
+
+  // Grounded heroic framing (or oversized bust portrait rising from below)
   return (
-    <group position={[0, -0.45 * scale, 0]} scale={scale}>
+    <group position={[0, groupY, 0]} scale={effectiveScale}>
       <primitive object={robotScene} />
-      <ContactShadows
-        position={[0, 0.001, 0]}
-        opacity={0.34}
-        scale={1.85}
-        blur={2.6}
-        far={1.1}
-        resolution={256}
-        color="#090d14"
-      />
+      {!isBust && (
+        <ContactShadows
+          position={[0, 0.001, 0]}
+          opacity={0.34}
+          scale={1.85}
+          blur={2.6}
+          far={1.1}
+          resolution={256}
+          color="#090d14"
+        />
+      )}
     </group>
   );
 };
 
-// Automatically adjusts camera distance so the robot never clips vertically or horizontally across any viewport aspect ratio
-const ResponsiveCameraRig: React.FC<{ scale: number }> = ({ scale }) => {
+// Automatically adjusts camera distance so the robot never clips horizontally or awkwardly across any viewport aspect ratio
+const ResponsiveCameraRig: React.FC<{ scale: number; framing: 'full' | 'bust' }> = ({ scale, framing }) => {
   const { camera, size } = useThree();
 
   useEffect(() => {
@@ -628,7 +637,21 @@ const ResponsiveCameraRig: React.FC<{ scale: number }> = ({ scale }) => {
     const aspect = width / height;
     const halfVtan = Math.tan(THREE.MathUtils.degToRad(camera.fov * 0.5));
 
-    // Bounding envelope including head rotation & breathing headroom + front depth offset
+    if (framing === 'bust') {
+      // Oversized bust: show head, neck & upper chest edge while keeping sides unclipped on narrow viewports
+      const halfW = 0.56 * scale;
+      const frontOffset = 0.5 * scale;
+      const distX = halfW / (halfVtan * aspect) + frontOffset;
+      const targetZ = Math.max(1.88 * scale, distX);
+      const lookY = aspect < 0.85 ? -0.02 * scale : 0.04 * scale;
+
+      camera.position.set(0, lookY, targetZ);
+      camera.lookAt(0, lookY, 0);
+      camera.updateProjectionMatrix();
+      return;
+    }
+
+    // Full-body bounding envelope including head rotation & breathing headroom + front depth offset
     const halfH = 0.58 * scale;
     const halfW = 0.62 * scale;
     const frontOffset = 0.55 * scale;
@@ -640,7 +663,7 @@ const ResponsiveCameraRig: React.FC<{ scale: number }> = ({ scale }) => {
     camera.position.set(0, 0.02 * scale, targetZ);
     camera.lookAt(0, 0.02 * scale, 0);
     camera.updateProjectionMatrix();
-  }, [camera, size.width, size.height, scale]);
+  }, [camera, size.width, size.height, scale, framing]);
 
   return null;
 };
@@ -652,6 +675,7 @@ export const RobotHero3D: React.FC<RobotHero3DProps> = ({
   expression = 'happy',
   trackMouse = true,
   scale = 1,
+  framing = 'full',
   className = '',
   modelUrl = DEFAULT_MODEL_URL,
 }) => {
@@ -671,6 +695,9 @@ export const RobotHero3D: React.FC<RobotHero3DProps> = ({
     return () => observer.disconnect();
   }, []);
 
+  const initialZ = framing === 'bust' ? 1.88 * scale : 2.55 * scale;
+  const initialY = framing === 'bust' ? 0.04 * scale : 0.02 * scale;
+
   return (
     <div
       ref={containerRef}
@@ -688,7 +715,7 @@ export const RobotHero3D: React.FC<RobotHero3DProps> = ({
         frameloop={inView ? 'always' : 'demand'}
         shadows
         dpr={[1, 2]}
-        camera={{ position: [0, 0.02 * scale, 2.55 * scale], fov: 33, near: 0.1, far: 25 }}
+        camera={{ position: [0, initialY, initialZ], fov: 33, near: 0.1, far: 25 }}
         gl={{
           alpha: true,
           antialias: true,
@@ -698,7 +725,7 @@ export const RobotHero3D: React.FC<RobotHero3DProps> = ({
         }}
         style={{ width: '100%', height: '100%', background: 'transparent' }}
       >
-        <ResponsiveCameraRig scale={scale} />
+        <ResponsiveCameraRig scale={scale} framing={framing} />
         {/* High-Key Softbox Studio Lighting matching cool obsidian/titanium palette */}
         <ambientLight intensity={0.3} color="#eef3f8" />
         <directionalLight
@@ -756,6 +783,7 @@ export const RobotHero3D: React.FC<RobotHero3DProps> = ({
             expression={expression}
             trackMouse={trackMouse}
             scale={scale}
+            framing={framing}
             modelUrl={modelUrl}
             containerRef={containerRef}
           />
