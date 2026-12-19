@@ -4,20 +4,29 @@ import { useEffect, useRef, useState } from 'react';
 
 type PreloaderPhase = 'playing' | 'exiting' | 'done';
 
-const HOLD_AFTER_END_MS = 180;
-const EXIT_DURATION_MS = 900;
-const SAFETY_TIMEOUT_MS = 4500;
+const PLAYBACK_RATE = 1.65;
+const HOLD_AFTER_END_MS = 120;
+const EXIT_DURATION_MS = 720;
+const SAFETY_TIMEOUT_MS = 3000;
+
+// Module-level flag: persists across client-side Next.js route changes,
+// so the intro video plays ONLY on the initial site load / hard refresh.
+let hasPlayedIntro = false;
 
 export default function Preloader({ ready }: { ready: boolean }) {
   const videoRef = useRef<HTMLVideoElement>(null);
-  const [phase, setPhase] = useState<PreloaderPhase>('playing');
-  const [videoDone, setVideoDone] = useState(false);
-  const exitedRef = useRef(false);
+  const [phase, setPhase] = useState<PreloaderPhase>(() => (hasPlayedIntro ? 'done' : 'playing'));
+  const [videoDone, setVideoDone] = useState(() => hasPlayedIntro);
+  const exitedRef = useRef(hasPlayedIntro);
 
-  // Respect prefers-reduced-motion: finish immediately
+  // Skip immediately on subsequent client-side navigations or reduced-motion preference
   useEffect(() => {
+    if (hasPlayedIntro) {
+      return;
+    }
     const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
     if (!reduced) return;
+    hasPlayedIntro = true;
     const t = setTimeout(() => {
       setVideoDone(true);
       setPhase('done');
@@ -25,7 +34,7 @@ export default function Preloader({ ready }: { ready: boolean }) {
     return () => clearTimeout(t);
   }, []);
 
-  // Keep corner header logo unobscured/clean during preloader exit
+  // Keep corner header logo hidden while the intro overlay is opaque
   useEffect(() => {
     const root = document.documentElement;
     if (phase === 'playing') {
@@ -38,17 +47,18 @@ export default function Preloader({ ready }: { ready: boolean }) {
     };
   }, [phase]);
 
-  // Attempt autoplay and fall back gracefully if blocked or stalled
+  // Play at a snappy pace and fall back gracefully if autoplay is blocked or stalled
   useEffect(() => {
     const video = videoRef.current;
-    if (!video || phase !== 'playing') return;
+    if (!video || phase !== 'playing' || hasPlayedIntro) return;
+
+    video.playbackRate = PLAYBACK_RATE;
 
     const markDone = () => setVideoDone(true);
     const playPromise = video.play();
     if (playPromise && typeof playPromise.catch === 'function') {
       playPromise.catch(() => {
-        // Autoplay blocked by browser policy: exit cleanly after brief hold
-        window.setTimeout(markDone, 1200);
+        window.setTimeout(markDone, 600);
       });
     }
 
@@ -56,10 +66,11 @@ export default function Preloader({ ready }: { ready: boolean }) {
     return () => clearTimeout(safetyTimer);
   }, [phase]);
 
-  // Transition out smoothly only once both the page is ready and the intro video completes
+  // Smooth fade-out once both the page is ready and the intro video finishes
   useEffect(() => {
-    if (!ready || !videoDone || exitedRef.current) return;
+    if (!ready || !videoDone || exitedRef.current || phase === 'done') return;
     exitedRef.current = true;
+    hasPlayedIntro = true;
 
     const holdTimer = window.setTimeout(() => {
       setPhase('exiting');
@@ -67,13 +78,13 @@ export default function Preloader({ ready }: { ready: boolean }) {
 
     const doneTimer = window.setTimeout(() => {
       setPhase('done');
-    }, HOLD_AFTER_END_MS + EXIT_DURATION_MS);
+    }, HOLD_AFTER_END_MS + EXIT_DURATION_MS + 60);
 
     return () => {
       clearTimeout(holdTimer);
       clearTimeout(doneTimer);
     };
-  }, [ready, videoDone]);
+  }, [ready, videoDone, phase]);
 
   if (phase === 'done') return null;
 
@@ -82,7 +93,6 @@ export default function Preloader({ ready }: { ready: boolean }) {
       className={`preloader${phase === 'exiting' ? ' is-exiting' : ''}`}
       aria-hidden="true"
     >
-      <div className="preloader-backdrop" />
       <div className="preloader-video-wrap">
         <video
           ref={videoRef}
@@ -92,6 +102,9 @@ export default function Preloader({ ready }: { ready: boolean }) {
           muted
           playsInline
           preload="auto"
+          onLoadedMetadata={e => {
+            e.currentTarget.playbackRate = PLAYBACK_RATE;
+          }}
           onEnded={() => setVideoDone(true)}
           onError={() => setVideoDone(true)}
         />
