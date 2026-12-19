@@ -5,10 +5,10 @@ import type { AnimationItem } from 'lottie-web';
 
 type PreloaderPhase = 'playing' | 'exiting' | 'done';
 
-const PLAYBACK_SPEED = 1.2;
-const HOLD_AFTER_END_MS = 140;
-const EXIT_DURATION_MS = 720;
-const SAFETY_TIMEOUT_MS = 3800;
+const PLAYBACK_SPEED = 1.85;
+const HOLD_AFTER_END_MS = 100;
+const EXIT_DURATION_MS = 680;
+const SAFETY_TIMEOUT_MS = 3400;
 
 // Module-level flag: persists across client-side Next.js route changes,
 // so the intro Lottie animation plays ONLY on the initial site load / hard refresh.
