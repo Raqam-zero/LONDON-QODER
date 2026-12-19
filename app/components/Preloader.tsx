@@ -1,34 +1,33 @@
 'use client';
 
 import { useEffect, useRef, useState } from 'react';
+import type { AnimationItem } from 'lottie-web';
 
 type PreloaderPhase = 'playing' | 'exiting' | 'done';
 
-const PLAYBACK_RATE = 1.65;
-const HOLD_AFTER_END_MS = 120;
+const PLAYBACK_SPEED = 1.2;
+const HOLD_AFTER_END_MS = 140;
 const EXIT_DURATION_MS = 720;
-const SAFETY_TIMEOUT_MS = 3000;
+const SAFETY_TIMEOUT_MS = 3800;
 
 // Module-level flag: persists across client-side Next.js route changes,
-// so the intro video plays ONLY on the initial site load / hard refresh.
+// so the intro Lottie animation plays ONLY on the initial site load / hard refresh.
 let hasPlayedIntro = false;
 
 export default function Preloader({ ready }: { ready: boolean }) {
-  const videoRef = useRef<HTMLVideoElement>(null);
+  const containerRef = useRef<HTMLDivElement>(null);
   const [phase, setPhase] = useState<PreloaderPhase>(() => (hasPlayedIntro ? 'done' : 'playing'));
-  const [videoDone, setVideoDone] = useState(() => hasPlayedIntro);
+  const [animDone, setAnimDone] = useState(() => hasPlayedIntro);
   const exitedRef = useRef(hasPlayedIntro);
 
   // Skip immediately on subsequent client-side navigations or reduced-motion preference
   useEffect(() => {
-    if (hasPlayedIntro) {
-      return;
-    }
+    if (hasPlayedIntro) return;
     const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
     if (!reduced) return;
     hasPlayedIntro = true;
     const t = setTimeout(() => {
-      setVideoDone(true);
+      setAnimDone(true);
       setPhase('done');
     }, 0);
     return () => clearTimeout(t);
@@ -47,28 +46,53 @@ export default function Preloader({ ready }: { ready: boolean }) {
     };
   }, [phase]);
 
-  // Play at a snappy pace and fall back gracefully if autoplay is blocked or stalled
+  // Load and play the lightweight self-contained Lottie animation (/media/preloader.json)
   useEffect(() => {
-    const video = videoRef.current;
-    if (!video || phase !== 'playing' || hasPlayedIntro) return;
+    const el = containerRef.current;
+    if (!el || phase !== 'playing' || hasPlayedIntro) return;
 
-    video.playbackRate = PLAYBACK_RATE;
-
-    const markDone = () => setVideoDone(true);
-    const playPromise = video.play();
-    if (playPromise && typeof playPromise.catch === 'function') {
-      playPromise.catch(() => {
-        window.setTimeout(markDone, 600);
-      });
-    }
+    let cancelled = false;
+    let animation: AnimationItem | null = null;
+    const markDone = () => {
+      if (!cancelled) setAnimDone(true);
+    };
 
     const safetyTimer = window.setTimeout(markDone, SAFETY_TIMEOUT_MS);
-    return () => clearTimeout(safetyTimer);
+
+    void (async () => {
+      try {
+        const lottieModule = await import('lottie-web');
+        if (cancelled || !containerRef.current) return;
+        const lottie = lottieModule.default;
+        animation = lottie.loadAnimation({
+          container: containerRef.current,
+          renderer: 'svg',
+          loop: false,
+          autoplay: true,
+          path: '/media/preloader.json',
+          rendererSettings: {
+            preserveAspectRatio: 'xMidYMid meet',
+          },
+        });
+        animation.setSpeed(PLAYBACK_SPEED);
+        animation.addEventListener('complete', markDone);
+        animation.addEventListener('data_failed', markDone);
+      } catch {
+        markDone();
+      }
+    })();
+
+    return () => {
+      cancelled = true;
+      clearTimeout(safetyTimer);
+      animation?.destroy();
+      animation = null;
+    };
   }, [phase]);
 
-  // Smooth fade-out once both the page is ready and the intro video finishes
+  // Smooth fade-out once both the page is ready and the Lottie animation completes
   useEffect(() => {
-    if (!ready || !videoDone || exitedRef.current || phase === 'done') return;
+    if (!ready || !animDone || exitedRef.current || phase === 'done') return;
     exitedRef.current = true;
     hasPlayedIntro = true;
 
@@ -84,7 +108,7 @@ export default function Preloader({ ready }: { ready: boolean }) {
       clearTimeout(holdTimer);
       clearTimeout(doneTimer);
     };
-  }, [ready, videoDone, phase]);
+  }, [ready, animDone, phase]);
 
   if (phase === 'done') return null;
 
@@ -93,22 +117,7 @@ export default function Preloader({ ready }: { ready: boolean }) {
       className={`preloader${phase === 'exiting' ? ' is-exiting' : ''}`}
       aria-hidden="true"
     >
-      <div className="preloader-video-wrap">
-        <video
-          ref={videoRef}
-          className="preloader-video"
-          src="/media/preloader.mp4"
-          autoPlay
-          muted
-          playsInline
-          preload="auto"
-          onLoadedMetadata={e => {
-            e.currentTarget.playbackRate = PLAYBACK_RATE;
-          }}
-          onEnded={() => setVideoDone(true)}
-          onError={() => setVideoDone(true)}
-        />
-      </div>
+      <div ref={containerRef} className="preloader-lottie-wrap" />
     </div>
   );
 }
