@@ -27,12 +27,6 @@ const NAV_KEYS: Record<string, string> = {
   '/press': 'press',
 };
 
-const SOCIAL_LINKS = [
-  { label: 'GitHub ↗', href: 'https://github.com/Raqam-zero', external: true },
-  { label: 'LinkedIn ↗', href: 'https://www.linkedin.com/', external: true },
-  { label: 'contact@raqamzero.com', href: 'mailto:contact@raqamzero.com', external: false },
-];
-
 type NavVariant = 'base' | 'bridge' | 'expand';
 
 /** Exact Framer Motion spring extracted from Fluid-Pill-Nav-Complete (`nHB6nX5SD.js`) */
@@ -388,23 +382,8 @@ export default function Navigation({
                   </nav>
                 </div>
 
-                {/* Right Column: Social & Contact Links (14px right-aligned) */}
+                {/* Right Column: Mobile Language Switcher */}
                 <div className="fpn-social-col">
-                  <div className="fpn-social-list">
-                    {SOCIAL_LINKS.map(item => (
-                      <a
-                        key={item.href}
-                        href={item.href}
-                        target={item.external ? '_blank' : undefined}
-                        rel={item.external ? 'noopener noreferrer' : undefined}
-                        className="fpn-social-link"
-                        onClick={triggerCollapse}
-                      >
-                        <span className="fpn-social-dot" aria-hidden="true" />
-                        <span className="fpn-social-label">{item.label}</span>
-                      </a>
-                    ))}
-                  </div>
                   <div className="fpn-mobile-lang">
                     <LanguageSwitcher />
                   </div>
