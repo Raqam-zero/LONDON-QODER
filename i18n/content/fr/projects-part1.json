@@ -1342,5 +1342,82 @@
       "Stack & 3D",
       "Site en ligne"
     ]
+  },
+  "king-tutankhamun-3d": {
+    "title": "TOUTÂNKHAMON ‣ EXPÉRIENCE 3D SCROLLYTELLING",
+    "metaTitle": "Toutânkhamon — Expérience 3D Scrollytelling | RAQAM ZERO",
+    "metaDescription": "Expérience WebGL 3D interactive en arabe RTL dédiée au roi Toutânkhamon — artefacts dorés temps réel, chronologie de 1922 et exploration à la lampe torche de KV62.",
+    "roles": [
+      "Direction créative",
+      "Ingénierie 3D WebGL",
+      "Typographie arabe & RTL",
+      "Chorégraphie de scroll",
+      "Design du jeu interactif"
+    ],
+    "deliverables": [
+      "Scène héros 3D temps réel (GLB)",
+      "Récit arabe guidé au scroll",
+      "Chronologie de la découverte 1922",
+      "Inspecteur interactif de 4 trésors",
+      "Jeu de lampe torche dans KV62"
+    ],
+    "recognitions": [
+      "Expérience en ligne — tout-kappa.vercel.app",
+      "Thmanyah Serif + Blaka + Hiéroglyphes"
+    ],
+    "introLeft": [
+      "Derrière des sables silencieux depuis trois mille ans repose l’histoire d’un roi enfant. الملك توت عنخ آمون transforme l’Égypte antique en une narration WebGL 3D cinématographique pensée en arabe RTL."
+    ],
+    "introRight": [
+      "Construit autour du blanc muséal (#FFFFFF), de l’encre obsidienne (#000000 / #14110D), de l’or antique (#927A0B), de l’or royal (#E3C353) et du grès (#C7A97B), le parcours combine 7 scènes WebGL, un médaillon rotatif, une frise 1922 et un jeu d’exploration nocturne."
+    ],
+    "textSlices": {
+      "1": {
+        "subtitle": "Défi",
+        "title": "Réinventer 3 000 ans d’histoire égyptienne en arabe natif",
+        "paragraphs": [
+          "L’objectif était de créer une expérience muséale RTL d’une grande finesse typographique associant Thmanyah Serif Display, Blaka, IBM Plex Sans Arabic et Noto Sans Egyptian Hieroglyphs.",
+          "Au défilement sous le masque d’or, l’épitaphe d’ouverture s’intensifie mot par mot du gris sable vers le noir absolu."
+        ]
+      },
+      "3": {
+        "subtitle": "Idée",
+        "title": "Un médaillon royal 3D comme boussole narrative",
+        "paragraphs": [
+          "Une pièce d’or gravée en 3D accompagne chaque transition — glissant le long de la chronologie de 1922 et reliant les dioramas de temples aux artefacts royaux."
+        ]
+      },
+      "5": {
+        "subtitle": "Savoir-faire",
+        "title": "Quatre actes, cinq découvertes et quatre trésors 3D",
+        "paragraphs": [
+          "Du trône atteint à neuf ans à la découverte de Howard Carter en 1922, jusqu’à l’inspection 3D du Masque, du Poignard météoritique, du Trône d’or et du Sarcophage royal."
+        ]
+      },
+      "7": {
+        "subtitle": "",
+        "title": "",
+        "paragraphs": [
+          "Survolez chaque planche ci-dessous pour révéler les trésors et scènes associées au sein du système blanc et or (#927A0B / #E3C353)."
+        ]
+      },
+      "9": {
+        "subtitle": "",
+        "title": "",
+        "paragraphs": [
+          "Pour le final, la galerie bascule dans l’obscurité totale (#080604) : le visiteur éclaire la tombe KV62 à la lampe torche pour révéler les quatre trésors."
+        ]
+      }
+    },
+    "teamRoles": [
+      "Direction créative & WebGL 3D",
+      "Architecture de l’étude de cas",
+      "Typographie arabe & motion"
+    ],
+    "partnerRoles": [
+      "Typographie",
+      "Palette",
+      "Lien direct"
+    ]
   }
 }

@@ -24,6 +24,12 @@ export const projects = [
     image: '/images/anwar-hosny-showcase.jpg',
     slug: 'anwar-hosny',
   },
+  {
+    title: 'KING TUTANKHAMUN ‣ 3D SCROLLYTELLING EXPERIENCE',
+    categories: ['Digital', 'Brand design'],
+    image: '/images/king-tutankhamun-3d-showcase.jpg',
+    slug: 'king-tutankhamun-3d',
+  },
 ];
 
 export const archivedPalettes = [
@@ -38,6 +44,7 @@ export const palettes = [
   ['#060A18', '#0B1B4A', '#142B6E', '#E6DED6'],
   ['#071A0E', '#134224', '#30AF5B', '#B5FF6D'],
   ['#0E0E0E', '#1C1C1C', '#52524F', '#F1F1EF'],
+  ['#080604', '#2D230E', '#927A0B', '#E3C353'],
 ];
 
 export const navigation = [

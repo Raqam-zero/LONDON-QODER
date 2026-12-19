@@ -20045,6 +20045,425 @@
           "name": "anwarhosny.online"
         }
       ]
+    },
+    {
+      "uid": "king-tutankhamun-3d",
+      "hidden": false,
+      "layoutVariant": "default",
+      "title": "KING TUTANKHAMUN ‣ 3D SCROLLYTELLING EXPERIENCE",
+      "metaTitle": "King Tutankhamun — 3D Scrollytelling Experience | RAQAM ZERO",
+      "metaDescription": "Interactive Arabic RTL 3D WebGL scrollytelling experience celebrating King Tutankhamun — featuring real-time golden artifacts, Howard Carter’s 1922 timeline, and a playable KV62 flashlight tomb game.",
+      "color": "#E3C353",
+      "gradient": {
+        "color1": "#080604",
+        "color2": "#1D1609",
+        "color3": "#5C4911",
+        "color4": "#8C721A",
+        "colorSize": 0.74,
+        "colorSpacing": 0.54,
+        "colorRotation": -0.36,
+        "colorSpread": 4.4,
+        "colorOffset": [
+          -0.6,
+          -0.2
+        ],
+        "displacement": 2.3,
+        "seed": 0.14,
+        "transformPosition": [
+          -0.26,
+          -0.38
+        ],
+        "zoom": 0.76,
+        "spacing": 4.3
+      },
+      "liveUrl": "https://tout-kappa.vercel.app/",
+      "client": "Interactive Cultural Showcase",
+      "roles": [
+        "Creative Direction",
+        "3D WebGL Engineering",
+        "Arabic Typography & RTL",
+        "Scroll Choreography",
+        "Interactive Game Design"
+      ],
+      "deliverables": [
+        "Real-Time 3D Hero Stage (GLB)",
+        "Scroll-Driven Arabic Storyline",
+        "1922 Discovery Timeline",
+        "Interactive 4-Treasure Inspector",
+        "Playable KV62 Tomb Flashlight Game"
+      ],
+      "date": "2026-12-19",
+      "recognitions": [
+        {
+          "label": "Live Experience — tout-kappa.vercel.app",
+          "url": "https://tout-kappa.vercel.app/"
+        },
+        {
+          "label": "Thmanyah Serif + Blaka + Egyptian Hieroglyphs",
+          "url": null
+        }
+      ],
+      "cover": {
+        "src": "/work/king-tutankhamun-3d/cover-ui.jpg",
+        "width": 1440,
+        "height": 900,
+        "blurDataURL": "data:image/jpeg;base64,/9j/2wBDAA4KCw0LCQ4NDA0QDw4RFiQXFhQUFiwgIRokNC43NjMuMjI6QVNGOj1OPjIySGJJTlZYXV5dOEVmbWVabFNbXVn/2wBDAQ8QEBYTFioXFypZOzI7WVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVn/wAARCAAPABgDASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAAMFAgT/xAAoEAACAQMCBQMFAAAAAAAAAAABAgMABBEhMQUGEkGBExRRIjJSYfD/xAAVAQEBAAAAAAAAAAAAAAAAAAADBP/EABoRAQACAwEAAAAAAAAAAAAAAAEAAgMRMRL/2gAMAwEAAhEDEQA/AOC3sxez9LqGBOSWGQPHya1d8tWM5WO1I9wMh1jbUGlpNc2UksdrctGH12yrAjQ47HHxTeESRi7YTfRPErSBd1I7kY8761FjThLMpbe3kkTcvXdjKzdQYxqzFSOl8YPbY+DRVDjPGfSgZwuJZkKxr+II+4/vH9vRS19MOyE//9k=",
+        "alt": "King Tutankhamun 3D Scrollytelling displayed on a tablet resting on antique bronze-gold velvet"
+      },
+      "thumbnail": {
+        "src": "/work/king-tutankhamun-3d-image.jpg",
+        "width": 1200,
+        "height": 1436,
+        "blurDataURL": "data:image/jpeg;base64,/9j/2wBDAA4KCw0LCQ4NDA0QDw4RFiQXFhQUFiwgIRokNC43NjMuMjI6QVNGOj1OPjIySGJJTlZYXV5dOEVmbWVabFNbXVn/2wBDAQ8QEBYTFioXFypZOzI7WVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVn/wAARCAAYABQDASIAAhEBAxEB/8QAGQABAAMBAQAAAAAAAAAAAAAAAAUGBwIE/8QAKhAAAgECBAUCBwAAAAAAAAAAAQIDAAQFERIhExQxQXFRkSIyYWKBwfD/xAAXAQEBAQEAAAAAAAAAAAAAAAADBAAB/8QAHhEAAgICAgMAAAAAAAAAAAAAAREAAgMSIVEioeH/2gAMAwEAAhEDEQA/AIJsEkvgiidyV+EZDJc/TzUbeYFfWkrR6OKw6qPm9u/4zq8XNzDh1kiQGKc6QVCNsAe5/t64sZ0xKeQXUYfIAl4xsT4/dTVK4cosWXM5OaEqwZGHUHY0rSLi2QSkRNIE7B1Dn3NK7tfr38m8e5WuWR11Qtw2PVeqN5FSdpi0UKPDMkkd8dwoGYk7AKfTz03pShx2Oyj5qAcieS4vrPinndM8/cjPSv2j6ClKUgxsMkwjZFKf/9k="
+      },
+      "introLeft": [
+        {
+          "type": "paragraph",
+          "text": "Behind sands that stayed silent for three thousand years lies the story of a boy king who carried a crown heavier than his years. الملك توت عنخ آمون transforms Ancient Egyptian history into a cinematic, Arabic-first 3D WebGL narrative engineered for modern browsers.",
+          "spans": []
+        }
+      ],
+      "introRight": [
+        {
+          "type": "paragraph",
+          "text": "Built around stark museum whitespace (#FFFFFF), obsidian ink (#000000 / #14110D), antique royal gold (#927A0B), highlight gold (#E3C353), and desert sandstone (#C7A97B), the experience unfolds across 7 live WebGL canvases, a spinning royal medallion transition, a 1922 discovery timeline, and a playable burial-chamber flashlight game.",
+          "spans": []
+        }
+      ],
+      "audio": null,
+      "slices": [
+        {
+          "type": "full-width_image",
+          "items": [
+            {
+              "image": {
+                "src": "/work/king-tutankhamun-3d/full-hero-ui.jpg",
+                "width": 1440,
+                "height": 900,
+                "blurDataURL": "data:image/jpeg;base64,/9j/2wBDAA4KCw0LCQ4NDA0QDw4RFiQXFhQUFiwgIRokNC43NjMuMjI6QVNGOj1OPjIySGJJTlZYXV5dOEVmbWVabFNbXVn/2wBDAQ8QEBYTFioXFypZOzI7WVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVn/wAARCAAPABgDASIAAhEBAxEB/8QAFwAAAwEAAAAAAAAAAAAAAAAAAAUGA//EACQQAAIBBAECBwAAAAAAAAAAAAECAwAREiEEE2EiMUJRgaHw/8QAFQEBAQAAAAAAAAAAAAAAAAAAAwL/xAAXEQEBAQEAAAAAAAAAAAAAAAAAAQIx/9oADAMBAAIRAxEAPwCgjDRO4PjVjsdqVDm8EckKZpypbHIe9/26ZuVSGZ3lOlJsBs6NRseBlWMMemAzbAvl5D4oN6s4WRZSs00iehQbAdqKwhJeCJ8iCVB+qKRL/9k=",
+                "alt": "King Tutankhamun 3D golden death mask hero stage inside sunlit Egyptian temple hall"
+              },
+              "reveal": null,
+              "video": null,
+              "ratio": 62.5
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": "01",
+          "subtitle": "Challenge",
+          "title": "Re-imagining 3,000 years of Egyptian history for native Arabic web",
+          "paragraphs": [
+            {
+              "type": "paragraph",
+              "text": "Historical storytelling online often feels flat or trapped in English-first templates. The ambition here was to build a museum-grade Arabic RTL experience that honors royal Egyptian craft with crisp display typography (Thmanyah Serif Display, Blaka, IBM Plex Sans Arabic, and Noto Sans Egyptian Hieroglyphs).",
+              "spans": []
+            },
+            {
+              "type": "paragraph",
+              "text": "As the visitor scrolls past the golden mask, each word of the opening epitaph gradually shifts from faint sandstone grey into deep obsidian black.",
+              "spans": []
+            }
+          ]
+        },
+        {
+          "type": "full-width_image",
+          "items": [
+            {
+              "image": {
+                "src": "/work/king-tutankhamun-3d/full-quote-ui.jpg",
+                "width": 1440,
+                "height": 900,
+                "blurDataURL": "data:image/jpeg;base64,/9j/2wBDAA4KCw0LCQ4NDA0QDw4RFiQXFhQUFiwgIRokNC43NjMuMjI6QVNGOj1OPjIySGJJTlZYXV5dOEVmbWVabFNbXVn/2wBDAQ8QEBYTFioXFypZOzI7WVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVn/wAARCAAPABgDASIAAhEBAxEB/8QAGAAAAgMAAAAAAAAAAAAAAAAAAAMCBAf/xAAgEAABBAICAwEAAAAAAAAAAAABAAIDERIxIcEUQmHS/8QAFAEBAAAAAAAAAAAAAAAAAAAAAP/EABQRAQAAAAAAAAAAAAAAAAAAAAD/2gAMAwEAAhEDEQA/ANEneWMsC/nPQKQJ37MXOvf8qzJEySs2h1atI8Rud23G7xxGkDYHmRhJbjzVUewEKTI2R3g0C90hB//Z",
+                "alt": "Full Arabic opening epitaph revealed in crisp obsidian ink"
+              },
+              "reveal": {
+                "src": "/work/king-tutankhamun-3d/full-quote-reveal-ui.jpg",
+                "width": 1440,
+                "height": 900,
+                "blurDataURL": "data:image/jpeg;base64,/9j/2wBDAA4KCw0LCQ4NDA0QDw4RFiQXFhQUFiwgIRokNC43NjMuMjI6QVNGOj1OPjIySGJJTlZYXV5dOEVmbWVabFNbXVn/2wBDAQ8QEBYTFioXFypZOzI7WVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVn/wAARCAAPABgDASIAAhEBAxEB/8QAGQAAAgMBAAAAAAAAAAAAAAAAAAIBAwQH/8QAIBAAAQQBBAMAAAAAAAAAAAAAAQACAxExBBIhwUKR0v/EABQBAQAAAAAAAAAAAAAAAAAAAAD/xAAUEQEAAAAAAAAAAAAAAAAAAAAA/9oADAMBAAIRAxEAPwDok7zGywL99Aqgah+TELx5/K10ocwOBB5ByECQPMjCS3bzVUewEJmRsjvY0NvNIQf/2Q==",
+                "alt": "Scroll-driven progressive word opacity reveal mid-transition"
+              },
+              "video": null,
+              "ratio": 62.5
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": "02",
+          "subtitle": "Idea",
+          "title": "A 3D golden royal medallion guiding every chapter transition",
+          "paragraphs": [
+            {
+              "type": "paragraph",
+              "text": "Instead of abrupt page cuts, a richly embossed 3D golden coin acts as the narrative compass — rotating between chapters, gliding along the horizontal 1922 discovery timeline, and uniting miniature temple dioramas with real-time relic inspection.",
+              "spans": []
+            }
+          ]
+        },
+        {
+          "type": "full-width_image",
+          "items": [
+            {
+              "image": {
+                "src": "/work/king-tutankhamun-3d/full-coin-ui.jpg",
+                "width": 1440,
+                "height": 900,
+                "blurDataURL": "data:image/jpeg;base64,/9j/2wBDAA4KCw0LCQ4NDA0QDw4RFiQXFhQUFiwgIRokNC43NjMuMjI6QVNGOj1OPjIySGJJTlZYXV5dOEVmbWVabFNbXVn/2wBDAQ8QEBYTFioXFypZOzI7WVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVn/wAARCAAPABgDASIAAhEBAxEB/8QAGAAAAgMAAAAAAAAAAAAAAAAAAAUBBAf/xAAhEAABBAEDBQAAAAAAAAAAAAABAAIDBSEREmEEExRBof/EABQBAQAAAAAAAAAAAAAAAAAAAAH/xAAXEQEAAwAAAAAAAAAAAAAAAAAAARFB/9oADAMBAAIRAxEAPwDSDlK2W8D759WGO7rI9+/XHrUfQmqXxVHTRXE1m0O8iVgYdTgcjnARN4YrV9ClCQ//2Q==",
+                "alt": "Real-time 3D embossed royal gold medallion transitioning between chapters"
+              },
+              "reveal": null,
+              "video": null,
+              "ratio": 62.5
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": "03",
+          "subtitle": "Craft",
+          "title": "Four story acts, five discovery beats & four 3D royal treasures",
+          "paragraphs": [
+            {
+              "type": "paragraph",
+              "text": "The journey flows from Tutankhamun’s turbulent childhood and sudden accession at age nine through Howard Carter’s 1922 discovery (“Wonderful Things”) and a 360° showcase of four legendary artifacts: the Death Mask, Meteoric Iron Dagger, Golden Throne, and Inner Gold Sarcophagus.",
+              "spans": []
+            }
+          ]
+        },
+        {
+          "type": "two_columns",
+          "items": [
+            {
+              "leftImage": {
+                "src": "/work/king-tutankhamun-3d/col-act1-ui.jpg",
+                "width": 1440,
+                "height": 900,
+                "blurDataURL": "data:image/jpeg;base64,/9j/2wBDAA4KCw0LCQ4NDA0QDw4RFiQXFhQUFiwgIRokNC43NjMuMjI6QVNGOj1OPjIySGJJTlZYXV5dOEVmbWVabFNbXVn/2wBDAQ8QEBYTFioXFypZOzI7WVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVn/wAARCAAPABgDASIAAhEBAxEB/8QAFwAAAwEAAAAAAAAAAAAAAAAAAAUGB//EACMQAAIBAwQBBQAAAAAAAAAAAAECAwAEEQUGElFhEyEiQZH/xAAVAQEBAAAAAAAAAAAAAAAAAAABAP/EABgRAQEBAQEAAAAAAAAAAAAAAAEAIQIR/9oADAMBAAIRAxEAPwDQ5ZSpAVOXfyxile4tTl02xWS3hkdnPH1FHtGOzmnNBAIIIyDQnpJS+k7knvdSjtjCssbDDNDk8D2fHn8oqhtI7aJHW0jjjQOQwROI5fdFHIhrSi5f/9k=",
+                "alt": "The Beginning — Act 1 diorama: Growing Up amidst Akhenaten’s upheaval"
+              },
+              "leftVideo": null,
+              "leftRatio": 62.5,
+              "rightImage": {
+                "src": "/work/king-tutankhamun-3d/col-act2-ui.jpg",
+                "width": 1440,
+                "height": 900,
+                "blurDataURL": "data:image/jpeg;base64,/9j/2wBDAA4KCw0LCQ4NDA0QDw4RFiQXFhQUFiwgIRokNC43NjMuMjI6QVNGOj1OPjIySGJJTlZYXV5dOEVmbWVabFNbXVn/2wBDAQ8QEBYTFioXFypZOzI7WVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVn/wAARCAAPABgDASIAAhEBAxEB/8QAGQAAAgMBAAAAAAAAAAAAAAAAAAMBAgUH/8QAJhAAAQMDAwIHAAAAAAAAAAAAAQIDEQAEEgUGMSFBEyIjMlGRof/EABUBAQEAAAAAAAAAAAAAAAAAAAAB/8QAFhEBAQEAAAAAAAAAAAAAAAAAAAER/9oADAMBAAIRAxEAPwDoa7ZtbhcOWREe8x9cVKmyEemfN2KpNIuL9tl1LYIK8gFAyMR88de3Sq3uoIt9Kdvmx4iUJKgOJqKe2LjIZrRiOYRBP7RWLtvcDmsPPNOsJbLYyBSeRMUUl0sx/9k=",
+                "alt": "The Beginning — Acts 2 & 3: Reaching the Throne at age nine"
+              },
+              "rightVideo": null,
+              "rightRatio": 62.5
+            },
+            {
+              "leftImage": {
+                "src": "/work/king-tutankhamun-3d/col-discovery-clean-ui.jpg",
+                "width": 1440,
+                "height": 900,
+                "blurDataURL": "data:image/jpeg;base64,/9j/2wBDAA4KCw0LCQ4NDA0QDw4RFiQXFhQUFiwgIRokNC43NjMuMjI6QVNGOj1OPjIySGJJTlZYXV5dOEVmbWVabFNbXVn/2wBDAQ8QEBYTFioXFypZOzI7WVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVn/wAARCAAPABgDASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAAIEAwf/xAAgEAACAgICAgMAAAAAAAAAAAABAgMRABIFFDFRYYHB/8QAFAEBAAAAAAAAAAAAAAAAAAAAAf/EABURAQEAAAAAAAAAAAAAAAAAAAAB/9oADAMBAAIRAxEAPwDocs6RyxxtdyGhWSLyMTc03HasJFjD7HwQfv8AMvKgkEgEjxYzLrp2+xqN9NL+LwpOkiu7qLtDRvDGC0SfeGIf/9k=",
+                "alt": "Discovery Timeline — Howard Carter peering by candlelight (“Wonderful Things”)"
+              },
+              "leftVideo": null,
+              "leftRatio": 62.5,
+              "rightImage": {
+                "src": "/work/king-tutankhamun-3d/col-discovery-mask-ui.jpg",
+                "width": 1440,
+                "height": 900,
+                "blurDataURL": "data:image/jpeg;base64,/9j/2wBDAA4KCw0LCQ4NDA0QDw4RFiQXFhQUFiwgIRokNC43NjMuMjI6QVNGOj1OPjIySGJJTlZYXV5dOEVmbWVabFNbXVn/2wBDAQ8QEBYTFioXFypZOzI7WVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVn/wAARCAAPABgDASIAAhEBAxEB/8QAGAAAAgMAAAAAAAAAAAAAAAAAAAQCAwf/xAAeEAACAgMAAwEAAAAAAAAAAAABAwIRAAQxBRIhcf/EABQBAQAAAAAAAAAAAAAAAAAAAAH/xAAUEQEAAAAAAAAAAAAAAAAAAAAA/9oADAMBAAIRAxEAPwDQt3YhqabthgJgqJkQOmsWR5BTtBW8BIJYPgqz39x1qw1UlyAIkKN5BOvBWvBMYx9IAACsCGPgqSoyu2Go4ZYYg1YBrnzmGIf/2Q==",
+                "alt": "Discovery Timeline — Opening the sarcophagus to reveal the Face of the King"
+              },
+              "rightVideo": null,
+              "rightRatio": 62.5
+            },
+            {
+              "leftImage": {
+                "src": "/work/king-tutankhamun-3d/col-dagger-ui.jpg",
+                "width": 1440,
+                "height": 900,
+                "blurDataURL": "data:image/jpeg;base64,/9j/2wBDAA4KCw0LCQ4NDA0QDw4RFiQXFhQUFiwgIRokNC43NjMuMjI6QVNGOj1OPjIySGJJTlZYXV5dOEVmbWVabFNbXVn/2wBDAQ8QEBYTFioXFypZOzI7WVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVn/wAARCAAPABgDASIAAhEBAxEB/8QAFwABAQEBAAAAAAAAAAAAAAAAAAIBB//EAB8QAAIBBAIDAAAAAAAAAAAAAAERAAISIUETUSIxgf/EABQBAQAAAAAAAAAAAAAAAAAAAAD/xAAUEQEAAAAAAAAAAAAAAAAAAAAA/9oADAMBAAIRAxEAPwDpB6ko34SX2UsvcywchrXkQveoAEO1h9RFovNWziIH/9k=",
+                "alt": "King’s Treasures — #2 Meteoric Iron Dagger in real-time 3D WebGL"
+              },
+              "leftVideo": null,
+              "leftRatio": 62.5,
+              "rightImage": {
+                "src": "/work/king-tutankhamun-3d/col-sarcophagus-ui.jpg",
+                "width": 1440,
+                "height": 900,
+                "blurDataURL": "data:image/jpeg;base64,/9j/2wBDAA4KCw0LCQ4NDA0QDw4RFiQXFhQUFiwgIRokNC43NjMuMjI6QVNGOj1OPjIySGJJTlZYXV5dOEVmbWVabFNbXVn/2wBDAQ8QEBYTFioXFypZOzI7WVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVn/wAARCAAPABgDASIAAhEBAxEB/8QAFwABAQEBAAAAAAAAAAAAAAAAAwABB//EACIQAAIBAgUFAAAAAAAAAAAAAAERAAISAwQUIVETIkHB8P/EABUBAQEAAAAAAAAAAAAAAAAAAAAB/8QAFREBAQAAAAAAAAAAAAAAAAAAAAH/2gAMAwEAAhEDEQA/AOkHiGx1jQ6WA0918Ii7m9uIOmp1pzNxuOGMNeEyfclDAhph8SmWi65bylH/2Q==",
+                "alt": "King’s Treasures — #4 Royal Gold Sarcophagus in real-time 3D WebGL"
+              },
+              "rightVideo": null,
+              "rightRatio": 62.5
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": null,
+          "subtitle": "",
+          "title": "",
+          "paragraphs": [
+            {
+              "type": "paragraph",
+              "text": "Hover over each museum plate below to brush-reveal alternate treasures, timeline moments, and architectural chapter transitions inside the exact white-and-gold (#927A0B / #E3C353) visual system.",
+              "spans": []
+            }
+          ]
+        },
+        {
+          "type": "in-margin_image",
+          "items": [
+            {
+              "image": {
+                "src": "/work/king-tutankhamun-3d/inmargin-throne-ui.jpg",
+                "width": 1440,
+                "height": 900,
+                "blurDataURL": "data:image/jpeg;base64,/9j/2wBDAA4KCw0LCQ4NDA0QDw4RFiQXFhQUFiwgIRokNC43NjMuMjI6QVNGOj1OPjIySGJJTlZYXV5dOEVmbWVabFNbXVn/2wBDAQ8QEBYTFioXFypZOzI7WVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVn/wAARCAAPABgDASIAAhEBAxEB/8QAFwABAQEBAAAAAAAAAAAAAAAAAgABB//EAB4QAAICAQUBAAAAAAAAAAAAAAARARITAiJBUYFC/8QAFQEBAQAAAAAAAAAAAAAAAAAAAAH/xAAVEQEBAAAAAAAAAAAAAAAAAAAAAf/aAAwDAQACEQMRAD8A6RPQVN+EvRLcw49OXJ9JeEoUTDTh9EZWL25Io//Z",
+                "alt": "King’s Treasures — #3 Golden Throne 3D interactive model"
+              },
+              "reveal": {
+                "src": "/work/king-tutankhamun-3d/col-dagger-ui.jpg",
+                "width": 1440,
+                "height": 900,
+                "blurDataURL": "data:image/jpeg;base64,/9j/2wBDAA4KCw0LCQ4NDA0QDw4RFiQXFhQUFiwgIRokNC43NjMuMjI6QVNGOj1OPjIySGJJTlZYXV5dOEVmbWVabFNbXVn/2wBDAQ8QEBYTFioXFypZOzI7WVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVn/wAARCAAPABgDASIAAhEBAxEB/8QAFwABAQEBAAAAAAAAAAAAAAAAAAIBB//EAB8QAAIBBAIDAAAAAAAAAAAAAAERAAISIUETUSIxgf/EABQBAQAAAAAAAAAAAAAAAAAAAAD/xAAUEQEAAAAAAAAAAAAAAAAAAAAA/9oADAMBAAIRAxEAPwDpB6ko34SX2UsvcywchrXkQveoAEO1h9RFovNWziIH/9k=",
+                "alt": "King’s Treasures — #2 Meteoric Iron Dagger 3D interactive model"
+              },
+              "video": null,
+              "ratio": 62.5
+            },
+            {
+              "image": {
+                "src": "/work/king-tutankhamun-3d/col-discovery-clean-ui.jpg",
+                "width": 1440,
+                "height": 900,
+                "blurDataURL": "data:image/jpeg;base64,/9j/2wBDAA4KCw0LCQ4NDA0QDw4RFiQXFhQUFiwgIRokNC43NjMuMjI6QVNGOj1OPjIySGJJTlZYXV5dOEVmbWVabFNbXVn/2wBDAQ8QEBYTFioXFypZOzI7WVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVn/wAARCAAPABgDASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAAIEAwf/xAAgEAACAgICAgMAAAAAAAAAAAABAgMRABIFFDFRYYHB/8QAFAEBAAAAAAAAAAAAAAAAAAAAAf/EABURAQEAAAAAAAAAAAAAAAAAAAAB/9oADAMBAAIRAxEAPwDocs6RyxxtdyGhWSLyMTc03HasJFjD7HwQfv8AMvKgkEgEjxYzLrp2+xqN9NL+LwpOkiu7qLtDRvDGC0SfeGIf/9k=",
+                "alt": "Discovery Timeline — “Wonderful Things” candlelit moment"
+              },
+              "reveal": {
+                "src": "/work/king-tutankhamun-3d/col-discovery-mask-ui.jpg",
+                "width": 1440,
+                "height": 900,
+                "blurDataURL": "data:image/jpeg;base64,/9j/2wBDAA4KCw0LCQ4NDA0QDw4RFiQXFhQUFiwgIRokNC43NjMuMjI6QVNGOj1OPjIySGJJTlZYXV5dOEVmbWVabFNbXVn/2wBDAQ8QEBYTFioXFypZOzI7WVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVn/wAARCAAPABgDASIAAhEBAxEB/8QAGAAAAgMAAAAAAAAAAAAAAAAAAAQCAwf/xAAeEAACAgMAAwEAAAAAAAAAAAABAwIRAAQxBRIhcf/EABQBAQAAAAAAAAAAAAAAAAAAAAH/xAAUEQEAAAAAAAAAAAAAAAAAAAAA/9oADAMBAAIRAxEAPwDQt3YhqabthgJgqJkQOmsWR5BTtBW8BIJYPgqz39x1qw1UlyAIkKN5BOvBWvBMYx9IAACsCGPgqSoyu2Go4ZYYg1YBrnzmGIf/2Q==",
+                "alt": "Discovery Timeline — Face of the King sarcophagus reveal"
+              },
+              "video": null,
+              "ratio": 62.5
+            },
+            {
+              "image": {
+                "src": "/work/king-tutankhamun-3d/inmargin-beginning-title-ui.jpg",
+                "width": 1440,
+                "height": 900,
+                "blurDataURL": "data:image/jpeg;base64,/9j/2wBDAA4KCw0LCQ4NDA0QDw4RFiQXFhQUFiwgIRokNC43NjMuMjI6QVNGOj1OPjIySGJJTlZYXV5dOEVmbWVabFNbXVn/2wBDAQ8QEBYTFioXFypZOzI7WVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVn/wAARCAAPABgDASIAAhEBAxEB/8QAGQAAAgMBAAAAAAAAAAAAAAAAAAUBAgYH/8QAIhAAAQQBBAIDAAAAAAAAAAAAAQACAxEEBQYiMRITIUGh/8QAFQEBAQAAAAAAAAAAAAAAAAAAAAH/xAAZEQEBAAMBAAAAAAAAAAAAAAABAAIRITH/2gAMAwEAAhEDEQA/AOkEWqeTBKGXyrpRNL6i3i51n6pLdw60zR8VjiCZZSQz4sCuyVF12obmyFnsPcwm1GHFnxzF7aa1wd5cj0PxCGQ9Iie3/9k=",
+                "alt": "The Beginning chapter calligraphy with floating golden cobra ornament"
+              },
+              "reveal": {
+                "src": "/work/king-tutankhamun-3d/col-act1-ui.jpg",
+                "width": 1440,
+                "height": 900,
+                "blurDataURL": "data:image/jpeg;base64,/9j/2wBDAA4KCw0LCQ4NDA0QDw4RFiQXFhQUFiwgIRokNC43NjMuMjI6QVNGOj1OPjIySGJJTlZYXV5dOEVmbWVabFNbXVn/2wBDAQ8QEBYTFioXFypZOzI7WVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVn/wAARCAAPABgDASIAAhEBAxEB/8QAFwAAAwEAAAAAAAAAAAAAAAAAAAUGB//EACMQAAIBAwQBBQAAAAAAAAAAAAECAwAEEQUGElFhEyEiQZH/xAAVAQEBAAAAAAAAAAAAAAAAAAABAP/EABgRAQEBAQEAAAAAAAAAAAAAAAEAIQIR/9oADAMBAAIRAxEAPwDQ5ZSpAVOXfyxile4tTl02xWS3hkdnPH1FHtGOzmnNBAIIIyDQnpJS+k7knvdSjtjCssbDDNDk8D2fHn8oqhtI7aJHW0jjjQOQwROI5fdFHIhrSi5f/9k=",
+                "alt": "Isometric ancient temple diorama for Act 1"
+              },
+              "video": null,
+              "ratio": 62.5
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": null,
+          "subtitle": "",
+          "title": "",
+          "paragraphs": [
+            {
+              "type": "paragraph",
+              "text": "For the finale, the bright gallery canvas drops into total darkness (#080604) — inviting visitors to sweep a flashlight beam across Tomb KV62 and uncover the four hidden royal treasures themselves.",
+              "spans": []
+            }
+          ]
+        },
+        {
+          "type": "full-width_image",
+          "items": [
+            {
+              "image": {
+                "src": "/work/king-tutankhamun-3d/full-tomb-fresco-ui.jpg",
+                "width": 1440,
+                "height": 900,
+                "blurDataURL": "data:image/jpeg;base64,/9j/2wBDAA4KCw0LCQ4NDA0QDw4RFiQXFhQUFiwgIRokNC43NjMuMjI6QVNGOj1OPjIySGJJTlZYXV5dOEVmbWVabFNbXVn/2wBDAQ8QEBYTFioXFypZOzI7WVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVn/wAARCAAPABgDASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAAUHBAb/xAAlEAABAwQABQUAAAAAAAAAAAABAgMFAAQGERI2YXKyEyFBUdH/xAAVAQEBAAAAAAAAAAAAAAAAAAABAv/EABURAQEAAAAAAAAAAAAAAAAAAAAB/9oADAMBAAIRAxEAPwB/L5zHRUk9YvsXS3GiAooSnR2AfvrWIZ5Yqti8LeR4Adcfpo/a4nOOb5HuT4ClCL19Foq2S4Qyo7KdVNMVqJzmOlZJmxYYukOPEhJWlOvYE/B6UVPMI5vju5XgaKoP/9k=",
+                "alt": "Playable KV62 Tomb Flashlight Game illuminating painted burial chamber frescoes"
+              },
+              "reveal": null,
+              "video": null,
+              "ratio": 62.5
+            }
+          ]
+        },
+        {
+          "type": "in-margin_image",
+          "items": [
+            {
+              "image": {
+                "src": "/work/king-tutankhamun-3d/inmargin-tomb-sarc-ui.jpg",
+                "width": 1440,
+                "height": 900,
+                "blurDataURL": "data:image/jpeg;base64,/9j/2wBDAA4KCw0LCQ4NDA0QDw4RFiQXFhQUFiwgIRokNC43NjMuMjI6QVNGOj1OPjIySGJJTlZYXV5dOEVmbWVabFNbXVn/2wBDAQ8QEBYTFioXFypZOzI7WVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVn/wAARCAAPABgDASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAAQGBQf/xAAnEAABAgUDAwUBAAAAAAAAAAABAgQAAwUREgYTURUhYRQXMlSR0f/EABQBAQAAAAAAAAAAAAAAAAAAAAH/xAAVEQEBAAAAAAAAAAAAAAAAAAAAEf/aAAwDAQACEQMRAD8AwtWvJ7LWtRmt14LuE3xB7FKeQYV60/8AR73UU7uWO1sovbn4x0WraFp9Vqc59OcOUTJxBUlBTYWAHHiE/bal/Zd/qf5BCkNJPJ73WtOmuF5rupN8QO2KuAIIu6Toan0qqSHslw5XMkklIWU27i3HmCEP/9k=",
+                "alt": "Flashlight game revealing the golden sarcophagus inside the dark burial chamber"
+              },
+              "reveal": {
+                "src": "/work/king-tutankhamun-3d/full-tomb-fresco-ui.jpg",
+                "width": 1440,
+                "height": 900,
+                "blurDataURL": "data:image/jpeg;base64,/9j/2wBDAA4KCw0LCQ4NDA0QDw4RFiQXFhQUFiwgIRokNC43NjMuMjI6QVNGOj1OPjIySGJJTlZYXV5dOEVmbWVabFNbXVn/2wBDAQ8QEBYTFioXFypZOzI7WVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVn/wAARCAAPABgDASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAAUHBAb/xAAlEAABAwQABQUAAAAAAAAAAAABAgMFAAQGERI2YXKyEyFBUdH/xAAVAQEBAAAAAAAAAAAAAAAAAAABAv/EABURAQEAAAAAAAAAAAAAAAAAAAAB/9oADAMBAAIRAxEAPwB/L5zHRUk9YvsXS3GiAooSnR2AfvrWIZ5Yqti8LeR4Adcfpo/a4nOOb5HuT4ClCL19Foq2S4Qyo7KdVNMVqJzmOlZJmxYYukOPEhJWlOvYE/B6UVPMI5vju5XgaKoP/9k=",
+                "alt": "Flashlight game revealing painted wall murals inside Tomb KV62"
+              },
+              "video": null,
+              "ratio": 62.5
+            },
+            {
+              "image": {
+                "src": "/work/king-tutankhamun-3d/mobile-showcase-ui.jpg",
+                "width": 1440,
+                "height": 900,
+                "blurDataURL": "data:image/jpeg;base64,/9j/2wBDAA4KCw0LCQ4NDA0QDw4RFiQXFhQUFiwgIRokNC43NjMuMjI6QVNGOj1OPjIySGJJTlZYXV5dOEVmbWVabFNbXVn/2wBDAQ8QEBYTFioXFypZOzI7WVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVn/wAARCAAPABgDASIAAhEBAxEB/8QAFwABAQEBAAAAAAAAAAAAAAAABgABBf/EACIQAAEDAwQDAQAAAAAAAAAAAAECAwQABREGEhMhMUFhUf/EABUBAQEAAAAAAAAAAAAAAAAAAAIB/8QAFREBAQAAAAAAAAAAAAAAAAAAAAH/2gAMAwEAAhEDEQA/ACem4DNwuqWH0hSChRwSR2B8pGmwRmr47GjxGXyIfKEOEqSFbh32fyjmmbjGtt3RJllQaCFJO1OTkjqkCNV26NqFc9pDz7Bi8O3GCVZz79UKUcHU8MQ7oGjGbjK4UKU234BI81Vmp7uzebuqYw2ttBbQjavGQQPlVJH/2Q==",
+                "alt": "Responsive mobile experience showing the Arabic hero and isometric temple act cards"
+              },
+              "reveal": null,
+              "video": null,
+              "ratio": 62.5
+            }
+          ]
+        }
+      ],
+      "team": [
+        {
+          "role": "3D WebGL & Creative Direction",
+          "name": "Anwar Hosny / RAQAM ZERO"
+        },
+        {
+          "role": "Case Study Architecture & Media",
+          "name": "RAQAM ZERO"
+        },
+        {
+          "role": "Arabic Typography & Motion",
+          "name": "Interactive Cultural Showcase"
+        }
+      ],
+      "partners": [
+        {
+          "role": "Typography",
+          "name": "Thmanyah Serif, Blaka & IBM Plex Sans Arabic"
+        },
+        {
+          "role": "Color System",
+          "name": "#FFFFFF · #927A0B · #E3C353 · #C7A97B · #080604"
+        },
+        {
+          "role": "Live URL",
+          "name": "tout-kappa.vercel.app"
+        }
+      ]
     }
   ]
 }
