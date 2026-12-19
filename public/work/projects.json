@@ -186,7 +186,7 @@
               },
               "reveal": null,
               "video": null,
-              "ratio": 100.0
+              "ratio": 100
             }
           ]
         },
@@ -19619,6 +19619,432 @@
         }
       ],
       "hidden": true
+    },
+    {
+      "uid": "anwar-hosny",
+      "hidden": false,
+      "layoutVariant": "default",
+      "title": "ANWAR HOSNY ‣ BILINGUAL AI & DESIGN PORTFOLIO",
+      "metaTitle": "Anwar Hosny — Bilingual AI & Design Portfolio | RAQAM ZERO",
+      "metaDescription": "Bilingual EN/AR editorial portfolio engineered for AI Engineer, UI/UX & Brand Designer Anwar Hosny — built in pure obsidian monochrome (#0E0E0E / #F1F1EF) showcasing 10 works, 28 activities, and 3D case studies.",
+      "color": "#F1F1EF",
+      "gradient": {
+        "color1": "#0E0E0E",
+        "color2": "#1C1C1C",
+        "color3": "#3A3A38",
+        "color4": "#ABA9A4",
+        "colorSize": 0.72,
+        "colorSpacing": 0.56,
+        "colorRotation": -0.35,
+        "colorSpread": 4.2,
+        "colorOffset": [
+          -0.55,
+          -0.22
+        ],
+        "displacement": 2,
+        "seed": 0.37,
+        "transformPosition": [
+          -0.25,
+          -0.35
+        ],
+        "zoom": 0.78,
+        "spacing": 4.5
+      },
+      "liveUrl": "https://www.anwarhosny.online/",
+      "client": "Anwar Hosny",
+      "roles": [
+        "Creative Direction",
+        "UX/UI Design",
+        "Bilingual Design System",
+        "Front-End Engineering",
+        "Case Study Curation"
+      ],
+      "deliverables": [
+        "Bilingual Portfolio (EN / AR RTL)",
+        "Filterable 10-Project Gallery",
+        "28-Event Volunteering Archive",
+        "Interactive 3D Work Showcase",
+        "Mobile-First Responsive System"
+      ],
+      "date": "2026-12-19",
+      "recognitions": [
+        {
+          "label": "Live Website — anwarhosny.online",
+          "url": "https://www.anwarhosny.online/"
+        },
+        {
+          "label": "Inter + IBM Plex Sans Arabic RTL",
+          "url": null
+        }
+      ],
+      "cover": {
+        "src": "/work/anwar-hosny/cover-ui.jpg",
+        "width": 1440,
+        "height": 900,
+        "blurDataURL": "data:image/jpeg;base64,/9j/2wBDAA4KCw0LCQ4NDA0QDw4RFiQXFhQUFiwgIRokNC43NjMuMjI6QVNGOj1OPjIySGJJTlZYXV5dOEVmbWVabFNbXVn/2wBDAQ8QEBYTFioXFypZOzI7WVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVn/wAARCAAPABgDASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAAMGBAX/xAAiEAACAgICAgIDAAAAAAAAAAABAgMRBAUAEgYhMUFCUXH/xAAUAQEAAAAAAAAAAAAAAAAAAAAA/8QAFREBAQAAAAAAAAAAAAAAAAAAABH/2gAMAwEAAhEDEQA/AJGPAWZZejMWQxgBR9MLPHY2tx5c7FiE5kSWZYyAKNE8500sLs7gvZVQoqhdAXd/3lPibnx+PXY8Z1ssOYip2y0VeysKtx7+fn64oyJp4n8aztiK7R/h0IMZ7Cvd+7B/XDjs3a6OPx/KwtdlZryz+2EyimawbJ4cD//Z",
+        "alt": "Anwar Hosny monochrome bilingual portfolio showcase cover"
+      },
+      "thumbnail": {
+        "src": "/work/anwar-hosny-image.jpg",
+        "width": 1200,
+        "height": 1436,
+        "blurDataURL": "data:image/jpeg;base64,/9j/2wBDAA4KCw0LCQ4NDA0QDw4RFiQXFhQUFiwgIRokNC43NjMuMjI6QVNGOj1OPjIySGJJTlZYXV5dOEVmbWVabFNbXVn/2wBDAQ8QEBYTFioXFypZOzI7WVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVn/wAARCAAYABQDASIAAhEBAxEB/8QAGAABAAMBAAAAAAAAAAAAAAAAAAMEBQH/xAAoEAACAQMDAwIHAAAAAAAAAAABAgMABBEFBhITIWEUcTEzQlKRwdH/xAAUAQEAAAAAAAAAAAAAAAAAAAAA/8QAFBEBAAAAAAAAAAAAAAAAAAAAAP/aAAwDAQACEQMRAD8Ar7rMthoMAgYxm4l4Oy9jjGcV3StrNFYxalY6k/XHEmMgcX7jK1PviCF9Hs7l5QHhkwsZPzAfj+Ks7KSCf1EhtcRdVXgY/RhcGgu3mnKLlsL2pWrdFesfalBialtODUbxTcyamyoeKEPGFQeBjP7rZsNvWumwRx2MksPHBZhgmT3yMDPjFKUE3o1uJJS63EfByoJK4cfcPH8pSlB//9k="
+      },
+      "introLeft": [
+        {
+          "type": "paragraph",
+          "text": "A personal portfolio should communicate both craft and personality in a single glance. Built for Anwar Hosny — AI graduate from Kafr El-Sheikh University and UI/UX & Brand Designer at Duseat in the UAE — anwarhosny.online unites technical AI roots with sharp monochrome editorial design.",
+          "spans": []
+        }
+      ],
+      "introRight": [
+        {
+          "type": "paragraph",
+          "text": "Anchored in obsidian charcoal (#0E0E0E), elevated #171717 / #2B2B2B surfaces, warm stone neutrals (#ABA9A4), and off-white primary ink (#F1F1EF), every section — from 10 filterable case studies to 28 volunteering milestones and a light-mode contrast footer — mirrors seamlessly between English LTR and Arabic RTL.",
+          "spans": []
+        }
+      ],
+      "audio": null,
+      "slices": [
+        {
+          "type": "in-margin_image",
+          "items": [
+            {
+              "image": {
+                "src": "/work/anwar-hosny/full-hero-en-ui.jpg",
+                "width": 1440,
+                "height": 900,
+                "blurDataURL": "data:image/jpeg;base64,/9j/2wBDAA4KCw0LCQ4NDA0QDw4RFiQXFhQUFiwgIRokNC43NjMuMjI6QVNGOj1OPjIySGJJTlZYXV5dOEVmbWVabFNbXVn/2wBDAQ8QEBYTFioXFypZOzI7WVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVn/wAARCAAPABgDASIAAhEBAxEB/8QAFwABAQEBAAAAAAAAAAAAAAAABAACBv/EACMQAAIBAwQBBQAAAAAAAAAAAAECAwAEEQUSIUGhExQiQlH/xAAUAQEAAAAAAAAAAAAAAAAAAAAC/8QAGBEAAwEBAAAAAAAAAAAAAAAAAAERAiH/2gAMAwEAAhEDEQA/AObvbe0TT7WVFhZ2j+eCAQ3Wea0tlZtbDGwvvC/nO3nzRl1p1tYYDCjCMY3Z5PijXWoe5lZ/TCBvpnNN7qkCsztF6hYwWqna6scEYA7xVQ5rp54wHIPYFVAR/9k=",
+                "alt": "Anwar Hosny hero section in English LTR mode with live Egypt clock"
+              },
+              "reveal": {
+                "src": "/work/anwar-hosny/full-hero-ar-ui.jpg",
+                "width": 1440,
+                "height": 900,
+                "blurDataURL": "data:image/jpeg;base64,/9j/2wBDAA4KCw0LCQ4NDA0QDw4RFiQXFhQUFiwgIRokNC43NjMuMjI6QVNGOj1OPjIySGJJTlZYXV5dOEVmbWVabFNbXVn/2wBDAQ8QEBYTFioXFypZOzI7WVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVn/wAARCAAPABgDASIAAhEBAxEB/8QAGAAAAgMAAAAAAAAAAAAAAAAAAAQCBQb/xAAiEAACAgIBBAMBAAAAAAAAAAABAgMRAAQFEiExoRMiQYH/xAAUAQEAAAAAAAAAAAAAAAAAAAAC/8QAFxEAAwEAAAAAAAAAAAAAAAAAABESIf/aAAwDAQACEQMRAD8AyKxwygAxoQCFHxjuTQ848eP1RrLaqHLKBYo2Qb95RQSNCzspH2/Mb1+RWIsZIBKSKFmq9Y7xIM62M7+jDqoSGQmq7DwcMjscw2zrPA0QHUtX1D+HxhgEf//Z",
+                "alt": "Anwar Hosny hero section mirrored in Arabic RTL mode"
+              },
+              "video": null,
+              "ratio": 62.5
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": "01",
+          "subtitle": "Bilingual Architecture",
+          "title": "Obsidian Monochrome Meets Native EN / AR RTL",
+          "paragraphs": [
+            {
+              "type": "paragraph",
+              "text": "The design system stays strictly monochrome: #0E0E0E canvas, #171717 bento cards, #2B2B2B hairline borders, #ABA9A4 muted labels, and #F1F1EF high-contrast ink. Typography pairs Inter for English with IBM Plex Sans Arabic for native RTL reading.",
+              "spans": []
+            },
+            {
+              "type": "paragraph",
+              "text": "Hover across the hero above — and across the works gallery and footer below — to brush-reveal the mirrored Arabic RTL interface.",
+              "spans": []
+            }
+          ]
+        },
+        {
+          "type": "full-width_image",
+          "items": [
+            {
+              "image": {
+                "src": "/work/anwar-hosny/full-works-en-ui.jpg",
+                "width": 1440,
+                "height": 900,
+                "blurDataURL": "data:image/jpeg;base64,/9j/2wBDAA4KCw0LCQ4NDA0QDw4RFiQXFhQUFiwgIRokNC43NjMuMjI6QVNGOj1OPjIySGJJTlZYXV5dOEVmbWVabFNbXVn/2wBDAQ8QEBYTFioXFypZOzI7WVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVn/wAARCAAPABgDASIAAhEBAxEB/8QAFwAAAwEAAAAAAAAAAAAAAAAAAAQFBv/EACQQAAIBAwIGAwAAAAAAAAAAAAECAwAEEQUhBhIiMUGRExRR/8QAFgEBAQEAAAAAAAAAAAAAAAAAAQID/8QAGREAAwADAAAAAAAAAAAAAAAAAAERAiEx/9oADAMBAAIRAxEAPwCHFwheXUatFPaElUJUM23N2zt481P1fQbvSpoInKXDzKzqIMtgDvnaqOj6zGL+2RVaEgqA4AIBHkj3THFd3Bcy2ct1NLMQjhfiATA5hkHapWTbjGaplIUMwOHVcAt1H8opuSKL6xlh6I8kKrnLEesUVpVOAf/Z",
+                "alt": "All 10 Works filterable masonry gallery in English"
+              },
+              "reveal": {
+                "src": "/work/anwar-hosny/full-works-ar-ui.jpg",
+                "width": 1440,
+                "height": 900,
+                "blurDataURL": "data:image/jpeg;base64,/9j/2wBDAA4KCw0LCQ4NDA0QDw4RFiQXFhQUFiwgIRokNC43NjMuMjI6QVNGOj1OPjIySGJJTlZYXV5dOEVmbWVabFNbXVn/2wBDAQ8QEBYTFioXFypZOzI7WVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVn/wAARCAAPABgDASIAAhEBAxEB/8QAFwABAQEBAAAAAAAAAAAAAAAABQADBP/EACQQAAIBAwMFAAMAAAAAAAAAAAECAwAEERIhMQUGFCJBE2Hh/8QAFgEBAQEAAAAAAAAAAAAAAAAAAQID/8QAGREAAgMBAAAAAAAAAAAAAAAAABEBAjEh/9oADAMBAAIRAxEAPwAS27Pnuo1aK/tySqMV0ttq+Z/X2uHrPb1z0qe3h/Il08yM4EQOwXnmn7MG0aOeSRIhEkblkXdc4weN/wC0X3hfRdR8N1na4ZQw1MunSM8cDNRW0zorjAbdVk1eyrhSfaqtQg8RGAAOD95qrRwsA//Z",
+                "alt": "All 10 Works filterable masonry gallery mirrored in Arabic RTL"
+              },
+              "video": null,
+              "ratio": 62.5
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": "02",
+          "subtitle": "Art Direction & Works",
+          "title": "10 Curated Works Across Brand, UI & 3D Web",
+          "paragraphs": [
+            {
+              "type": "paragraph",
+              "text": "The portfolio curates 10 multidisciplinary projects across Web & 3D, Logos, Social Media, and Branding — including RAQAM ZERO, Captainy, Hana’s GLOW, PrimeX Agency, LUNA, Energy Fitness Center, Simuli Restaurant, UAE Luxury Real Estate, NEXTGEN, and King Tutankhamun 3D Scrollytelling.",
+              "spans": []
+            }
+          ]
+        },
+        {
+          "type": "two_columns",
+          "items": [
+            {
+              "leftImage": {
+                "src": "/work/anwar-hosny/col-selected-en-ui.jpg",
+                "width": 1440,
+                "height": 900,
+                "blurDataURL": "data:image/jpeg;base64,/9j/2wBDAA4KCw0LCQ4NDA0QDw4RFiQXFhQUFiwgIRokNC43NjMuMjI6QVNGOj1OPjIySGJJTlZYXV5dOEVmbWVabFNbXVn/2wBDAQ8QEBYTFioXFypZOzI7WVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVn/wAARCAAPABgDASIAAhEBAxEB/8QAFwAAAwEAAAAAAAAAAAAAAAAAAAQGB//EACMQAAEDBAIBBQAAAAAAAAAAAAECAwQAERIxBkETBRQjUbH/xAAVAQEBAAAAAAAAAAAAAAAAAAAAAf/EABcRAQEBAQAAAAAAAAAAAAAAAAEAESH/2gAMAwEAAhEDEQA/AM8zUtYSlKQSbC3dUbnEZgiCQxLiPJ8eZSlRChbYsaec4fDRF9PdckvZSyhNkgDHIb1Ts3jDsRSmkT31NeIlQyAAHf5U2UAHlGwOtboqgPHWPYvyUOu/CMjcj6uOqKCPSqZf/9k=",
+                "alt": "Selected Work grid in English featuring RAQAM ZERO, Captainy, and King Tutankhamun"
+              },
+              "leftVideo": null,
+              "leftRatio": 62.5,
+              "rightImage": {
+                "src": "/work/anwar-hosny/col-selected-ar-ui.jpg",
+                "width": 1440,
+                "height": 900,
+                "blurDataURL": "data:image/jpeg;base64,/9j/2wBDAA4KCw0LCQ4NDA0QDw4RFiQXFhQUFiwgIRokNC43NjMuMjI6QVNGOj1OPjIySGJJTlZYXV5dOEVmbWVabFNbXVn/2wBDAQ8QEBYTFioXFypZOzI7WVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVn/wAARCAAPABgDASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAAQFAwf/xAAkEAACAQMDAwUAAAAAAAAAAAABAwIABBEFEiEUQWEGMUJRgf/EABQBAQAAAAAAAAAAAAAAAAAAAAH/xAAXEQEBAQEAAAAAAAAAAAAAAAAAAREC/9oADAMBAAIRAxEAPwDncJSmwQBA3HHPAq0nQ+ou2WibuPUrUWSE4bYEj4g5/abd6ftE29uxkmGTYb+JeB480tr9odLkmKXTK3rIIMicgYx9UTqW4cQosOcYBzx7UVoxM0OKpgCXfvRSH//Z",
+                "alt": "Selected Work grid mirrored in Arabic RTL"
+              },
+              "rightVideo": null,
+              "rightRatio": 62.5
+            },
+            {
+              "leftImage": {
+                "src": "/work/anwar-hosny/gallery-captainy-ui.jpg",
+                "width": 1440,
+                "height": 900,
+                "blurDataURL": "data:image/jpeg;base64,/9j/2wBDAA4KCw0LCQ4NDA0QDw4RFiQXFhQUFiwgIRokNC43NjMuMjI6QVNGOj1OPjIySGJJTlZYXV5dOEVmbWVabFNbXVn/2wBDAQ8QEBYTFioXFypZOzI7WVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVn/wAARCAAPABgDASIAAhEBAxEB/8QAGAAAAgMAAAAAAAAAAAAAAAAAAAMCBAf/xAAeEAEAAgICAwEAAAAAAAAAAAABAAIDEQQxEiGRcf/EABUBAQEAAAAAAAAAAAAAAAAAAAAB/8QAFREBAQAAAAAAAAAAAAAAAAAAACH/2gAMAwEAAhEDEQA/AM9bKgsLeRQsCVelPTFq+/2WORzcmfDhx3pjHFQoWK6UOt/ZKIUtuvR9hFV35GoSj//Z",
+                "alt": "Captainy personal training platform and brand identity"
+              },
+              "leftVideo": null,
+              "leftRatio": 62.5,
+              "rightImage": {
+                "src": "/work/anwar-hosny/gallery-raqam-zero-ui.jpg",
+                "width": 1440,
+                "height": 900,
+                "blurDataURL": "data:image/jpeg;base64,/9j/2wBDAA4KCw0LCQ4NDA0QDw4RFiQXFhQUFiwgIRokNC43NjMuMjI6QVNGOj1OPjIySGJJTlZYXV5dOEVmbWVabFNbXVn/2wBDAQ8QEBYTFioXFypZOzI7WVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVn/wAARCAAPABgDASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAAQGAgf/xAAgEAACAgIBBQEAAAAAAAAAAAABAgMEABESBSFBUXEy/8QAFAEBAAAAAAAAAAAAAAAAAAAAAP/EABQRAQAAAAAAAAAAAAAAAAAAAAD/2gAMAwEAAhEDEQA/AOdGRydbxl6F9IhI1aUIV574+PfzFFcxyh1/SnY+5U1euVanU7FqJwZpqhUOytwDkbK8fW/OBLrI2wN9sMyo24wwP//Z",
+                "alt": "RAQAM ZERO metallic chrome emblem and brand showcase"
+              },
+              "rightVideo": null,
+              "rightRatio": 62.5
+            }
+          ]
+        },
+        {
+          "type": "full-width_image",
+          "items": [
+            {
+              "image": {
+                "src": "/work/anwar-hosny/inmargin-tut-hero-ui.jpg",
+                "width": 1440,
+                "height": 900,
+                "blurDataURL": "data:image/jpeg;base64,/9j/2wBDAA4KCw0LCQ4NDA0QDw4RFiQXFhQUFiwgIRokNC43NjMuMjI6QVNGOj1OPjIySGJJTlZYXV5dOEVmbWVabFNbXVn/2wBDAQ8QEBYTFioXFypZOzI7WVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVn/wAARCAAPABgDASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAAQFAwb/xAAjEAACAgIBAwUBAAAAAAAAAAABAgMEABEFEnGBBhMhMlFy/8QAFQEBAQAAAAAAAAAAAAAAAAAAAwL/xAAXEQEBAQEAAAAAAAAAAAAAAAABAAIx/9oADAMBAAIRAxEAPwDCt6foGCIyUbEhkjU9SzdI2V3ikfGcMZo1avJpnCbEx8ntlivfccWp18LCu9fzrOdjsgMFDN7SqSB+Ng70nJAKje4Cglew0NKaIRRMwdptgkDvhjN7kWfiZdj7QkHyuGKUN//Z",
+                "alt": "King Tutankhamun — 3D Scrollytelling hero stage"
+              },
+              "reveal": null,
+              "video": null,
+              "ratio": 62.5
+            }
+          ]
+        },
+        {
+          "type": "two_columns",
+          "items": [
+            {
+              "leftImage": {
+                "src": "/work/anwar-hosny/gallery-tut-scroll-ui.jpg",
+                "width": 1440,
+                "height": 900,
+                "blurDataURL": "data:image/jpeg;base64,/9j/2wBDAA4KCw0LCQ4NDA0QDw4RFiQXFhQUFiwgIRokNC43NjMuMjI6QVNGOj1OPjIySGJJTlZYXV5dOEVmbWVabFNbXVn/2wBDAQ8QEBYTFioXFypZOzI7WVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVn/wAARCAAPABgDASIAAhEBAxEB/8QAFwAAAwEAAAAAAAAAAAAAAAAAAAQFBv/EACIQAAIBBAICAwEAAAAAAAAAAAECAwAEESEFEgZBExZxUf/EABUBAQEAAAAAAAAAAAAAAAAAAAEC/8QAFhEBAQEAAAAAAAAAAAAAAAAAACEB/9oADAMBAAIRAxEAPwDPy8xc3QSNGmVUjUKqE6wAM0/ZeTXVpZ/HLBduQc99E/m6h8bYSchcNEsixBY++W3rX8qh9ZmE3Rb+A9jgHq9TMpumbnypJLGaJRKDMHDLobIxk6959UVI5XhH46H5TcxTDuEPRWG8E+/yiqD/2Q==",
+                "alt": "King Tutankhamun 3D WebGL project breakdown — 5 GLB artifacts & 6 acts"
+              },
+              "leftVideo": null,
+              "leftRatio": 62.5,
+              "rightImage": {
+                "src": "/work/anwar-hosny/gallery-tut-timeline-ui.jpg",
+                "width": 1440,
+                "height": 900,
+                "blurDataURL": "data:image/jpeg;base64,/9j/2wBDAA4KCw0LCQ4NDA0QDw4RFiQXFhQUFiwgIRokNC43NjMuMjI6QVNGOj1OPjIySGJJTlZYXV5dOEVmbWVabFNbXVn/2wBDAQ8QEBYTFioXFypZOzI7WVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVn/wAARCAAPABgDASIAAhEBAxEB/8QAFwAAAwEAAAAAAAAAAAAAAAAAAAMFBP/EACYQAAECBQMDBQAAAAAAAAAAAAECAwAEBRESBhMhFCIjMVFhcaH/xAAVAQEBAAAAAAAAAAAAAAAAAAAAAf/EABQRAQAAAAAAAAAAAAAAAAAAAAD/2gAMAwEAAhEDEQA/AK8jougvSMot1pzdeZSo+dQucRfi/wAw0aG08Xy0GHcgLkb6uP2HyNQR0MiSm6m2UAH27RDjUhvl1AxcIAKiL8fUQSalo2gsUqeel2nN1hlah5lHFQSSOII1VWotoo9SskgusryPrclJEEUf/9k=",
+                "alt": "King Tutankhamun Arabic interactive discovery timeline"
+              },
+              "rightVideo": null,
+              "rightRatio": 62.5
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": "03",
+          "subtitle": "Volunteering & Community",
+          "title": "28 Documented Events, Leadership & Summits",
+          "paragraphs": [
+            {
+              "type": "paragraph",
+              "text": "Beyond commercial design work, a dedicated masonry archive documents 28 community milestones — from two consecutive terms as President of the Faculty of AI Student Union (2023–2025) and 1st Place Ideal Student to national summits and graduation ceremonies.",
+              "spans": []
+            }
+          ]
+        },
+        {
+          "type": "two_columns",
+          "items": [
+            {
+              "leftImage": {
+                "src": "/work/anwar-hosny/gallery-activities-ui.jpg",
+                "width": 1440,
+                "height": 900,
+                "blurDataURL": "data:image/jpeg;base64,/9j/2wBDAA4KCw0LCQ4NDA0QDw4RFiQXFhQUFiwgIRokNC43NjMuMjI6QVNGOj1OPjIySGJJTlZYXV5dOEVmbWVabFNbXVn/2wBDAQ8QEBYTFioXFypZOzI7WVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVn/wAARCAAPABgDASIAAhEBAxEB/8QAFwAAAwEAAAAAAAAAAAAAAAAAAAIEBv/EACMQAAEDAwQDAQEAAAAAAAAAAAECAwQAERIFITFBBhRRI2H/xAAVAQEBAAAAAAAAAAAAAAAAAAABAv/EABoRAQACAwEAAAAAAAAAAAAAAAEAAhIhMUH/2gAMAwEAAhEDEQA/AMXEhPTG8WGFvOm+ISObc73q9Ghx1vIYGoo9hQH54HY9jnqrfHkz48ONKiYpQHlkk2NwQBwf6KWTNImN5RylxtQuEr2UQRvY8b3oLHJTR75JdW8dOmQlP+4h3FQSUBNuTb7RT665JcjBMlQViq6LWFgT397FFORbZJxTTP/Z",
+                "alt": "Volunteering & Events masonry gallery"
+              },
+              "leftVideo": null,
+              "leftRatio": 62.5,
+              "rightImage": {
+                "src": "/work/anwar-hosny/activities-scroll-ui.jpg",
+                "width": 1440,
+                "height": 900,
+                "blurDataURL": "data:image/jpeg;base64,/9j/2wBDAA4KCw0LCQ4NDA0QDw4RFiQXFhQUFiwgIRokNC43NjMuMjI6QVNGOj1OPjIySGJJTlZYXV5dOEVmbWVabFNbXVn/2wBDAQ8QEBYTFioXFypZOzI7WVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVn/wAARCAAPABgDASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAAQFAwb/xAAkEAACAQMDBAMBAAAAAAAAAAABAgMABBEFITESE0FRFBVxkf/EABUBAQEAAAAAAAAAAAAAAAAAAAAB/8QAGhEBAAIDAQAAAAAAAAAAAAAAAQADAhEhMf/aAAwDAQACEQMRAD8Ag6TbR/X2krTMknddlAx+HzngU1Nbai7rIsqSxx4MbkAkLgEAeTx/ay0xY5tJs42uRCyGTA6Cd2yM5FW5Lv4Vt2ndiyqFHrKjGBQrfYytA0zmdYtpILVmMc6oz7mWPG5OdvXFFPa3LeS6H1T3ZmjdwVBUA8+TRUBOMq77P//Z",
+                "alt": "Volunteering archive scroll showcasing summits and delegations"
+              },
+              "rightVideo": null,
+              "rightRatio": 62.5
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": null,
+          "subtitle": "",
+          "title": "",
+          "paragraphs": [
+            {
+              "type": "paragraph",
+              "text": "Every card, floating language switcher, and detail frame stays calibrated for instant mobile comprehension — bridging English and Arabic audiences without sacrificing editorial restraint.",
+              "spans": []
+            }
+          ]
+        },
+        {
+          "type": "in-margin_image",
+          "items": [
+            {
+              "image": {
+                "src": "/work/anwar-hosny/inmargin-about-modal-ui.jpg",
+                "width": 1440,
+                "height": 900,
+                "blurDataURL": "data:image/jpeg;base64,/9j/2wBDAA4KCw0LCQ4NDA0QDw4RFiQXFhQUFiwgIRokNC43NjMuMjI6QVNGOj1OPjIySGJJTlZYXV5dOEVmbWVabFNbXVn/2wBDAQ8QEBYTFioXFypZOzI7WVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVn/wAARCAAPABgDASIAAhEBAxEB/8QAGQAAAgMBAAAAAAAAAAAAAAAAAAIDBAUG/8QAIBAAAgMAAgEFAAAAAAAAAAAAAQIAAxEEMSFBUWGBkf/EABUBAQEAAAAAAAAAAAAAAAAAAAEC/8QAFxEBAQEBAAAAAAAAAAAAAAAAABEhEv/aAAwDAQACEQMRAD8A4yhVfjoAtbMCdDAA/vf1LJppSkBkoB0afHtM6oamg4297GZSQdbZXWQTablitDlYzfjISFho9dhJL//Z",
+                "alt": "Extended About & Work Experience highlighting Duseat UAE"
+              },
+              "reveal": null,
+              "video": null,
+              "ratio": 62.5
+            }
+          ]
+        },
+        {
+          "type": "full-width_image",
+          "items": [
+            {
+              "image": {
+                "src": "/work/anwar-hosny/mobile-showcase-ui.jpg",
+                "width": 1440,
+                "height": 900,
+                "blurDataURL": "data:image/jpeg;base64,/9j/2wBDAA4KCw0LCQ4NDA0QDw4RFiQXFhQUFiwgIRokNC43NjMuMjI6QVNGOj1OPjIySGJJTlZYXV5dOEVmbWVabFNbXVn/2wBDAQ8QEBYTFioXFypZOzI7WVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVn/wAARCAAPABgDASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAAIDBAb/xAAkEAACAQQBAgcAAAAAAAAAAAABEQIAAwQhEiIxExRBUYGh0f/EABUBAQEAAAAAAAAAAAAAAAAAAAEC/8QAGBEBAQADAAAAAAAAAAAAAAAAAQACMVH/2gAMAwEAAhEDEQA/AOOw8CGRh3LpkYygSthHt+1LwbYsiT6iPftup2sjhjyt8QyWyTqkF1RkEC9tbq8UNkI9llxUVIEkOQAPT8+tFacsYItjys705hDrCCW/uiom/9k=",
+                "alt": "Mobile responsive showcase comparing English home, Arabic RTL home, and Selected Work"
+              },
+              "reveal": null,
+              "video": null,
+              "ratio": 62.5
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": "04",
+          "subtitle": "Contrast Footer & Profile",
+          "title": "Warm Off-White Closure & Mirrored Bio",
+          "paragraphs": [
+            {
+              "type": "paragraph",
+              "text": "After scrolling through matte obsidian surfaces, the experience flips cleanly into a warm off-white (#F1F1EF) closing card carrying live counters (10 Projects, 28 Activities, 10 Achievements), direct contact actions, and a Guestbook.",
+              "spans": []
+            }
+          ]
+        },
+        {
+          "type": "in-margin_image",
+          "items": [
+            {
+              "image": {
+                "src": "/work/anwar-hosny/full-footer-en-ui.jpg",
+                "width": 1440,
+                "height": 900,
+                "blurDataURL": "data:image/jpeg;base64,/9j/2wBDAA4KCw0LCQ4NDA0QDw4RFiQXFhQUFiwgIRokNC43NjMuMjI6QVNGOj1OPjIySGJJTlZYXV5dOEVmbWVabFNbXVn/2wBDAQ8QEBYTFioXFypZOzI7WVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVn/wAARCAAPABgDASIAAhEBAxEB/8QAGAAAAgMAAAAAAAAAAAAAAAAAAAcCBAb/xAAoEAACAQMCAgsAAAAAAAAAAAABAgMABAUGESHREhYxQUVUcYORoaP/xAAUAQEAAAAAAAAAAAAAAAAAAAAA/8QAFBEBAAAAAAAAAAAAAAAAAAAAAP/aAAwDAQACEQMRAD8AysWPyDQoVsLoqVBBEDkH6qL4vJt4bdj2G5UyMVqPHRWUKzXwG0SAKI5OGyjt4bfFXutGH87+b8qBSyYq/jiZ3srpVUEktAwAHrtRTLy2o8VJhbyFLzpO0DqoEbjckEDuooP/2Q==",
+                "alt": "High-contrast #F1F1EF footer card in English"
+              },
+              "reveal": {
+                "src": "/work/anwar-hosny/full-footer-ar-ui.jpg",
+                "width": 1440,
+                "height": 900,
+                "blurDataURL": "data:image/jpeg;base64,/9j/2wBDAA4KCw0LCQ4NDA0QDw4RFiQXFhQUFiwgIRokNC43NjMuMjI6QVNGOj1OPjIySGJJTlZYXV5dOEVmbWVabFNbXVn/2wBDAQ8QEBYTFioXFypZOzI7WVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVn/wAARCAAPABgDASIAAhEBAxEB/8QAGAAAAgMAAAAAAAAAAAAAAAAAAAcCBAb/xAAoEAACAQQAAwgDAAAAAAAAAAABAgMABAURBhIhExYxUVRVcdFhg6P/xAAUAQEAAAAAAAAAAAAAAAAAAAAA/8QAFBEBAAAAAAAAAAAAAAAAAAAAAP/aAAwDAQACEQMRAD8Ax6YrIPGrrY3bBgCCIG0R86qQxOS9tuz+hvqmdj+JMSmMto3vNMsKKR2b9Dyj8Va70Yf1v83+qBTy4u9jhd2sbpVVdljA4AHzqimPm+I8dNirqOG9UloXXlMcm22pAA6a8fOig//Z",
+                "alt": "High-contrast #F1F1EF footer card mirrored in Arabic RTL"
+              },
+              "video": null,
+              "ratio": 62.5
+            }
+          ]
+        },
+        {
+          "type": "two_columns",
+          "items": [
+            {
+              "leftImage": {
+                "src": "/work/anwar-hosny/col-about-en-ui.jpg",
+                "width": 1440,
+                "height": 900,
+                "blurDataURL": "data:image/jpeg;base64,/9j/2wBDAA4KCw0LCQ4NDA0QDw4RFiQXFhQUFiwgIRokNC43NjMuMjI6QVNGOj1OPjIySGJJTlZYXV5dOEVmbWVabFNbXVn/2wBDAQ8QEBYTFioXFypZOzI7WVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVn/wAARCAAPABgDASIAAhEBAxEB/8QAGAAAAgMAAAAAAAAAAAAAAAAAAAIBAwb/xAAgEAACAgIBBQEAAAAAAAAAAAABAgARAxJBITEycXKB/8QAFAEBAAAAAAAAAAAAAAAAAAAAAP/EABQRAQAAAAAAAAAAAAAAAAAAAAD/2gAMAwEAAhEDEQA/AMSMIKKVyMtgWKPf8iHEyeDOfkESxQhxrdg1xEfUWFLX7gQzZtDs+Wq5Y1CISSD1MIH/2Q==",
+                "alt": "About Me editorial card with scrolling tool marquee in English"
+              },
+              "leftVideo": null,
+              "leftRatio": 62.5,
+              "rightImage": {
+                "src": "/work/anwar-hosny/col-about-ar-ui.jpg",
+                "width": 1440,
+                "height": 900,
+                "blurDataURL": "data:image/jpeg;base64,/9j/2wBDAA4KCw0LCQ4NDA0QDw4RFiQXFhQUFiwgIRokNC43NjMuMjI6QVNGOj1OPjIySGJJTlZYXV5dOEVmbWVabFNbXVn/2wBDAQ8QEBYTFioXFypZOzI7WVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVn/wAARCAAPABgDASIAAhEBAxEB/8QAGAAAAgMAAAAAAAAAAAAAAAAAAAECAwb/xAAiEAACAgEDBAMAAAAAAAAAAAABAgAREiEigQMEE0FRYZH/xAAUAQEAAAAAAAAAAAAAAAAAAAAA/8QAFBEBAAAAAAAAAAAAAAAAAAAAAP/aAAwDAQACEQMRAD8Awio9bcwD8XGqFTRdunyYhYUHLjWLIe9eYFxY+Nsu5d9ppcjr+wkGVQrVV19wgf/Z",
+                "alt": "About Me editorial card mirrored in Arabic RTL"
+              },
+              "rightVideo": null,
+              "rightRatio": 62.5
+            }
+          ]
+        }
+      ],
+      "team": [
+        {
+          "role": "Portfolio Owner & Creative Direction",
+          "name": "Anwar Hosny"
+        },
+        {
+          "role": "Case Study Presentation & Integration",
+          "name": "RAQAM ZERO"
+        },
+        {
+          "role": "Design & Motion Direction",
+          "name": "Anwar Hosny"
+        }
+      ],
+      "partners": [
+        {
+          "role": "Typography",
+          "name": "Inter & IBM Plex Sans Arabic"
+        },
+        {
+          "role": "Stack & 3D",
+          "name": "Next.js, WebGL GLB, Lenis & GSAP"
+        },
+        {
+          "role": "Featured In",
+          "name": "anwarhosny.online"
+        }
+      ]
     }
   ]
 }

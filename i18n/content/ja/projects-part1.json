@@ -1265,5 +1265,82 @@
       "スタイリング＆モーション",
       "バックエンド＆データ"
     ]
+  },
+  "anwar-hosny": {
+    "title": "ANWAR HOSNY ‣ バイリンガルAI＆デザインポートフォリオ",
+    "metaTitle": "Anwar Hosny — バイリンガルAI＆デザインポートフォリオ | RAQAM ZERO",
+    "metaDescription": "サイト本来のモノクローム配色（#0E0E0E / #F1F1EF）で構築されたAnwar Hosnyの英語・アラビア語バイリンガルポートフォリオ。",
+    "roles": [
+      "クリエイティブディレクション",
+      "UX/UIデザイン",
+      "バイリンガルデザインシステム",
+      "フロントエンド実装",
+      "ケーススタディ編集"
+    ],
+    "deliverables": [
+      "バイリンガルポートフォリオ（EN / AR RTL）",
+      "10作品のフィルターギャラリー",
+      "28件の活動アーカイブ",
+      "インタラクティブ3D作品紹介",
+      "モバイルファースト設計"
+    ],
+    "recognitions": [
+      "公開サイト — anwarhosny.online",
+      "Inter + IBM Plex Sans Arabic RTL"
+    ],
+    "introLeft": [
+      "AI工学を学びUAEのDuseatでUI/UX・ブランドデザイナーを務めるAnwar Hosnyのポートフォリオ。技術力とミニマルなモノクロームデザインを融合しています。"
+    ],
+    "introRight": [
+      "#0E0E0Eの背景、#171717 / #2B2B2Bのカード、#ABA9A4の補助文字、#F1F1EFのメインカラーで構成され、英語LTRとアラビア語RTLがシームレスに反転します。"
+    ],
+    "textSlices": {
+      "1": {
+        "subtitle": "バイリンガル設計",
+        "title": "オブシディアンモノクロームと完全RTL対応",
+        "paragraphs": [
+          "配色は#0E0E0E、#171717、#2B2B2B、#F1F1EFに統一し、InterとIBM Plex Sans Arabicを組み合わせています。",
+          "ヒーロー、作品一覧、フッターにカーソルを重ねるとアラビア語RTL表示を確認できます。"
+        ]
+      },
+      "3": {
+        "subtitle": "アートディレクション＆作品",
+        "title": "ブランド・UI・3D Webにわたる厳選10作品",
+        "paragraphs": [
+          "RAQAM ZERO、Captainy、Hana’s GLOW、PrimeX Agency、LUNA、Energy Fitness Center、Simuli Restaurant、UAE不動産、NEXTGEN、ツタンカーメン3Dを収録。"
+        ]
+      },
+      "7": {
+        "subtitle": "活動＆コミュニティ",
+        "title": "28件のイベント記録とリーダーシップ",
+        "paragraphs": [
+          "AI学部学生会長（2023–2025）としての活動や表彰、各種サミット参加記録を専用のメーソンリーギャラリーで整理しています。"
+        ]
+      },
+      "9": {
+        "subtitle": "",
+        "title": "",
+        "paragraphs": [
+          "すべてのカードと言語切り替えUIがモバイル画面に最適化され、英語・アラビア語どちらの読者にも快適な体験を提供します。"
+        ]
+      },
+      "12": {
+        "subtitle": "コントラストフッター＆プロフィール",
+        "title": "#F1F1EFのライトフッターと二言語プロフィール",
+        "paragraphs": [
+          "ダークトーンの締めくくりとして、#F1F1EFの明るいフッターに実績カウンター（10作品・28活動・10実績）、連絡先、ゲストブックを配置しています。"
+        ]
+      }
+    },
+    "teamRoles": [
+      "オーナー＆クリエイティブディレクション",
+      "ケーススタディ構成・統合",
+      "デザイン＆モーション"
+    ],
+    "partnerRoles": [
+      "タイポグラフィ",
+      "スタック＆3D",
+      "公開URL"
+    ]
   }
 }

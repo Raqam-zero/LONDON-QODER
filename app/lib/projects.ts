@@ -18,6 +18,12 @@ export const projects = [
     image: '/images/khamis-portfolio-showcase.jpg',
     slug: 'khamis-portfolio',
   },
+  {
+    title: 'ANWAR HOSNY ‣ BILINGUAL AI & DESIGN PORTFOLIO',
+    categories: ['Digital', 'Brand design'],
+    image: '/images/anwar-hosny-showcase.jpg',
+    slug: 'anwar-hosny',
+  },
 ];
 
 export const archivedPalettes = [
@@ -31,6 +37,7 @@ export const palettes = [
   ['#0c1018', '#252e3c', '#5a6678', '#b8c7d9'],
   ['#060A18', '#0B1B4A', '#142B6E', '#E6DED6'],
   ['#071A0E', '#134224', '#30AF5B', '#B5FF6D'],
+  ['#0E0E0E', '#1C1C1C', '#52524F', '#F1F1EF'],
 ];
 
 export const navigation = [

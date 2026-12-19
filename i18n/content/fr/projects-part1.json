@@ -1265,5 +1265,82 @@
       "Style & Animation",
       "Backend & Données"
     ]
+  },
+  "anwar-hosny": {
+    "title": "ANWAR HOSNY ‣ PORTFOLIO BILINGUE IA & DESIGN",
+    "metaTitle": "Anwar Hosny — Portfolio Bilingue IA & Design | RAQAM ZERO",
+    "metaDescription": "Portfolio éditorial bilingue EN/AR pour Anwar Hosny dans la palette monochrome authentique du site (#0E0E0E / #F1F1EF).",
+    "roles": [
+      "Direction créative",
+      "Design UX/UI",
+      "Design system bilingue",
+      "Développement Front-End",
+      "Curation des études de cas"
+    ],
+    "deliverables": [
+      "Portfolio bilingue (EN / AR RTL)",
+      "Galerie filtrable de 10 projets",
+      "Archive de 28 événements associatifs",
+      "Vitrine interactive 3D",
+      "Design responsive Mobile-First"
+    ],
+    "recognitions": [
+      "Site en ligne — anwarhosny.online",
+      "Typographie Inter + IBM Plex Sans Arabic RTL"
+    ],
+    "introLeft": [
+      "Conçu pour Anwar Hosny — ingénieur IA et designer UI/UX chez Duseat aux Émirats — anwarhosny.online unit rigueur technique et design éditorial monochrome."
+    ],
+    "introRight": [
+      "Basé sur un fond #0E0E0E, des cartes #171717 / #2B2B2B, des labels #ABA9A4 et une encre claire #F1F1EF, chaque module bascule instantanément entre LTR et RTL arabe."
+    ],
+    "textSlices": {
+      "1": {
+        "subtitle": "Architecture bilingue",
+        "title": "Monochrome sombre et support RTL natif",
+        "paragraphs": [
+          "Le système reste strictement monochrome (#0E0E0E, #171717, #2B2B2B, #F1F1EF) et associe Inter à IBM Plex Sans Arabic.",
+          "Survolez le héros, la galerie et le pied de page pour révéler la version arabe RTL."
+        ]
+      },
+      "3": {
+        "subtitle": "Direction artistique & projets",
+        "title": "10 réalisations en branding, UI & Web 3D",
+        "paragraphs": [
+          "L’index réunit RAQAM ZERO, Captainy, Hana’s GLOW, PrimeX Agency, LUNA, Energy Fitness Center, Simuli Restaurant, campagnes immobilières aux Émirats, NEXTGEN et Toutânkhamon 3D."
+        ]
+      },
+      "7": {
+        "subtitle": "Engagement & communauté",
+        "title": "28 événements documentés et sommets",
+        "paragraphs": [
+          "Une galerie dédiée documente deux mandats à la présidence du bureau étudiant de la Faculté d’IA (2023–2025), des distinctions et des conférences."
+        ]
+      },
+      "9": {
+        "subtitle": "",
+        "title": "",
+        "paragraphs": [
+          "Chaque carte, sélecteur de langue flottant et détail s’adapte au mobile sans perdre la sobriété éditoriale."
+        ]
+      },
+      "12": {
+        "subtitle": "Pied de page contrasté & profil",
+        "title": "Clôture claire #F1F1EF et biographie miroir",
+        "paragraphs": [
+          "Le parcours se termine par une carte claire #F1F1EF réunissant compteurs en direct (10 projets, 28 activités, 10 réussites), contact direct et livre d’or."
+        ]
+      }
+    },
+    "teamRoles": [
+      "Propriétaire & Direction créative",
+      "Présentation de l’étude de cas",
+      "Design & Motion"
+    ],
+    "partnerRoles": [
+      "Typographie",
+      "Stack & 3D",
+      "Site en ligne"
+    ]
   }
 }
