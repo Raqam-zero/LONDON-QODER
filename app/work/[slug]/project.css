@@ -28,14 +28,15 @@
 .project-player-label{line-height:1;color:#fff;text-transform:uppercase}
 .project-player-wave{margin-left:7px;width:16px;height:10px;display:flex;align-items:center}
 .project-player-wave canvas{width:16px;height:10px}
-.project-subintro,.project-slice{margin-top:150px;margin-bottom:150px}
-.project-subintro-left{width:25%;margin-left:16.6666666667%}
-.project-subintro-right{width:25%;margin-left:4.1666666667%}
-.project-subintro-body{font-weight:600;padding-left:15px;border-left:1px solid #000}
-.project-richtext p+p{margin-top:24px}
-.project-richtext strong{font-weight:800}
+.project-subintro{margin-top:112px;margin-bottom:112px}
+.project-slice{margin-top:136px;margin-bottom:136px}
+.project-subintro-left{width:37.5%;margin-left:8.3333333333%}
+.project-subintro-right{width:37.5%;margin-left:8.3333333333%}
+.project-subintro-body{font-weight:400;font-size:clamp(17px,1.28vw,22px);line-height:1.58;letter-spacing:-.01em;color:rgba(0,0,0,.82);padding-left:24px;border-left:1px solid rgba(0,0,0,.16)}
+.project-richtext p+p{margin-top:20px}
+.project-richtext strong{font-weight:600}
 .project-richtext em{font-style:italic}
-.project-richtext a{font-weight:800;color:inherit}
+.project-richtext a{font-weight:600;color:inherit}
 @media(hover:hover) and (pointer:fine){.project-richtext a:hover{text-decoration:underline}}
 .project-richtext ul{margin-top:16px;padding-left:24px}
 .project-richtext ul li{position:relative}
@@ -61,8 +62,8 @@
 .project-text-head{width:20.8333333333%;margin-left:16.6666666667%}
 .project-text-label{display:flex;margin-bottom:15px;letter-spacing:.15em}
 .project-text-index{display:inline-block;font-weight:400;margin-right:10px;color:#000}
-.project-text-heading{font-weight:600}
-.project-text-body{width:29.1666666667%;margin-left:8.3333333333%}
+.project-text-heading{font-weight:500;letter-spacing:-.015em;line-height:1.24}
+.project-text-body{width:29.1666666667%;margin-left:8.3333333333%;line-height:1.62;color:rgba(0,0,0,.78)}
 .project-text-body.is-solo{margin-left:45.8333333333%}
 .project-wide-col{width:83.3333333333%;margin-left:8.3333333333%}
 .project-inmargin-item+.project-inmargin-item{margin-top:30px}
@@ -97,7 +98,7 @@
 .project-credits-label{margin-bottom:10px;letter-spacing:.15em}
 .project-credits-team{width:25%;margin-left:16.6666666667%}
 .project-credits-partners{width:29.1666666667%;margin-left:4.1666666667%}
-.project-credits-heading{font-weight:600}
+.project-credits-heading{font-weight:500;letter-spacing:-.01em}
 .project-credits-list{margin-top:28px;line-height:1.4375}
 .project-related{position:relative;overflow:hidden;padding-top:150px;padding-bottom:150px;text-align:center}
 .project-related-canvas{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:0}
@@ -114,9 +115,10 @@
   .project-intro-left{width:100%;padding:0 24px;margin-top:60px}
   .project-intro-right{width:100%}
   .project-player{position:fixed;top:auto;bottom:40px;left:24px;transform:none!important}
-  .project-subintro,.project-slice{margin-top:100px;margin-bottom:100px}
+  .project-subintro{margin-top:84px;margin-bottom:84px}
+  .project-slice{margin-top:100px;margin-bottom:100px}
   .project-subintro-left,.project-subintro-right,.project-text-head,.project-text-body,.project-wide-col,.project-twocol-left,.project-twocol-right,.project-credits-team,.project-credits-partners{padding-left:6px;padding-right:6px}
-  .project-subintro-left,.project-subintro-right{width:33.3333333333%;margin-left:8.3333333333%}
+  .project-subintro-left,.project-subintro-right{width:41.6666666667%;margin-left:5.5%}
   .project-text-head{width:29.1666666667%;margin-left:8.3333333333%}
   .project-text-body{width:41.6666666667%;margin-left:8.3333333333%}
   .project-text-body.is-solo{margin-left:45.8333333333%}
@@ -138,8 +140,9 @@
   .project-intro-left{padding:0 3.65vw;margin-top:40px}
   .project-meta-col{width:50%}
   .project-player{left:3.65vw}
-  .project-subintro,.project-slice{margin-top:60px;margin-bottom:60px}
+  .project-subintro,.project-slice{margin-top:56px;margin-bottom:56px}
   .project-subintro-left,.project-subintro-right,.project-text-head,.project-text-body,.project-text-body.is-solo,.project-wide-col,.project-credits-team,.project-credits-partners{width:100%;margin-left:0}
+  .project-subintro-left+.project-subintro-right{margin-top:28px}
   .project-text-head+.project-text-body{margin-top:15px}
   .project-twocol-left,.project-twocol-right{width:50%;margin-left:0}
   .project-vimeo-play:after{border-top-width:6px;border-bottom-width:6px;border-left-width:9px}
@@ -160,9 +163,9 @@ html[dir="rtl"] .project-intro-left{padding-left:1.08vw;padding-right:var(--gutt
 html[dir="rtl"] .project-player{left:auto;right:3.9vw}
 html[dir="rtl"] .project-player-icon{margin-right:0;margin-left:7px}
 html[dir="rtl"] .project-player-wave{margin-left:0;margin-right:7px}
-html[dir="rtl"] .project-subintro-left{margin-left:0;margin-right:16.6666666667%}
-html[dir="rtl"] .project-subintro-right{margin-left:0;margin-right:4.1666666667%}
-html[dir="rtl"] .project-subintro-body{padding-left:0;padding-right:15px;border-left:0;border-right:1px solid #000}
+html[dir="rtl"] .project-subintro-left{margin-left:0;margin-right:8.3333333333%}
+html[dir="rtl"] .project-subintro-right{margin-left:0;margin-right:8.3333333333%}
+html[dir="rtl"] .project-subintro-body{padding-left:0;padding-right:24px;border-left:0;border-right:1px solid rgba(0,0,0,.16)}
 html[dir="rtl"] .project-richtext ul,html[dir="rtl"] .project-richtext ol{padding-left:0;padding-right:24px}
 html[dir="rtl"] .project-richtext ul li:before{left:auto;right:-14px}
 html[dir="rtl"] .project-richtext ol li:before{left:auto;right:-20px}
@@ -177,7 +180,8 @@ html[dir="rtl"] .project-credits-partners{margin-left:0;margin-right:4.166666666
 @media(max-width:979px){
   html[dir="rtl"] .project-intro-left{padding:0 24px}
   html[dir="rtl"] .project-player{left:auto;right:24px}
-  html[dir="rtl"] .project-subintro-left,html[dir="rtl"] .project-subintro-right,html[dir="rtl"] .project-text-head,html[dir="rtl"] .project-text-body{margin-left:0;margin-right:8.3333333333%}
+  html[dir="rtl"] .project-subintro-left,html[dir="rtl"] .project-subintro-right{margin-left:0;margin-right:5.5%}
+  html[dir="rtl"] .project-text-head,html[dir="rtl"] .project-text-body{margin-left:0;margin-right:8.3333333333%}
   html[dir="rtl"] .project-text-body.is-solo{margin-left:0;margin-right:45.8333333333%}
   html[dir="rtl"] .project-wide-col,html[dir="rtl"] .project-twocol-left,html[dir="rtl"] .project-credits-team,html[dir="rtl"] .project-credits-partners{margin-left:0;margin-right:4.1666666667%}
 }
