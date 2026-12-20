@@ -1419,5 +1419,66 @@
       "Palette",
       "Lien direct"
     ]
+  },
+  "captainy": {
+    "title": "CAPTAINY ‣ OS DE COACHING FITNESS PROPULSÉ PAR L’IA",
+    "metaTitle": "Captainy — OS de Coaching Fitness IA | RAQAM ZERO",
+    "metaDescription": "Vitrine produit et plateforme de lancement pour Captainy, l’OS de coaching fitness IA intégrant commande vocale, carte musculaire 3D, suivi des paiements et marque blanche.",
+    "roles": [
+      "Design & Développement Web",
+      "Vitrine Produit",
+      "Motion & Identité Visuelle"
+    ],
+    "deliverables": [
+      "Plateforme de Lancement",
+      "Showcases Interactifs",
+      "Tarification & Flux QR Download",
+      "Design System Dark OLED"
+    ],
+    "recognitions": [
+      "Note 4.9★ · 500+ Coachs"
+    ],
+    "introLeft": [
+      "Captainy est le système d’exploitation de coaching IA tout-en-un conçu pour les coachs sportifs modernes — remplaçant discussions dispersées et tableurs par un espace unifié iOS & Android en arabe (RTL), anglais, français et allemand."
+    ],
+    "introRight": [
+      "Habillée d’une esthétique sombre OLED portée par le vert lime (#B4E626) et l’émeraude (#22C55E), la plateforme met en avant chaque pilier : Stories d’entraînement quotidiennes, création de programmes par commande vocale IA, carte musculaire 3D à 360°, suivi des revenus en EGP et marque blanche My Brand."
+    ],
+    "textSlices": {
+      "1": {
+        "subtitle": "HUB CLIENTS & COPILOTE IA",
+        "title": "Pensé pour 50+ Clients et la Planification Vocale",
+        "paragraphs": [
+          "Le Hub Clients centralise l’assiduité hebdomadaire, les séances terminées, les macros, les habitudes, les bilans et les records personnels aux côtés des Stories quotidiennes et du basculement Coach / Athlète.",
+          "Associé au Coach AI Agent bilingue, une simple note vocale en arabe ou en anglais permet d’ajouter un client, générer un programme sur 12 semaines et calculer un plan nutritionnel complet en quelques secondes."
+        ]
+      },
+      "4": {
+        "subtitle": "ANATOMIE 3D & BUSINESS COACHING",
+        "title": "Carte Musculaire 3D Interactive & Revenus en Direct",
+        "paragraphs": [
+          "Les coachs visualisent le volume hebdomadaire, mensuel et annuel sur une carte musculaire WebGL 3D à 360° adossée à 4 488 exercices, 559 aliments, 293 repas prêts et 8 modèles personnalisables.",
+          "Le module Revenue & Payments suit les paiements reçus ou en retard, la croissance mensuelle en EGP, les retraits et les liens de réservation, tandis que My Brand personnalise l’application élève aux couleurs du coach."
+        ]
+      },
+      "6": {
+        "subtitle": "PREUVE SOCIALE, TARIFS & TÉLÉCHARGEMENT",
+        "title": "Tarification Claire en EGP & Onboarding Fluide",
+        "paragraphs": [
+          "Le bas de page associe des avis vérifiés de coachs du Caire et de Dubaï à des formules transparentes Free, Starter et Growth en EGP (zéro frais par client, option annuelle -25%).",
+          "Les visiteurs desktop installent l’app instantanément via un écran /download dédié équipé d’un QR code iOS & Android."
+        ]
+      }
+    },
+    "teamRoles": [
+      "Design & Développement Web",
+      "Vitrine Produit & UI",
+      "Motion & Direction de Marque"
+    ],
+    "partnerRoles": [
+      "Framework",
+      "Style & Motion",
+      "Stack Produit"
+    ]
   }
 }

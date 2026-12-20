@@ -30,6 +30,12 @@ export const projects = [
     image: '/images/king-tutankhamun-3d-showcase.jpg',
     slug: 'king-tutankhamun-3d',
   },
+  {
+    title: 'CAPTAINY ‣ AI-POWERED FITNESS COACHING OS',
+    categories: ['Digital', 'Brand design'],
+    image: '/images/captainy-showcase.jpg',
+    slug: 'captainy',
+  },
 ];
 
 export const archivedPalettes = [
@@ -45,6 +51,7 @@ export const palettes = [
   ['#071A0E', '#134224', '#30AF5B', '#B5FF6D'],
   ['#0E0E0E', '#1C1C1C', '#52524F', '#F1F1EF'],
   ['#080604', '#2D230E', '#927A0B', '#E3C353'],
+  ['#060A04', '#13240B', '#22C55E', '#B4E626'],
 ];
 
 export const navigation = [

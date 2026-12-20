@@ -1499,6 +1499,292 @@
       "hidden": true
     },
     {
+      "uid": "captainy",
+      "hidden": false,
+      "layoutVariant": "editorial-dark",
+      "title": "CAPTAINY ‣ AI-POWERED FITNESS COACHING OS",
+      "metaTitle": "Captainy — AI-Powered Fitness Coaching OS | RAQAM ZERO",
+      "metaDescription": "Product showcase and full-stack digital launch platform for Captainy, the AI-powered coaching OS built for fitness coaches with voice AI, 3D Muscle Volume Mapping, live payment tracking, and white-label branding.",
+      "color": "#B4E626",
+      "gradient": {
+        "color1": "#060A04",
+        "color2": "#13240B",
+        "color3": "#22C55E",
+        "color4": "#B4E626",
+        "colorSize": 0.72,
+        "colorSpacing": 0.56,
+        "colorRotation": -0.42,
+        "colorSpread": 4.4,
+        "colorOffset": [
+          -0.62,
+          -0.18
+        ],
+        "displacement": 2.4,
+        "seed": 0.22,
+        "transformPosition": [
+          -0.25,
+          -0.35
+        ],
+        "zoom": 0.78,
+        "spacing": 4.5
+      },
+      "liveUrl": "https://www.captainy.online/",
+      "client": "Captainy",
+      "roles": [
+        "Web Design & Engineering",
+        "Product Showcase",
+        "Motion & Visual Identity"
+      ],
+      "deliverables": [
+        "Marketing Launch Platform",
+        "Interactive Feature Showcases",
+        "Pricing & QR Download Flow",
+        "Dark OLED Design System"
+      ],
+      "date": "2026-04-20",
+      "recognitions": [
+        {
+          "label": "4.9★ Rating · 500+ Coaches",
+          "url": "https://www.captainy.online/#reviews"
+        }
+      ],
+      "cover": {
+        "src": "/images/captainy-showcase.jpg",
+        "width": 1600,
+        "height": 1000,
+        "blurDataURL": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABALDA4MChAODQ4SERATGCgaGBYWGDEjJR0oOjM9PDkzODdASFxOQERXRTc4UG1RV19iZ2hnPk1xeXBkeFxlZ2P/2wBDARESEhgVGC8aGi9jQjhCY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2P/wAARCAAPABgDASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwDjfPtRKzrCGUkbUK/dHB/HpirctvGYRKv2YpjsAD2/wrIwAM7gfYZq9bLaz2kiFtk4ACAr19eR/hSYJXEa5tmjbMCq5U4KqMZzlT/MH8KKpcE8nFFMD//Z",
+        "alt": "Captainy AI-powered fitness coaching OS showcased on a tablet mockup with bold white serif typography"
+      },
+      "thumbnail": {
+        "src": "/work/captainy-image.jpg",
+        "width": 1200,
+        "height": 1436,
+        "blurDataURL": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABALDA4MChAODQ4SERATGCgaGBYWGDEjJR0oOjM9PDkzODdASFxOQERXRTc4UG1RV19iZ2hnPk1xeXBkeFxlZ2P/2wBDARESEhgVGC8aGi9jQjhCY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2P/wAARCAAdABgDASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwDlre0s1REuo5Syu4leI5+UAbdvrznPtUbJZFYD9nlAbBlKsSQdxyBnr8uPxqOyu1gkcSs+wngKAe/vWrK1hKo3KA+M/wCsXB/XrU3YmyhDFp8a5lhmlXzyQc7d0WCPwOcUVUuZImdRA0hTOSHAHP4UU9RkKxs8gC4yx45ArXh0w3Bk8uzud0YyfmRV5B9ev4ViVfsNWnsopIwqyI4wFfkL7ih36FRtfUqvE0cpVwVKnBB7UU67mincPFbrBx8wViQT689KKCWf/9k="
+      },
+      "introLeft": [
+        {
+          "type": "paragraph",
+          "text": "Captainy is the all-in-one AI coaching operating system built for modern fitness coaches — replacing scattered chats and spreadsheets with one unified iOS & Android workspace supporting Arabic (RTL), English, French, and German.",
+          "spans": []
+        }
+      ],
+      "introRight": [
+        {
+          "type": "paragraph",
+          "text": "Designed in a sharp OLED dark palette anchored by electric lime (#B4E626) and emerald green (#22C55E), the launch platform highlights every flagship capability: daily workout Stories, voice-command AI program building, a live 360° 3D Muscle Volume Map, EGP revenue tracking, and white-label My Brand previews.",
+          "spans": []
+        }
+      ],
+      "audio": null,
+      "slices": [
+        {
+          "type": "full-width_image",
+          "items": [
+            {
+              "image": {
+                "src": "/work/captainy/cover-ui.jpg",
+                "width": 1422,
+                "height": 900,
+                "blurDataURL": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABALDA4MChAODQ4SERATGCgaGBYWGDEjJR0oOjM9PDkzODdASFxOQERXRTc4UG1RV19iZ2hnPk1xeXBkeFxlZ2P/2wBDARESEhgVGC8aGi9jQjhCY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2P/wAARCAAPABgDASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwDjtPuUQlJ2AjxxlScflWtJa2TINkjqcZ27Rz7jmucUZq6Ra4OYpt2OzLjpU8q3FuR3cijEcMu+PHXaV/CiqzDFFUM//9k=",
+                "alt": "Captainy homepage hero — Coaching Looks Like This with moss arch and Coach Kareem dashboard"
+              },
+              "reveal": {
+                "src": "/work/captainy/hero-lower-ui.jpg",
+                "width": 1422,
+                "height": 900,
+                "blurDataURL": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABALDA4MChAODQ4SERATGCgaGBYWGDEjJR0oOjM9PDkzODdASFxOQERXRTc4UG1RV19iZ2hnPk1xeXBkeFxlZ2P/2wBDARESEhgVGC8aGi9jQjhCY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2P/wAARCAAPABgDASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwDgVbFT78JvDDOemKrVelvIjGghEykLht7KQT7YAoAps2aKbRQB/9k=",
+                "alt": "Captainy lower hero fold with glowing app icon, Download App CTA, and Watch demo button"
+              },
+              "video": null,
+              "ratio": 1.58
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": "01",
+          "subtitle": "CLIENT HUB & AI COPILOT",
+          "title": "Built for 50+ Clients and Voice-First Workflows",
+          "paragraphs": [
+            {
+              "type": "paragraph",
+              "text": "The Client Hub consolidates weekly adherence, completed workouts, macros, habits, check-ins, and personal records alongside daily workout Stories and instant Coach/Athlete mode switching.",
+              "spans": []
+            },
+            {
+              "type": "paragraph",
+              "text": "Paired with the bilingual Coach AI Agent, coaches send a quick Arabic or English voice note to add a client, generate a 12-week workout split, and build a macro-calculated meal plan in seconds.",
+              "spans": []
+            }
+          ]
+        },
+        {
+          "type": "two_columns",
+          "items": [
+            {
+              "leftImage": {
+                "src": "/work/captainy/feature-client-hub-ui.jpg",
+                "width": 1422,
+                "height": 900,
+                "blurDataURL": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABALDA4MChAODQ4SERATGCgaGBYWGDEjJR0oOjM9PDkzODdASFxOQERXRTc4UG1RV19iZ2hnPk1xeXBkeFxlZ2P/2wBDARESEhgVGC8aGi9jQjhCY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2P/wAARCAAPABgDASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwDibWFZVyZVQg9xUiBzIF8wLk43McAe5qCHcE4PH0q00DLFHMs0UhY8oA2R9cjH5GgCrOmxmGQSDjKnINFJKxYZOKKAP//Z",
+                "alt": "Client Hub & Stories feature card — 50+ Clients, Zero Chaos"
+              },
+              "leftVideo": null,
+              "leftRatio": 1.58,
+              "rightImage": {
+                "src": "/work/captainy/feature-ai-agent-ui.jpg",
+                "width": 1422,
+                "height": 900,
+                "blurDataURL": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABALDA4MChAODQ4SERATGCgaGBYWGDEjJR0oOjM9PDkzODdASFxOQERXRTc4UG1RV19iZ2hnPk1xeXBkeFxlZ2P/2wBDARESEhgVGC8aGi9jQjhCY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2P/wAARCAAPABgDASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwDh7dNy9cVYjiUqWM5Ug8DGc1FaRSPGzJjA4OTUk0RghST7RGxbqihsr9cjH5GgCtMCByaKSRty5zmigD//2Q==",
+                "alt": "Coach AI Agent feature card — Just Speak It. AI Builds It"
+              },
+              "rightVideo": null,
+              "rightRatio": 1.58
+            }
+          ]
+        },
+        {
+          "type": "in-margin_image",
+          "items": [
+            {
+              "image": {
+                "src": "/work/captainy/feature-muscle-map-ui.jpg",
+                "width": 1422,
+                "height": 900,
+                "blurDataURL": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABALDA4MChAODQ4SERATGCgaGBYWGDEjJR0oOjM9PDkzODdASFxOQERXRTc4UG1RV19iZ2hnPk1xeXBkeFxlZ2P/2wBDARESEhgVGC8aGi9jQjhCY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2P/wAARCAAPABgDASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwDirONXQlpvLOePlzmlkBjJKyMQOc4xUMJYIdpwKtSWxMCP58bl+CgDBl+vGPyJoAr3UTwuY5PvjBPOeoyKKbOzSEu5yTgH8BiigD//2Q==",
+                "alt": "3D Muscle Map & Libraries — interactive 360 degree WebGL muscle volume heatmap"
+              },
+              "reveal": null,
+              "video": null,
+              "ratio": 1.58
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": "02",
+          "subtitle": "3D ANATOMY & COACHING BUSINESS",
+          "title": "Interactive 3D Muscle Volume Map & Live Revenue OS",
+          "paragraphs": [
+            {
+              "type": "paragraph",
+              "text": "Trainers inspect weekly, monthly, and yearly set volume on a live 360° 3D WebGL Muscle Map backed by 4,488 categorized exercises, 559 foods, 293 ready meals, and 8 customizable templates.",
+              "spans": []
+            },
+            {
+              "type": "paragraph",
+              "text": "Revenue & Payments tracks Paid vs. Overdue clients, monthly EGP growth analytics, payouts, and 1-on-1 booking links — while My Brand lets coaches white-label the trainee app with their own logo, accent color, and theme.",
+              "spans": []
+            }
+          ]
+        },
+        {
+          "type": "two_columns",
+          "items": [
+            {
+              "leftImage": {
+                "src": "/work/captainy/feature-revenue-ui.jpg",
+                "width": 1422,
+                "height": 900,
+                "blurDataURL": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABALDA4MChAODQ4SERATGCgaGBYWGDEjJR0oOjM9PDkzODdASFxOQERXRTc4UG1RV19iZ2hnPk1xeXBkeFxlZ2P/2wBDARESEhgVGC8aGi9jQjhCY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2P/wAARCAAPABgDASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwDhYRlCckVaiiVgSZ9pB6Fc5qG1ikeJigUjPftUsiGOBJftEbF+qANuX65GP1oArTA8kkk+tFJISVyT3ooA/9k=",
+                "alt": "Revenue & Payments feature card — Every Pound, Tracked Live"
+              },
+              "leftVideo": null,
+              "leftRatio": 1.58,
+              "rightImage": {
+                "src": "/work/captainy/feature-my-brand-ui.jpg",
+                "width": 1422,
+                "height": 900,
+                "blurDataURL": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABALDA4MChAODQ4SERATGCgaGBYWGDEjJR0oOjM9PDkzODdASFxOQERXRTc4UG1RV19iZ2hnPk1xeXBkeFxlZ2P/2wBDARESEhgVGC8aGi9jQjhCY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2P/wAARCAAPABgDASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwDirRA8bAzeXz0IzmgqyHAf8RVdJWQYFWnTZDHMZopN/WNdwYfXjH5GgCCZSByec0Uk07zHMhJPqTmigD//2Q==",
+                "alt": "My Brand White-Label feature card — Your Logo. Their Daily App"
+              },
+              "rightVideo": null,
+              "rightRatio": 1.58
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": "03",
+          "subtitle": "SOCIAL PROOF, PRICING & DOWNLOAD FLOW",
+          "title": "Transparent Egyptian Pricing & Frictionless Onboarding",
+          "paragraphs": [
+            {
+              "type": "paragraph",
+              "text": "The bottom funnel pairs real coach reviews from Cairo and Dubai with clear Free, Starter, and Growth plans in EGP (zero per-client fees, monthly or yearly Save 25%).",
+              "spans": []
+            },
+            {
+              "type": "paragraph",
+              "text": "Desktop visitors jump straight into the app via a dedicated /download QR code handoff screen designed for instant iOS and Android installs.",
+              "spans": []
+            }
+          ]
+        },
+        {
+          "type": "gallery",
+          "items": [
+            {
+              "src": "/work/captainy/pricing-ui.jpg",
+              "width": 1422,
+              "height": 900,
+              "blurDataURL": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABALDA4MChAODQ4SERATGCgaGBYWGDEjJR0oOjM9PDkzODdASFxOQERXRTc4UG1RV19iZ2hnPk1xeXBkeFxlZ2P/2wBDARESEhgVGC8aGi9jQjhCY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2P/wAARCAAPABgDASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwDhIl5DbcgHv0NXPMjAyIVB6jlv8ahtv9TjtmnE5iAPpxQIgmXDFtu0E9PSireotatEPIhlR93JeXfkf98iigZ//9k=",
+              "alt": "Captainy pricing tiers in EGP — Free, Starter, and Growth plans with yearly discount toggle"
+            },
+            {
+              "src": "/work/captainy/testimonials-ui.jpg",
+              "width": 1422,
+              "height": 900,
+              "blurDataURL": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABALDA4MChAODQ4SERATGCgaGBYWGDEjJR0oOjM9PDkzODdASFxOQERXRTc4UG1RV19iZ2hnPk1xeXBkeFxlZ2P/2wBDARESEhgVGC8aGi9jQjhCY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2P/wAARCAAPABgDASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwDhoR8u/dtYHipzM4QYfmq8bARkFc80pYbANo+tABOMEtu3E9TRSTMD0XFFAH//2Q==",
+              "alt": "Testimonials grid — Trusted by 500+ coaches across App Store and Google Play"
+            },
+            {
+              "src": "/work/captainy/download-qr-ui.jpg",
+              "width": 1422,
+              "height": 900,
+              "blurDataURL": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABALDA4MChAODQ4SERATGCgaGBYWGDEjJR0oOjM9PDkzODdASFxOQERXRTc4UG1RV19iZ2hnPk1xeXBkeFxlZ2P/2wBDARESEhgVGC8aGi9jQjhCY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2P/wAARCAAPABgDASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwDgkTcRXSx6I39meeLhMmLzgm09APXNcwGI6Vorrt+tl9kWbEW3ZjA6dP5UiWrlGRNrHFFMLE9aKZSP/9k=",
+              "alt": "Dedicated /download QR code screen for instant mobile app install"
+            },
+            {
+              "src": "/work/captainy/footer-cta-ui.jpg",
+              "width": 1422,
+              "height": 900,
+              "blurDataURL": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABALDA4MChAODQ4SERATGCgaGBYWGDEjJR0oOjM9PDkzODdASFxOQERXRTc4UG1RV19iZ2hnPk1xeXBkeFxlZ2P/2wBDARESEhgVGC8aGi9jQjhCY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2P/wAARCAAPABgDASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwDgkXJFXRbkDKyxk9c7v6VQBPQGtC5e+ktYZJ5CYiCsfTp07fSk2IouuCaKaSc8mimM/9k=",
+              "alt": "Pre-footer conversion CTA with 500+ coaches trust badge and multi-language indicator"
+            }
+          ]
+        }
+      ],
+      "team": [
+        {
+          "role": "Web Design & Engineering",
+          "name": "RAQAM ZERO"
+        },
+        {
+          "role": "Product Showcase & UI",
+          "name": "RAQAM ZERO"
+        },
+        {
+          "role": "Motion & Brand Direction",
+          "name": "RAQAM ZERO"
+        }
+      ],
+      "partners": [
+        {
+          "role": "Framework",
+          "name": "Next.js App Router & TypeScript"
+        },
+        {
+          "role": "Styling & Motion",
+          "name": "Tailwind CSS v4 & Ambient Canvas"
+        },
+        {
+          "role": "Product Stack",
+          "name": "iOS, Android, AI Agent & WebGL 3D"
+        }
+      ]
+    },
+    {
       "uid": "astrox-99-launch-campaign",
       "title": "YONEX ASTROX 99 ‣ Launch Campaign",
       "metaTitle": "YONEX ASTROX 99 ‣ LAUNCH CAMPAIGN | monopo london",
