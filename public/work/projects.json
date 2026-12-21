@@ -25,9 +25,9 @@
     {
       "uid": "athletic-store-eg",
       "hidden": false,
-      "title": "ATHLETIC STORE EG ‣ E-COMMERCE PLATFORM & DESIGN SYSTEM",
-      "metaTitle": "Athletic Store EG — E-Commerce Platform & Design System | RAQAM ZERO",
-      "metaDescription": "Full-stack bilingual athletic e-commerce platform, design system, and scroll-driven storefront engineered by RAQAM ZERO for Athletic Store EG.",
+      "title": "ATHLETIC STORE EG ‣ ONLINE SPORTSWEAR STORE",
+      "metaTitle": "Athletic Store EG — Online Sportswear Store Case Study | RAQAM ZERO",
+      "metaDescription": "A business-focused case study showing how Athletic Store EG turned two Kafr El-Sheikh branches into an organized Arabic & English online storefront with nationwide delivery across Egypt.",
       "color": "#5B8CFF",
       "gradient": {
         "color1": "#060A18",
@@ -51,57 +51,83 @@
         "zoom": 0.78,
         "spacing": 4.5
       },
-      "liveUrl": "https://github.com/Raqam-zero/Athletic-Store",
+      "liveUrl": "https://athletic-store.vercel.app/",
       "client": "Athletic Store EG",
       "roles": [
-        "Product Strategy",
-        "UX/UI Design",
-        "Design System",
-        "Full-Stack Engineering",
-        "Motion Architecture"
+        "Storefront Strategy",
+        "Shopping Journey Design",
+        "Online Store Build & Launch",
+        "Arabic & English Storefront",
+        "Catalog & Category Structure"
       ],
       "deliverables": [
-        "Bilingual Storefront (EN / AR)",
-        "43-Product Interactive Catalog",
-        "Scroll-Linked Motion System",
-        "Cart & Local Payment Flows",
-        "Supabase SSR Backend"
+        "43 Products in 9 Sport Categories",
+        "Arabic & English Storefront",
+        "Smart Search & Instant Filtering",
+        "Slide-Over Cart & Shipping Bar",
+        "Branch Info & 27-Governorate Reach"
       ],
       "date": "2026-12-16",
       "recognitions": [
         {
-          "label": "Next.js 16 + React 19 + Supabase",
-          "url": "https://github.com/Raqam-zero/Athletic-Store"
+          "label": "2 Branches · Kafr El-Sheikh",
+          "url": null
         },
         {
-          "label": "Framer Motion + Lenis Choreography",
+          "label": "Delivery · 27 Governorates",
           "url": null
         }
       ],
       "cover": {
-        "src": "/work/athletic-store/cover-ui.jpg",
-        "width": 1440,
-        "height": 900,
-        "blurDataURL": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAA0JCgsKCA0LCgsODg0PEyAVExISEyccHhcgLikxMC4pLSwzOko+MzZGNywtQFdBRkxOUlNSMj5aYVpQYEpRUk//2wBDAQ4ODhMREyYVFSZPNS01T09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT0//wAARCAAPABgDASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwCOHw9oE3iBtJexvMraJKJfMblsAn/gOCB9aq67oGi2um6rJaW1zG9jdpAGaYkMDjPH+e1cp/bWrcf8TO84XaP3zdPTr0po1C8uHMd1f3BilYNJuYuGI6EjPJo2AgfyhnbG4HbLj/CitV4/DYjyZdQLlf8AZwW/LpRUKaff7mB//9k=",
-        "alt": "Athletic Store EG editorial campaign featuring performance sportswear"
+        "src": "/images/athletic-store-eg-showcase.jpg",
+        "width": 1600,
+        "height": 1000,
+        "blurDataURL": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABALDA4MChAODQ4SERATGCgaGBYWGDEjJR0oOjM9PDkzODdASFxOQERXRTc4UG1RV19iZ2hnPk1xeXBkeFxlZ2P/2wBDARESEhgVGC8aGi9jQjhCY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2P/wAARCAAPABgDASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwCkdY0mKQLHYg7R8/zZ59jVCXWfMGEW2C543Qin2dxYRqAYi53BizRDJx+P61fafR5XDGz2s7EnJYL+GDWbjFLU1hGd9EaSWsflKRFBnaCfLGD09KKqyR+amIbyWJdxIVBxgnOOaK4W9dJHpKF1qj//2Q==",
+        "alt": "Athletic Store EG online storefront presented on a laptop at a tennis court with gym bag, sneakers, and racket"
       },
       "thumbnail": {
         "src": "/work/athletic-store-eg-image.jpg",
         "width": 1200,
         "height": 1436,
-        "blurDataURL": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABALDA4MChAODQ4SERATGCgaGBYWGDEjJR0oOjM9PDkzODdASFxOQERXRTc4UG1RV19iZ2hnPk1xeXBkeFxlZ2P/2wBDARESEhgVGC8aGi9jQjhCY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2P/wAARCAAdABgDASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwDicUYroNG0qzu7S2kuLe4mM120LtFIFEahQQT+J/IGpdc0bTLK2uWt0m3QTRoGMwIcMm44GKq4rHNYop6Oqo6BPv45JzjBz6UUJ3EMeI7ic5/ClhxFKrMgkA/hOQD+VBY00saGkxlu5u4p0CpY20BBzuiBB+nJ6UVSLGiklYD/2Q=="
+        "blurDataURL": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABALDA4MChAODQ4SERATGCgaGBYWGDEjJR0oOjM9PDkzODdASFxOQERXRTc4UG1RV19iZ2hnPk1xeXBkeFxlZ2P/2wBDARESEhgVGC8aGi9jQjhCY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2P/wAARCAAdABgDASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwDKh0GV2+VJM57KOP0qw+gXCYb94vODnC9qfN4sYO8flowUFWIwMnkZH6VkSavNL0upQmf4ue3WsnzsqEY312NgabPFEhcmJu7qin9aK0bZd1tGRNuYxqWH4Ciub2r6nd7CPRGPZ/YomRm+yyEOGYneCQO33eM1cNvo8m0ogLsTlBOwA/ErzXNRuRUwlJ4Ndbk7aHPGlC+p0U1tOylYLryY9xO0Etwe3+cUVgLezQEbXJHoTRXM41GdcXBKx//Z"
       },
       "introLeft": [
         {
           "type": "paragraph",
-          "text": "Sportswear should be built for real movement, not one season. Athletic Store EG brings together tracksuits, winter fleece, sneakers, match jerseys, skates, bikes, and everyday sports gear — in-store in Kafr El-Sheikh and delivered across every Egyptian governorate.",
+          "text": "Industry: Sportswear Retail & Athletic Equipment — Kafr El-Sheikh, Egypt.",
+          "spans": [
+            {
+              "start": 0,
+              "end": 9,
+              "type": "strong",
+              "url": null,
+              "target": null
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Athletic Store EG brings two physical branches online into one clear, bilingual store covering 43 products across 9 sports ranges — ready to receive orders day and night with fast delivery across all 27 Egyptian governorates.",
           "spans": []
         }
       ],
       "introRight": [
         {
           "type": "paragraph",
-          "text": "RAQAM ZERO designed and engineered the complete flagship e-commerce experience: a stark Swiss-inspired design system anchored in deep athletic navy (#0B1B4A), warm sand surfaces (#E6DED6), full light/dark theming, and scroll-choreographed merchandising across 43 products and 9 ranges.",
+          "text": "The Challenge: Before a dedicated store, sportswear buyers had to message social pages or call just to check available sizes, colors, and prices.",
+          "spans": [
+            {
+              "start": 0,
+              "end": 14,
+              "type": "strong",
+              "url": null,
+              "target": null
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "That friction slows down buying decisions, loses mobile shoppers outside store hours, and turns organizing 9 distinct ranges across two branches into daily manual work for the team.",
           "spans": []
         }
       ],
@@ -116,14 +142,14 @@
                 "width": 1440,
                 "height": 900,
                 "blurDataURL": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAA0JCgsKCA0LCgsODg0PEyAVExISEyccHhcgLikxMC4pLSwzOko+MzZGNywtQFdBRkxOUlNSMj5aYVpQYEpRUk//2wBDAQ4ODhMREyYVFSZPNS01T09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT0//wAARCAAPABgDASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwDgh833jk+9SgZAUHrVjyLeO280yQuQoO0bwTn8MVViEckhBYheuTSA1J7KC0RJkLDgeYrYOc96KzkmSQ4n3lAuFAbp6UUDP//Z",
-                "alt": "Athletic Store EG hero campaign on terracotta track"
+                "alt": "Athletic Store EG homepage hero showcasing seasonal training collection"
               },
               "reveal": {
                 "src": "/work/athletic-store/full-1-reveal-ui.jpg",
                 "width": 1440,
                 "height": 900,
                 "blurDataURL": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAA0JCgsKCA0LCgsODg0PEyAVExISEyccHhcgLikxMC4pLSwzOko+MzZGNywtQFdBRkxOUlNSMj5aYVpQYEpRUk//2wBDAQ4ODhMREyYVFSZPNS01T09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT0//wAARCAAPABgDASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwDgwN33jk1KFyAuetT+Rbx23ml4XIUHaN+Tn8MVViEckhBYheuTSA1Z7KC0RJkLDgeYrEHOe9FZyTJIcT7ygXCgN09KKBn/2Q==",
-                "alt": "Alternate Athletic Store EG training hero frame"
+                "alt": "Athletic Store EG alternate homepage hero campaign"
               },
               "video": null,
               "ratio": 47.6875
@@ -133,18 +159,73 @@
         {
           "type": "text",
           "index": "01",
-          "subtitle": "Design System",
-          "title": "Stark Monochrome Meets Deep Athletic Navy",
+          "subtitle": "The Solution",
+          "title": "Built To Turn Browsers Into Confident Buyers",
           "paragraphs": [
             {
-              "type": "paragraph",
-              "text": "Every surface, token, and type scale was architected around high-contrast clarity. Light mode pairs crisp #FFFFFF studio canvases and #F8F8F8 product stages with deep athletic navy (#0B1B4A) badges, announcement bars, and primary conversion actions — seamlessly inverting into a calibrated dark mode with zero layout shift.",
-              "spans": []
+              "type": "list-item",
+              "text": "Organized 9-Range Catalog: All 43 products — from tracksuits, jackets, and jerseys to sneakers, skates, bikes, and school bags — are grouped into clear categories with live item counts, helping shoppers find what they want in seconds.",
+              "spans": [
+                {
+                  "start": 0,
+                  "end": 26,
+                  "type": "strong",
+                  "url": null,
+                  "target": null
+                }
+              ]
             },
             {
-              "type": "paragraph",
-              "text": "Typography pairs Plus Jakarta Sans for geometric Latin headlines (up to 130px Display XL) with Cairo for balanced Arabic RTL legibility, maintaining identical visual rhythm across English and Arabic storefronts.",
-              "spans": []
+              "type": "list-item",
+              "text": "Instant Search & Practical Filters: Shoppers search products and common questions from any screen, then narrow results by type, price range, best sellers, or new arrivals instead of scrolling endlessly.",
+              "spans": [
+                {
+                  "start": 0,
+                  "end": 35,
+                  "type": "strong",
+                  "url": null,
+                  "target": null
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "text": "Decision-Ready Product Pages: Every product displays clear angles, color and size selectors, verified customer reviews, and straightforward delivery, exchange, and local payment notes so buyers feel safe ordering without calling first.",
+              "spans": [
+                {
+                  "start": 0,
+                  "end": 29,
+                  "type": "strong",
+                  "url": null,
+                  "target": null
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "text": "Frictionless Cart & Shipping Incentive: The slide-over cart keeps selected sizes visible, shows a live free-shipping progress bar, and supports discount codes and order notes — encouraging larger baskets with fewer abandoned carts.",
+              "spans": [
+                {
+                  "start": 0,
+                  "end": 39,
+                  "type": "strong",
+                  "url": null,
+                  "target": null
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "text": "Visual Identity That Builds Trust: Clean studio product staging, bold contrast, comfortable reading modes, and full Arabic and English switching give the brand a polished flagship feel that earns immediate buyer confidence.",
+              "spans": [
+                {
+                  "start": 0,
+                  "end": 34,
+                  "type": "strong",
+                  "url": null,
+                  "target": null
+                }
+              ]
             }
           ]
         },
@@ -157,7 +238,7 @@
                 "width": 1152,
                 "height": 1380,
                 "blurDataURL": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAA0JCgsKCA0LCgsODg0PEyAVExISEyccHhcgLikxMC4pLSwzOko+MzZGNywtQFdBRkxOUlNSMj5aYVpQYEpRUk//2wBDAQ4ODhMREyYVFSZPNS01T09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT0//wAARCAAYABQDASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwDgJkVlGHYsB0YAf1qsODxXX3Hg/XZbizW6vLTzrxcQCSViWCrnrt7CmXfgfWLO2kuLq4s44Y22M3mN1zjsvvS0A5TJorpdQ8FavZTLHNJbMzIGBWQnjJ9vaimBueITFf6ppl9Za/aokaRxkebta3xyWHr/ADrR8VX1jqmnxiy1m1fypWZomkA8zOAGz0yOfzoooAhudU06KG0hbVoLl4oArOG4Byfl/CiiigD/2Q==",
-                "alt": "Athletic Store EG Tracksuits range studio portrait"
+                "alt": "Athletic Store EG full 43-product catalog with category counts in dark mode"
               },
               "leftVideo": null,
               "leftRatio": 116.6236,
@@ -166,7 +247,7 @@
                 "width": 1152,
                 "height": 1380,
                 "blurDataURL": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAA0JCgsKCA0LCgsODg0PEyAVExISEyccHhcgLikxMC4pLSwzOko+MzZGNywtQFdBRkxOUlNSMj5aYVpQYEpRUk//2wBDAQ4ODhMREyYVFSZPNS01T09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT0//wAARCAAYABQDASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwD0WHzUcgxIEJ6qxJ/lVnGRzVWW1S5Mbu88ZjbOEkKbue4B5HtU4A3EbTx3PQ/SgB20elFCjAxx+FFAHP6tolzqVz5h1yeFFbdHHGoAT8up96m1TSbi+s4rSPWp7ZEjCPsUbnI7k9fwoooAuaPZNpunrbS3st2wJPmyn5iD2ooooA//2Q==",
-                "alt": "Athletic Store EG Sneakers collection close-up"
+                "alt": "Athletic Store EG sneakers category with quick filters in light mode"
               },
               "rightVideo": null,
               "rightRatio": 116.6236
@@ -182,7 +263,7 @@
                 "width": 1440,
                 "height": 900,
                 "blurDataURL": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAA0JCgsKCA0LCgsODg0PEyAVExISEyccHhcgLikxMC4pLSwzOko+MzZGNywtQFdBRkxOUlNSMj5aYVpQYEpRUk//2wBDAQ4ODhMREyYVFSZPNS01T09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT0//wAARCAAPABgDASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwCFNQzrclh5TALHuDY79/wqW3uzcS3captMD7AT34q3gbt2BnGM0x0CJI0Ual25I6bj7mgDvbGMiyhLOxJQHjgdKKq2t7drbwp/Zkx+RRuEiYPHX72aKAP/2Q==",
-                "alt": "Just Landed new arrivals padel court editorial"
+                "alt": "Athletic Store EG slide-over cart drawer with free delivery progress bar"
               },
               "reveal": null,
               "video": null,
@@ -193,18 +274,60 @@
         {
           "type": "text",
           "index": "02",
-          "subtitle": "Motion & UX",
-          "title": "Scroll-Linked Choreography & Zero-Friction Commerce",
+          "subtitle": "Key Screens Breakdown",
+          "title": "Four Core Screens That Drive Every Sale",
           "paragraphs": [
             {
-              "type": "paragraph",
-              "text": "Rather than static grids, the storefront uses Framer Motion and Lenis smooth scroll to turn browsing into tactile choreography: a 4-slide crossfading hero with live progress segments, dual-image hover swaps across every product card, expandable One Standard metric overlays, and a scroll-driven Just Landed banner that contracts from 100% to 44% width as six new arrivals stagger into view.",
-              "spans": []
+              "type": "list-item",
+              "text": "Homepage & Featured Drops: Shows seasonal hero slides, category cards with product counts, best sellers, and customer reviews — directing every visitor straight to the right collection within seconds.",
+              "spans": [
+                {
+                  "start": 0,
+                  "end": 26,
+                  "type": "strong",
+                  "url": null,
+                  "target": null
+                }
+              ]
             },
             {
-              "type": "paragraph",
-              "text": "Conversion flows were tailored for Egyptian shoppers with instant variant selectors, a slide-over cart drawer featuring a live free-shipping threshold bar, and clear checkout support for InstaPay, Vodafone Cash, and bank cards.",
-              "spans": []
+              "type": "list-item",
+              "text": "Catalog, Search & Filtering (EN / AR): Shows the 9 category tabs, smart search, and quick sorting in both English and Arabic right-to-left — cutting the time from opening the store to choosing a product.",
+              "spans": [
+                {
+                  "start": 0,
+                  "end": 38,
+                  "type": "strong",
+                  "url": null,
+                  "target": null
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "text": "Product Detail & Buyer Reviews: Shows studio and on-model views, color and size choices, star ratings, and Egypt delivery/exchange assurances — answering every hesitation before the customer clicks Buy.",
+              "spans": [
+                {
+                  "start": 0,
+                  "end": 31,
+                  "type": "strong",
+                  "url": null,
+                  "target": null
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "text": "Cart Drawer & Order Summary: Shows chosen items, quantity controls, the free-delivery progress bar, and checkout actions — keeping the path to placing an order clear while nudging higher order value.",
+              "spans": [
+                {
+                  "start": 0,
+                  "end": 28,
+                  "type": "strong",
+                  "url": null,
+                  "target": null
+                }
+              ]
             }
           ]
         },
@@ -217,7 +340,7 @@
                 "width": 1152,
                 "height": 1380,
                 "blurDataURL": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAA0JCgsKCA0LCgsODg0PEyAVExISEyccHhcgLikxMC4pLSwzOko+MzZGNywtQFdBRkxOUlNSMj5aYVpQYEpRUk//2wBDAQ4ODhMREyYVFSZPNS01T09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT0//wAARCAAYABQDASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwD0ZImQnbIRk56CktbyO8id4g4CO0ZDDBBFN1GZrfTrmaP78cTMv1A4rjvBE13LrFwVctbmPdNk/wAZPB+vBoA7kDiilHSigBrKrqUYZVhgj1Fcn4UtfsOoOuGAnhcnP95ZSP5EUUUAdcOlFFFAH//Z",
-                "alt": "The Training Drop apparel campaign"
+                "alt": "Athletic Store EG shop by category editorial showcase"
               },
               "leftVideo": null,
               "leftRatio": 124.9554,
@@ -226,7 +349,7 @@
                 "width": 1152,
                 "height": 1380,
                 "blurDataURL": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAA0JCgsKCA0LCgsODg0PEyAVExISEyccHhcgLikxMC4pLSwzOko+MzZGNywtQFdBRkxOUlNSMj5aYVpQYEpRUk//2wBDAQ4ODhMREyYVFSZPNS01T09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT0//wAARCAAYABQDASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwDzjJxinRoHPzNtHrjNbP8AwimvjyV/s58zDMYJQF+M8c+lK/hbXo4Wll0tkjU4Z2ZFAOcetAGVIOR85PH92itqfS9ftPLgn01YyiYAMKEkZPU96KWgHZa0NUl1rSpbSRDEkcYt2VxhGx8270/wqz44XULzQfLsHilVZi9zHG4y2MYwO4zzjr0oopgRXU9wbawOqTxNd/ZV8zBAwcng++MZ96KKKAP/2Q==",
-                "alt": "Skates and outdoor movement range"
+                "alt": "Athletic Store EG Arabic right-to-left catalog storefront"
               },
               "rightVideo": null,
               "rightRatio": 116.6236
@@ -276,18 +399,60 @@
         {
           "type": "text",
           "index": "03",
-          "subtitle": "Engineering",
-          "title": "Built For Speed, Scale & Bilingual Reliability",
+          "subtitle": "The Impact & Next Step",
+          "title": "A Ready-To-Scale Storefront Beyond Branch Walls",
           "paragraphs": [
             {
-              "type": "paragraph",
-              "text": "Engineered on Next.js 16 App Router, React 19, TypeScript, and Tailwind CSS v4, the platform connects a typed Supabase SSR backend for products, FAQs, and authentication with Zustand reactive cart persistence and next-intl localization.",
-              "spans": []
+              "type": "list-item",
+              "text": "24/7 Digital Showcase Beyond Two Branches: Customers anywhere in Egypt can browse the full range and start orders even when the physical branches in Kafr El-Sheikh are closed.",
+              "spans": [
+                {
+                  "start": 0,
+                  "end": 42,
+                  "type": "strong",
+                  "url": null,
+                  "target": null
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "text": "Less Repetitive Messaging For The Team: Clear sizes, prices, delivery info, reviews, and FAQs answer common buyer questions upfront so staff spend less time replying to basic inquiries.",
+              "spans": [
+                {
+                  "start": 0,
+                  "end": 39,
+                  "type": "strong",
+                  "url": null,
+                  "target": null
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "text": "Stronger Brand Credibility Nationwide: Presenting local sportswear ranges with an editorial, bilingual storefront elevates Athletic Store EG from a neighborhood shop to a trusted nationwide brand.",
+              "spans": [
+                {
+                  "start": 0,
+                  "end": 38,
+                  "type": "strong",
+                  "url": null,
+                  "target": null
+                }
+              ]
             },
             {
               "type": "paragraph",
-              "text": "Every route — from category filtering and multi-facet search to product detail galleries, editorial journal articles, and FAQ accordions — ships with optimized local WebP imagery and zero external runtime hotlinks.",
-              "spans": []
+              "text": "Want an online store that organizes your catalog and brings buyers straight to checkout? Start your project with RAQAM ZERO →",
+              "spans": [
+                {
+                  "start": 89,
+                  "end": 125,
+                  "type": "hyperlink",
+                  "url": "/contact",
+                  "target": null
+                }
+              ]
             }
           ]
         },
@@ -300,7 +465,7 @@
                 "width": 1440,
                 "height": 900,
                 "blurDataURL": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAA0JCgsKCA0LCgsODg0PEyAVExISEyccHhcgLikxMC4pLSwzOko+MzZGNywtQFdBRkxOUlNSMj5aYVpQYEpRUk//2wBDAQ4ODhMREyYVFSZPNS01T09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT0//wAARCAAPABgDASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwDgW8ttoMByw4YOTitAeHLwrnzUxt3HrwMZqh5yC2EDMpXdvyFO4HHTPpWrJr3yghyX24GAePWk/IasZSWMrDczBI84LkHAopWuMw7DK2B/CCeaKZJ//9k=",
-                "alt": "Athletic Store EG closing editorial showcase"
+                "alt": "Athletic Store EG Journal training and equipment guides"
               },
               "reveal": null,
               "video": null,
@@ -311,30 +476,30 @@
       ],
       "team": [
         {
-          "role": "Engineering & Architecture",
+          "role": "Storefront Strategy & Copy",
           "name": "RAQAM ZERO"
         },
         {
-          "role": "UX/UI & Design System",
+          "role": "Shopping Experience Design",
           "name": "RAQAM ZERO"
         },
         {
-          "role": "Motion & Interaction",
+          "role": "Store Launch & Localization",
           "name": "RAQAM ZERO"
         }
       ],
       "partners": [
         {
-          "role": "Framework",
-          "name": "Next.js 16 & React 19"
+          "role": "Store Presence",
+          "name": "2 Branches · Kafr El-Sheikh"
         },
         {
-          "role": "Motion Engine",
-          "name": "Framer Motion & Lenis"
+          "role": "Coverage",
+          "name": "27 Egyptian Governorates"
         },
         {
-          "role": "Data & State",
-          "name": "Supabase SSR & Zustand"
+          "role": "Languages",
+          "name": "Arabic & English"
         }
       ]
     },

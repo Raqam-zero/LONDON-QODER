@@ -68,6 +68,26 @@ function remapSpans<T extends GenericSpan>(origText: string, origSpans: T[], tra
     const idx = translatedText.indexOf(snippet);
     if (idx !== -1) {
       next.push({ ...span, start: idx, end: idx + snippet.length });
+      continue;
+    }
+    if (span.type === 'strong' && span.start === 0 && (snippet.endsWith(':') || snippet.endsWith('：'))) {
+      const colonIdx = translatedText.search(/[:：]/);
+      if (colonIdx > 0 && colonIdx < 80) {
+        next.push({ ...span, start: 0, end: colonIdx + 1 });
+      }
+    } else if (span.type === 'hyperlink' && span.end >= origText.trimEnd().length - 1) {
+      const qIdx = Math.max(
+        translatedText.lastIndexOf('؟ '),
+        translatedText.lastIndexOf('? '),
+        translatedText.lastIndexOf('？'),
+        translatedText.lastIndexOf('。'),
+      );
+      if (qIdx !== -1 && qIdx + 1 < translatedText.length) {
+        const start = translatedText.slice(qIdx + 1).search(/\S/);
+        if (start !== -1) {
+          next.push({ ...span, start: qIdx + 1 + start, end: translatedText.length });
+        }
+      }
     }
   }
   return next;

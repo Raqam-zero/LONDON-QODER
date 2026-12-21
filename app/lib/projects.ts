@@ -7,7 +7,7 @@ export const archivedProjects = [
 
 export const projects = [
   {
-    title: 'ATHLETIC STORE EG ‣ E-COMMERCE PLATFORM & DESIGN SYSTEM',
+    title: 'ATHLETIC STORE EG ‣ ONLINE SPORTSWEAR STORE',
     categories: ['Digital', 'Brand design'],
     image: '/images/athletic-store-eg-showcase.jpg',
     slug: 'athletic-store-eg',

@@ -1144,68 +1144,77 @@
     ]
   },
   "athletic-store-eg": {
-    "title": "ATHLETIC STORE EG ‣ PLATEFORME E-COMMERCE & DESIGN SYSTEM",
-    "metaTitle": "Athletic Store EG — Plateforme E-Commerce & Design System | RAQAM ZERO",
-    "metaDescription": "Boutique e-commerce sportive bilingue, design system et chorégraphie au scroll conçus par RAQAM ZERO.",
+    "title": "ATHLETIC STORE EG ‣ BOUTIQUE DE SPORT EN LIGNE",
+    "metaTitle": "Athletic Store EG — Étude de cas boutique de sport en ligne | RAQAM ZERO",
+    "metaDescription": "Étude de cas orientée business montrant comment Athletic Store EG a réuni ses deux boutiques de Kafr El-Sheikh dans une boutique en ligne bilingue livrant dans toute l’Égypte.",
     "roles": [
-      "Stratégie produit",
-      "Design UX/UI",
-      "Design System",
-      "Développement Full-Stack",
-      "Architecture Motion"
+      "Stratégie boutique",
+      "Parcours d’achat",
+      "Lancement e-commerce",
+      "Expérience bilingue AR / EN",
+      "Organisation du catalogue"
     ],
     "deliverables": [
-      "Boutique bilingue (EN / AR)",
-      "Catalogue interactif de 43 produits",
-      "Système de motion au scroll",
-      "Panier & paiements locaux",
-      "Backend Supabase SSR"
+      "43 produits dans 9 catégories",
+      "Boutique bilingue arabe & anglais",
+      "Recherche intelligente & filtres rapides",
+      "Panier latéral & barre livraison offerte",
+      "Infos boutiques & livraison 27 gouvernorats"
     ],
     "recognitions": [
-      "Next.js 16 + React 19 + Supabase",
-      "Chorégraphie Framer Motion + Lenis"
+      "2 Boutiques · Kafr El-Sheikh",
+      "Livraison · 27 gouvernorats"
     ],
     "introLeft": [
-      "Les vêtements de sport doivent être conçus pour le mouvement réel, pas pour une seule saison. Athletic Store EG réunit survêtements, polaires, sneakers, maillots, rollers et vélos — en boutique à Kafr El-Sheikh et livrés partout en Égypte."
+      "Secteur : Commerce de vêtements et d’équipements sportifs — Kafr El-Sheikh, Égypte.",
+      "Athletic Store EG réunit ses deux points de vente physiques dans une seule boutique en ligne claire et bilingue regroupant 43 produits sur 9 univers sportifs, prête à recevoir des commandes à toute heure partout en Égypte."
     ],
     "introRight": [
-      "RAQAM ZERO a conçu et développé la plateforme phare : un design system suisse ancré dans le bleu marine athlétique (#0B1B4A), des surfaces sable (#E6DED6), un mode clair/sombre complet et une mise en scène animée pour 43 produits."
+      "Le défi : Sans boutique dédiée, les acheteurs devaient écrire sur les réseaux sociaux ou appeler juste pour connaître les tailles, couleurs et prix disponibles.",
+      "Cette friction ralentit chaque vente, fait perdre des clients mobiles en dehors des horaires d’ouverture et transforme la gestion de 9 catégories entre deux boutiques en tâche manuelle quotidienne."
     ],
     "textSlices": {
       "1": {
-        "subtitle": "Design System",
-        "title": "Monochrome net et bleu marine athlétique",
+        "subtitle": "La solution",
+        "title": "Une boutique pensée pour transformer les visites en commandes",
         "paragraphs": [
-          "Chaque surface, jeton et échelle typographique vise une clarté maximale entre fonds studio #FFFFFF/#F8F8F8 et accents bleu marine #0B1B4A, avec bascule fluide en mode sombre.",
-          "Plus Jakarta Sans et Cairo s’associent pour préserver un rythme identique en anglais et en arabe RTL."
+          "Catalogue structuré en 9 univers : Les 43 produits — survêtements, vestes, maillots, sneakers, rollers, vélos et sacs scolaires — sont classés clairement avec le nombre d’articles par rayon pour trouver vite.",
+          "Recherche instantanée & filtres utiles : Les clients recherchent produits et questions fréquentes depuis n’importe quelle page, puis filtrent par type, budget, meilleures ventes ou nouveautés.",
+          "Fiches produit orientées décision : Photos claires, choix de taille et couleur, avis clients vérifiés et garanties de livraison/échange rassurent avant de commander sans avoir à téléphoner.",
+          "Panier fluide & incitation à l’achat : Le panier affiche les tailles choisies, la progression vers la livraison offerte, les codes promo et les notes de commande pour limiter les abandons.",
+          "Identité visuelle qui inspire confiance : Mise en scène produit nette, contraste lisible et bascule fluide entre arabe et anglais donnent immédiatement l’image d’une enseigne de référence."
         ]
       },
       "4": {
-        "subtitle": "Motion & UX",
-        "title": "Chorégraphie au scroll et conversion fluide",
+        "subtitle": "Écrans clés",
+        "title": "Quatre écrans essentiels au service de la vente",
         "paragraphs": [
-          "Framer Motion et Lenis animent le parcours : hero 4 slides, double image au survol, cartes interactives One Standard et bannière Just Landed pilotée par le scroll.",
-          "Le tunnel d’achat intègre sélecteurs de variantes instantanés, tiroir panier avec suivi de livraison gratuite, et paiements InstaPay, Vodafone Cash et carte bancaire."
+          "Accueil & sélections phares : Présente les bannières de saison, les catégories chiffrées, les meilleures ventes et les avis pour orienter chaque visiteur en quelques secondes.",
+          "Catalogue, recherche & filtres (AR / EN) : Présente les 9 onglets catégories, la recherche rapide et le tri en anglais et en arabe pour raccourcir le temps jusqu’au choix du produit.",
+          "Fiche produit & avis clients : Présente les vues studio et portées, les variantes couleur/taille, les notes et les assurances livraison en Égypte pour lever chaque hésitation.",
+          "Panier & récapitulatif : Présente les articles sélectionnés, la jauge de livraison gratuite et l’accès direct à la commande pour fluidifier le passage à l’acte."
         ]
       },
       "7": {
-        "subtitle": "Ingénierie",
-        "title": "Conçu pour la vitesse et la fiabilité bilingue",
+        "subtitle": "Impact & Suite",
+        "title": "Une vitrine ouverte 24h/24 au-delà des boutiques",
         "paragraphs": [
-          "Développé avec Next.js 16 App Router, React 19, TypeScript et Tailwind CSS v4, connecté à Supabase SSR, Zustand et next-intl.",
-          "Chaque vue repose sur des médias WebP locaux optimisés sans liens externes."
+          "Présence commerciale continue dans toute l’Égypte : Les clients de chaque gouvernorat peuvent parcourir l’offre complète même après la fermeture des deux boutiques.",
+          "Moins de messages répétitifs pour l’équipe : Prix, tailles, délais de livraison, avis et FAQ clairs répondent en amont aux questions courantes.",
+          "Crédibilité de marque renforcée : Une vitrine éditoriale bilingue élève Athletic Store EG au rang d’enseigne sportive nationale de confiance.",
+          "Vous voulez une boutique en ligne qui structure votre catalogue et facilite l’achat ? Lancez votre projet avec RAQAM ZERO →"
         ]
       }
     },
     "teamRoles": [
-      "Ingénierie & Architecture",
-      "Design UX/UI & Design System",
-      "Motion & Interaction"
+      "Stratégie & contenu",
+      "Parcours d’achat",
+      "Lancement & localisation"
     ],
     "partnerRoles": [
-      "Framework",
-      "Moteur Motion",
-      "Données & État"
+      "Points de vente",
+      "Zone livrée",
+      "Langues"
     ]
   },
   "khamis-portfolio": {
