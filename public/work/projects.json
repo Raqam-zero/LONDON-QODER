@@ -1849,9 +1849,9 @@
       "uid": "captainy",
       "hidden": false,
       "layoutVariant": "editorial-dark",
-      "title": "CAPTAINY ‣ AI-POWERED FITNESS COACHING OS",
-      "metaTitle": "Captainy — AI-Powered Fitness Coaching OS | RAQAM ZERO",
-      "metaDescription": "Product showcase and full-stack digital launch platform for Captainy, the AI-powered coaching OS built for fitness coaches with voice AI, 3D Muscle Volume Mapping, live payment tracking, and white-label branding.",
+      "title": "CAPTAINY ‣ GYM & FITNESS COACHING APP PLATFORM",
+      "metaTitle": "Captainy — Gym & Fitness Coaching App Platform Case Study | RAQAM ZERO",
+      "metaDescription": "A business-focused case study showing how Captainy turns gym coaches’ scattered spreadsheets and chat threads into one branded mobile app and launch website.",
       "color": "#B4E626",
       "gradient": {
         "color1": "#060A04",
@@ -1878,47 +1878,80 @@
       "liveUrl": "https://www.captainy.online/",
       "client": "Captainy",
       "roles": [
-        "Web Design & Engineering",
-        "Product Showcase",
-        "Motion & Visual Identity"
+        "App Launch Strategy",
+        "Coach Journey Design",
+        "Product Showcase & Copy",
+        "Pricing & Download Flow",
+        "Visual Brand Direction"
       ],
       "deliverables": [
-        "Marketing Launch Platform",
-        "Interactive Feature Showcases",
-        "Pricing & QR Download Flow",
-        "Dark OLED Design System"
+        "Conversion-Focused App Website",
+        "Interactive Feature Previews",
+        "Monthly & Yearly EGP Pricing",
+        "QR App Download Flow (iOS & Android)",
+        "Multi-Language Coach Positioning"
       ],
       "date": "2026-04-20",
       "recognitions": [
         {
           "label": "4.9★ Rating · 500+ Coaches",
           "url": "https://www.captainy.online/#reviews"
+        },
+        {
+          "label": "iOS & Android · Egypt",
+          "url": "https://www.captainy.online/download"
         }
       ],
       "cover": {
         "src": "/images/captainy-showcase.jpg",
         "width": 1600,
         "height": 1000,
-        "blurDataURL": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABALDA4MChAODQ4SERATGCgaGBYWGDEjJR0oOjM9PDkzODdASFxOQERXRTc4UG1RV19iZ2hnPk1xeXBkeFxlZ2P/2wBDARESEhgVGC8aGi9jQjhCY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2P/wAARCAAPABgDASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwDjfPtRKzrCGUkbUK/dHB/HpirctvGYRKv2YpjsAD2/wrIwAM7gfYZq9bLaz2kiFtk4ACAr19eR/hSYJXEa5tmjbMCq5U4KqMZzlT/MH8KKpcE8nFFMD//Z",
-        "alt": "Captainy AI-powered fitness coaching OS showcased on a tablet mockup with bold white serif typography"
+        "blurDataURL": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABALDA4MChAODQ4SERATGCgaGBYWGDEjJR0oOjM9PDkzODdASFxOQERXRTc4UG1RV19iZ2hnPk1xeXBkeFxlZ2P/2wBDARESEhgVGC8aGi9jQjhCY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2P/wAARCAAPABgDASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwDkLWPzJFQEAscZNTiSMsUCkKeUdhjIGf61UjbjAJBIxkUku9pF3MSmQv4DoPpU2RCt1HTAHkd6KSZsmikhI//Z",
+        "alt": "Captainy gym coaching mobile app held in hand inside a dark-emerald gym studio"
       },
       "thumbnail": {
         "src": "/work/captainy-image.jpg",
         "width": 1200,
         "height": 1436,
-        "blurDataURL": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABALDA4MChAODQ4SERATGCgaGBYWGDEjJR0oOjM9PDkzODdASFxOQERXRTc4UG1RV19iZ2hnPk1xeXBkeFxlZ2P/2wBDARESEhgVGC8aGi9jQjhCY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2P/wAARCAAdABgDASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwDlre0s1REuo5Syu4leI5+UAbdvrznPtUbJZFYD9nlAbBlKsSQdxyBnr8uPxqOyu1gkcSs+wngKAe/vWrK1hKo3KA+M/wCsXB/XrU3YmyhDFp8a5lhmlXzyQc7d0WCPwOcUVUuZImdRA0hTOSHAHP4UU9RkKxs8gC4yx45ArXh0w3Bk8uzud0YyfmRV5B9ev4ViVfsNWnsopIwqyI4wFfkL7ih36FRtfUqvE0cpVwVKnBB7UU67mincPFbrBx8wViQT689KKCWf/9k="
+        "blurDataURL": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABALDA4MChAODQ4SERATGCgaGBYWGDEjJR0oOjM9PDkzODdASFxOQERXRTc4UG1RV19iZ2hnPk1xeXBkeFxlZ2P/2wBDARESEhgVGC8aGi9jQjhCY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2P/wAARCAAdABgDASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwDikTNTeVxU1nCJSSTtReWb07U6KeFwUCocngnhsf7J6Z9jWer2Is3qUXTFFWJgASAQcHFFNMVxqTbYWhB2+aQGY9AP8f8A69MubhDOzwxeSAAsagYIA7n3qBCSwGe9DrnLd81aLRMzlgWY5Y8sfU0VAxOaKmwrH//Z"
       },
       "introLeft": [
         {
           "type": "paragraph",
-          "text": "Captainy is the all-in-one AI coaching operating system built for modern fitness coaches — replacing scattered chats and spreadsheets with one unified iOS & Android workspace supporting Arabic (RTL), English, French, and German.",
+          "text": "Industry: Fitness & Gym Coaching App — Cairo, Egypt.",
+          "spans": [
+            {
+              "start": 0,
+              "end": 9,
+              "type": "strong",
+              "url": null,
+              "target": null
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Captainy brings client follow-ups, workout and meal building, payments, and branded trainee apps into one mobile platform for gym coaches — backed by a clear launch website that turns visiting trainers into app downloads.",
           "spans": []
         }
       ],
       "introRight": [
         {
           "type": "paragraph",
-          "text": "Designed in a sharp OLED dark palette anchored by electric lime (#B4E626) and emerald green (#22C55E), the launch platform highlights every flagship capability: daily workout Stories, voice-command AI program building, a live 360° 3D Muscle Volume Map, EGP revenue tracking, and white-label My Brand previews.",
+          "text": "The Challenge: Most gym coaches manage 30 to 50+ trainees across scattered chat apps, spreadsheets, and manual payment reminders — wasting hours every day and losing clients who feel forgotten.",
+          "spans": [
+            {
+              "start": 0,
+              "end": 14,
+              "type": "strong",
+              "url": null,
+              "target": null
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "When a coaching app tries to sell to busy trainers, a cluttered or technical website makes them leave before seeing how fast the app actually saves them time.",
           "spans": []
         }
       ],
@@ -1950,18 +1983,73 @@
         {
           "type": "text",
           "index": "01",
-          "subtitle": "CLIENT HUB & AI COPILOT",
-          "title": "Built for 50+ Clients and Voice-First Workflows",
+          "subtitle": "The Solution",
+          "title": "Built To Turn Busy Gym Coaches Into App Subscribers",
           "paragraphs": [
             {
-              "type": "paragraph",
-              "text": "The Client Hub consolidates weekly adherence, completed workouts, macros, habits, check-ins, and personal records alongside daily workout Stories and instant Coach/Athlete mode switching.",
-              "spans": []
+              "type": "list-item",
+              "text": "50+ Clients In One Organized Hub: Shows how coaches track daily workouts, nutrition compliance, habits, body weight, and check-ins from a single screen instead of digging through chat messages.",
+              "spans": [
+                {
+                  "start": 0,
+                  "end": 33,
+                  "type": "strong",
+                  "url": null,
+                  "target": null
+                }
+              ]
             },
             {
-              "type": "paragraph",
-              "text": "Paired with the bilingual Coach AI Agent, coaches send a quick Arabic or English voice note to add a client, generate a 12-week workout split, and build a macro-calculated meal plan in seconds.",
-              "spans": []
+              "type": "list-item",
+              "text": "Voice & Text Smart Assistant In Arabic & English: Highlights how a coach can simply speak or type a command to add a trainee, build a full workout split, or set a meal plan in seconds.",
+              "spans": [
+                {
+                  "start": 0,
+                  "end": 49,
+                  "type": "strong",
+                  "url": null,
+                  "target": null
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "text": "3D Muscle Map & Complete Exercise/Food Libraries: Showcases 4,488 categorized exercises, 559 foods, and 293 ready meals alongside a visual muscle volume tracker that elevates every coach’s professionalism.",
+              "spans": [
+                {
+                  "start": 0,
+                  "end": 49,
+                  "type": "strong",
+                  "url": null,
+                  "target": null
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "text": "Payments, Bookings & White-Label Brand Option: Demonstrates built-in paid/overdue tracking, payment links, session booking, and the ability for trainees to open an app carrying the coach’s own logo.",
+              "spans": [
+                {
+                  "start": 0,
+                  "end": 46,
+                  "type": "strong",
+                  "url": null,
+                  "target": null
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "text": "Visual Identity That Commands Authority: Dark athletic contrast with energetic neon-lime highlights and real phone previews creates an unmistakable modern gym feel that wins immediate trust from trainers.",
+              "spans": [
+                {
+                  "start": 0,
+                  "end": 40,
+                  "type": "strong",
+                  "url": null,
+                  "target": null
+                }
+              ]
             }
           ]
         },
@@ -2010,18 +2098,60 @@
         {
           "type": "text",
           "index": "02",
-          "subtitle": "3D ANATOMY & COACHING BUSINESS",
-          "title": "Interactive 3D Muscle Volume Map & Live Revenue OS",
+          "subtitle": "Key Screens Breakdown",
+          "title": "Four Core Screens That Drive App Downloads",
           "paragraphs": [
             {
-              "type": "paragraph",
-              "text": "Trainers inspect weekly, monthly, and yearly set volume on a live 360° 3D WebGL Muscle Map backed by 4,488 categorized exercises, 559 foods, 293 ready meals, and 8 customizable templates.",
-              "spans": []
+              "type": "list-item",
+              "text": "Hero & Live Coach Preview: Shows the 4.9★ coach rating, active client dashboard preview, demo video trigger, and Download App button — convincing trainers of real value within seconds.",
+              "spans": [
+                {
+                  "start": 0,
+                  "end": 26,
+                  "type": "strong",
+                  "url": null,
+                  "target": null
+                }
+              ]
             },
             {
-              "type": "paragraph",
-              "text": "Revenue & Payments tracks Paid vs. Overdue clients, monthly EGP growth analytics, payouts, and 1-on-1 booking links — while My Brand lets coaches white-label the trainee app with their own logo, accent color, and theme.",
-              "spans": []
+              "type": "list-item",
+              "text": "Client Hub, Stories & Smart Assistant: Shows daily client workout stories and Arabic/English voice program creation — proving how much daily manual work the app eliminates.",
+              "spans": [
+                {
+                  "start": 0,
+                  "end": 38,
+                  "type": "strong",
+                  "url": null,
+                  "target": null
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "text": "3D Muscle Map & Revenue Tracking: Shows the muscle volume tracker alongside paid/overdue client tracking — connecting better training results with steadier coaching income.",
+              "spans": [
+                {
+                  "start": 0,
+                  "end": 33,
+                  "type": "strong",
+                  "url": null,
+                  "target": null
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "text": "Transparent Egyptian Pricing & QR Download: Shows flat monthly/yearly EGP plans (Free, Starter, Growth) with zero per-client fees and a fast QR scan page — removing every friction before downloading.",
+              "spans": [
+                {
+                  "start": 0,
+                  "end": 43,
+                  "type": "strong",
+                  "url": null,
+                  "target": null
+                }
+              ]
             }
           ]
         },
@@ -2053,18 +2183,60 @@
         {
           "type": "text",
           "index": "03",
-          "subtitle": "SOCIAL PROOF, PRICING & DOWNLOAD FLOW",
-          "title": "Transparent Egyptian Pricing & Frictionless Onboarding",
+          "subtitle": "The Impact & Next Step",
+          "title": "A Clear Launch Engine For Gym & Fitness Brands",
           "paragraphs": [
             {
-              "type": "paragraph",
-              "text": "The bottom funnel pairs real coach reviews from Cairo and Dubai with clear Free, Starter, and Growth plans in EGP (zero per-client fees, monthly or yearly Save 25%).",
-              "spans": []
+              "type": "list-item",
+              "text": "24/7 Self-Serve Onboarding For Coaches: Visiting trainers understand every feature, watch a quick product demo, compare flat EGP plans, and scan to download on iOS or Android anytime.",
+              "spans": [
+                {
+                  "start": 0,
+                  "end": 39,
+                  "type": "strong",
+                  "url": null,
+                  "target": null
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "text": "Zero Confusion About Cost Or Value: Clear tier comparisons and real coach reviews answer pricing and workflow questions upfront without needing a sales call.",
+              "spans": [
+                {
+                  "start": 0,
+                  "end": 35,
+                  "type": "strong",
+                  "url": null,
+                  "target": null
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "text": "Stronger Market Positioning In Egypt & Beyond: Turns Captainy from just another fitness app into a serious business partner for over 500 coaches.",
+              "spans": [
+                {
+                  "start": 0,
+                  "end": 46,
+                  "type": "strong",
+                  "url": null,
+                  "target": null
+                }
+              ]
             },
             {
               "type": "paragraph",
-              "text": "Desktop visitors jump straight into the app via a dedicated /download QR code handoff screen designed for instant iOS and Android installs.",
-              "spans": []
+              "text": "Building a gym app, coaching platform, or fitness brand and want a website that drives real downloads and subscriptions? Start your project with RAQAM ZERO →",
+              "spans": [
+                {
+                  "start": 121,
+                  "end": 157,
+                  "type": "hyperlink",
+                  "url": "/contact",
+                  "target": null
+                }
+              ]
             }
           ]
         },
@@ -2104,30 +2276,30 @@
       ],
       "team": [
         {
-          "role": "Web Design & Engineering",
+          "role": "Launch Strategy & Copy",
           "name": "RAQAM ZERO"
         },
         {
-          "role": "Product Showcase & UI",
+          "role": "Product Showcase Design",
           "name": "RAQAM ZERO"
         },
         {
-          "role": "Motion & Brand Direction",
+          "role": "Conversion & Pricing Flow",
           "name": "RAQAM ZERO"
         }
       ],
       "partners": [
         {
-          "role": "Framework",
-          "name": "Next.js App Router & TypeScript"
+          "role": "Platforms",
+          "name": "iOS & Android"
         },
         {
-          "role": "Styling & Motion",
-          "name": "Tailwind CSS v4 & Ambient Canvas"
+          "role": "Pricing Currency",
+          "name": "Egyptian Pound (EGP)"
         },
         {
-          "role": "Product Stack",
-          "name": "iOS, Android, AI Agent & WebGL 3D"
+          "role": "App Languages",
+          "name": "AR · EN · FR · DE"
         }
       ]
     },

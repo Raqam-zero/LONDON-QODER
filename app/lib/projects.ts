@@ -21,7 +21,7 @@ export const projects = [
     slug: 'king-tutankhamun-3d',
   },
   {
-    title: 'CAPTAINY ‣ AI-POWERED FITNESS COACHING OS',
+    title: 'CAPTAINY ‣ GYM & FITNESS COACHING APP PLATFORM',
     categories: ['Digital', 'Brand design'],
     image: '/images/captainy-showcase.jpg',
     slug: 'captainy',
