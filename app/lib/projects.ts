@@ -3,6 +3,8 @@ export const archivedProjects = [
   { title: 'ONITSUKA TIGER ‣ FINISH LINE CAFE — POP-UP', categories: ['Spatial'], image: '/images/onitsuka-tiger.jpg', slug: 'onitsuka-tiger-finish-line-cafe', hidden: true },
   { title: 'NKORA COFFEE ‣ BRAND IDENTITY', categories: ['Brand design'], image: '/images/nkora-coffee.jpg', slug: 'nkora-coffee', hidden: true },
   { title: 'BARBOUR X WALLACE & GROMIT ‣ CHRISTMAS ACTIVATION', categories: ['Spatial', 'Campaign'], image: '/images/barbour-wallace-gromit.jpg', slug: 'barbour-wallace-gromit-christmas', hidden: true },
+  { title: 'MAHMOUD KHAMIS ‣ PERSONAL PORTFOLIO & CLIENT HUB', categories: ['Digital', 'Brand design'], image: '/images/khamis-portfolio-showcase.jpg', slug: 'khamis-portfolio', hidden: true },
+  { title: 'ANWAR HOSNY ‣ BILINGUAL AI & DESIGN PORTFOLIO', categories: ['Digital', 'Brand design'], image: '/images/anwar-hosny-showcase.jpg', slug: 'anwar-hosny', hidden: true },
 ];
 
 export const projects = [
@@ -11,18 +13,6 @@ export const projects = [
     categories: ['Digital', 'Brand design'],
     image: '/images/athletic-store-eg-showcase.jpg',
     slug: 'athletic-store-eg',
-  },
-  {
-    title: 'MAHMOUD KHAMIS ‣ PERSONAL PORTFOLIO & CLIENT HUB',
-    categories: ['Digital', 'Brand design'],
-    image: '/images/khamis-portfolio-showcase.jpg',
-    slug: 'khamis-portfolio',
-  },
-  {
-    title: 'ANWAR HOSNY ‣ BILINGUAL AI & DESIGN PORTFOLIO',
-    categories: ['Digital', 'Brand design'],
-    image: '/images/anwar-hosny-showcase.jpg',
-    slug: 'anwar-hosny',
   },
   {
     title: 'KING TUTANKHAMUN ‣ 3D SCROLLYTELLING EXPERIENCE',
@@ -43,13 +33,13 @@ export const archivedPalettes = [
   ['#E00022', '#E00022', '#E00022', '#000000'],
   ['#A25028', '#A25028', '#476217', '#FEF5B3'],
   ['#023A15', '#023A15', '#023A15', '#e3dc92'],
+  ['#071A0E', '#134224', '#30AF5B', '#B5FF6D'],
+  ['#0E0E0E', '#1C1C1C', '#52524F', '#F1F1EF'],
 ];
 
 export const palettes = [
   ['#0c1018', '#252e3c', '#5a6678', '#b8c7d9'],
   ['#060A18', '#0B1B4A', '#142B6E', '#E6DED6'],
-  ['#071A0E', '#134224', '#30AF5B', '#B5FF6D'],
-  ['#0E0E0E', '#1C1C1C', '#52524F', '#F1F1EF'],
   ['#080604', '#2D230E', '#927A0B', '#E3C353'],
   ['#060A04', '#13240B', '#22C55E', '#B4E626'],
 ];

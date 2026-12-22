@@ -505,7 +505,7 @@
     },
     {
       "uid": "khamis-portfolio",
-      "hidden": false,
+      "hidden": true,
       "title": "MAHMOUD KHAMIS ‣ PERSONAL PORTFOLIO & CLIENT HUB",
       "metaTitle": "Mahmoud Khamis — Personal Portfolio & Client Hub Case Study | RAQAM ZERO",
       "metaDescription": "A business-focused case study showing how khamis.online turns a personal resume and project archive into a bilingual client-inquiry and career hub.",
@@ -20255,7 +20255,7 @@
     },
     {
       "uid": "anwar-hosny",
-      "hidden": false,
+      "hidden": true,
       "layoutVariant": "default",
       "title": "ANWAR HOSNY ‣ BILINGUAL AI & DESIGN PORTFOLIO",
       "metaTitle": "Anwar Hosny — Bilingual AI & Design Portfolio | RAQAM ZERO",

@@ -60,7 +60,7 @@
         "digital",
         "brand-design"
       ],
-      "hidden": false,
+      "hidden": true,
       "image": {
         "src": "/work/khamis-portfolio-image.jpg",
         "width": 1200,
@@ -843,7 +843,7 @@
         "digital",
         "brand-design"
       ],
-      "hidden": false,
+      "hidden": true,
       "image": {
         "src": "/work/anwar-hosny-image.jpg",
         "width": 1200,
