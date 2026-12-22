@@ -1218,61 +1218,77 @@
     ]
   },
   "khamis-portfolio": {
-    "title": "MAHMOUD KHAMIS ‣ PORTFOLIO INTERACTIF & CMS ADMIN",
-    "metaTitle": "Portfolio Mahmoud Khamis & CMS Admin | RAQAM ZERO",
-    "metaDescription": "Portfolio de développeur Full-Stack et tableau de bord analytique et CMS conçu avec Next.js, TypeScript, Tailwind CSS et thèmes Clair/Sombre adaptatifs.",
+    "title": "MAHMOUD KHAMIS ‣ PORTFOLIO PERSONNEL & HUB CLIENT",
+    "metaTitle": "Mahmoud Khamis — Étude de cas Portfolio Personnel | RAQAM ZERO",
+    "metaDescription": "Étude de cas orientée business montrant comment khamis.online transforme un CV statique en plateforme bilingue génératrice d’opportunités.",
     "roles": [
-      "Ingénierie Full-Stack",
-      "Design UI/UX",
-      "Tableau de bord & CMS"
+      "Stratégie de marque personnelle",
+      "Parcours visiteur",
+      "Création & lancement",
+      "Expérience bilingue AR / EN",
+      "Espace de gestion de contenu"
     ],
     "deliverables": [
-      "Application Portfolio Interactive",
-      "Système Clair & Sombre Adaptatif",
-      "Tableau Analytique Temps Réel",
-      "Gestionnaire de Contenu Dynamique"
+      "11 études de cas structurées",
+      "Portfolio arabe & anglais",
+      "Modes lecture clair & sombre",
+      "Formulaire direct & FAQ budget/délais",
+      "Gestion autonome des projets"
     ],
-    "recognitions": [],
+    "recognitions": [
+      "11 projets présentés",
+      "Langues · AR & EN"
+    ],
     "introLeft": [
-      "Un portfolio personnel full-stack et une plateforme CMS en direct conçus pour l’ingénieur logiciel Mahmoud Khamis — alliant typographie éditoriale audacieuse, thèmes Clair/Sombre et tableau de bord analytique complet."
+      "Secteur : Marque personnelle & Portfolio professionnel — Produits digitaux et web.",
+      "Une vitrine personnelle et un espace central pour Mahmoud Khamis qui transforme les visites en demandes clients et entretiens grâce à 11 études de cas claires, une méthode transparente et un contact direct."
     ],
     "introRight": [
-      "Développé avec Next.js, React, TypeScript et Tailwind CSS, khamis.online dépasse le cadre d’un portfolio statique. Les visiteurs basculent instantanément entre le mode clair vert émeraude (#30AF5B) et le mode sombre vert lime néon (#B5FF6D), tandis que /dashboard fournit des métriques en temps réel, la répartition des appareils, le suivi des vues et le contrôle instantané des sections."
+      "Le défi : Envoyer un CV PDF ou des liens dispersés complique l’évaluation de la qualité réelle du travail, la compréhension de la méthode et l’accès rapide aux délais estimés.",
+      "Sans plateforme centrale facile à mettre à jour, actualiser ses références demande trop d’efforts et les visiteurs mobiles repartent avant de prendre contact."
     ],
     "textSlices": {
       "1": {
-        "subtitle": "PORTFOLIO PUBLIC & DOUBLE THÈME",
-        "title": "Système Visuel Adaptatif Clair & Sombre",
+        "subtitle": "La solution",
+        "title": "Une vitrine pensée pour inspirer confiance et déclencher le contact",
         "paragraphs": [
-          "Conçu autour d’une double palette à fort contraste : des surfaces blanches nettes rehaussées de vert émeraude (#30AF5B) en mode clair, évoluant avec fluidité vers un noir obsidienne (#0A0A0A) illuminé de vert lime néon (#B5FF6D) en mode sombre.",
-          "Découvrez l’expérience publique ci-dessous — des grilles de projets sélectionnés dans les deux thèmes jusqu’à la page À propos, le processus en 5 étapes et les études de cas détaillées."
+          "Études de cas au lieu de simples captures : Chacun des 11 projets explique le besoin client, les choix clés et le résultat concret pour prouver la valeur réelle.",
+          "Expertise et méthode transparentes : Des sections dédiées présentent les services, le processus en 5 étapes, le parcours professionnel et le CV téléchargeable.",
+          "Prise de contact directe & FAQ claires : Statut de disponibilité, formulaire simple, liens directs et réponses sur les délais lèvent les hésitations avant même le premier appel.",
+          "Gestion autonome du contenu : Un espace privé permet de mettre à jour les projets, l’affichage des sections et les messages reçus sans dépendre d’un tiers.",
+          "Identité visuelle crédible : Mise en scène soignée, modes clair et sombre confortables et bascule arabe/anglais offrent immédiatement une image professionnelle."
         ]
       },
       "3": {
-        "subtitle": "",
-        "title": "",
+        "subtitle": "Écrans clés",
+        "title": "Quatre écrans essentiels pour convertir les visites",
         "paragraphs": [
-          "Au-delà de la vitrine publique, khamis.online s’appuie sur un tableau de bord administrateur sur mesure (/dashboard) — transformant un portfolio personnel en plateforme de contenu pilotée par la donnée avec analytique en direct et contrôle instantané de visibilité."
+          "Accueil & proposition de valeur : Affiche l’accroche, la disponibilité, les contacts rapides et les projets phares pour orienter clients et recruteurs en quelques secondes.",
+          "Galerie & détail de projet : Présente les 11 réalisations du défi au résultat pour aider chaque prospect à se projeter.",
+          "À propos, méthode & CV : Réunit l’expérience, les 5 étapes de réalisation, les certifications et le téléchargement du CV en un seul endroit.",
+          "Contact & FAQ de cadrage : Associe formulaire direct, carte de disponibilité et réponses sur les délais pour transformer l’intérêt en demande qualifiée."
         ]
       },
       "5": {
-        "subtitle": "CMS ADMIN & INTERACTION",
-        "title": "Gestion des Projets, Contrôle des Sections & Contact",
+        "subtitle": "Impact & Suite",
+        "title": "Un point d’ancrage unique pour clients et recruteurs",
         "paragraphs": [
-          "Des vues dédiées administrent l’ensemble des 11 projets avec compteurs de vues en direct, typologie client et statut de publication, ainsi que des gestionnaires de visibilité par section pour Accueil, À propos et Contact.",
-          "Les visiteurs peuvent prendre contact directement via le formulaire dédié, l’indicateur de disponibilité et l’accordéon FAQ interactif."
+          "Présence continue 24h/24 : Remplace les profils éparpillés par une adresse claire qui travaille en permanence pour les missions et le recrutement.",
+          "Demandes plus qualifiées : Les prospects contactent en connaissant déjà la méthode, le niveau des réalisations et les délais habituels.",
+          "Mises à jour simples dans la durée : Nouveaux projets et disponibilité restent faciles à actualiser en interne.",
+          "Besoin d’un portfolio personnel ou d’un site vitrine qui inspire confiance ? Lancez votre projet avec RAQAM ZERO →"
         ]
       }
     },
     "teamRoles": [
-      "Ingénierie Full-Stack",
-      "Design UI/UX & Système",
-      "Tableau de bord & Analytique"
+      "Stratégie & contenu",
+      "Expérience visiteur",
+      "Lancement & bilinguisme"
     ],
     "partnerRoles": [
-      "Framework",
-      "Style & Animation",
-      "Backend & Données"
+      "Spécialité",
+      "Langues",
+      "Disponibilité"
     ]
   },
   "anwar-hosny": {

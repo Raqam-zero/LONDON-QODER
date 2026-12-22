@@ -13,7 +13,7 @@ export const projects = [
     slug: 'athletic-store-eg',
   },
   {
-    title: 'MAHMOUD KHAMIS ‣ INTERACTIVE PORTFOLIO & ADMIN CMS',
+    title: 'MAHMOUD KHAMIS ‣ PERSONAL PORTFOLIO & CLIENT HUB',
     categories: ['Digital', 'Brand design'],
     image: '/images/khamis-portfolio-showcase.jpg',
     slug: 'khamis-portfolio',

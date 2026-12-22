@@ -506,9 +506,9 @@
     {
       "uid": "khamis-portfolio",
       "hidden": false,
-      "title": "MAHMOUD KHAMIS ‣ INTERACTIVE PORTFOLIO & ADMIN CMS",
-      "metaTitle": "Mahmoud Khamis Portfolio & Admin CMS | RAQAM ZERO",
-      "metaDescription": "Full-stack developer portfolio and real-time analytics & content management dashboard engineered with Next.js, TypeScript, Tailwind CSS, and adaptive Light & Dark themes.",
+      "title": "MAHMOUD KHAMIS ‣ PERSONAL PORTFOLIO & CLIENT HUB",
+      "metaTitle": "Mahmoud Khamis — Personal Portfolio & Client Hub Case Study | RAQAM ZERO",
+      "metaDescription": "A business-focused case study showing how khamis.online turns a personal resume and project archive into a bilingual client-inquiry and career hub.",
       "color": "#30AF5B",
       "gradient": {
         "color1": "#071A0E",
@@ -535,42 +535,80 @@
       "liveUrl": "https://www.khamis.online/",
       "client": "Mahmoud Khamis",
       "roles": [
-        "Full-Stack Engineering",
-        "UI/UX Design",
-        "Admin Dashboard & CMS"
+        "Personal Brand Strategy",
+        "Visitor Journey Design",
+        "Portfolio Build & Launch",
+        "Arabic & English Experience",
+        "Content Management Hub"
       ],
       "deliverables": [
-        "Interactive Portfolio Web App",
-        "Adaptive Dark & Light System",
-        "Real-Time Analytics Dashboard",
-        "Headless Content Manager"
+        "11 Case-Study Showcases",
+        "Arabic & English Portfolio",
+        "Light & Dark Reading Modes",
+        "Direct Inquiry & Scope FAQs",
+        "Self-Managed Content Hub"
       ],
       "date": "2026-03-15",
-      "recognitions": [],
+      "recognitions": [
+        {
+          "label": "11 Featured Projects",
+          "url": null
+        },
+        {
+          "label": "Bilingual · EN & AR",
+          "url": null
+        }
+      ],
       "cover": {
         "src": "/images/khamis-portfolio-showcase.jpg",
         "width": 1600,
         "height": 1000,
-        "blurDataURL": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABALDA4MChAODQ4SERATGCgaGBYWGDEjJR0oOjM9PDkzODdASFxOQERXRTc4UG1RV19iZ2hnPk1xeXBkeFxlZ2P/2wBDARESEhgVGC8aGi9jQjhCY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2P/wAARCAAPABgDASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwC3q+sTWtsjWnlmRpAvzgkYwfT6Vzl14p1ZOBPbbu4SPOPzqO9lW7iEchYANu4qulnYi3YuJjLztIcAflioXmc9Oaa946LRdbnuLDzLqQNJvYZwBx+FFc5FIYU2R5C5zyaKTTMpOTejP//Z",
-        "alt": "Mahmoud Khamis Portfolio displayed on Studio Display with emerald green backdrop"
+        "blurDataURL": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABALDA4MChAODQ4SERATGCgaGBYWGDEjJR0oOjM9PDkzODdASFxOQERXRTc4UG1RV19iZ2hnPk1xeXBkeFxlZ2P/2wBDARESEhgVGC8aGi9jQjhCY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2P/wAARCAAPABgDASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwDkYuHVdpJIJ4qWWcQjDwkH2cGqIuHWUHPTj8KmLwb8i2yCmcbz+dSZOC6jjIsjsAuAADz70VXW4csASSMYxmimPltsf//Z",
+        "alt": "Two creatives reviewing Mahmoud Khamis personal portfolio website on a desktop studio monitor in emerald lighting"
       },
       "thumbnail": {
         "src": "/work/khamis-portfolio-image.jpg",
         "width": 1200,
         "height": 1436,
-        "blurDataURL": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABALDA4MChAODQ4SERATGCgaGBYWGDEjJR0oOjM9PDkzODdASFxOQERXRTc4UG1RV19iZ2hnPk1xeXBkeFxlZ2P/2wBDARESEhgVGC8aGi9jQjhCY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2P/wAARCAAdABgDASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwCR/GOmL937Q/0jx/M1Xk8a2g+5azt9WUVgNaWgHzqqAcEmTv8Anz+FU7prQDbEhDAZDKcjp9TUk2R0b+N/7lif+BS/4CiuRop2QcqJZJp5gFkkkcDkBnyBUYJGcFfzFbflxDpFGP8AgIrXt9QSCCJRaQExgYYoM59elFyI1OboceGb1Bord1G6a5uTKQFLKOBRRcTqWex//9k="
+        "blurDataURL": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABALDA4MChAODQ4SERATGCgaGBYWGDEjJR0oOjM9PDkzODdASFxOQERXRTc4UG1RV19iZ2hnPk1xeXBkeFxlZ2P/2wBDARESEhgVGC8aGi9jQjhCY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2P/wAARCAAdABgDASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwDlVhJ61J9mPpTLeWd41YMg3NtBYexNLNeTw8eZbu3oqnNTqYtSEeE0VBLfSvbseFbcBlRjFFGo1GQQyLcRrbyOVXeOcZx/9anfZYROU+0DYFzv29/TrVBCc0+Rh5uQg46g96ZXK76MnldYPMijZJUbHzsP5UVUY88cCiixa0P/2Q=="
       },
       "introLeft": [
         {
           "type": "paragraph",
-          "text": "A full-stack personal portfolio and live CMS platform crafted for software engineer Mahmoud Khamis — pairing bold editorial typography and dual Light/Dark themes with a complete analytics and content management dashboard.",
+          "text": "Industry: Personal Brand & Professional Portfolio — Digital Products & Web Services.",
+          "spans": [
+            {
+              "start": 0,
+              "end": 9,
+              "type": "strong",
+              "url": null,
+              "target": null
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "A personal showcase and live content hub for Mahmoud Khamis that turns profile visits into client inquiries and job interviews through structured case studies, clear working steps, and direct contact.",
           "spans": []
         }
       ],
       "introRight": [
         {
           "type": "paragraph",
-          "text": "Built with Next.js, React, TypeScript, and Tailwind CSS, khamis.online goes beyond a static portfolio. Visitors experience fluid theme switching between crisp emerald Light Mode (#30AF5B) and high-contrast neon-lime Dark Mode (#B5FF6D), while the integrated /dashboard provides live visitor metrics, device distribution, project view tracking, and instant section visibility controls.",
+          "text": "The Challenge: Sharing a static resume or scattered social links makes it hard for clients and hiring managers to judge real work quality, understand the process, or get timeline answers quickly.",
+          "spans": [
+            {
+              "start": 0,
+              "end": 14,
+              "type": "strong",
+              "url": null,
+              "target": null
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Without one central website, updating featured work takes too much effort, mobile visitors drop off before reaching out, and strong opportunities get lost between disconnected profiles.",
           "spans": []
         }
       ],
@@ -604,18 +642,73 @@
         {
           "type": "text",
           "index": "01",
-          "subtitle": "PUBLIC PORTFOLIO & DUAL THEMING",
-          "title": "Adaptive Light & Dark Visual System",
+          "subtitle": "The Solution",
+          "title": "A Personal Showcase Built To Win Trust & Inquiries",
           "paragraphs": [
             {
-              "type": "paragraph",
-              "text": "Designed around a high-contrast dual palette: crisp white surfaces accented with Emerald Green (#30AF5B) in Light Mode, transitioning seamlessly into obsidian black (#0A0A0A) illuminated by Neon Lime (#B5FF6D) in Dark Mode.",
-              "spans": []
+              "type": "list-item",
+              "text": "Structured Case Studies Over Simple Screenshots: Each of the 11 featured projects explains the client problem, key decisions, and business outcome — helping decision-makers see real value instead of guessing from thumbnails.",
+              "spans": [
+                {
+                  "start": 0,
+                  "end": 48,
+                  "type": "strong",
+                  "url": null,
+                  "target": null
+                }
+              ]
             },
             {
-              "type": "paragraph",
-              "text": "Explore the public portfolio experience below — from curated Selected Projects grids in both themes to the About narrative, 5-step engineering process, and dedicated case-study breakdowns.",
-              "spans": []
+              "type": "list-item",
+              "text": "Clear Expertise & Transparent Process: Dedicated sections outline core services, a 5-step workflow, career history, and direct resume access so clients and recruiters immediately know what to expect.",
+              "spans": [
+                {
+                  "start": 0,
+                  "end": 38,
+                  "type": "strong",
+                  "url": null,
+                  "target": null
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "text": "Direct Inquiry & Pre-Answered Questions: An availability badge, simple contact form, direct phone/email channels, and project-scope FAQs answer budget and timeline questions before the first call.",
+              "spans": [
+                {
+                  "start": 0,
+                  "end": 40,
+                  "type": "strong",
+                  "url": null,
+                  "target": null
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "text": "Self-Managed Content & Visitor Insights: A built-in management hub lets the owner update featured work, toggle page sections, track project interest, and review incoming messages without waiting on external help.",
+              "spans": [
+                {
+                  "start": 0,
+                  "end": 40,
+                  "type": "strong",
+                  "url": null,
+                  "target": null
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "text": "Visual Identity That Earns Credibility: Clean studio framing, comfortable light and dark reading modes, and Arabic/English language switching give visitors a calm, executive impression from the very first screen.",
+              "spans": [
+                {
+                  "start": 0,
+                  "end": 39,
+                  "type": "strong",
+                  "url": null,
+                  "target": null
+                }
+              ]
             }
           ]
         },
@@ -661,14 +754,61 @@
         },
         {
           "type": "text",
-          "index": null,
-          "subtitle": "",
-          "title": "",
+          "index": "02",
+          "subtitle": "Key Screens Breakdown",
+          "title": "Four Core Screens That Turn Visits Into Inquiries",
           "paragraphs": [
             {
-              "type": "paragraph",
-              "text": "Beyond the public showcase, khamis.online is powered by a custom-built Admin Dashboard (/dashboard) — turning a personal portfolio into a live, data-driven content platform with real-time visitor analytics, device breakdown, and instant visibility controls.",
-              "spans": []
+              "type": "list-item",
+              "text": "Homepage & Value Proposition: Shows the opening headline, availability status, quick contact links, and selected work — guiding clients and recruiters straight to proof of work within seconds.",
+              "spans": [
+                {
+                  "start": 0,
+                  "end": 29,
+                  "type": "strong",
+                  "url": null,
+                  "target": null
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "text": "Projects Gallery & Case Study View: Shows the 11-project showcase with structured problem-to-result storytelling — helping potential clients connect past results to their own business goals.",
+              "spans": [
+                {
+                  "start": 0,
+                  "end": 35,
+                  "type": "strong",
+                  "url": null,
+                  "target": null
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "text": "About, Process & Resume Hub: Shows work history, the 5-step delivery workflow, certifications, and instant resume download — giving hiring managers everything needed to shortlist in one place.",
+              "spans": [
+                {
+                  "start": 0,
+                  "end": 28,
+                  "type": "strong",
+                  "url": null,
+                  "target": null
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "text": "Contact & Scope FAQ Screen: Shows the direct inquiry form, availability card, and clear timeline/pricing FAQs — turning interested visitors into qualified project messages.",
+              "spans": [
+                {
+                  "start": 0,
+                  "end": 27,
+                  "type": "strong",
+                  "url": null,
+                  "target": null
+                }
+              ]
             }
           ]
         },
@@ -703,19 +843,61 @@
         },
         {
           "type": "text",
-          "index": "02",
-          "subtitle": "ADMIN CMS & INTERACTION",
-          "title": "Live Project Curation, Section Toggles & Contact Hub",
+          "index": "03",
+          "subtitle": "The Impact & Next Step",
+          "title": "One Central Hub For Clients & Career Growth",
           "paragraphs": [
             {
-              "type": "paragraph",
-              "text": "Dedicated dashboard views manage all 11 featured projects with live view counts, client tags, and publication status, alongside per-page section visibility managers for Home, About, and Contact.",
-              "spans": []
+              "type": "list-item",
+              "text": "24/7 Professional Presence: Replaces scattered links with one organized destination that works around the clock for both freelance clients and full-time recruiters.",
+              "spans": [
+                {
+                  "start": 0,
+                  "end": 27,
+                  "type": "strong",
+                  "url": null,
+                  "target": null
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "text": "Faster, Better-Qualified Inquiries: Visitors arrive on the contact form already understanding the working process, timeline expectations, and real project depth — saving time on initial calls.",
+              "spans": [
+                {
+                  "start": 0,
+                  "end": 35,
+                  "type": "strong",
+                  "url": null,
+                  "target": null
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "text": "Effortless Updates As Work Grows: New case studies, availability status, and page sections stay easy to manage in-house so the personal brand never looks outdated.",
+              "spans": [
+                {
+                  "start": 0,
+                  "end": 33,
+                  "type": "strong",
+                  "url": null,
+                  "target": null
+                }
+              ]
             },
             {
               "type": "paragraph",
-              "text": "Visitors can reach out directly via the Contact inquiry flow, availability indicator, and interactive FAQ accordion.",
-              "spans": []
+              "text": "Need a personal portfolio or company website that builds trust and brings serious inquiries? Start your project with RAQAM ZERO →",
+              "spans": [
+                {
+                  "start": 93,
+                  "end": 129,
+                  "type": "hyperlink",
+                  "url": "/contact",
+                  "target": null
+                }
+              ]
             }
           ]
         },
@@ -772,30 +954,30 @@
       ],
       "team": [
         {
-          "role": "Full-Stack Engineering",
+          "role": "Brand Strategy & Copy",
           "name": "Mahmoud Khamis / RAQAM ZERO"
         },
         {
-          "role": "UI/UX & Design System",
+          "role": "Visitor Experience Design",
           "name": "Mahmoud Khamis / RAQAM ZERO"
         },
         {
-          "role": "Dashboard & Analytics",
+          "role": "Launch & Bilingual Setup",
           "name": "RAQAM ZERO"
         }
       ],
       "partners": [
         {
-          "role": "Framework",
-          "name": "Next.js, React & TypeScript"
+          "role": "Portfolio Focus",
+          "name": "Digital Products & Web"
         },
         {
-          "role": "Styling & Motion",
-          "name": "Tailwind CSS & Custom Theming"
+          "role": "Languages",
+          "name": "Arabic & English"
         },
         {
-          "role": "Backend & Data",
-          "name": "Node.js, Express, MongoDB & MySQL"
+          "role": "Availability",
+          "name": "Clients & Full-Time Roles"
         }
       ],
       "layoutVariant": "editorial-dark"
