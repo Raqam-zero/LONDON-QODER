@@ -1369,80 +1369,91 @@
     ]
   },
   "king-tutankhamun-3d": {
-    "title": "TOUTÂNKHAMON ‣ EXPÉRIENCE 3D SCROLLYTELLING",
-    "metaTitle": "Toutânkhamon — Expérience 3D Scrollytelling | RAQAM ZERO",
-    "metaDescription": "Expérience WebGL 3D interactive en arabe RTL dédiée au roi Toutânkhamon — artefacts dorés temps réel, chronologie de 1922 et exploration à la lampe torche de KV62.",
+    "title": "TOUTÂNKHAMON ‣ EXPÉRIENCE INTERACTIVE DU PATRIMOINE ÉGYPTIEN",
+    "metaTitle": "Toutânkhamon — Expérience Interactive du Patrimoine Égyptien | RAQAM ZERO",
+    "metaDescription": "Étude de cas montrant comment une expérience arabe interactive transforme 3 000 ans d’histoire égyptienne et les trésors royaux en parcours muséal captivant.",
     "roles": [
-      "Direction créative",
-      "Ingénierie 3D WebGL",
-      "Typographie arabe & RTL",
-      "Chorégraphie de scroll",
-      "Design du jeu interactif"
+      "Stratégie d’expérience culturelle",
+      "Narration interactive",
+      "Rédaction historique en arabe",
+      "Vitrine des trésors royaux",
+      "Jeu de découverte du tombeau"
     ],
     "deliverables": [
-      "Scène héros 3D temps réel (GLB)",
-      "Récit arabe guidé au scroll",
-      "Chronologie de la découverte 1922",
-      "Inspecteur interactif de 4 trésors",
-      "Jeu de lampe torche dans KV62"
+      "Scène d’ouverture royale",
+      "Récit arabe en 4 chapitres",
+      "Chronologie 1922 en 5 étapes",
+      "Galerie interactive de 4 trésors",
+      "Jeu d’exploration à la lampe"
     ],
     "recognitions": [
-      "Expérience en ligne — tout-kappa.vercel.app",
-      "Thmanyah Serif + Blaka + Hiéroglyphes"
+      "4 Trésors royaux · Vue interactive",
+      "Narration culturelle en arabe"
     ],
     "introLeft": [
-      "Derrière des sables silencieux depuis trois mille ans repose l’histoire d’un roi enfant. الملك توت عنخ آمون transforme l’Égypte antique en une narration WebGL 3D cinématographique pensée en arabe RTL."
+      "Secteur : Patrimoine culturel & narration historique interactive — Civilisation égyptienne.",
+      "Une expérience arabe interactive qui fait revivre l’histoire de Toutânkhamon, la découverte de 1922 et quatre trésors royaux emblématiques — transformant la lecture en véritable visite muséale."
     ],
     "introRight": [
-      "Construit autour du blanc muséal (#FFFFFF), de l’encre obsidienne (#000000 / #14110D), de l’or antique (#927A0B), de l’or royal (#E3C353) et du grès (#C7A97B), le parcours combine 7 scènes WebGL, un médaillon rotatif, une frise 1922 et un jeu d’exploration nocturne."
+      "Le défi : Présenter 3 000 ans d’histoire égyptienne en ligne aboutit souvent à des blocs de texte arides qui font décrocher les visiteurs mobiles en quelques secondes.",
+      "Les institutions culturelles ont besoin d’une expérience arabe authentique qui éveille la curiosité immédiatement et reflète le prestige du patrimoine royal."
     ],
     "textSlices": {
       "1": {
-        "subtitle": "Défi",
-        "title": "Réinventer 3 000 ans d’histoire égyptienne en arabe natif",
+        "subtitle": "La solution",
+        "title": "Transformer l’histoire égyptienne en voyage vivant",
         "paragraphs": [
-          "L’objectif était de créer une expérience muséale RTL d’une grande finesse typographique associant Thmanyah Serif Display, Blaka, IBM Plex Sans Arabic et Noto Sans Egyptian Hieroglyphs.",
-          "Au défilement sous le masque d’or, l’épitaphe d’ouverture s’intensifie mot par mot du gris sable vers le noir absolu."
+          "Chapitres narratifs guidés : Le parcours dévoile l’ascension du jeune roi en quatre actes clairs pour maintenir l’attention à chaque étape.",
+          "Chronologie interactive de 1922 : Cinq moments clés retracent la percée historique jusqu’à l’ouverture du sarcophage royal.",
+          "Vitrine des 4 trésors royaux : Masque d’or, dague météoritique, trône doré et sarcophage intérieur se découvrent de près avec des repères historiques accessibles.",
+          "Final ludique dans le tombeau : Un jeu à la lampe torche invite le visiteur à explorer la chambre funéraire sombre pour révéler les quatre trésors.",
+          "Identité visuelle digne d’un musée royal : Teintes grès et or royal associées à une typographie arabe soignée inspirent une crédibilité immédiate."
         ]
       },
       "3": {
-        "subtitle": "Idée",
-        "title": "Un médaillon royal 3D comme boussole narrative",
+        "subtitle": "Écrans clés",
+        "title": "Quatre écrans phares qui captivent le visiteur",
         "paragraphs": [
-          "Une pièce d’or gravée en 3D accompagne chaque transition — glissant le long de la chronologie de 1922 et reliant les dioramas de temples aux artefacts royaux."
+          "Ouverture royale : Le masque funéraire d’or dans un temple baigné de lumière pose un prestige muséal dès la première seconde.",
+          "Chapitres & chronologie 1922 : Les quatre actes et cinq jalons de découverte guident le visiteur sans rupture.",
+          "Galerie des trésors royaux : Les quatre pièces majeures s’explorent via des onglets numérotés et des fiches claires.",
+          "Jeu de la chambre funéraire : Le faisceau lumineux interactif transforme la fin de visite en souvenir mémorable."
         ]
       },
       "5": {
-        "subtitle": "Savoir-faire",
-        "title": "Quatre actes, cinq découvertes et quatre trésors 3D",
+        "subtitle": "Impact & Suite",
+        "title": "Une scène numérique moderne pour le patrimoine égyptien",
         "paragraphs": [
-          "Du trône atteint à neuf ans à la découverte de Howard Carter en 1922, jusqu’à l’inspection 3D du Masque, du Poignard météoritique, du Trône d’or et du Sarcophage royal."
+          "Rayonnement culturel 24h/24 : Rend l’histoire et les trésors accessibles à tout moment pour l’éducation, les musées et les campagnes culturelles.",
+          "Engagement supérieur aux pages statiques : Le récit en arabe vivant associé à l’inspection des pièces retient l’attention jusqu’au bout.",
+          "Image prestigieuse : Élève la présentation patrimoniale au rang d’expérience de référence.",
+          "Vous souhaitez créer une expérience digitale marquante pour un projet culturel ou une marque ? Lancez votre projet avec RAQAM ZERO →"
         ]
       },
       "7": {
         "subtitle": "",
         "title": "",
         "paragraphs": [
-          "Survolez chaque planche ci-dessous pour révéler les trésors et scènes associées au sein du système blanc et or (#927A0B / #E3C353)."
+          "Explorez les planches muséales ci-dessous — survolez chaque cadre pour révéler d’autres trésors et moments de 1922."
         ]
       },
       "9": {
         "subtitle": "",
         "title": "",
         "paragraphs": [
-          "Pour le final, la galerie bascule dans l’obscurité totale (#080604) : le visiteur éclaire la tombe KV62 à la lampe torche pour révéler les quatre trésors."
+          "Pour le final, la galerie bascule dans l’obscurité du tombeau KV62 afin que le visiteur retrouve lui-même les quatre trésors."
         ]
       }
     },
     "teamRoles": [
-      "Direction créative & WebGL 3D",
-      "Architecture de l’étude de cas",
-      "Typographie arabe & motion"
+      "Direction créative & expérience",
+      "Architecture du récit",
+      "Vitrine culturelle arabe"
     ],
     "partnerRoles": [
-      "Typographie",
-      "Palette",
-      "Lien direct"
+      "Domaine",
+      "Langue",
+      "Site en ligne"
     ]
   },
   "captainy": {

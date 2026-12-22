@@ -15,7 +15,7 @@ export const projects = [
     slug: 'athletic-store-eg',
   },
   {
-    title: 'KING TUTANKHAMUN ‣ 3D SCROLLYTELLING EXPERIENCE',
+    title: 'KING TUTANKHAMUN ‣ INTERACTIVE EGYPTIAN HERITAGE EXPERIENCE',
     categories: ['Digital', 'Brand design'],
     image: '/images/king-tutankhamun-3d-showcase.jpg',
     slug: 'king-tutankhamun-3d',

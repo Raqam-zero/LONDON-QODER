@@ -20683,9 +20683,9 @@
       "uid": "king-tutankhamun-3d",
       "hidden": false,
       "layoutVariant": "default",
-      "title": "KING TUTANKHAMUN ‣ 3D SCROLLYTELLING EXPERIENCE",
-      "metaTitle": "King Tutankhamun — 3D Scrollytelling Experience | RAQAM ZERO",
-      "metaDescription": "Interactive Arabic RTL 3D WebGL scrollytelling experience celebrating King Tutankhamun — featuring real-time golden artifacts, Howard Carter’s 1922 timeline, and a playable KV62 flashlight tomb game.",
+      "title": "KING TUTANKHAMUN ‣ INTERACTIVE EGYPTIAN HERITAGE EXPERIENCE",
+      "metaTitle": "King Tutankhamun — Interactive Egyptian Heritage Experience | RAQAM ZERO",
+      "metaDescription": "A business-focused case study showing how an interactive Arabic heritage showcase turns 3,000 years of Egyptian history and Tutankhamun’s royal treasures into an unforgettable digital experience.",
       "color": "#E3C353",
       "gradient": {
         "color1": "#080604",
@@ -20712,54 +20712,80 @@
       "liveUrl": "https://tout-kappa.vercel.app/",
       "client": "Interactive Cultural Showcase",
       "roles": [
-        "Creative Direction",
-        "3D WebGL Engineering",
-        "Arabic Typography & RTL",
-        "Scroll Choreography",
-        "Interactive Game Design"
+        "Cultural Experience Strategy",
+        "Interactive Storytelling Design",
+        "Arabic Heritage Copy & Flow",
+        "360° Artifact Showcase",
+        "Interactive Tomb Game Design"
       ],
       "deliverables": [
-        "Real-Time 3D Hero Stage (GLB)",
-        "Scroll-Driven Arabic Storyline",
-        "1922 Discovery Timeline",
-        "Interactive 4-Treasure Inspector",
-        "Playable KV62 Tomb Flashlight Game"
+        "Interactive Royal Hero Stage",
+        "4-Chapter Arabic Storyline",
+        "1922 Discovery Timeline (5 Beats)",
+        "4-Treasure Interactive Viewer",
+        "Playable Tomb Flashlight Game"
       ],
       "date": "2026-12-19",
       "recognitions": [
         {
-          "label": "Live Experience — tout-kappa.vercel.app",
-          "url": "https://tout-kappa.vercel.app/"
+          "label": "4 Royal Treasures · Interactive View",
+          "url": null
         },
         {
-          "label": "Thmanyah Serif + Blaka + Egyptian Hieroglyphs",
+          "label": "Arabic Heritage Storytelling",
           "url": null
         }
       ],
       "cover": {
-        "src": "/work/king-tutankhamun-3d/cover-ui.jpg",
-        "width": 1440,
-        "height": 900,
-        "blurDataURL": "data:image/jpeg;base64,/9j/2wBDAA4KCw0LCQ4NDA0QDw4RFiQXFhQUFiwgIRokNC43NjMuMjI6QVNGOj1OPjIySGJJTlZYXV5dOEVmbWVabFNbXVn/2wBDAQ8QEBYTFioXFypZOzI7WVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVn/wAARCAAPABgDASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAAMFAgT/xAAoEAACAQMCBQMFAAAAAAAAAAABAgMABBEhMQUGEkGBExRRIjJSYfD/xAAVAQEBAAAAAAAAAAAAAAAAAAADBP/EABoRAQACAwEAAAAAAAAAAAAAAAEAAgMRMRL/2gAMAwEAAhEDEQA/AOC3sxez9LqGBOSWGQPHya1d8tWM5WO1I9wMh1jbUGlpNc2UksdrctGH12yrAjQ47HHxTeESRi7YTfRPErSBd1I7kY8761FjThLMpbe3kkTcvXdjKzdQYxqzFSOl8YPbY+DRVDjPGfSgZwuJZkKxr+II+4/vH9vRS19MOyE//9k=",
-        "alt": "King Tutankhamun 3D Scrollytelling displayed on a tablet resting on antique bronze-gold velvet"
+        "src": "/images/king-tutankhamun-3d-showcase.jpg",
+        "width": 1600,
+        "height": 1000,
+        "blurDataURL": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABALDA4MChAODQ4SERATGCgaGBYWGDEjJR0oOjM9PDkzODdASFxOQERXRTc4UG1RV19iZ2hnPk1xeXBkeFxlZ2P/2wBDARESEhgVGC8aGi9jQjhCY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2P/wAARCAAPABgDASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwDo1lv9xMioRVDUZLm3uTO8E5jICKEYgepPH9azNW/teYwXmmSuYoQd4EgU8/XrxVXTPFOpTyTxyyAbFyCFG4845P8A9asFHS9zVvWxpQzXV8tyuQ0Wdqq5AYd/bNFZM1w0jlm6sSSe5PqT3opWKvY//9k=",
+        "alt": "King Tutankhamun Egyptian heritage website cascading over a laptop and sandstone pedestal with the Great Pyramids and temple columns in the background"
       },
       "thumbnail": {
         "src": "/work/king-tutankhamun-3d-image.jpg",
         "width": 1200,
         "height": 1436,
-        "blurDataURL": "data:image/jpeg;base64,/9j/2wBDAA4KCw0LCQ4NDA0QDw4RFiQXFhQUFiwgIRokNC43NjMuMjI6QVNGOj1OPjIySGJJTlZYXV5dOEVmbWVabFNbXVn/2wBDAQ8QEBYTFioXFypZOzI7WVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVlZWVn/wAARCAAYABQDASIAAhEBAxEB/8QAGQABAAMBAQAAAAAAAAAAAAAAAAUGBwIE/8QAKhAAAgECBAUCBwAAAAAAAAAAAQIDAAQFERIhExQxQXFRkSIyYWKBwfD/xAAXAQEBAQEAAAAAAAAAAAAAAAADBAAB/8QAHhEAAgICAgMAAAAAAAAAAAAAAREAAgMSIVEioeH/2gAMAwEAAhEDEQA/AIJsEkvgiidyV+EZDJc/TzUbeYFfWkrR6OKw6qPm9u/4zq8XNzDh1kiQGKc6QVCNsAe5/t64sZ0xKeQXUYfIAl4xsT4/dTVK4cosWXM5OaEqwZGHUHY0rSLi2QSkRNIE7B1Dn3NK7tfr38m8e5WuWR11Qtw2PVeqN5FSdpi0UKPDMkkd8dwoGYk7AKfTz03pShx2Oyj5qAcieS4vrPinndM8/cjPSv2j6ClKUgxsMkwjZFKf/9k="
+        "blurDataURL": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABALDA4MChAODQ4SERATGCgaGBYWGDEjJR0oOjM9PDkzODdASFxOQERXRTc4UG1RV19iZ2hnPk1xeXBkeFxlZ2P/2wBDARESEhgVGC8aGi9jQjhCY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2P/wAARCAAdABgDASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwDSl1aK+iKl3GOcFetZNze3+DJb3bvDIdhQgHA9MH8a2tO0iYp/pKRyNkYwcY+p/wAKryeFbiFZVt54mZzkFgVxznHcVzKLN3JbHNG9uLuQJII3DMBnZj0FFXorGW01yK3kUFl+ZhGwfHB/LntRRK66DTRcTxXHpMzWNzDM4TnzVIJweeRxVu48VafPYEWty/mcLsGUfBPJFcdrrMmtmRSNyqjDIzyKo2rl71WOMsxJxxWq2MnudjJfJFEVs4/K38vISSx/E0VQbgD6UVmaH//Z"
       },
       "introLeft": [
         {
           "type": "paragraph",
-          "text": "Behind sands that stayed silent for three thousand years lies the story of a boy king who carried a crown heavier than his years. الملك توت عنخ آمون transforms Ancient Egyptian history into a cinematic, Arabic-first 3D WebGL narrative engineered for modern browsers.",
+          "text": "Industry: Cultural Heritage & Interactive Historical Storytelling — Egyptian Civilization.",
+          "spans": [
+            {
+              "start": 0,
+              "end": 9,
+              "type": "strong",
+              "url": null,
+              "target": null
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "An interactive Arabic heritage experience that brings King Tutankhamun’s story, the 1922 tomb discovery, and four iconic royal treasures to life — turning passive reading into a memorable digital museum journey.",
           "spans": []
         }
       ],
       "introRight": [
         {
           "type": "paragraph",
-          "text": "Built around stark museum whitespace (#FFFFFF), obsidian ink (#000000 / #14110D), antique royal gold (#927A0B), highlight gold (#E3C353), and desert sandstone (#C7A97B), the experience unfolds across 7 live WebGL canvases, a spinning royal medallion transition, a 1922 discovery timeline, and a playable burial-chamber flashlight game.",
+          "text": "The Challenge: Presenting 3,000 years of Egyptian history online often turns into dense text walls or dry textbook pages that lose younger visitors and mobile audiences within seconds.",
+          "spans": [
+            {
+              "start": 0,
+              "end": 14,
+              "type": "strong",
+              "url": null,
+              "target": null
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Cultural initiatives and exhibitions need an authentic Arabic experience that sparks curiosity immediately, keeps visitors exploring from start to finish, and reflects the prestige of royal Egyptian craft.",
           "spans": []
         }
       ],
@@ -20785,18 +20811,73 @@
         {
           "type": "text",
           "index": "01",
-          "subtitle": "Challenge",
-          "title": "Re-imagining 3,000 years of Egyptian history for native Arabic web",
+          "subtitle": "The Solution",
+          "title": "Turning Egyptian History Into A Living Interactive Journey",
           "paragraphs": [
             {
-              "type": "paragraph",
-              "text": "Historical storytelling online often feels flat or trapped in English-first templates. The ambition here was to build a museum-grade Arabic RTL experience that honors royal Egyptian craft with crisp display typography (Thmanyah Serif Display, Blaka, IBM Plex Sans Arabic, and Noto Sans Egyptian Hieroglyphs).",
-              "spans": []
+              "type": "list-item",
+              "text": "Guided Story Chapters From Start To Finish: Instead of overwhelming visitors with long articles, the site unfolds Tutankhamun’s rise in four clear chapters — from childhood upheaval to restoring Egypt’s ancient heritage — keeping readers engaged at every step.",
+              "spans": [
+                {
+                  "start": 0,
+                  "end": 43,
+                  "type": "strong",
+                  "url": null,
+                  "target": null
+                }
+              ]
             },
             {
-              "type": "paragraph",
-              "text": "As the visitor scrolls past the golden mask, each word of the opening epitaph gradually shifts from faint sandstone grey into deep obsidian black.",
-              "spans": []
+              "type": "list-item",
+              "text": "Interactive 1922 Discovery Timeline: Visitors step through five key moments of the 1922 breakthrough — from Howard Carter’s final attempt and young Hussein Abdel-Rassoul finding the first step to unveiling the golden mask.",
+              "spans": [
+                {
+                  "start": 0,
+                  "end": 36,
+                  "type": "strong",
+                  "url": null,
+                  "target": null
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "text": "Interactive Royal Treasure Showcase: Four legendary artifacts — the Golden Death Mask, Meteoric Iron Dagger, Golden Throne, and Inner Gold Sarcophagus — can be explored up close alongside clear historical facts in simple Arabic.",
+              "spans": [
+                {
+                  "start": 0,
+                  "end": 36,
+                  "type": "strong",
+                  "url": null,
+                  "target": null
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "text": "Playable Tomb Discovery Finale: An interactive dark-chamber flashlight game lets visitors sweep across the burial room to uncover the four hidden treasures themselves, boosting time spent and organic sharing.",
+              "spans": [
+                {
+                  "start": 0,
+                  "end": 31,
+                  "type": "strong",
+                  "url": null,
+                  "target": null
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "text": "Visual Identity Worthy Of Royal Heritage: Warm sandstone surfaces, royal gold accents, and authentic Arabic display typography give the platform a prestigious museum feel that builds instant cultural credibility.",
+              "spans": [
+                {
+                  "start": 0,
+                  "end": 41,
+                  "type": "strong",
+                  "url": null,
+                  "target": null
+                }
+              ]
             }
           ]
         },
@@ -20826,13 +20907,60 @@
         {
           "type": "text",
           "index": "02",
-          "subtitle": "Idea",
-          "title": "A 3D golden royal medallion guiding every chapter transition",
+          "subtitle": "Key Screens Breakdown",
+          "title": "Four Core Screens That Keep Visitors Exploring",
           "paragraphs": [
             {
-              "type": "paragraph",
-              "text": "Instead of abrupt page cuts, a richly embossed 3D golden coin acts as the narrative compass — rotating between chapters, gliding along the horizontal 1922 discovery timeline, and uniting miniature temple dioramas with real-time relic inspection.",
-              "spans": []
+              "type": "list-item",
+              "text": "Opening Royal Hero: Shows the golden funerary mask inside a sunlit Egyptian temple hall with bold Arabic title — capturing attention and setting a museum-grade tone from the very first second.",
+              "spans": [
+                {
+                  "start": 0,
+                  "end": 19,
+                  "type": "strong",
+                  "url": null,
+                  "target": null
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "text": "Story Chapters & Discovery Timeline: Shows the four historical acts and five 1922 discovery milestones — guiding visitors smoothly from the boy king’s story to the moment the tomb was opened.",
+              "spans": [
+                {
+                  "start": 0,
+                  "end": 36,
+                  "type": "strong",
+                  "url": null,
+                  "target": null
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "text": "Interactive Royal Treasures Viewer: Shows the four signature artifacts with numbered tabs and clear historical highlights — letting audiences inspect royal craftsmanship up close.",
+              "spans": [
+                {
+                  "start": 0,
+                  "end": 35,
+                  "type": "strong",
+                  "url": null,
+                  "target": null
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "text": "Tomb Flashlight Discovery Game: Shows the dark burial chamber with a movable light beam and treasure clues — turning the end of the visit into an interactive experience visitors love to share.",
+              "spans": [
+                {
+                  "start": 0,
+                  "end": 31,
+                  "type": "strong",
+                  "url": null,
+                  "target": null
+                }
+              ]
             }
           ]
         },
@@ -20856,13 +20984,60 @@
         {
           "type": "text",
           "index": "03",
-          "subtitle": "Craft",
-          "title": "Four story acts, five discovery beats & four 3D royal treasures",
+          "subtitle": "The Impact & Next Step",
+          "title": "A Modern Digital Stage For Egyptian Heritage",
           "paragraphs": [
             {
+              "type": "list-item",
+              "text": "24/7 Cultural & Educational Reach: Makes Tutankhamun’s story and treasures accessible anytime from any screen, whether for museum promotion, cultural campaigns, or educational outreach.",
+              "spans": [
+                {
+                  "start": 0,
+                  "end": 34,
+                  "type": "strong",
+                  "url": null,
+                  "target": null
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "text": "Higher Engagement Over Static Pages: Combining accessible Arabic storytelling with interactive artifact inspection and a playable finale keeps visitors exploring through every chapter.",
+              "spans": [
+                {
+                  "start": 0,
+                  "end": 36,
+                  "type": "strong",
+                  "url": null,
+                  "target": null
+                }
+              ]
+            },
+            {
+              "type": "list-item",
+              "text": "Prestigious Brand Impression: Elevates cultural and heritage presentation from plain informational pages into a flagship experience worthy of Egypt’s history.",
+              "spans": [
+                {
+                  "start": 0,
+                  "end": 29,
+                  "type": "strong",
+                  "url": null,
+                  "target": null
+                }
+              ]
+            },
+            {
               "type": "paragraph",
-              "text": "The journey flows from Tutankhamun’s turbulent childhood and sudden accession at age nine through Howard Carter’s 1922 discovery (“Wonderful Things”) and a 360° showcase of four legendary artifacts: the Death Mask, Meteoric Iron Dagger, Golden Throne, and Inner Gold Sarcophagus.",
-              "spans": []
+              "text": "Want an interactive digital experience that brings your cultural project, museum, or brand story to life? Start your project with RAQAM ZERO →",
+              "spans": [
+                {
+                  "start": 106,
+                  "end": 142,
+                  "type": "hyperlink",
+                  "url": "/contact",
+                  "target": null
+                }
+              ]
             }
           ]
         },
@@ -20939,7 +21114,7 @@
           "paragraphs": [
             {
               "type": "paragraph",
-              "text": "Hover over each museum plate below to brush-reveal alternate treasures, timeline moments, and architectural chapter transitions inside the exact white-and-gold (#927A0B / #E3C353) visual system.",
+              "text": "Explore the museum plates below — hover to reveal alternate treasures, 1922 discovery moments, and royal chapter transitions.",
               "spans": []
             }
           ]
@@ -21011,7 +21186,7 @@
           "paragraphs": [
             {
               "type": "paragraph",
-              "text": "For the finale, the bright gallery canvas drops into total darkness (#080604) — inviting visitors to sweep a flashlight beam across Tomb KV62 and uncover the four hidden royal treasures themselves.",
+              "text": "For the finale, the bright gallery drops into tomb darkness — inviting visitors to sweep a flashlight beam across Tomb KV62 and uncover the four royal treasures themselves.",
               "spans": []
             }
           ]
@@ -21071,29 +21246,29 @@
       ],
       "team": [
         {
-          "role": "3D WebGL & Creative Direction",
+          "role": "Creative Direction & Experience",
           "name": "Anwar Hosny / RAQAM ZERO"
         },
         {
-          "role": "Case Study Architecture & Media",
+          "role": "Case Study & Heritage Story",
           "name": "RAQAM ZERO"
         },
         {
-          "role": "Arabic Typography & Motion",
-          "name": "Interactive Cultural Showcase"
+          "role": "Arabic Cultural Showcase",
+          "name": "RAQAM ZERO"
         }
       ],
       "partners": [
         {
-          "role": "Typography",
-          "name": "Thmanyah Serif, Blaka & IBM Plex Sans Arabic"
+          "role": "Focus",
+          "name": "Egyptian Heritage & Museums"
         },
         {
-          "role": "Color System",
-          "name": "#FFFFFF · #927A0B · #E3C353 · #C7A97B · #080604"
+          "role": "Experience Language",
+          "name": "Arabic"
         },
         {
-          "role": "Live URL",
+          "role": "Live Experience",
           "name": "tout-kappa.vercel.app"
         }
       ]
